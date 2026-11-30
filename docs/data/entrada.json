@@ -1,16 +1,16 @@
 {
   "modo": "diario",
-  "hoje": "2026-11-29",
-  "semana": "2026-S48",
-  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/10",
-  "dia_semana": "domingo",
-  "post_do_dia": "nenhum",
+  "hoje": "2026-11-30",
+  "semana": "2026-S49",
+  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/11",
+  "dia_semana": "segunda",
+  "post_do_dia": "dia",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "regional",
-    "humanitario"
+    "imprensa_economica",
+    "internacional"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
@@ -25,14 +25,13 @@
     "Saúde",
     "Finanças públicas e impostos"
   ],
-  "area_sugerida": "",
+  "area_sugerida": "Crédito, banca e câmbio",
   "edicao_anterior": [
-    "Estado cobra mais e gasta menos",
-    "Mondlane: defesa pede anular acusação",
-    "Gás do Rovuma: decisão por tomar",
-    "Chuva fraca até Fevereiro",
-    "Abu Dhabi empresta 500 milhões",
-    "Governo corta subsídios a dirigentes"
+    "FMI: decisão fica para Dezembro",
+    "Quelimane: porto reabre com concessão",
+    "Estado vai vigiar cereais e medicamentos",
+    "Radioterapia parada em Moçambique",
+    "Chuva fraca até Fevereiro"
   ],
   "noticias_do_aprovador": [],
   "sugestoes_novas": [],

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29",
+  "actualizado": "2026-11-30",
   "indicadores": [
     {
       "id": "gasolina",
@@ -872,6 +872,54 @@
       "tema": "combustivel",
       "horizonte": "mes",
       "verificar_em": "2026-11-22",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D20",
+      "data": "2026-10-26",
+      "semana": "2026-S44",
+      "publico": "PMEs",
+      "accao": "Perguntar à administração distrital como se candidata ao FDEL e não contar com pagamentos rápidos do Estado.",
+      "tema": "orcamento_2027",
+      "horizonte": "mes",
+      "verificar_em": "2026-11-30",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D25",
+      "data": "2026-10-29",
+      "semana": "2026-S44",
+      "publico": "Transportadores e comerciantes",
+      "accao": "Guardar margem para novo aumento do combustível enquanto o Brent estiver acima de 105 dólares.",
+      "tema": "combustivel",
+      "horizonte": "mes",
+      "verificar_em": "2026-11-30",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D27",
+      "data": "2026-10-30",
+      "semana": "2026-S44",
+      "publico": "PMEs com transporte próprio",
+      "accao": "Contar com gasóleo mais caro e rever preços de entrega",
+      "tema": "combustivel",
+      "horizonte": "mes",
+      "verificar_em": "2026-11-30",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D37",
+      "data": "2026-11-05",
+      "semana": "2026-S45",
+      "publico": "Pequenos transportadores e comerciantes",
+      "accao": "Guardar margem para nova revisão do gasóleo enquanto o Brent estiver acima de 105 dólares.",
+      "tema": "combustivel",
+      "horizonte": "mes",
+      "verificar_em": "2026-11-30",
       "resultado": "pendente",
       "nota": ""
     }
