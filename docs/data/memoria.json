@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02",
+  "actualizado": "2026-12-04",
   "indicadores": [
     {
       "id": "gasolina",
@@ -924,6 +924,18 @@
       "nota": ""
     },
     {
+      "id": "D35",
+      "data": "2026-11-04",
+      "semana": "2026-S45",
+      "publico": "Famílias de classe média e baixa",
+      "accao": "Adiar dívida nova com prime rate de 15,50% e separar o aumento provável do transporte",
+      "tema": "inflacao_precos",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-04",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
       "id": "D37",
       "data": "2026-11-05",
       "semana": "2026-S45",
@@ -932,6 +944,18 @@
       "tema": "combustivel",
       "horizonte": "mes",
       "verificar_em": "2026-11-30",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D39",
+      "data": "2026-11-06",
+      "semana": "2026-S45",
+      "publico": "Fornecedores nacionais do petróleo e gás",
+      "accao": "Preparar certidões e esperar o regulamento publicado antes de pagar a intermediários pelo registo",
+      "tema": "conteudo_local",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-04",
       "resultado": "pendente",
       "nota": ""
     }

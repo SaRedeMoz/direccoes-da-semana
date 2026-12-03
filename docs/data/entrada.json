@@ -1,15 +1,15 @@
 {
   "modo": "diario",
-  "hoje": "2026-12-02",
+  "hoje": "2026-12-04",
   "semana": "2026-S49",
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/11",
-  "dia_semana": "quarta",
-  "post_do_dia": "bolso",
+  "dia_semana": "sexta",
+  "post_do_dia": "dia",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "imprensa_economica",
+    "regional",
     "humanitario"
   ],
   "tema_pedido": "",
@@ -25,7 +25,7 @@
     "Saúde",
     "Finanças públicas e impostos"
   ],
-  "area_sugerida": "",
+  "area_sugerida": "Habitação e cidades",
   "edicao_anterior": [
     "FMI: decisão fica para Dezembro",
     "Quelimane: porto reabre com concessão",
