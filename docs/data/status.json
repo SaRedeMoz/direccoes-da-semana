@@ -11,9 +11,9 @@
       "em": "2026-12-06T04:43:17.909Z"
     },
     "design": {
-      "estado": "parado",
-      "msg": "À espera da sua vez",
-      "em": "2026-12-06T04:41:10.244Z"
+      "estado": "a trabalhar",
+      "msg": "A preparar capa e notícias",
+      "em": "2026-12-06T04:43:47.989Z"
     },
     "editor": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-06T04:43:47.989Z",
+      "agente": "design",
+      "msg": "A preparar capa e notícias"
+    },
     {
       "em": "2026-12-06T04:43:17.909Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-11-25T05:58:44.996Z",
       "agente": "editor",
       "msg": "Textos"
-    },
-    {
-      "em": "2026-11-25T05:58:43.101Z",
-      "agente": "design",
-      "msg": "Design"
     }
   ],
-  "actualizado": "2026-12-06T04:43:17.909Z",
+  "actualizado": "2026-12-06T04:43:47.989Z",
   "semana": "2026-S49",
   "dia": "2026-12-06",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/11",
