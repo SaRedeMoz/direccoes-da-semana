@@ -1,17 +1,16 @@
 {
   "modo": "diario",
-  "hoje": "2026-12-05",
+  "hoje": "2026-12-06",
   "semana": "2026-S49",
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/11",
-  "dia_semana": "sabado",
+  "dia_semana": "domingo",
   "post_do_dia": "nenhum",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "imprensa_economica",
-    "analise_independente",
-    "internacional"
+    "regional",
+    "humanitario"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
