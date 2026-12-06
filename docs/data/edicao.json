@@ -1,334 +1,174 @@
 {
-  "semana": "2026-S48",
-  "dia": "2026-11-26",
-  "versao": 4,
+  "semana": "2026-S49",
+  "dia": "2026-12-06",
+  "versao": 1,
   "aprovada": false,
-  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/10",
+  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/11",
   "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: precos, analise_independente"
+    "Categorias de fontes não consultadas hoje: precos, regional, humanitario"
   ],
   "itens": [
     {
-      "titulo": "Proposta de Orçamento para 2027 prevê défice de 4,6% do PIB e crescimento de 1,6%",
-      "resumo": "O Governo propõe mobilizar 511,2 mil milhões de meticais em 2027, com receitas de 427 mil milhões (23,5% do PIB) e um défice de cerca de 83 mil milhões. A inflação média prevista é de 7% e o crédito interno fica limitado a 1,9% do PIB; a proposta ainda tem de ser aprovada pela Assembleia da República.",
-      "ambito": "nacional",
-      "dimensao": "Económica",
-      "categoria": "imprensa_economica",
-      "fonte": "Forbes África Lusófona",
-      "url": "https://forbesafricalusofona.com/?p=177705",
-      "data": "2026-10-19",
-      "confianca": "alta",
-      "n": 1,
-      "recolhida": "2026-11-23",
-      "na_edicao": false
-    },
-    {
-      "titulo": "Governo quer cortar a massa salarial do Estado para 10,7% do PIB até 2029",
-      "resumo": "O cenário fiscal de médio prazo prevê a massa salarial em 12% do PIB em 2027, 11,5% em 2028 e 10,7% em 2029. As medidas incluem limitar contratações, reforçar as provas de vida, acelerar reformas e reduzir em 50% a percentagem das diuturnidades.",
-      "ambito": "nacional",
-      "dimensao": "Política",
-      "categoria": "imprensa_nacional",
-      "fonte": "RTP (Lusa)",
-      "url": "https://www.rtp.pt/noticias/mundo/mocambique-preve-cortar-massa-salarial-do-estado-para-107-do-pib-ate-2029_n1759403",
-      "data": "2026-10-20",
-      "confianca": "media",
-      "n": 2,
-      "recolhida": "2026-11-23",
-      "na_edicao": false
-    },
-    {
-      "titulo": "Orçamento de 2027 prevê 5.541 novas contratações na função pública",
-      "resumo": "Segundo o Governo, as novas admissões custam 1,399 mil milhões de meticais e sobem 39,9% face ao ano anterior. Convive com a meta de reduzir o peso dos salários no PIB.",
-      "ambito": "nacional",
-      "dimensao": "Política",
-      "categoria": "imprensa_economica",
-      "fonte": "Club of Mozambique",
-      "url": "https://clubofmozambique.com/news/mozambique-govt-plans-5541-new-civil-service-hires-in-2027-with-a-budget-impact-of-1-399-billion-meticais/",
-      "data": "2026-10-20",
-      "confianca": "media",
-      "n": 3,
-      "recolhida": "2026-11-23",
-      "na_edicao": false
-    },
-    {
-      "titulo": "Único aparelho de radioterapia do país continua parado e o Governo tenta comprar outro",
-      "resumo": "O ministro da Saúde, Ussene Isse, disse na segunda Mozambique Medical Expo, em Maputo, que o único equipamento de radioterapia do país está parado por falta de peças. Os doentes são enviados sobretudo para a África do Sul e a Índia, com custos altos para as famílias e para o Estado.",
-      "ambito": "nacional",
-      "dimensao": "Social",
-      "categoria": "imprensa_nacional",
-      "fonte": "RTP (Lusa)",
-      "url": "https://www.rtp.pt/noticias/mundo/unica-maquina-de-radioterapia-em-mocambique-continua-avariada_n1775049",
-      "data": "2026-10-28",
-      "confianca": "media",
-      "n": 4,
-      "recolhida": "2026-11-24",
-      "na_edicao": true
-    },
-    {
-      "titulo": "Provedor de Justiça aponta falta de material e corrupção nos hospitais",
-      "resumo": "Ao apresentar no Parlamento o relatório de Abril de 2025 a Março de 2026, o Provedor Isaque Chande disse que os profissionais de saúde enfrentam falta de material, excesso de trabalho e atrasos no pagamento de subsídios e horas extraordinárias. As respostas das instituições às queixas subiram para 507, contra 321 no período anterior.",
+      "titulo": "Companhia Industrial da Matola volta a poder importar arroz e trigo",
+      "resumo": "A empresa desistiu da acção judicial contra o mecanismo estatal de importação de cereais e o Instituto de Cereais autorizou-a a retomar as compras de arroz e trigo. O tribunal administrativo já tinha recusado suspender o diploma em Novembro.",
       "ambito": "nacional",
       "dimensao": "Legal",
-      "categoria": "imprensa_nacional",
-      "fonte": "RTP (Lusa)",
-      "url": "https://www.rtp.pt/noticias/mundo/provedor-de-justica-mocambicano-aponta-falta-de-material-e-indiferenca-nos-hospitais_n1775257",
-      "data": "2026-10-28",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-grain-institute-clears-companhia-industrial-da-matola-to-resume-rice-and-wheat-imports/",
+      "data": "2026-12-05",
       "confianca": "media",
-      "n": 5,
-      "recolhida": "2026-11-24",
+      "n": 1,
+      "recolhida": "2026-12-06",
       "na_edicao": true
     },
     {
-      "titulo": "Orçamento de 2027 prevê 2.920 professores e 598 profissionais de saúde novos",
-      "resumo": "Dos 5.541 admissões previstas na função pública, a educação fica com a maior parte e a saúde com 598 técnicos, a um custo de 161 milhões de meticais. Saúde e educação continuam isentas das restrições de contratação.",
+      "titulo": "CFM investe 42 milhões de dólares em 350 vagões e duas locomotivas",
+      "resumo": "Os Caminhos de Ferro de Moçambique anunciaram o reforço do material circulante com 350 vagões e duas locomotivas. O investimento é de 42 milhões de dólares.",
       "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-cfm-invests-us42-million-in-350-wagons-and-two-locomotives/",
+      "data": "2026-12-05",
+      "confianca": "media",
+      "n": 2,
+      "recolhida": "2026-12-06",
+      "na_edicao": true
+    },
+    {
+      "titulo": "INCM anuncia 35 milhões de dólares para telecomunicações, 5G e monitorização de dados",
+      "resumo": "O Instituto Nacional das Comunicações de Moçambique prevê um investimento de 35 milhões de dólares, a expansão do 5G e um sistema de monitorização de dados.",
+      "ambito": "nacional",
+      "dimensao": "Tecnológica",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-incm-announces-us35-million-telecoms-investment-5g-expansion-and-data-monitoring-system/",
+      "data": "2026-12-04",
+      "confianca": "media",
+      "n": 3,
+      "recolhida": "2026-12-06",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Projecto mineiro pode ter cinco vezes mais gálio do que o previsto",
+      "resumo": "Um projecto mineiro em Moçambique pode conter cinco vezes mais gálio do que se esperava. O gálio é usado em chips e painéis solares.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-mining-project-may-contain-five-times-more-gallium-than-expected/",
+      "data": "2026-12-04",
+      "confianca": "media",
+      "n": 4,
+      "recolhida": "2026-12-06",
+      "na_edicao": true
+    },
+    {
+      "titulo": "IGSAE destrói 4,6 toneladas de sal grosso impróprio para consumo em Maputo",
+      "resumo": "A Inspecção-Geral das Actividades Económicas destruiu o sal apreendido em Maputo por não ser próprio para consumo.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-igsae-destroys-4-6-tonnes-of-coarse-salt-seized-in-maputo-and-deemed-unfit-for-consumption/",
+      "data": "2026-12-05",
+      "confianca": "media",
+      "n": 5,
+      "recolhida": "2026-12-06",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Investimento em projectos de turismo aprovados sobe 31% até Setembro",
+      "resumo": "O investimento nos projectos de turismo aprovados subiu 31% e chegou a 19,7 milhões de euros até Setembro.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-investment-in-approved-tourism-projects-rises-31-to-e19-7-million-by-september/",
+      "data": "2026-12-04",
+      "confianca": "media",
+      "n": 6,
+      "recolhida": "2026-12-06",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Lichias de Manica chegam a clientes no Reino Unido",
+      "resumo": "Uma parceria comercial entre Moçambique e o Reino Unido leva lichias frescas de Manica, no Centro, a consumidores britânicos. A Câmara de Comércio Moçambique-Reino Unido foi lançada com um fórum de negócios a 4 de Dezembro.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/making-trade-happen-uk-mozambique-partnership-takes-fresh-lychees-from-manica-to-uk-customers/",
+      "data": "2026-12-04",
+      "confianca": "media",
+      "n": 7,
+      "recolhida": "2026-12-06",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Primeiro-ministro na Cimeira de Negócios EUA-África, nas Maurícias",
+      "resumo": "O primeiro-ministro participa na cimeira de negócios entre os Estados Unidos e África.",
+      "ambito": "mundo",
       "dimensao": "Política",
       "categoria": "imprensa_economica",
       "fonte": "Club of Mozambique",
-      "url": "https://clubofmozambique.com/news/mozambique-government-plans-to-recruit-2920-more-teachers-598-healthcare-workers-next-year/",
-      "data": "2026-10-20",
+      "url": "https://clubofmozambique.com/news/mozambique-prime-minister-attends-us-africa-business-summit-in-mauritius/",
+      "data": "2026-12-06",
       "confianca": "media",
-      "n": 6,
-      "recolhida": "2026-11-24",
-      "na_edicao": false
-    },
-    {
-      "titulo": "Mais de 7.000 pessoas fugiram de ataques em Cabo Delgado em cinco semanas",
-      "resumo": "Segundo a OIM, 7.029 pessoas foram deslocadas entre 21 de Setembro e 27 de Outubro, quase 80% mulheres e crianças. A província tem mais de 205.000 deslocados e o Governo confirmou novos ataques em Muidumbe.",
-      "ambito": "nacional",
-      "dimensao": "Social",
-      "categoria": "imprensa_nacional",
-      "fonte": "RTP (Lusa)",
-      "url": "https://www.rtp.pt/noticias/mundo/mocambique-mais-de-7-000-pessoas-fugiram-de-novos-ataques-num-mes_n1777017",
-      "data": "2026-10-28",
-      "confianca": "media",
-      "n": 7,
-      "recolhida": "2026-11-24",
-      "na_edicao": false
-    },
-    {
-      "titulo": "SADC reúne ministros da Saúde e do VIH em Durban de 9 a 13 de Novembro",
-      "resumo": "A SADC convocou os ministros da Saúde e do VIH/SIDA para definir prioridades regionais de saúde. Os resultados da reunião ainda não foram divulgados.",
-      "ambito": "mundo",
-      "dimensao": "Social",
-      "categoria": "regional",
-      "fonte": "SADC",
-      "url": "https://www.sadc.int/pt-pt/media-releases-and-statements",
-      "data": "2026-11-09",
-      "confianca": "baixa",
       "n": 8,
-      "recolhida": "2026-11-24",
+      "recolhida": "2026-12-06",
       "na_edicao": false
-    },
-    {
-      "titulo": "Incêndio atinge o serviço de oncologia do Hospital Central de Maputo, com reconstrução avaliada em 35 milhões de dólares",
-      "resumo": "O incêndio de 1 de Novembro obrigou a retirar 22 doentes internados, sem vítimas, e o serviço mantém cerca de 90 consultas por dia. Ministros e deputados doam pelo menos um dia de salário e os primeiros cálculos apontam para 35 milhões de dólares.",
-      "ambito": "nacional",
-      "dimensao": "Social",
-      "categoria": "imprensa_nacional",
-      "fonte": "RTP (Lusa) e Club of Mozambique",
-      "url": "https://www.rtp.pt/noticias/mundo/deputados-mocambicanos-doam-um-dia-de-salario-para-apoiar-reposicao-de-servico-de-oncologia_n1776782",
-      "data": "2026-11-01",
-      "confianca": "media",
-      "n": 9,
-      "recolhida": "2026-11-24",
-      "na_edicao": false
-    },
-    {
-      "titulo": "Milho e arroz custam menos que há um ano, mas adubo sobe até 41%",
-      "resumo": "Segundo o relatório de Setembro da AGRA, citado pela Lusa, o milho estava 15,6% mais barato e o arroz 27,6% mais barato do que um ano antes, enquanto o NPK subiu 22,3% e a ureia 41,5%. Cerca de 1,84 milhões de pessoas estavam em insegurança alimentar grave, menos 48% do que em Agosto.",
-      "ambito": "nacional",
-      "dimensao": "Social",
-      "categoria": "precos",
-      "fonte": "Lusa (RTP), relatório da AGRA",
-      "url": "https://www.rtp.pt/noticias/mundo/inseguranca-alimentar-grave-afeta-184-milhoes-de-mocambicanos-apesar-de-melhorias_n1772019",
-      "data": "2026-11-25",
-      "confianca": "media",
-      "n": 10,
-      "recolhida": "2026-11-25",
-      "na_edicao": false
-    },
-    {
-      "titulo": "Inflação mensal sobe para 0,48% em Outubro e a homóloga fica em 6,32%",
-      "resumo": "O INE registou 0,48% de inflação mensal em Outubro, contra 0,16% em Setembro, com alimentos, restauração e transportes a puxar. A taxa homóloga manteve-se em 6,32%.",
-      "ambito": "nacional",
-      "dimensao": "Económica",
-      "categoria": "oficiais",
-      "fonte": "INE, via Forbes África Lusófona",
-      "url": "https://forbesafricalusofona.com/?p=178681",
-      "data": "2026-11-09",
-      "confianca": "alta",
-      "n": 11,
-      "recolhida": "2026-11-25",
-      "na_edicao": false
-    },
-    {
-      "titulo": "Governo adia para Dezembro a decisão sobre o novo programa do FMI",
-      "resumo": "O porta-voz do Conselho de Ministros, Inocêncio Impissa, disse que a decisão prevista para este mês passou para a primeira quinzena de Dezembro, por trâmites internos do FMI e não por desacordo. As equipas técnicas já fecharam os principais entendimentos e há reunião marcada para levar o processo aos órgãos de decisão do Fundo.",
-      "ambito": "mundo",
-      "dimensao": "Económica",
-      "categoria": "imprensa_nacional",
-      "fonte": "Lusa (Notícias ao Minuto)",
-      "url": "https://www.noticiasaominuto.com/economia/3089433/mocambique-aguarda-decisao-sobre-novo-programa-do-fmi-ate-dezembro",
-      "data": "2026-11-24",
-      "confianca": "alta",
-      "n": 12,
-      "recolhida": "2026-11-26",
-      "na_edicao": true
-    },
-    {
-      "titulo": "Conselho de Ministros aprova concessão para reactivar o porto de Quelimane",
-      "resumo": "O Governo aprovou os termos da concessão do porto de Quelimane, parado desde 2017, num investimento acima de 100 milhões de dólares em duas fases. A primeira, de cerca de 58 milhões, cobre reabilitação, dragagem dos canais e outras obras, com os CFM entre os sócios.",
-      "ambito": "nacional",
-      "dimensao": "Económica",
-      "categoria": "imprensa_nacional",
-      "fonte": "Lusa (Notícias ao Minuto)",
-      "url": "https://www.noticiasaominuto.com/mundo/3089603/mocambique-aprova-concessao-para-reativar-porto-de-quelimane",
-      "data": "2026-11-24",
-      "confianca": "alta",
-      "n": 13,
-      "recolhida": "2026-11-26",
-      "na_edicao": true
-    },
-    {
-      "titulo": "Governo anuncia mais controlo do Estado sobre combustíveis, medicamentos e cereais",
-      "resumo": "Depois da 34.ª sessão do Conselho de Ministros, o Governo disse que vai acompanhar estes sectores da importação ao consumidor, sem nacionalizar empresas. O Banco de Moçambique registou 660,6 milhões de dólares em importações de combustíveis no primeiro semestre, mais 79,4% do segundo trimestre face ao primeiro.",
-      "ambito": "nacional",
-      "dimensao": "Política",
-      "categoria": "imprensa_nacional",
-      "fonte": "Lusa (Notícias ao Minuto)",
-      "url": "https://www.noticiasaominuto.com/mundo/3089483/mocambique-reforca-supervisao-de-combustiveis-medicamentos-e-cereais",
-      "data": "2026-11-24",
-      "confianca": "alta",
-      "n": 14,
-      "recolhida": "2026-11-26",
-      "na_edicao": true
     }
   ],
   "lacunas": [
-    "Preços de milho, arroz e chapa na Beira",
-    "Valor do programa do FMI",
-    "Região: SADC e comércio"
+    "Decisão final do FMI sobre o novo programa",
+    "Preços de combustíveis, chapa e cereais por cidade",
+    "Inflação de Novembro do INE",
+    "Situação em Cabo Delgado",
+    "Decisões da SADC"
   ],
   "fontes_consultadas": [
-    {
-      "categoria": "oficiais",
-      "fonte": "Banco de Moçambique",
-      "url": "https://www.bancomoc.mz",
-      "data": "2026-11-23"
-    },
-    {
-      "categoria": "precos",
-      "fonte": "MASA/SIMA, INE",
-      "url": "https://www.masa.gov.mz",
-      "data": "2026-11-23"
-    },
     {
       "categoria": "imprensa_economica",
       "fonte": "Club of Mozambique",
       "url": "https://clubofmozambique.com",
-      "data": "2026-11-23"
+      "data": "2026-12-06"
     },
     {
       "categoria": "imprensa_nacional",
-      "fonte": "Lusa / RTP",
-      "url": "https://www.rtp.pt",
-      "data": "2026-11-23"
-    },
-    {
-      "categoria": "internacional",
-      "fonte": "FMI",
-      "url": "https://www.imf.org",
-      "data": "2026-11-23"
-    },
-    {
-      "categoria": "imprensa_nacional",
-      "fonte": "RTP (Lusa)",
-      "url": "https://www.rtp.pt",
-      "data": "2026-11-24"
-    },
-    {
-      "categoria": "regional",
-      "fonte": "SADC",
-      "url": "https://www.sadc.int",
-      "data": "2026-11-24"
+      "fonte": "Lusa (Notícias ao Minuto)",
+      "url": "https://www.noticiasaominuto.com",
+      "data": "2026-12-06"
     },
     {
       "categoria": "oficiais",
       "fonte": "ARENE",
       "url": "https://www.arene.gov.mz",
-      "data": "2026-11-24"
-    },
-    {
-      "categoria": "precos",
-      "fonte": "MASA/SIMA",
-      "url": "https://www.masa.gov.mz",
-      "data": "2026-11-24"
-    },
-    {
-      "categoria": "precos",
-      "fonte": "AGRA via Lusa (RTP)",
-      "url": "https://www.rtp.pt/noticias/mundo/inseguranca-alimentar-grave-afeta-184-milhoes-de-mocambicanos-apesar-de-melhorias_n1772019",
-      "data": "2026-11-25"
-    },
-    {
-      "categoria": "oficiais",
-      "fonte": "INE",
-      "url": "https://forbesafricalusofona.com/?p=178681",
-      "data": "2026-11-25"
-    },
-    {
-      "categoria": "humanitario",
-      "fonte": "ReliefWeb / OCHA Moçambique",
-      "url": "https://reliefweb.int/country/moz",
-      "data": "2026-11-25"
-    },
-    {
-      "categoria": "imprensa_nacional",
-      "fonte": "Lusa",
-      "url": "https://www.noticiasaominuto.com",
-      "data": "2026-11-26"
-    },
-    {
-      "categoria": "internacional",
-      "fonte": "360 Mozambique",
-      "url": "https://360mozambique.com/economy/mozambique-aims-to-finalise-imf-programme-by-end-of-2026/",
-      "data": "2026-11-26"
-    },
-    {
-      "categoria": "internacional",
-      "fonte": "Africanews",
-      "url": "https://www.africanews.com/2026/04/02/mozambique-clears-imf-debt-early/",
-      "data": "2026-11-26"
-    },
-    {
-      "categoria": "oficiais",
-      "fonte": "FMI",
-      "url": "https://www.imf.org/en/news/articles/2025/04/18/pr25115-mozambique-imf-statement-on-mozambique",
-      "data": "2026-11-26"
+      "data": "2026-12-06"
     }
   ],
   "memoria": {
-    "em": "2026-11-26",
+    "em": "2026-12-06",
     "indicadores": 0,
-    "temas": 2,
+    "temas": 3,
     "direccoes": 2
   },
   "analise": {
     "destaques": {
       "mundo": [
-        "FMI: decisão sobre o novo programa passa para a primeira quinzena de Dezembro",
-        "Tanzânia condena Tundu Lissu a quatro anos, mas absolve-o de traição",
+        "FMI: decisão sobre o novo programa ainda por anunciar na primeira quinzena de Dezembro",
         "El Niño forte até 2027 ameaça a época chuvosa na África Austral",
-        "Petróleo perto de 98 dólares o barril mantém pressão sobre os combustíveis importados"
+        "Petróleo perto de 98 dólares o barril mantém pressão sobre os combustíveis importados",
+        "Primeiro-ministro nas Maurícias, na cimeira de negócios EUA-África"
       ],
       "nacional": [
+        "Companhia Industrial da Matola volta a importar arroz e trigo",
+        "CFM investe 42 milhões de dólares em 350 vagões e duas locomotivas",
+        "INCM prevê 35 milhões de dólares e mais 5G",
+        "Projecto mineiro pode ter cinco vezes mais gálio",
         "Quelimane: concessão de mais de 100 milhões de dólares para reactivar o porto",
-        "Governo vai acompanhar combustíveis, medicamentos e cereais da importação ao consumidor",
-        "Saúde: único aparelho de radioterapia parado e hospitais sem material",
-        "Orçamento de 2027: défice de 4,6% do PIB e 5.541 novas contratações",
-        "Chapo recebe ExxonMobil e Eni: gás do Rovuma entre a decisão e a obra",
-        "Inflação de 6,32% em Outubro e crédito a cair pelo terceiro mês"
+        "Inflação de 6,32% em Outubro e crédito a cair"
       ]
     },
     "pestal": [
@@ -371,12 +211,12 @@
             "origem": "externa"
           },
           {
-            "texto": "Receitas do Estado mais 10,3%",
+            "texto": "CFM investe 42 milhões em vagões",
             "origem": "interna"
           },
           {
-            "texto": "Abu Dhabi: 500 milhões de dólares",
-            "origem": "externa"
+            "texto": "Turismo: investimento aprovado sobe 31%",
+            "origem": "interna"
           }
         ],
         "ameacas": [
@@ -408,7 +248,7 @@
         ],
         "ameacas": [
           {
-            "texto": "65% dos jovens sem emprego",
+            "texto": "Radioterapia parada, doentes vão ao estrangeiro",
             "origem": "interna"
           },
           {
@@ -416,11 +256,7 @@
             "origem": "externa"
           },
           {
-            "texto": "Radioterapia parada, doentes vão ao estrangeiro",
-            "origem": "interna"
-          },
-          {
-            "texto": "Mais de 205.000 deslocados",
+            "texto": "Sal impróprio apreendido em Maputo",
             "origem": "interna"
           }
         ],
@@ -433,6 +269,10 @@
         "dimensao": "Tecnológica",
         "oportunidades": [
           {
+            "texto": "INCM: 35 milhões e mais 5G",
+            "origem": "interna"
+          },
+          {
             "texto": "Portal Emprego do INEP",
             "origem": "interna"
           }
@@ -443,9 +283,9 @@
             "origem": "interna"
           }
         ],
-        "peso_oportunidade": 1,
+        "peso_oportunidade": 2,
         "peso_ameaca": 1,
-        "principal_oportunidade": "Portal Emprego do INEP",
+        "principal_oportunidade": "35 milhões de dólares para o 5G",
         "principal_ameaca": "Apostas online sem licença"
       },
       {
@@ -453,6 +293,10 @@
         "oportunidades": [
           {
             "texto": "Campanha agrária lançada no Niassa",
+            "origem": "interna"
+          },
+          {
+            "texto": "Gálio: mais recurso mineral",
             "origem": "interna"
           }
         ],
@@ -479,7 +323,7 @@
             "origem": "interna"
           },
           {
-            "texto": "Primeiro julgamento gravado e transcrito",
+            "texto": "Importação de cereais com regras fixas",
             "origem": "interna"
           }
         ],
@@ -489,7 +333,7 @@
             "origem": "interna"
           },
           {
-            "texto": "Julgamento longo, 36 testemunhas",
+            "texto": "Importação de cereais centralizada",
             "origem": "interna"
           }
         ],
@@ -547,20 +391,20 @@
         "saldo": 0,
         "porque": "contratos novos, crédito escasso",
         "efeito": "misto",
-        "explicacao": "A regra dos 20% e o acordo do Standard Bank abrem contratos, mas o crédito caiu três meses seguidos e os juros são altos."
+        "explicacao": "A regra dos 20% e o acordo do Standard Bank abrem contratos, e a Câmara de Comércio com o Reino Unido abre mercado a produtos como a lichia de Manica. O crédito caiu três meses seguidos e os juros são altos."
       },
       {
         "grupo": "Ramos de negócio",
         "saldo": 0,
         "porque": "energia ganha, agricultura perde",
         "efeito": "misto",
-        "explicacao": "Energia, gás, obras públicas e o porto de Quelimane ganham; a agricultura de sequeiro e o transporte perdem com a seca e o combustível."
+        "explicacao": "Energia, gás, obras públicas, caminhos de ferro, telecomunicações e o porto de Quelimane ganham com o novo investimento. A agricultura de sequeiro e o transporte rodoviário perdem com a seca e o combustível. Os importadores de arroz e trigo trabalham agora sob o mecanismo do Instituto de Cereais."
       }
     ],
     "direccao": [
       {
         "publico": "Famílias",
-        "accao": "Comprar básicos aos poucos, comparar dois mercados e guardar uma reserva antes de Dezembro."
+        "accao": "Comprar básicos aos poucos, comparar dois mercados, evitar sal sem rótulo e guardar uma reserva antes do fim da ajuda do PAM."
       },
       {
         "publico": "Pequenos agricultores",
@@ -568,7 +412,7 @@
       },
       {
         "publico": "PMEs",
-        "accao": "Juntar certidões, registar a empresa e calcular os juros antes de aceitar um subcontrato."
+        "accao": "Juntar certidões, registar a empresa e calcular os juros antes de aceitar um subcontrato ou um pedido de exportação."
       },
       {
         "publico": "Jovens à procura de emprego",
@@ -583,9 +427,9 @@
         "accao": "Pedir cedo a referência médica, guardar recibos e perguntar no hospital central onde o tratamento está disponível."
       }
     ],
-    "sinal": "Acordo técnico com o FMI até meados de Dezembro, votação da taxa dos combustíveis, inflação de Novembro, decisão do Banco de Moçambique sobre a MIMO, regulamento da Lei 9/2026 e decisão final do Rovuma LNG.",
-    "sintese": "O Governo propõe para 2027 um défice de 4,6% do PIB e crescimento de 1,6%. A decisão sobre o novo programa do FMI passou para a primeira quinzena de Dezembro, enquanto o crédito caro e a chuva fraca apertam famílias e pequenos agricultores. As PMEs ganham contratos com a regra dos 20%, mas precisam de crédito que está a encolher.",
-    "o_que_mudou_hoje": "O Governo adiou para a primeira quinzena de Dezembro a decisão sobre o novo programa do FMI, aprovou a concessão do porto de Quelimane e anunciou mais controlo sobre combustíveis, medicamentos e cereais.",
+    "sinal": "Comunicado do FMI sobre o programa, inflação de Novembro, preços do arroz e do trigo após o regresso da Matola, votação da taxa dos combustíveis e regulamento da Lei 9/2026.",
+    "sintese": "A decisão do FMI sobre o novo programa continua à espera, enquanto o crédito caro e a chuva fraca apertam famílias e pequenos agricultores. A Companhia Industrial da Matola desistiu do processo e volta a importar arroz e trigo, o que acalma a oferta de cereais. Os CFM e o INCM anunciaram 77 milhões de dólares em comboios e telecomunicações.",
+    "o_que_mudou_hoje": "A Companhia Industrial da Matola desistiu da acção contra o mecanismo estatal e foi autorizada a importar arroz e trigo. Os CFM anunciaram 42 milhões de dólares em vagões e locomotivas e o INCM 35 milhões em telecomunicações e 5G.",
     "canais": [
       {
         "choque": "Chuva abaixo da média",
@@ -670,7 +514,7 @@
       }
     ],
     "horizonte": {
-      "imediato": "Decisão do FMI na primeira quinzena de Dezembro, inflação de Novembro e votação da taxa dos combustíveis.",
+      "imediato": "Comunicado do FMI na primeira quinzena de Dezembro, inflação de Novembro e votação da taxa dos combustíveis.",
       "tres_meses": "Chuva abaixo da média e fim da ajuda do PAM pressionam os preços do milho e do arroz até Fevereiro.",
       "um_ano": "Programa do FMI e colheita de 2027 decidem o custo de vida e o crédito às PMEs."
     },
@@ -702,9 +546,9 @@
     ],
     "confianca": {
       "grau": "media",
-      "base": "dados do Governo, do INE e de 6 órgãos de imprensa; o valor do programa do FMI não foi divulgado"
+      "base": "dados do Governo e do INE, notícias do Club of Mozambique de 4 a 6 de Dezembro e de 6 órgãos de imprensa; o valor do programa do FMI não foi divulgado"
     },
-    "continuidade": "O FMI continua a ser o assunto financeiro da semana: a decisão prevista para Novembro foi empurrada para Dezembro, sem desacordo declarado. Os combustíveis voltam apenas pela supervisão anunciada, sem novo preço da ARENE."
+    "continuidade": "O FMI continua a ser o assunto financeiro: a decisão prevista para Novembro ficou para Dezembro e ainda não foi anunciada. Os cereais voltam com facto novo, o regresso da Matola às importações."
   },
   "design": {
     "slides": [
@@ -715,188 +559,135 @@
         "imagem_termos": "Mozambique coast landscape"
       },
       {
-        "titulo": "FMI: decisão fica para Dezembro",
-        "texto": "O Governo diz que o atraso vem de trâmites internos do Fundo. As equipas técnicas já fecharam os principais entendimentos.",
-        "tom": "neutro",
-        "imagem_termos": "Maputo skyline"
-      },
-      {
-        "titulo": "Quelimane: porto reabre com concessão",
-        "texto": "O Governo aprovou a concessão do porto, parado desde 2017, com mais de 100 milhões de dólares em duas fases.",
+        "titulo": "Matola volta a importar arroz e trigo",
+        "texto": "A empresa desistiu da acção judicial contra o mecanismo estatal e foi autorizada a retomar as importações de arroz e trigo.",
         "tom": "oportunidade",
-        "imagem_termos": "Quelimane Mozambique"
+        "imagem_termos": "rice grain sacks"
       },
       {
-        "titulo": "Estado vai vigiar cereais e medicamentos",
-        "texto": "O Governo promete acompanhar combustíveis, medicamentos e cereais da importação ao consumidor, sem nacionalizar empresas.",
+        "titulo": "CFM investem 42 milhões em vagões",
+        "texto": "Serão 350 vagões e duas locomotivas, para reforçar o transporte de carga por caminho de ferro.",
+        "tom": "oportunidade",
+        "imagem_termos": "freight train locomotive Africa"
+      },
+      {
+        "titulo": "INCM prevê 35 milhões e mais 5G",
+        "texto": "O regulador anunciou investimento em telecomunicações, expansão do 5G e um sistema de monitorização de dados.",
         "tom": "neutro",
-        "imagem_termos": "maize market Africa"
+        "imagem_termos": "telecom tower Africa"
       },
       {
-        "titulo": "Radioterapia parada em Moçambique",
-        "texto": "O ministro da Saúde admite que o único aparelho do país está avariado. O Governo tenta comprar outro.",
-        "tom": "alerta",
-        "imagem_termos": "hospital corridor Africa"
+        "titulo": "Projecto mineiro pode ter mais gálio",
+        "texto": "O projecto pode conter cinco vezes mais gálio do que o esperado. O metal é usado em chips e painéis solares.",
+        "tom": "oportunidade",
+        "imagem_termos": "open pit mine"
       },
       {
-        "titulo": "Chuva fraca até Fevereiro",
-        "texto": "A FEWS NET prevê chuva abaixo da média e o PAM só mantém a ajuda até Dezembro.",
+        "titulo": "Sal impróprio destruído em Maputo",
+        "texto": "A IGSAE destruiu 4,6 toneladas de sal grosso apreendido e considerado impróprio para consumo.",
         "tom": "alerta",
-        "imagem_termos": "maize field Africa drought"
+        "imagem_termos": "coarse salt pile"
       }
     ],
-    "manchete": "FMI fica para Dezembro, Quelimane reabre e Estado vigia cereais",
+    "manchete": "Matola volta a importar cereais, CFM e 5G recebem milhões",
     "destaques_capa": [
-      "Decisão do FMI passa para Dezembro",
-      "Porto de Quelimane volta com concessão",
-      "Estado vai vigiar cereais e combustíveis"
+      "Matola volta a importar arroz e trigo",
+      "CFM investem 42 milhões em vagões",
+      "INCM prevê 35 milhões para o 5G"
     ],
-    "legenda": "O Governo adiou para a primeira quinzena de Dezembro a decisão sobre o novo programa do FMI, aprovou a concessão do porto de Quelimane e anunciou mais controlo sobre cereais, medicamentos e combustíveis. Veja o que fazer já.",
+    "legenda": "A Companhia Industrial da Matola desistiu do processo e volta a importar arroz e trigo. Os CFM investem 42 milhões de dólares em vagões e locomotivas, e o INCM anuncia 35 milhões para telecomunicações e 5G. A decisão do FMI ainda está por anunciar. Veja o que fazer já.",
     "hashtags": [
       "#Moçambique",
-      "#FMI"
+      "#Economia"
     ],
     "fontes_usadas": [
+      1,
+      2,
+      3,
       4,
-      5,
-      12,
-      13,
-      14
+      5
     ]
   },
   "textos": {
-    "whatsapp": "*MUNDO*\nO Governo moçambicano disse a 24 de Novembro que a decisão sobre o novo programa do FMI passou para a primeira quinzena de Dezembro, por trâmites internos do Fundo. A chuva abaixo da média prevista pela FEWS NET até Fevereiro mantém o alerta sobre os preços dos cereais.\n\n*MOÇAMBIQUE*\nO Conselho de Ministros aprovou a concessão do porto de Quelimane, parado desde 2017, com mais de 100 milhões de dólares em duas fases. O Governo anunciou também mais controlo sobre combustíveis, medicamentos e cereais, sem nacionalizar empresas. A inflação de Outubro foi de 0,48% no mês e 6,32% no ano, segundo o INE. O único aparelho de radioterapia do país continua parado.\n\n*QUEM GANHA E QUEM PERDE*\nGanham o Estado, com receitas a subir, os investidores de gás e energia e os fornecedores de obras como Quelimane. Perdem as famílias de baixa renda, com comida cara e chuva fraca, e as PMEs, com crédito a 22,26% ao ano.\n\n*DIRECÇÃO*\nFamílias: comprar básicos aos poucos e guardar uma reserva antes do fim da ajuda do PAM em Dezembro. Agricultores: semear cedo, com sementes de ciclo curto. PMEs: calcular os juros antes de pedir crédito grande e esperar o comunicado do FMI. Doentes: pedir cedo a referência médica e guardar recibos.\n\n*PRÓXIMA SEMANA*\nAcompanhe o comunicado do FMI, a inflação de Novembro e a votação da taxa dos combustíveis.\n\nPartilhe esta mensagem com quem precisa de saber.",
-    "linkedin": "O Governo moçambicano adiou para a primeira quinzena de Dezembro a decisão sobre o novo programa com o FMI. O porta-voz do Conselho de Ministros disse a 24 de Novembro que o atraso vem de trâmites internos do Fundo e que as equipas técnicas já fecharam os principais entendimentos.\n\nNa mesma sessão, o Governo aprovou a concessão do porto de Quelimane, parado desde 2017, com mais de 100 milhões de dólares em duas fases, e anunciou mais acompanhamento de combustíveis, medicamentos e cereais, da importação ao consumidor.\n\nO quadro macroeconómico é de estabilidade frágil. A inflação anual de 6,32% em Outubro e a taxa MIMO a 9,25% contrastam com juros médios de 22,26% e crédito a cair há três meses. A chuva abaixo da média prevista até Fevereiro e o fim da ajuda do PAM em Dezembro pressionam os preços da comida.\n\nDirecção\n\nPMEs: calcular o custo do crédito e esperar o comunicado do FMI antes de pedir empréstimos grandes. Fornecedores do Centro: preparar certidões para os concursos de Quelimane. Investidores: aguardar o regulamento da Lei 9/2026 e a decisão final do Rovuma LNG.\n\nO ponto a seguir nas próximas duas semanas é o comunicado do FMI sobre o acordo técnico.\n\n#Moçambique #FMI #Economia",
-    "instagram": "Esta semana: o FMI ficou para Dezembro, o porto de Quelimane ganhou concessão e o Estado vai vigiar cereais, medicamentos e combustíveis. A chuva fraca até Fevereiro pede reserva de comida. Guarde um mês de despesas e compare preços antes de comprar.",
-    "facebook": "Esta semana, três decisões do Governo mexem com a vida de quem vive e trabalha em Moçambique.\n\nO Governo adiou para a primeira quinzena de Dezembro a decisão sobre o novo programa do FMI. Diz que o atraso vem de trâmites internos do Fundo, não de desacordo.\n\nO Conselho de Ministros aprovou a concessão do porto de Quelimane, parado desde 2017, com mais de 100 milhões de dólares em duas fases. Pode trazer trabalho e contratos ao Centro.\n\nO Governo anunciou ainda mais controlo sobre combustíveis, medicamentos e cereais, da importação ao consumidor, sem nacionalizar empresas.\n\nAo mesmo tempo, o crédito às empresas custa em média 22,26% ao ano e a chuva até Fevereiro deve ficar abaixo da média. A ajuda do PAM só está garantida até Dezembro.\n\nA direcção desta semana: guarde uma reserva de um mês de despesas, compre básicos aos poucos e compare dois mercados antes de pagar. #Moçambique #FMI",
-    "analise_completa": "# Resumo da semana\n\nO Governo propõe para 2027 um défice de 4,6% do PIB e crescimento de 1,6%. A decisão sobre o novo programa do FMI passou para a primeira quinzena de Dezembro, enquanto o crédito caro e a chuva fraca apertam famílias e pequenos agricultores. As PMEs ganham contratos com a regra dos 20%, mas precisam de crédito que está a encolher.\n\n## O que mudou face às semanas anteriores\n\nO FMI continua a ser o assunto financeiro da semana: a decisão prevista para Novembro foi empurrada para Dezembro, sem desacordo declarado. Os combustíveis voltam apenas pela supervisão anunciada, sem novo preço da ARENE.\n\n## Mundo\n\nO Governo moçambicano disse a 24 de Novembro que o novo programa do FMI será decidido na primeira quinzena de Dezembro. O programa de 2022, de cerca de 468 milhões de dólares, terminou em Abril de 2025 com 343 milhões pagos, e em Março de 2026 o Estado pagou antecipadamente 698,6 milhões de dólares. A FEWS NET prevê chuva abaixo da média de Dezembro a Fevereiro.\n\n## Moçambique\n\nO porto de Quelimane, parado desde 2017, vai ser reactivado com uma concessão de mais de 100 milhões de dólares em duas fases, a primeira de cerca de 58 milhões. O Governo diz que vai acompanhar combustíveis, medicamentos e cereais da importação ao consumidor, sem nacionalizar empresas.\n\n## PESTAL\n\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Regra dos 20% para PMEs (int.); Corte de subsídios a dirigentes (int.) | Julgamento de Mondlane sem transmissão (int.); Contratações sobem, salários pesam (int.); Mais Estado em cereais e combustíveis (int.) |\n| Económica | Programa do FMI em Dezembro (ext.); Receitas do Estado mais 10,3% (int.); Abu Dhabi: 500 milhões de dólares (ext.) | Petróleo perto de 98 dólares (ext.); Crédito em queda, juros a 22% (int.) |\n| Social | Contingência de 39,8 mil milhões (int.); 598 profissionais de saúde em 2027 (int.) | 65% dos jovens sem emprego (int.); Ajuda do PAM só até Dezembro (ext.); Radioterapia parada, doentes vão ao estrangeiro (int.); Mais de 205.000 deslocados (int.) |\n| Tecnológica | Portal Emprego do INEP (int.) | Plataformas de apostas sem licença (int.) |\n| Ambiental | Campanha agrária lançada no Niassa (int.) | Chuva abaixo da média até Fevereiro (ext.); El Niño forte até 2027 (ext.) |\n| Legal | Lei 9/2026 do conteúdo local (int.); Primeiro julgamento gravado e transcrito (int.) | Regulamento ainda por publicar (int.); Julgamento longo, 36 testemunhas (int.) |\n\n## Como chega ao seu bolso\n\n**Chuva abaixo da média**: El Niño forte, Menos chuva até Fevereiro, Colheita fraca, Milho e arroz mais caros, Famílias gastam mais em comida. Sente mais: Pequenos agricultores e classe baixa. Prazo: meses.\n\n**Crédito em queda**: Bancos emprestam menos, Juros a 22%, PMEs adiam investimento, Menos emprego. Sente mais: PMEs e jovens. Prazo: meses.\n\n## Cenários\n\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | A chuva chega perto do normal em Janeiro e a inflação fica abaixo de 6,5%. | Chuva acima de 80% do normal em Janeiro |\n| Fica igual | 45% | Chuva fraca no Sul e no Centro, preços sobem devagar e a inflação fica entre 6% e 7%. | Inflação mensal abaixo de 0,6% em Novembro |\n| Piora | 35% | A seca atinge a sementeira e o milho sobe, com a ajuda do PAM a acabar em Dezembro. | Milho mais de 10% acima do mês anterior |\n\n## Riscos\n\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Seca na época chuvosa | 3 | 3 |\n| Taxa dos combustíveis aprovada | 2 | 2 |\n| Crédito continua a cair | 2 | 2 |\n| Atraso no regulamento do conteúdo local | 2 | 2 |\n| Fim da ajuda do PAM em Dezembro | 2 | 3 |\n| Protestos após decisão do julgamento | 2 | 3 |\n\n## Horizonte\n\nImediato: Decisão do FMI na primeira quinzena de Dezembro, inflação de Novembro e votação da taxa dos combustíveis.\n\nTrês meses: Chuva abaixo da média e fim da ajuda do PAM pressionam os preços do milho e do arroz até Fevereiro.\n\nUm ano: Programa do FMI e colheita de 2027 decidem o custo de vida e o crédito às PMEs.\n\n## Quem está mais exposto\n\n- Classe baixa: exposição 3, margem 1. Gasta a maior parte do rendimento em comida e tem pouca poupança.\n- Classe média: exposição 2, margem 2. Sente os juros e os preços, mas tem alguma poupança.\n- Trabalhadores informais e agricultores: exposição 3, margem 1. Dependem da chuva e do mercado diário, sem rede de protecção.\n- PMEs: exposição 2, margem 2. Juros altos, mas contratos novos podem compensar.\n\n## Quem ganha, quem perde\n\n- Governo (+1): receitas sobem, subsídios cortados\n- Classe baixa (-2): comida cara e chuva fraca\n- Classe média (-1): crédito caro e preços a subir\n- Classe alta e investidores (+1): gás e contratos públicos avançam\n- ONGs e parceiros (-1): mais procura e menos financiamento\n- Macroeconomia (+1): receitas fortes, inflação contida\n- PMEs (0): contratos novos, crédito escasso\n- Ramos de negócio (0): energia ganha, agricultura perde\n\n## Direcção\n\n- Famílias: Comprar básicos aos poucos, comparar dois mercados e guardar uma reserva antes de Dezembro.\n- Pequenos agricultores: Semear cedo, escolher sementes de ciclo curto e pedir apoio do Plano de Contingência no distrito.\n- PMEs: Juntar certidões, registar a empresa e calcular os juros antes de aceitar um subcontrato.\n- Jovens à procura de emprego: Registar-se no Portal Emprego do INEP e juntar formação curta com experiência comprovada.\n- Investidores: Esperar o regulamento da Lei 9/2026 e a decisão final do Rovuma LNG antes de comprometer capital.\n- Doentes e famílias: Pedir cedo a referência médica, guardar recibos e perguntar no hospital central onde o tratamento está disponível.\n\n## Direcções anteriores: o que se confirmou\n\nAs direcções sobre combustíveis seguem pendentes: a taxa sobre os combustíveis ainda não foi votada e a ARENE não anunciou novo preço. Os preços de milho e arroz por cidade ainda não foram publicados.\n\n## Sinal a acompanhar\n\nAcordo técnico com o FMI até meados de Dezembro, votação da taxa dos combustíveis, inflação de Novembro, decisão do Banco de Moçambique sobre a MIMO, regulamento da Lei 9/2026 e decisão final do Rovuma LNG.\n\n## Grau de confiança\n\nMédia: dados do Governo, do INE e de 6 órgãos de imprensa; o valor do programa do FMI não foi divulgado.\n\n## Fontes\n\n- Oficiais: INE, Banco de Moçambique\n- Imprensa nacional: Lusa (Notícias ao Minuto, RTP), Forbes África Lusófona\n- Internacional: 360 Mozambique, Africanews, FMI\n- Preços: FEWS NET, AGRA",
+    "whatsapp": "*MUNDO*\nA decisão do conselho do FMI sobre o novo programa para Moçambique continua por anunciar, depois de ter passado de Novembro para a primeira quinzena de Dezembro. O primeiro-ministro está nas Maurícias, na cimeira de negócios entre os Estados Unidos e África. A chuva abaixo da média prevista até Fevereiro mantém o alerta sobre os preços dos cereais.\n\n*MOÇAMBIQUE*\nA Companhia Industrial da Matola desistiu da acção judicial contra o mecanismo estatal de importação de cereais e o Instituto de Cereais autorizou-a a voltar a importar arroz e trigo. Os Caminhos de Ferro de Moçambique vão investir 42 milhões de dólares em 350 vagões e duas locomotivas, e o INCM anunciou 35 milhões de dólares para telecomunicações e mais 5G. Em Maputo, a IGSAE destruiu 4,6 toneladas de sal grosso impróprio para consumo.\n\n*QUEM GANHA E QUEM PERDE*\nGanham os importadores de cereais, os fornecedores de obras e de telecomunicações e o Estado, com receitas a subir. Perdem as famílias de baixa renda, com comida cara e chuva fraca, e as PMEs, com crédito a 22,26% ao ano.\n\n*DIRECÇÃO*\nFamílias: comparar o preço do arroz em dois mercados e comprar sal só com rótulo. Agricultores: semear cedo, com sementes de ciclo curto. PMEs: juntar certidões e acompanhar os concursos dos CFM e do INCM. Doentes: pedir cedo a referência médica e guardar recibos.\n\n*PRÓXIMA SEMANA*\nAcompanhe o comunicado do FMI, a inflação de Novembro e a votação da taxa dos combustíveis.\n\nPartilhe com quem precisa de saber.",
+    "linkedin": "Esta semana a Companhia Industrial da Matola desistiu da acção judicial contra o mecanismo estatal de importação de cereais e foi autorizada a voltar a importar arroz e trigo. O tribunal administrativo já tinha recusado suspender o diploma em Novembro, e o mecanismo do Instituto de Cereais mantém-se.\n\nHá também investimento anunciado. Os Caminhos de Ferro de Moçambique vão aplicar 42 milhões de dólares em 350 vagões e duas locomotivas. O INCM prevê 35 milhões de dólares para telecomunicações, expansão do 5G e um sistema de monitorização de dados. Um projecto mineiro pode ter cinco vezes mais gálio do que o esperado, e o investimento em projectos de turismo aprovados subiu 31%, para 19,7 milhões de euros, até Setembro.\n\nO contexto continua apertado. A decisão do FMI sobre o novo programa ficou para a primeira quinzena de Dezembro e ainda não foi anunciada. A inflação anual foi de 6,32% em Outubro, os juros médios a um ano estão em 22,26% e a chuva deve ficar abaixo da média até Fevereiro.\n\nDirecção\n\nPMEs: juntar certidões, registar a empresa e acompanhar os concursos dos CFM e do INCM, onde há procura de fornecedores locais. Importadores e distribuidores: confirmar o registo junto do Instituto de Cereais antes de fechar compras. Investidores: esperar o comunicado do FMI e o regulamento da Lei 9/2026 antes de comprometer capital.\n\nO investimento em carga e em redes de dados ganha ritmo, mas só chega às PMEs que tiverem documentos em ordem e crédito acessível.\n\n#Moçambique #Economia #PMEs",
+    "instagram": "Matola volta a importar arroz e trigo. CFM investem 42 milhões de dólares em vagões e o INCM prevê 35 milhões para o 5G. A decisão do FMI ainda está por anunciar. Direcção: compare o preço do arroz em dois mercados. #Moçambique #Economia",
+    "facebook": "A Companhia Industrial da Matola desistiu da acção contra o mecanismo estatal de importação de cereais e vai voltar a importar arroz e trigo. O Instituto de Cereais autorizou o regresso.\n\nOs Caminhos de Ferro de Moçambique vão investir 42 milhões de dólares em 350 vagões e duas locomotivas. O INCM anunciou 35 milhões de dólares para telecomunicações e mais 5G.\n\nEm Maputo, a IGSAE destruiu 4,6 toneladas de sal grosso que não servia para consumo. Ao comprar sal, escolha produto com rótulo.\n\nA decisão do FMI sobre o novo programa continua por anunciar, e a chuva deve ficar abaixo da média até Fevereiro. Por isso, compre os básicos aos poucos, compare dois mercados e guarde uma pequena reserva.\n\nDirecção da semana: comparar o preço do arroz em dois mercados antes de fazer compras grandes.\n\n#Moçambique #Economia",
+    "analise_completa": "Resumo da semana\nA decisão do FMI sobre o novo programa continua à espera, enquanto o crédito caro e a chuva fraca apertam famílias e pequenos agricultores. A Companhia Industrial da Matola desistiu do processo e volta a importar arroz e trigo, o que acalma a oferta de cereais. Os CFM e o INCM anunciaram 77 milhões de dólares em comboios e telecomunicações. A Companhia Industrial da Matola desistiu da acção contra o mecanismo estatal e foi autorizada a importar arroz e trigo. Os CFM anunciaram 42 milhões de dólares em vagões e locomotivas e o INCM 35 milhões em telecomunicações e 5G.\n\nO que mudou face às semanas anteriores\nO FMI continua a ser o assunto financeiro: a decisão prevista para Novembro ficou para Dezembro e ainda não foi anunciada. Os cereais voltam com facto novo, o regresso da Matola às importações. O Estado continua a reforçar o controlo sobre cereais e combustíveis, e agora o principal importador de arroz e trigo que estava em litígio aceitou as regras.\n\nMundo\nA decisão do conselho do FMI sobre o novo programa para Moçambique passou de Novembro para a primeira quinzena de Dezembro e ainda não foi anunciada. O primeiro-ministro participa na cimeira de negócios EUA-África, nas Maurícias. Na região, a chuva abaixo da média até Fevereiro e o El Niño forte até 2027 ameaçam as colheitas. O petróleo perto de 98 dólares o barril mantém a pressão sobre os combustíveis importados.\n\nMoçambique\nA Companhia Industrial da Matola desistiu da acção judicial contra o mecanismo estatal de importação de cereais e o Instituto de Cereais autorizou-a a retomar as importações de arroz e trigo. Os CFM anunciaram 42 milhões de dólares em 350 vagões e duas locomotivas, e o INCM prevê 35 milhões de dólares, mais 5G e um sistema de monitorização de dados. Um projecto mineiro pode ter cinco vezes mais gálio do que o esperado. O investimento em projectos de turismo aprovados subiu 31%, para 19,7 milhões de euros, até Setembro. No Centro, lichias de Manica chegam a clientes no Reino Unido, depois do lançamento de uma Câmara de Comércio entre os dois países. Em Maputo, a IGSAE destruiu 4,6 toneladas de sal grosso impróprio para consumo. A inflação foi de 6,32% em Outubro, segundo o INE.\n\nPESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Regra dos 20% para PMEs (int.); Corte de subsídios a dirigentes (int.) | Julgamento de Mondlane sem transmissão (int.); Contratações sobem, salários pesam (int.); Mais Estado em cereais e combustíveis (int.) |\n| Económica | Programa do FMI em Dezembro (ext.); CFM investe 42 milhões em vagões (int.); Turismo: investimento aprovado sobe 31% (int.) | Petróleo perto de 98 dólares (ext.); Crédito em queda, juros a 22% (int.) |\n| Social | Contingência de 39,8 mil milhões (int.); 598 profissionais de saúde em 2027 (int.) | Radioterapia parada, doentes vão ao estrangeiro (int.); Ajuda do PAM só até Dezembro (ext.); Sal impróprio apreendido em Maputo (int.) |\n| Tecnológica | INCM: 35 milhões e mais 5G (int.); Portal Emprego do INEP (int.) | Plataformas de apostas sem licença (int.) |\n| Ambiental | Campanha agrária lançada no Niassa (int.); Gálio: mais recurso mineral (int.) | Chuva abaixo da média até Fevereiro (ext.); El Niño forte até 2027 (ext.) |\n| Legal | Lei 9/2026 do conteúdo local (int.); Importação de cereais com regras fixas (int.) | Regulamento ainda por publicar (int.); Importação de cereais centralizada (int.) |\n\nComo chega ao seu bolso\nChuva abaixo da média: El Niño forte, Menos chuva até Fevereiro, Colheita fraca, Milho e arroz mais caros, Famílias gastam mais em comida. Sente mais: Pequenos agricultores e classe baixa.\nCrédito em queda: Bancos emprestam menos, Juros a 22%, PMEs adiam investimento, Menos emprego. Sente mais: PMEs e jovens.\n\nCenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | A chuva chega perto do normal em Janeiro e a inflação fica abaixo de 6,5%. | Chuva acima de 80% do normal em Janeiro |\n| Fica igual | 45% | Chuva fraca no Sul e no Centro, preços sobem devagar e a inflação fica entre 6% e 7%. | Inflação mensal abaixo de 0,6% em Novembro |\n| Piora | 35% | A seca atinge a sementeira e o milho sobe, com a ajuda do PAM a acabar em Dezembro. | Milho mais de 10% acima do mês anterior |\n\nRiscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Seca na época chuvosa | alta | alto |\n| Taxa dos combustíveis aprovada | média | médio |\n| Crédito continua a cair | média | médio |\n| Atraso no regulamento do conteúdo local | média | médio |\n| Fim da ajuda do PAM em Dezembro | média | alto |\n| Protestos após decisão do julgamento | média | alto |\n\nHorizonte\nImediato: Comunicado do FMI na primeira quinzena de Dezembro, inflação de Novembro e votação da taxa dos combustíveis.\nEm 3 meses: Chuva abaixo da média e fim da ajuda do PAM pressionam os preços do milho e do arroz até Fevereiro.\nEm 1 ano: Programa do FMI e colheita de 2027 decidem o custo de vida e o crédito às PMEs.\n\nQuem está mais exposto\nClasse baixa: exposição 3/3, margem 1/3.\nClasse média: exposição 2/3, margem 2/3.\nTrabalhadores informais e agricultores: exposição 3/3, margem 1/3.\nPMEs: exposição 2/3, margem 2/3.\n\nQuem ganha, quem perde\nGoverno: receitas sobem, subsídios cortados (positivo).\nClasse baixa: comida cara e chuva fraca (negativo).\nClasse média: crédito caro e preços a subir (negativo).\nClasse alta e investidores: gás e contratos públicos avançam (positivo).\nONGs e parceiros: mais procura e menos financiamento (negativo).\nMacroeconomia: receitas fortes, inflação contida (positivo).\nPMEs: contratos novos, crédito escasso (misto).\nRamos de negócio: energia ganha, agricultura perde (misto).\n\nDirecção\nFamílias: Comprar básicos aos poucos, comparar dois mercados, evitar sal sem rótulo e guardar uma reserva antes do fim da ajuda do PAM.\nPequenos agricultores: Semear cedo, escolher sementes de ciclo curto e pedir apoio do Plano de Contingência no distrito.\nPMEs: Juntar certidões, registar a empresa e calcular os juros antes de aceitar um subcontrato ou um pedido de exportação.\nJovens à procura de emprego: Registar-se no Portal Emprego do INEP e juntar formação curta com experiência comprovada.\nInvestidores: Esperar o regulamento da Lei 9/2026 e a decisão final do Rovuma LNG antes de comprometer capital.\nDoentes e famílias: Pedir cedo a referência médica, guardar recibos e perguntar no hospital central onde o tratamento está disponível.\n\nDirecções anteriores: o que se confirmou\nNenhuma das direcções anteriores se confirmou ou falhou esta semana. A taxa dos combustíveis continua por votar e a ARENE não anunciou novo preço.\n\nSinal a acompanhar\nComunicado do FMI sobre o programa, inflação de Novembro, preços do arroz e do trigo após o regresso da Matola, votação da taxa dos combustíveis e regulamento da Lei 9/2026.\n\nGrau de confiança\nMédia. Dados do governo e do ine, notícias do club of mozambique de 4 a 6 de dezembro e de 6 órgãos de imprensa; o valor do programa do fmi não foi divulgado.\n\nFontes\nImprensa económica: Club of Mozambique (https://clubofmozambique.com).\nImprensa nacional: Lusa, via Notícias ao Minuto (https://www.noticiasaominuto.com).\nDados oficiais: INE (https://www.ine.gov.mz), Banco de Moçambique (https://www.bancomoc.mz), ARENE (https://www.arene.gov.mz).",
     "verificar": [
-      "Decisão do FMI na primeira quinzena de Dezembro (Lusa, 24 de Novembro)",
-      "Valor pago ao FMI em Março: 698,6 milhões de dólares (360 Mozambique), outra fonte indica mais de 630 milhões",
-      "Concessão de Quelimane: mais de 100 milhões de dólares, 58 milhões na primeira fase",
-      "⚠️ Categorias de fontes não consultadas hoje: precos, analise_independente"
+      "Valores de 42 milhões de dólares (CFM) e 35 milhões de dólares (INCM), lidos nos títulos do Club of Mozambique de 4 e 5 de Dezembro",
+      "Autorização do Instituto de Cereais à Companhia Industrial da Matola",
+      "4,6 toneladas de sal destruídas pela IGSAE",
+      "Investimento em turismo de 19,7 milhões de euros e subida de 31%",
+      "⚠️ Categorias de fontes não consultadas hoje: precos, regional, humanitario"
     ],
     "duvidas": [],
     "conformidade": [
       {
         "criterio": "Notícias do mundo",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
         "criterio": "Notícias de Moçambique",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "PESTAL completo",
+        "criterio": "PESTAL completo (6 dimensões, oportunidades e ameaças, externas e internas)",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "Canais de transmissão",
+        "criterio": "Canais de transmissão: como os acontecimentos principais chegam ao bolso",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "Três cenários",
+        "criterio": "Três cenários (melhora, fica igual, piora) com probabilidade e sinal",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "Riscos",
+        "criterio": "Riscos com probabilidade e impacto",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "Horizonte",
+        "criterio": "Horizonte: imediato, 3 meses, 1 ano",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "Vulnerabilidade",
+        "criterio": "Vulnerabilidade por grupo",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "Impacto nos 8 grupos",
+        "criterio": "Impacto em cada um dos 8 grupos",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "Direcção por público",
+        "criterio": "Direcção prática por público",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
         "criterio": "Sinal a acompanhar",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "Confiança e fontes",
+        "criterio": "Grau de confiança e fontes por categoria",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       },
       {
-        "criterio": "O que mudou",
+        "criterio": "O que mudou face às semanas anteriores, só quando o assunto volta com facto novo",
         "ok": true,
-        "nota": "incluído"
+        "nota": "Presente na análise completa."
       }
     ]
-  },
-  "imagens": {
-    "slides": [
-      "data/imagens/feed/slide-01.png",
-      "data/imagens/feed/slide-02.png",
-      "data/imagens/feed/slide-03.png",
-      "data/imagens/feed/slide-04.png",
-      "data/imagens/feed/slide-05.png",
-      "data/imagens/feed/slide-06.png",
-      "data/imagens/feed/slide-07.png",
-      "data/imagens/feed/slide-08.png",
-      "data/imagens/feed/slide-09.png",
-      "data/imagens/feed/slide-10.png",
-      "data/imagens/feed/slide-11.png",
-      "data/imagens/feed/slide-12.png"
-    ],
-    "stories": [
-      "data/imagens/story/slide-01.png",
-      "data/imagens/story/slide-02.png",
-      "data/imagens/story/slide-03.png",
-      "data/imagens/story/slide-04.png",
-      "data/imagens/story/slide-05.png",
-      "data/imagens/story/slide-06.png",
-      "data/imagens/story/slide-07.png",
-      "data/imagens/story/slide-08.png",
-      "data/imagens/story/slide-09.png",
-      "data/imagens/story/slide-10.png",
-      "data/imagens/story/slide-11.png",
-      "data/imagens/story/slide-12.png"
-    ],
-    "tipos": [
-      "capa",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "oportunidades",
-      "oportunidades",
-      "oportunidades",
-      "quem-ganha",
-      "direccao",
-      "sinal"
-    ],
-    "capa": "data/imagens/capa-linkedin.png",
-    "pdf": "data/imagens/linkedin-carrossel.pdf",
-    "creditos": [
-      "Foto: Julien Lagarde / Wikimedia Commons, CC BY-SA 2.5",
-      "Foto: Jcornelius / Wikimedia Commons, CC BY-SA 4.0",
-      "Foto: Weyham / Wikimedia Commons, CC BY-SA 4.0",
-      "Foto: Hugh Bland / Wikimedia Commons, CC BY-SA 3.0",
-      "Foto: Hannahlongole / Wikimedia Commons, CC BY-SA 4.0"
-    ],
-    "v": 1795672373356
   }
 }

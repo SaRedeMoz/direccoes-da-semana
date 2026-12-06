@@ -45,3 +45,4 @@
 - 2026-11-24 (2026-S48): A pesquisa de terça devolve pouco material datado de 23 e 24 de Novembro; as notícias de saúde chegam sem data exacta.
 - 2026-11-25 (2026-S48): Às quartas os preços de milho e arroz por cidade continuam sem aparecer datados; o relatório da AGRA dá apenas a variação homóloga nacional.
 - 2026-11-26 (2026-S48): As datas do Governo para decisões do FMI escorregam: Novembro passou a Dezembro.
+- 2026-12-06 (2026-S49): Os artigos do Club of Mozambique estavam bloqueados à leitura completa e só os títulos foram confirmados.

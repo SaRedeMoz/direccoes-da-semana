@@ -728,6 +728,12 @@
           "semana": "2026-S48",
           "resumo": "O Governo quer o programa aprovado até ao fim do ano e o FMI deverá enviar nova missão em Novembro. Acordo técnico ainda não anunciado.",
           "direccao": "Acompanhar o acordo técnico, que condiciona crédito e câmbio."
+        },
+        {
+          "data": "2026-12-06",
+          "semana": "2026-S49",
+          "resumo": "A decisão do conselho do FMI ficou para a primeira quinzena de Dezembro e ainda não foi anunciada. O valor do programa não foi divulgado.",
+          "direccao": "Esperar o comunicado antes de assumir crédito novo."
         }
       ]
     },
@@ -793,6 +799,32 @@
           "semana": "2026-S48",
           "resumo": "O Governo aprovou a concessão para reactivar o porto, parado desde 2017, com mais de 100 milhões de dólares em duas fases.",
           "direccao": "Fornecedores da Zambézia devem preparar certidões antes dos concursos."
+        }
+      ]
+    },
+    {
+      "id": "cereais_importacao",
+      "nome": "Importação de arroz e trigo",
+      "desde": "2026-12-06",
+      "ultimos": [
+        {
+          "data": "2026-12-06",
+          "semana": "2026-S49",
+          "resumo": "A Companhia Industrial da Matola desistiu da acção judicial e voltou a ter autorização para importar arroz e trigo. O mecanismo do Instituto de Cereais mantém-se.",
+          "direccao": "Comparar preços do arroz e do trigo em dois mercados nas próximas semanas."
+        }
+      ]
+    },
+    {
+      "id": "infra_telecom",
+      "nome": "Caminhos de ferro e telecomunicações",
+      "desde": "2026-12-06",
+      "ultimos": [
+        {
+          "data": "2026-12-06",
+          "semana": "2026-S49",
+          "resumo": "Os CFM investem 42 milhões de dólares em material circulante e o INCM anuncia 35 milhões e mais 5G.",
+          "direccao": "Fornecedores locais devem acompanhar os concursos."
         }
       ]
     }
@@ -976,16 +1008,16 @@
     "confirmada": 1,
     "parcial": 12,
     "nao_confirmada": 1,
-    "pendente": 62
+    "pendente": 64
   },
   "ultimas_licoes": [
-    "- 2026-11-18 (2026-S47): Às quartas a pesquisa continua sem devolver preços datados de milho e arroz nas capitais.",
     "- 2026-11-19 (2026-S47): Os relatos da imprensa divergem no número de artigos da acusação (101 ou 107) e de mortos nos protestos de 2024 e 2025, por isso convém citar o jornal e a data.",
     "- 2026-11-20 (2026-S47): A pesquisa de sexta devolveu pouco material de 19 e 20 de Novembro; o gás do Rovuma foi o único facto datado desta ronda.",
     "- 2026-11-21 (2026-S47): A pesquisa de sábado devolve pouco material datado dos últimos dois dias; o decreto dos subsídios saiu em 17 de Novembro e só chegou à imprensa a 18.",
     "- 2026-11-23 (2026-S48): A pesquisa de segunda devolve pouco material datado de 21 a 23 de Novembro; os documentos do Orçamento de 2027 foram a base mais sólida.",
     "- 2026-11-24 (2026-S48): A pesquisa de terça devolve pouco material datado de 23 e 24 de Novembro; as notícias de saúde chegam sem data exacta.",
     "- 2026-11-25 (2026-S48): Às quartas os preços de milho e arroz por cidade continuam sem aparecer datados; o relatório da AGRA dá apenas a variação homóloga nacional.",
-    "- 2026-11-26 (2026-S48): As datas do Governo para decisões do FMI escorregam: Novembro passou a Dezembro."
+    "- 2026-11-26 (2026-S48): As datas do Governo para decisões do FMI escorregam: Novembro passou a Dezembro.",
+    "- 2026-12-06 (2026-S49): Os artigos do Club of Mozambique estavam bloqueados à leitura completa e só os títulos foram confirmados."
   ]
 }

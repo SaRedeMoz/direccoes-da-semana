@@ -929,5 +929,29 @@
     "verificar_em": "2026-12-31",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D77",
+    "data": "2026-12-06",
+    "semana": "2026-S49",
+    "publico": "Famílias",
+    "accao": "Comparar o preço do arroz em dois mercados e comprar sal só com rótulo.",
+    "tema": "cereais_importacao",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-06",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D78",
+    "data": "2026-12-06",
+    "semana": "2026-S49",
+    "publico": "PMEs",
+    "accao": "Acompanhar concursos dos CFM e do INCM e juntar certidões.",
+    "tema": "infra_telecom",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-06",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

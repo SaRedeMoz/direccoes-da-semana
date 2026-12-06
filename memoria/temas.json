@@ -588,6 +588,12 @@
         "semana": "2026-S48",
         "resumo": "O Governo quer o programa aprovado até ao fim do ano e o FMI deverá enviar nova missão em Novembro. Acordo técnico ainda não anunciado.",
         "direccao": "Acompanhar o acordo técnico, que condiciona crédito e câmbio."
+      },
+      {
+        "data": "2026-12-06",
+        "semana": "2026-S49",
+        "resumo": "A decisão do conselho do FMI ficou para a primeira quinzena de Dezembro e ainda não foi anunciada. O valor do programa não foi divulgado.",
+        "direccao": "Esperar o comunicado antes de assumir crédito novo."
       }
     ]
   },
@@ -658,6 +664,34 @@
         "semana": "2026-S48",
         "resumo": "O Governo aprovou a concessão para reactivar o porto, parado desde 2017, com mais de 100 milhões de dólares em duas fases.",
         "direccao": "Fornecedores da Zambézia devem preparar certidões antes dos concursos."
+      }
+    ]
+  },
+  {
+    "id": "cereais_importacao",
+    "nome": "Importação de arroz e trigo",
+    "estado": "activo",
+    "inicio": "2026-12-06",
+    "historial": [
+      {
+        "data": "2026-12-06",
+        "semana": "2026-S49",
+        "resumo": "A Companhia Industrial da Matola desistiu da acção judicial e voltou a ter autorização para importar arroz e trigo. O mecanismo do Instituto de Cereais mantém-se.",
+        "direccao": "Comparar preços do arroz e do trigo em dois mercados nas próximas semanas."
+      }
+    ]
+  },
+  {
+    "id": "infra_telecom",
+    "nome": "Caminhos de ferro e telecomunicações",
+    "estado": "activo",
+    "inicio": "2026-12-06",
+    "historial": [
+      {
+        "data": "2026-12-06",
+        "semana": "2026-S49",
+        "resumo": "Os CFM investem 42 milhões de dólares em material circulante e o INCM anuncia 35 milhões e mais 5G.",
+        "direccao": "Fornecedores locais devem acompanhar os concursos."
       }
     ]
   }
