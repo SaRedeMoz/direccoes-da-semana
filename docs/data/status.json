@@ -1,9 +1,9 @@
 {
   "estagios": {
     "fontes": {
-      "estado": "a trabalhar",
-      "msg": "A pesquisar notícias de 6 e 7 de Dezembro",
-      "em": "2026-12-07T04:59:36.028Z"
+      "estado": "pronto",
+      "msg": "Notícias de 3 a 6 de Dezembro reunidas",
+      "em": "2026-12-07T05:01:38.528Z"
     },
     "analise": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-07T05:01:38.528Z",
+      "agente": "fontes",
+      "msg": "Notícias de 3 a 6 de Dezembro reunidas"
+    },
     {
       "em": "2026-12-07T04:59:36.028Z",
       "agente": "fontes",
@@ -221,14 +226,9 @@
       "em": "2026-11-26T05:50:24.690Z",
       "agente": "analise",
       "msg": "A actualizar a análise com FMI, Quelimane e supervisão"
-    },
-    {
-      "em": "2026-11-26T05:49:21.333Z",
-      "agente": "fontes",
-      "msg": "Notícias do FMI, Quelimane e supervisão recolhidas"
     }
   ],
-  "actualizado": "2026-12-07T04:59:36.028Z",
+  "actualizado": "2026-12-07T05:01:38.528Z",
   "semana": "2026-S50",
   "dia": "2026-12-07",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
