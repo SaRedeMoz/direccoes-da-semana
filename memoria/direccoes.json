@@ -308,8 +308,9 @@
     "tema": "combustivel",
     "horizonte": "mes",
     "verificar_em": "2026-11-30",
-    "resultado": "pendente",
-    "nota": ""
+    "resultado": "parcial",
+    "nota": "O Brent desceu para 92,94 dólares, abaixo do limiar de 105, mas a taxa dos combustíveis continua por votar.",
+    "verificada_em": "2026-12-07"
   },
   {
     "id": "D26",
@@ -951,6 +952,42 @@
     "tema": "infra_telecom",
     "horizonte": "trimestre",
     "verificar_em": "2027-03-06",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D79",
+    "data": "2026-12-07",
+    "semana": "2026-S50",
+    "publico": "Pequenos negócios",
+    "accao": "Registar o negócio e usar a carteira móvel para criar historial de pagamentos antes de pedir crédito.",
+    "tema": "pmes_credito",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-07",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D80",
+    "data": "2026-12-07",
+    "semana": "2026-S50",
+    "publico": "PMEs fornecedoras",
+    "accao": "Juntar certidões e preparar o registo na Autoridade de Conteúdo Local antes do prazo de 31 de Dezembro.",
+    "tema": "conteudo_local",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-07",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D81",
+    "data": "2026-12-07",
+    "semana": "2026-S50",
+    "publico": "Transportadores e comerciantes",
+    "accao": "Manter margem para a taxa dos combustíveis, mesmo com o Brent abaixo de 95 dólares.",
+    "tema": "combustivel",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-07",
     "resultado": "pendente",
     "nota": ""
   }

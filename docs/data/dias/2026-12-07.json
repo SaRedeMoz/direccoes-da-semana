@@ -1,0 +1,263 @@
+{
+  "tipo": "dia",
+  "area": "Negócios e PMEs",
+  "tema": "Crédito aos pequenos negócios: o registo como primeiro passo",
+  "pergunta": "Porque é que o crédito não chega aos pequenos negócios?",
+  "facto": {
+    "texto": "O inquérito FinScope MPME 2025 conta 5,9 milhões de pequenos negócios em Moçambique e só 12% estão formalizados. A taxa de referência do crédito está em 15,5% e o juro médio a um ano foi de 22,26% em Agosto, segundo o Banco de Moçambique.",
+    "numeros": [
+      {
+        "valor": "5,9 milhões",
+        "legenda": "pequenos negócios no país"
+      },
+      {
+        "valor": "12%",
+        "legenda": "são formalizados"
+      },
+      {
+        "valor": "22,26%",
+        "legenda": "juro médio a um ano"
+      }
+    ],
+    "fonte": "FinScope MPME 2025, via Club of Mozambique; Banco de Moçambique, via Lusa"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "Jun 25",
+      "texto": "Juro médio a um ano: 23,64%",
+      "futuro": false
+    },
+    {
+      "data": "Jul 26",
+      "texto": "Juro médio desce para 21,27%",
+      "futuro": false
+    },
+    {
+      "data": "Ago 26",
+      "texto": "Juro médio volta a subir para 22,26%",
+      "futuro": false
+    },
+    {
+      "data": "4 Set",
+      "texto": "Balcão Único: alvará em 24 horas, micro empresa por 1 300 meticais",
+      "futuro": false
+    },
+    {
+      "data": "30 Nov",
+      "texto": "Banco de Moçambique mantém a taxa MIMO em 9,25%",
+      "futuro": false
+    },
+    {
+      "data": "Fev 27",
+      "texto": "Juros de Novembro e Dezembro deverão ser publicados",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "Junho de 2025 a Junho de 2026",
+    "o_que_aconteceu": "O Banco de Moçambique baixou a taxa MIMO até 9,25%, o nível mais baixo desde Dezembro de 2015. O juro médio a um ano desceu só de 23,64% para 22,63%.",
+    "licao": "Os cortes do banco central chegam devagar a quem pede um empréstimo pequeno.",
+    "fonte": "Lusa e Club of Mozambique, sobre dados do Banco de Moçambique"
+  },
+  "porque_importa": "Os pequenos negócios dão trabalho a milhões de famílias, e cerca de 80% dos moçambicanos que trabalham estão no sector informal, segundo o PNUD. Sem registo, o banco não empresta, ou empresta ao preço mais alto. Com o El Niño a ameaçar a campanha agrária, quem vende alimentos ou insumos precisa de crédito de campanha nos próximos meses.",
+  "canal": {
+    "passos": [
+      "Banco central mantém taxa MIMO",
+      "Prime fica em 15,5%",
+      "Pequeno negócio paga perto de 22%",
+      "Sem registo, o banco recusa",
+      "Negócio fica pequeno"
+    ],
+    "quem_sente": "Micronegócios, agricultores familiares e PMEs"
+  },
+  "conta": {
+    "titulo": "Empréstimo de 200 000 meticais a 12 meses",
+    "pressupostos": "Prestações mensais iguais. Taxas: 22,26% (média de Agosto), 18% (hipótese) e 15,5% (prime).",
+    "barras": [
+      {
+        "rotulo": "A 22,26% ao ano",
+        "valor": 24927,
+        "texto": "24 927 MT de juros"
+      },
+      {
+        "rotulo": "A 18% ao ano",
+        "valor": 20032,
+        "texto": "20 032 MT de juros"
+      },
+      {
+        "rotulo": "A 15,5% ao ano",
+        "valor": 17187,
+        "texto": "17 187 MT de juros"
+      }
+    ],
+    "unidade": "Meticais de juros em 12 meses",
+    "conclusao": "Cada ponto a menos poupa cerca de 1 000 meticais. Registar a micro empresa custa 1 300 meticais."
+  },
+  "cenarios": [
+    {
+      "nome": "Registo abre a porta do crédito",
+      "tipo": "melhora",
+      "probabilidade": 20,
+      "porque_probabilidade": "A taxa MIMO caiu muito e o juro médio só desceu um ponto num ano; a reforma do Balcão Único é recente.",
+      "gatilho": "Juro médio a um ano abaixo de 21% nos dados de Novembro.",
+      "o_que_acontece": "Mais negócios registados e com historial na carteira móvel passam a ter crédito de bancos e microfinanças a taxas mais baixas.",
+      "numeros": "Juro de 19% a 21% e mais de 15% de negócios formais",
+      "quando": "até Junho de 2027",
+      "ganha": "Micronegócios que se registam",
+      "perde": "Agiotas e crédito informal",
+      "se_acontecer": "Pedir crédito pequeno com o registo feito, e comparar duas propostas."
+    },
+    {
+      "nome": "Juros altos, tudo igual",
+      "tipo": "fica_igual",
+      "probabilidade": 50,
+      "porque_probabilidade": "A taxa MIMO e a prime estão paradas há meses e o crédito à economia caiu em Agosto pelo terceiro mês seguido.",
+      "gatilho": "Prime em 15,5% e taxa MIMO em 9,25% até Fevereiro.",
+      "o_que_acontece": "Os bancos continuam a emprestar sobretudo a grandes clientes e ao Estado, e os pequenos negócios financiam-se com poupança própria.",
+      "numeros": "Juro médio entre 21% e 23% a um ano",
+      "quando": "até Março de 2027",
+      "ganha": "Bancos com clientes grandes",
+      "perde": "Micronegócios sem registo",
+      "se_acontecer": "Investir só com poupança própria e pagar fornecedores à vista."
+    },
+    {
+      "nome": "Seca aperta o crédito",
+      "tipo": "piora",
+      "probabilidade": 30,
+      "porque_probabilidade": "Em 2025 o crédito em incumprimento era de 7,47%, e a chuva abaixo da média até Fevereiro ameaça pagamentos.",
+      "gatilho": "Chuva abaixo de 80% do normal em Janeiro.",
+      "o_que_acontece": "Más colheitas atrasam pagamentos, o incumprimento sobe e os bancos cortam o crédito de campanha às pequenas empresas do campo.",
+      "numeros": "Incumprimento de 8% a 10% do crédito",
+      "quando": "até Abril de 2027",
+      "ganha": "Quem tem reserva de sementes",
+      "perde": "Agricultores familiares e comerciantes rurais",
+      "se_acontecer": "Reduzir a área semeada e renegociar prazos antes do primeiro atraso."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Juro médio a um ano publicado pelo Banco de Moçambique",
+      "limiar": "Abaixo de 21% nos dados de Novembro",
+      "quando": "até Fevereiro de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Prime rate mensal dos bancos",
+      "limiar": "Mantém-se em 15,5% em Dezembro e Janeiro",
+      "quando": "até 31 de Janeiro de 2027",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Chuva em Janeiro nas províncias do Centro e do Sul",
+      "limiar": "Abaixo de 80% do normal",
+      "quando": "31 de Janeiro de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Crédito em incumprimento da banca",
+      "limiar": "Acima de 8% do total",
+      "quando": "primeiro trimestre de 2027",
+      "aponta_para": "piora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Negócios informais",
+      "saldo": -2,
+      "porque": "sem registo, o banco recusa"
+    },
+    {
+      "grupo": "PMEs formais",
+      "saldo": -1,
+      "porque": "crédito caro e a cair"
+    },
+    {
+      "grupo": "Agricultores familiares",
+      "saldo": -2,
+      "porque": "seca e crédito de campanha escasso"
+    },
+    {
+      "grupo": "Bancos",
+      "saldo": 0,
+      "porque": "lucros em queda, juros altos"
+    },
+    {
+      "grupo": "Operadores de carteira móvel",
+      "saldo": 1,
+      "porque": "historial de pagamentos vale mais"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Donos de micronegócios",
+      "agora": "Registar no Balcão Único por 1 300 meticais e usar a carteira móvel nos pagamentos para criar historial.",
+      "se_piorar": "Investir só com poupança própria."
+    },
+    {
+      "publico": "PMEs formais",
+      "agora": "Pedir propostas a dois bancos e comparar a taxa anual efectiva, não só a prestação.",
+      "se_piorar": "Adiar equipamento e renegociar prazos."
+    },
+    {
+      "publico": "Agricultores familiares",
+      "agora": "Semear cedo e juntar-se a uma associação para negociar crédito de campanha.",
+      "se_piorar": "Semear só o que a semente cobre."
+    },
+    {
+      "publico": "Fornecedores do Estado e do gás",
+      "agora": "Juntar as certidões do negócio para o registo na Autoridade de Conteúdo Local.",
+      "se_piorar": "Exigir adiantamento por escrito."
+    }
+  ],
+  "visao_contraria": "Registar-se traz impostos e obrigações. Para quem não pede empréstimo, a formalização pode custar mais do que rende, e muitos pequenos negócios vivem bem sem banco.",
+  "nao_sabemos": [
+    "O juro médio a um ano de Setembro a Novembro ainda não foi publicado.",
+    "O valor e a data do novo programa do FMI, que pode aliviar o crédito."
+  ],
+  "sinal": "Juro médio a um ano abaixo de 21% nos dados de Novembro do Banco de Moçambique.",
+  "confianca": "media",
+  "base_confianca": "FinScope lido por título e resumo; juros do Banco de Moçambique via Lusa; Balcão Único via AIM de 5 de Setembro",
+  "textos": {
+    "whatsapp": "*PEQUENOS NEGÓCIOS E CRÉDITO*\nPorque é que o crédito não chega aos pequenos negócios?\n\n*O FACTO*\nO inquérito FinScope MPME 2025 conta 5,9 milhões de pequenos negócios em Moçambique e só 12% estão formalizados. O Banco de Moçambique manteve a taxa MIMO em 9,25% a 30 de Novembro, mas o juro médio a um ano foi de 22,26% em Agosto.\n\n*O PRECEDENTE*\nEntre Junho de 2025 e Junho de 2026, a taxa MIMO caiu até ao nível mais baixo desde Dezembro de 2015. O juro médio a um ano desceu só de 23,64% para 22,63%. Os cortes do banco central chegam devagar a quem pede um empréstimo pequeno.\n\n*A CONTA*\nUm empréstimo de 200 000 meticais a 12 meses, com prestações iguais, custa 24 927 meticais de juros a 22,26%, 20 032 a 18% e 17 187 a 15,5%. Cada ponto a menos poupa cerca de 1 000 meticais. Registar uma micro empresa no Balcão Único custa 1 300 meticais.\n\n*TRÊS CENÁRIOS*\nMelhora, 20%: o registo abre a porta do crédito e o juro médio desce abaixo de 21% até Junho de 2027.\nFica igual, 50%: taxa MIMO e prime paradas, juro médio entre 21% e 23%, e os pequenos negócios investem com a própria poupança.\nPiora, 30%: a chuva fica abaixo de 80% do normal em Janeiro, o incumprimento passa de 8% e os bancos cortam o crédito de campanha.\n\n*A OUTRA VISÃO*\nRegistar-se traz impostos e obrigações. Para quem não pede empréstimo, a formalização pode custar mais do que rende.\n\n*DIRECÇÃO*\nDonos de micronegócios: registar no Balcão Único e usar a carteira móvel nos pagamentos para criar historial. PMEs: pedir propostas a dois bancos e comparar a taxa anual efectiva. Agricultores: semear cedo e juntar-se a uma associação. Se o cenário mau se confirmar, investir só com poupança própria.\n\n*SINAL*\nJuro médio a um ano abaixo de 21% nos dados de Novembro.\n\nPartilhe com quem tem um negócio.",
+    "instagram": "Só 12% dos 5,9 milhões de pequenos negócios em Moçambique são formais, e o juro médio a um ano anda nos 22%. Um empréstimo de 200 000 meticais custa quase 25 000 de juros. Registar a micro empresa custa 1 300. Veja os três cenários e o que fazer. #Moçambique #PMEs",
+    "facebook": "Só 12% dos 5,9 milhões de pequenos negócios em Moçambique estão registados, segundo o inquérito FinScope MPME 2025. Sem registo, o banco recusa ou cobra mais.\n\nO Banco de Moçambique manteve a taxa MIMO em 9,25% a 30 de Novembro, o nível mais baixo desde Dezembro de 2015, mas isso quase não chegou a quem pede dinheiro emprestado: o juro médio a um ano desceu só de 23,64% para 22,63% entre Junho de 2025 e Junho de 2026, e subiu para 22,26% em Agosto depois de ter estado nos 21,27% em Julho.\n\nA conta: um empréstimo de 200 000 meticais a 12 meses custa 24 927 meticais de juros a 22,26%. A 18% seriam 20 032 e a 15,5% seriam 17 187. Registar uma micro empresa no Balcão Único custa 1 300 meticais.\n\nO mais provável, com 50%, é que os juros fiquem como estão até Março. Com 20%, o registo abre a porta do crédito. Com 30%, a seca aperta o crédito de campanha.\n\nO que fazer já: registar o negócio, usar a carteira móvel nos pagamentos para criar historial e comparar propostas de dois bancos. Se a chuva de Janeiro ficar abaixo de 80% do normal, invistam só com poupança própria. #Moçambique #PMEs",
+    "linkedin": "Cerca de 80% dos moçambicanos que trabalham estão no sector informal, segundo o PNUD, e o inquérito FinScope MPME 2025 conta 5,9 milhões de pequenos negócios dos quais só 12% são formais. A formalização é a primeira barreira ao crédito.\n\nO precedente é claro. Entre Junho de 2025 e Junho de 2026, o Banco de Moçambique baixou a taxa MIMO até 9,25%, o nível mais baixo desde Dezembro de 2015, e o juro médio a um ano desceu só de 23,64% para 22,63%. Em Agosto estava em 22,26%. A taxa de referência do crédito, a prime, está em 15,5% desde Junho.\n\nA conta: 200 000 meticais a 12 meses, em prestações iguais, custam 24 927 meticais de juros a 22,26%, 20 032 a 18% e 17 187 a 15,5%. O registo de uma micro empresa custa 1 300 meticais no Balcão Único, com alvará em 24 horas.\n\nCenários até Junho de 2027: juros altos e tudo igual, 50%; o registo abre a porta do crédito, 20%, com juro médio abaixo de 21%; a seca aperta o crédito, 30%, se a chuva de Janeiro ficar abaixo de 80% do normal e o incumprimento passar de 8%. Em 2025 era de 7,47%.\n\nA outra visão: a formalização traz impostos e obrigações, e para quem não pede empréstimo pode custar mais do que rende.\n\nDirecção: registar o negócio, criar historial na carteira móvel, comparar duas propostas de crédito e guardar poupança própria para o caso de a seca se confirmar.\n\nConclusão: com juros acima de 22%, o registo continua a ser o passo mais barato para chegar ao crédito.\n\n#Moçambique #PMEs #Crédito"
+  },
+  "fontes": [
+    {
+      "fonte": "AIM, Balcão Único simplifica abertura de micro e pequenas indústrias",
+      "url": "https://aimnews.org/2026/09/05/bau-simplifica-abertura-de-micro-e-pequenas-industrias/",
+      "data": "2026-09-05"
+    },
+    {
+      "fonte": "Club of Mozambique, FinScope MPME 2025",
+      "url": "https://clubofmozambique.com/news/mozambique-5-9-million-businesses-with-only-12-formalised-2025-finscope-msme-survey-finds/",
+      "data": "2026-11-30"
+    },
+    {
+      "fonte": "Lusa, via Notícias ao Minuto: crédito à economia cai em Agosto",
+      "url": "https://www.noticiasaominuto.com/economia/3078151/credito-a-economia-mocambicana-cai-em-agosto",
+      "data": "2026-11-04"
+    },
+    {
+      "fonte": "Lusa, via Notícias ao Minuto: lucros da banca",
+      "url": "https://www.noticiasaominuto.com/economia/3092240/lucros-da-banca-mocambicana-cairam-7-6-ate-junho",
+      "data": "2026-11-30"
+    },
+    {
+      "fonte": "Banco de Moçambique, via Rio Times: taxa MIMO",
+      "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
+      "data": "2026-11-30"
+    },
+    {
+      "fonte": "RTP, Decreto 40/2026 sobre mera comunicação prévia",
+      "url": "https://www.rtp.pt/noticias/economia/atividades-economicas-de-baixo-risco-em-mocambique-com-certidao-em-duas-horas-e-assinatura-digital_n1757370"
+    }
+  ],
+  "data": "2026-12-07",
+  "dia_semana": "segunda",
+  "semana": "2026-S50",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

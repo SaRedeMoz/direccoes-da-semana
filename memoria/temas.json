@@ -172,6 +172,12 @@
         "semana": "2026-S46",
         "resumo": "O Governo propôs uma taxa de 15 cêntimos de dólar por litro, que pode juntar 6,36 meticais ao gasóleo. O chapa de Maputo fica a 15 meticais com compensações por três meses.",
         "direccao": "Pagar a tarifa afixada e guardar folga para depois de Fevereiro."
+      },
+      {
+        "data": "2026-12-07",
+        "semana": "2026-S50",
+        "resumo": "O Brent desceu para 92,94 dólares a 3 de Dezembro. Combustíveis levaram 1,16 mil milhões de dólares em divisas até Novembro.",
+        "direccao": "Manter margem para a taxa dos combustíveis ainda por votar."
       }
     ]
   },
@@ -540,6 +546,12 @@
         "semana": "2026-S47",
         "resumo": "A regra dos 20% nas obras públicas e o acordo do Standard Bank abrem contratos, mas o crédito caiu três meses e os juros médios estão em 22,26%.",
         "direccao": "Calcular os juros antes de aceitar um subcontrato."
+      },
+      {
+        "data": "2026-12-07",
+        "semana": "2026-S50",
+        "resumo": "Só 12% dos 5,9 milhões de pequenos negócios são formais, segundo o FinScope. A taxa de referência está em 15,5% e os juros médios a um ano ficam perto de 22%.",
+        "direccao": "Registar o negócio, separar as contas e juntar o historial de pagamentos móveis antes de pedir crédito."
       }
     ]
   },
@@ -573,7 +585,7 @@
   },
   {
     "id": "fmi_programa",
-    "nome": "Programa com o FMI",
+    "nome": "Novo programa do FMI",
     "estado": "activo",
     "inicio": "2026-11-21",
     "historial": [
@@ -594,6 +606,12 @@
         "semana": "2026-S49",
         "resumo": "A decisão do conselho do FMI ficou para a primeira quinzena de Dezembro e ainda não foi anunciada. O valor do programa não foi divulgado.",
         "direccao": "Esperar o comunicado antes de assumir crédito novo."
+      },
+      {
+        "data": "2026-12-07",
+        "semana": "2026-S50",
+        "resumo": "O Governo espera a decisão na primeira quinzena de Dezembro. O valor do programa não foi divulgado.",
+        "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
       }
     ]
   },
@@ -669,7 +687,7 @@
   },
   {
     "id": "cereais_importacao",
-    "nome": "Importação de arroz e trigo",
+    "nome": "Importação de cereais",
     "estado": "activo",
     "inicio": "2026-12-06",
     "historial": [
@@ -678,6 +696,12 @@
         "semana": "2026-S49",
         "resumo": "A Companhia Industrial da Matola desistiu da acção judicial e voltou a ter autorização para importar arroz e trigo. O mecanismo do Instituto de Cereais mantém-se.",
         "direccao": "Comparar preços do arroz e do trigo em dois mercados nas próximas semanas."
+      },
+      {
+        "data": "2026-12-07",
+        "semana": "2026-S50",
+        "resumo": "A Matola voltou a importar arroz e trigo. Os cereais levaram 816,6 milhões de dólares em divisas até Novembro.",
+        "direccao": "Comparar preços de arroz e trigo nos mercados antes de armazenar."
       }
     ]
   },

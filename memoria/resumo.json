@@ -317,11 +317,11 @@
       "base": "mimo",
       "regiao": "",
       "ultimo": {
-        "data": "2026-11-04",
+        "data": "2026-11-30",
         "valor": 9.25,
-        "fonte": "Lusa, Banco de Moçambique",
-        "url": "https://www.noticiasaominuto.com/economia/3078151/credito-a-economia-mocambicana-cai-em-agosto",
-        "nota": "Mantida"
+        "fonte": "Banco de Moçambique",
+        "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
+        "nota": "Mantida pelo Comité de Política Monetária"
       },
       "variacao_4_semanas_pct": 0,
       "variacao_12_semanas_pct": 0,
@@ -336,6 +336,10 @@
         ],
         [
           "2026-11-04",
+          9.25
+        ],
+        [
+          "2026-11-30",
           9.25
         ]
       ]
@@ -373,13 +377,13 @@
       "base": "brent",
       "regiao": "",
       "ultimo": {
-        "data": "2026-11-05",
-        "valor": 98.29,
+        "data": "2026-12-03",
+        "valor": 92.94,
         "fonte": "Nation Thailand",
-        "url": "https://www.nationthailand.com/news/40073162",
-        "nota": "Fecho de 5 de Novembro"
+        "url": "https://www.nationthailand.com/news/world/40074244",
+        "nota": "Fecho de 3 de Dezembro"
       },
-      "variacao_4_semanas_pct": null,
+      "variacao_4_semanas_pct": -5.4,
       "variacao_12_semanas_pct": null,
       "ultimos": [
         [
@@ -409,6 +413,10 @@
         [
           "2026-11-05",
           98.29
+        ],
+        [
+          "2026-12-03",
+          92.94
         ]
       ]
     }
@@ -420,12 +428,6 @@
       "desde": "2026-10-16",
       "ultimos": [
         {
-          "data": "2026-11-11",
-          "semana": "2026-S46",
-          "resumo": "O Governo propôs subir a taxa sobre combustíveis para 15 cêntimos de dólar por litro, o que pode juntar 2,92 meticais à gasolina e 6,36 ao gasóleo. O chapa de Maputo fica a 15 meticais com compensações por três meses.",
-          "direccao": "Pagar a tarifa afixada e guardar folga para depois de Fevereiro."
-        },
-        {
           "data": "2026-11-13",
           "semana": "2026-S46",
           "resumo": "O Governo propôs uma taxa de 15 cêntimos de dólar por litro, que pode juntar 6,36 meticais ao gasóleo. O chapa de Maputo fica a 15 meticais com compensações por três meses.",
@@ -436,6 +438,12 @@
           "semana": "2026-S46",
           "resumo": "O Governo propôs uma taxa de 15 cêntimos de dólar por litro, que pode juntar 6,36 meticais ao gasóleo. O chapa de Maputo fica a 15 meticais com compensações por três meses.",
           "direccao": "Pagar a tarifa afixada e guardar folga para depois de Fevereiro."
+        },
+        {
+          "data": "2026-12-07",
+          "semana": "2026-S50",
+          "resumo": "O Brent desceu para 92,94 dólares a 3 de Dezembro. Combustíveis levaram 1,16 mil milhões de dólares em divisas até Novembro.",
+          "direccao": "Manter margem para a taxa dos combustíveis ainda por votar."
         }
       ]
     },
@@ -683,6 +691,12 @@
           "semana": "2026-S47",
           "resumo": "A regra dos 20% nas obras públicas e o acordo do Standard Bank abrem contratos, mas o crédito caiu três meses e os juros médios estão em 22,26%.",
           "direccao": "Calcular os juros antes de aceitar um subcontrato."
+        },
+        {
+          "data": "2026-12-07",
+          "semana": "2026-S50",
+          "resumo": "Só 12% dos 5,9 milhões de pequenos negócios são formais, segundo o FinScope. A taxa de referência está em 15,5% e os juros médios a um ano ficam perto de 22%.",
+          "direccao": "Registar o negócio, separar as contas e juntar o historial de pagamentos móveis antes de pedir crédito."
         }
       ]
     },
@@ -714,15 +728,9 @@
     },
     {
       "id": "fmi_programa",
-      "nome": "Programa com o FMI",
+      "nome": "Novo programa do FMI",
       "desde": "2026-11-21",
       "ultimos": [
-        {
-          "data": "2026-11-21",
-          "semana": "2026-S47",
-          "resumo": "O Ministério das Finanças quer o programa aprovado até ao fim de 2026, mas o FMI não confirmou o calendário. O representante residente disse a 11 de Novembro que o preço dos combustíveis agrava a falta de divisas.",
-          "direccao": "Acompanhar o acordo técnico e esperar medidas fiscais antes de contrair crédito."
-        },
         {
           "data": "2026-11-23",
           "semana": "2026-S48",
@@ -734,6 +742,12 @@
           "semana": "2026-S49",
           "resumo": "A decisão do conselho do FMI ficou para a primeira quinzena de Dezembro e ainda não foi anunciada. O valor do programa não foi divulgado.",
           "direccao": "Esperar o comunicado antes de assumir crédito novo."
+        },
+        {
+          "data": "2026-12-07",
+          "semana": "2026-S50",
+          "resumo": "O Governo espera a decisão na primeira quinzena de Dezembro. O valor do programa não foi divulgado.",
+          "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
         }
       ]
     },
@@ -804,7 +818,7 @@
     },
     {
       "id": "cereais_importacao",
-      "nome": "Importação de arroz e trigo",
+      "nome": "Importação de cereais",
       "desde": "2026-12-06",
       "ultimos": [
         {
@@ -812,6 +826,12 @@
           "semana": "2026-S49",
           "resumo": "A Companhia Industrial da Matola desistiu da acção judicial e voltou a ter autorização para importar arroz e trigo. O mecanismo do Instituto de Cereais mantém-se.",
           "direccao": "Comparar preços do arroz e do trigo em dois mercados nas próximas semanas."
+        },
+        {
+          "data": "2026-12-07",
+          "semana": "2026-S50",
+          "resumo": "A Matola voltou a importar arroz e trigo. Os cereais levaram 816,6 milhões de dólares em divisas até Novembro.",
+          "direccao": "Comparar preços de arroz e trigo nos mercados antes de armazenar."
         }
       ]
     },
@@ -920,18 +940,6 @@
       "nota": ""
     },
     {
-      "id": "D25",
-      "data": "2026-10-29",
-      "semana": "2026-S44",
-      "publico": "Transportadores e comerciantes",
-      "accao": "Guardar margem para novo aumento do combustível enquanto o Brent estiver acima de 105 dólares.",
-      "tema": "combustivel",
-      "horizonte": "mes",
-      "verificar_em": "2026-11-30",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
       "id": "D27",
       "data": "2026-10-30",
       "semana": "2026-S44",
@@ -1006,18 +1014,18 @@
   ],
   "balanco_direccoes": {
     "confirmada": 1,
-    "parcial": 12,
+    "parcial": 13,
     "nao_confirmada": 1,
-    "pendente": 64
+    "pendente": 66
   },
   "ultimas_licoes": [
-    "- 2026-11-19 (2026-S47): Os relatos da imprensa divergem no número de artigos da acusação (101 ou 107) e de mortos nos protestos de 2024 e 2025, por isso convém citar o jornal e a data.",
     "- 2026-11-20 (2026-S47): A pesquisa de sexta devolveu pouco material de 19 e 20 de Novembro; o gás do Rovuma foi o único facto datado desta ronda.",
     "- 2026-11-21 (2026-S47): A pesquisa de sábado devolve pouco material datado dos últimos dois dias; o decreto dos subsídios saiu em 17 de Novembro e só chegou à imprensa a 18.",
     "- 2026-11-23 (2026-S48): A pesquisa de segunda devolve pouco material datado de 21 a 23 de Novembro; os documentos do Orçamento de 2027 foram a base mais sólida.",
     "- 2026-11-24 (2026-S48): A pesquisa de terça devolve pouco material datado de 23 e 24 de Novembro; as notícias de saúde chegam sem data exacta.",
     "- 2026-11-25 (2026-S48): Às quartas os preços de milho e arroz por cidade continuam sem aparecer datados; o relatório da AGRA dá apenas a variação homóloga nacional.",
     "- 2026-11-26 (2026-S48): As datas do Governo para decisões do FMI escorregam: Novembro passou a Dezembro.",
-    "- 2026-12-06 (2026-S49): Os artigos do Club of Mozambique estavam bloqueados à leitura completa e só os títulos foram confirmados."
+    "- 2026-12-06 (2026-S49): Os artigos do Club of Mozambique estavam bloqueados à leitura completa e só os títulos foram confirmados.",
+    "- 2026-12-07 (2026-S50): As páginas diárias do Club of Mozambique e da Lusa nem sempre abrem; os comunicados do Governo e do Diário Económico são a base mais estável."
   ]
 }

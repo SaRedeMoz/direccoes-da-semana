@@ -242,6 +242,13 @@
         "fonte": "Lusa, Banco de Moçambique",
         "url": "https://www.noticiasaominuto.com/economia/3078151/credito-a-economia-mocambicana-cai-em-agosto",
         "nota": "Mantida"
+      },
+      {
+        "data": "2026-11-30",
+        "valor": 9.25,
+        "fonte": "Banco de Moçambique",
+        "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
+        "nota": "Mantida pelo Comité de Política Monetária"
       }
     ]
   },
@@ -321,6 +328,13 @@
         "fonte": "Nation Thailand",
         "url": "https://www.nationthailand.com/news/40073162",
         "nota": "Fecho de 5 de Novembro"
+      },
+      {
+        "data": "2026-12-03",
+        "valor": 92.94,
+        "fonte": "Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40074244",
+        "nota": "Fecho de 3 de Dezembro"
       }
     ]
   }
