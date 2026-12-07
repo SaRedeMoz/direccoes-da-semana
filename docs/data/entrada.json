@@ -1,16 +1,16 @@
 {
   "modo": "diario",
-  "hoje": "2026-12-06",
-  "semana": "2026-S49",
-  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/11",
-  "dia_semana": "domingo",
-  "post_do_dia": "nenhum",
+  "hoje": "2026-12-07",
+  "semana": "2026-S50",
+  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
+  "dia_semana": "segunda",
+  "post_do_dia": "dia",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "regional",
-    "humanitario"
+    "imprensa_economica",
+    "internacional"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
@@ -25,13 +25,13 @@
     "Saúde",
     "Finanças públicas e impostos"
   ],
-  "area_sugerida": "",
+  "area_sugerida": "Negócios e PMEs",
   "edicao_anterior": [
-    "FMI: decisão fica para Dezembro",
-    "Quelimane: porto reabre com concessão",
-    "Estado vai vigiar cereais e medicamentos",
-    "Radioterapia parada em Moçambique",
-    "Chuva fraca até Fevereiro"
+    "Matola volta a importar arroz e trigo",
+    "CFM investem 42 milhões em vagões",
+    "INCM prevê 35 milhões e mais 5G",
+    "Projecto mineiro pode ter mais gálio",
+    "Sal impróprio destruído em Maputo"
   ],
   "noticias_do_aprovador": [],
   "sugestoes_novas": [],
