@@ -702,7 +702,7 @@
     },
     {
       "id": "emprego_jovem",
-      "nome": "Emprego jovem",
+      "nome": "Emprego e formação de jovens",
       "desde": "2026-11-17",
       "ultimos": [
         {
@@ -710,6 +710,12 @@
           "semana": "2026-S47",
           "resumo": "Segundo o Afrobarometer, 65% dos jovens de 18 a 35 anos dizem estar sem emprego e à procura. O Portal Emprego do INEP foi acordado em Julho.",
           "direccao": "Juntar formação curta e experiência comprovada, e usar o portal do INEP."
+        },
+        {
+          "data": "2026-12-08",
+          "semana": "2026-S50",
+          "resumo": "O Governo lançou o MozJobs, de 238 milhões de dólares, para formar 261 mil jovens até 2031. Segundo o Afrobarometer, quase dois terços dos jovens inquiridos dizem estar sem emprego e à procura de trabalho.",
+          "direccao": "Registar-se no Portal Emprego e juntar formação curta com experiência comprovada."
         }
       ]
     },
@@ -792,7 +798,7 @@
     },
     {
       "id": "fmi",
-      "nome": "Programa do FMI",
+      "nome": "Novo programa do FMI",
       "desde": "2026-11-26",
       "ultimos": [
         {
@@ -800,6 +806,12 @@
           "semana": "2026-S48",
           "resumo": "A decisão prevista para Novembro passou para a primeira quinzena de Dezembro, por trâmites internos do FMI, segundo o Governo. As equipas técnicas já fecharam os principais entendimentos.",
           "direccao": "Acompanhar o comunicado do FMI e proteger a folga de tesouraria até Janeiro."
+        },
+        {
+          "data": "2026-12-08",
+          "semana": "2026-S50",
+          "resumo": "A missão do FMI está em Maputo de 2 a 15 de Dezembro. O Governo espera a decisão na primeira quinzena do mês, depois de o prazo de Novembro ter sido adiado.",
+          "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
         }
       ]
     },
@@ -1016,16 +1028,16 @@
     "confirmada": 1,
     "parcial": 13,
     "nao_confirmada": 1,
-    "pendente": 66
+    "pendente": 68
   },
   "ultimas_licoes": [
-    "- 2026-11-20 (2026-S47): A pesquisa de sexta devolveu pouco material de 19 e 20 de Novembro; o gás do Rovuma foi o único facto datado desta ronda.",
     "- 2026-11-21 (2026-S47): A pesquisa de sábado devolve pouco material datado dos últimos dois dias; o decreto dos subsídios saiu em 17 de Novembro e só chegou à imprensa a 18.",
     "- 2026-11-23 (2026-S48): A pesquisa de segunda devolve pouco material datado de 21 a 23 de Novembro; os documentos do Orçamento de 2027 foram a base mais sólida.",
     "- 2026-11-24 (2026-S48): A pesquisa de terça devolve pouco material datado de 23 e 24 de Novembro; as notícias de saúde chegam sem data exacta.",
     "- 2026-11-25 (2026-S48): Às quartas os preços de milho e arroz por cidade continuam sem aparecer datados; o relatório da AGRA dá apenas a variação homóloga nacional.",
     "- 2026-11-26 (2026-S48): As datas do Governo para decisões do FMI escorregam: Novembro passou a Dezembro.",
     "- 2026-12-06 (2026-S49): Os artigos do Club of Mozambique estavam bloqueados à leitura completa e só os títulos foram confirmados.",
-    "- 2026-12-07 (2026-S50): As páginas diárias do Club of Mozambique e da Lusa nem sempre abrem; os comunicados do Governo e do Diário Económico são a base mais estável."
+    "- 2026-12-07 (2026-S50): As páginas diárias do Club of Mozambique e da Lusa nem sempre abrem; os comunicados do Governo e do Diário Económico são a base mais estável.",
+    "- 2026-12-08 (2026-S50): As páginas do Club of Mozambique devolvem erro 403 e a pesquisa de terça trouxe pouco material datado de 7 e 8 de Dezembro."
   ]
 }

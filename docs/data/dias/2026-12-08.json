@@ -1,0 +1,255 @@
+{
+  "tipo": "dia",
+  "area": "Emprego e trabalho",
+  "tema": "MozJobs: quantos jovens chegam a um emprego",
+  "pergunta": "O MozJobs forma 261 mil jovens. Quantos terão emprego?",
+  "facto": {
+    "texto": "O Governo lançou em Maputo o MozJobs, de 238 milhões de dólares, para formar cerca de 261 mil jovens entre 2026 e 2031. O Banco Mundial paga 150 milhões e o Estado 88 milhões. Chapo disse que cerca de 500 mil jovens chegam todos os anos à idade de trabalhar.",
+    "numeros": [
+      {
+        "valor": "238 M USD",
+        "legenda": "programa até 2031"
+      },
+      {
+        "valor": "261 mil",
+        "legenda": "jovens a formar"
+      },
+      {
+        "valor": "500 mil",
+        "legenda": "jovens por ano no mercado"
+      }
+    ],
+    "fonte": "Forbes África Lusófona, 2 de Dezembro de 2026"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "28 Abr",
+      "texto": "Governo anuncia salários mínimos novos, com efeito a 1 de Abril",
+      "futuro": false
+    },
+    {
+      "data": "9 Ago",
+      "texto": "11 716 colocados no estrangeiro até Junho, mais 32%",
+      "futuro": false
+    },
+    {
+      "data": "5 Set",
+      "texto": "Chapo lança o Jobs Now, de 128 milhões de dólares",
+      "futuro": false
+    },
+    {
+      "data": "2 Dez",
+      "texto": "Lançado o MozJobs, de 238 milhões de dólares",
+      "futuro": false
+    },
+    {
+      "data": "Jun 2027",
+      "texto": "Cursos devem arrancar com empresas",
+      "futuro": true
+    },
+    {
+      "data": "2031",
+      "texto": "Fim do programa, meta de 261 mil formados",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "Setembro de 2026",
+    "o_que_aconteceu": "O Jobs Now foi lançado em Mocuba com 128 milhões de dólares e a promessa de medir empregos criados. Até agora não há número publicado de empregos nem de beneficiários.",
+    "licao": "Anunciar o dinheiro é rápido; mostrar empregos leva meses.",
+    "fonte": "AIM, 5 de Setembro de 2026"
+  },
+  "porque_importa": "Quase dois terços dos jovens inquiridos pelo Afrobarometer dizem estar sem emprego e à procura de trabalho. Com cerca de 90% do emprego informal, segundo a OIT, uma formação sem vaga empurra os jovens para a banca da rua ou para a África do Sul.",
+  "canal": {
+    "passos": [
+      "Banco Mundial e Estado pagam",
+      "Centros formam jovens",
+      "Empresas abrem vagas",
+      "Jovens saem com contrato",
+      "Rendimento sobe na família"
+    ],
+    "quem_sente": "Jovens, mulheres e famílias do Centro e do Norte"
+  },
+  "conta": {
+    "titulo": "Quanto custa formar um jovem",
+    "pressupostos": "238 milhões de dólares a dividir por 261 mil jovens; câmbio indicativo de 63,91; salário mínimo agrícola de 7 072 meticais por mês.",
+    "barras": [
+      {
+        "rotulo": "Custo por jovem",
+        "valor": 58278,
+        "texto": "58 278 MT"
+      },
+      {
+        "rotulo": "Salário mínimo agrícola",
+        "valor": 7072,
+        "texto": "7 072 MT/mês"
+      }
+    ],
+    "unidade": "meticais",
+    "conclusao": "Cada formação custa cerca de oito meses de salário mínimo agrícola, e só compensa se houver emprego."
+  },
+  "cenarios": [
+    {
+      "nome": "Cursos com contrato",
+      "tipo": "melhora",
+      "probabilidade": 25,
+      "porque_probabilidade": "Programas anteriores como o Jobs Now ainda não mostram empregos; a ligação a empresas é a novidade que justifica 25%.",
+      "gatilho": "Lista pública de cursos com empresas parceiras até Junho de 2027",
+      "o_que_acontece": "Os centros formam em agricultura, energia e turismo com empresas que prometem contratar, e uma parte dos formados entra em empregos formais.",
+      "numeros": "30% a 50% dos formados com contrato, meta a confirmar",
+      "quando": "até Junho de 2027",
+      "ganha": "Jovens do Centro e do Norte",
+      "perde": "Jovens fora dos cursos",
+      "se_acontecer": "Candidatar-se logo ao curso e pedir à empresa parceira o contrato por escrito."
+    },
+    {
+      "nome": "Formação sem vaga",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "Mais de 90% do emprego é informal e 9 918 jovens já foram para a África do Sul em seis meses.",
+      "gatilho": "Formados sem contrato seis meses depois do curso",
+      "o_que_acontece": "Os cursos funcionam, mas as empresas formais são poucas e o crédito a 22% trava a contratação. Os formados vão para o informal ou emigram.",
+      "numeros": "Mais de 80% do emprego continua informal",
+      "quando": "durante 2027",
+      "ganha": "Quem emigra por canais oficiais",
+      "perde": "Jovens sem rede de contactos",
+      "se_acontecer": "Juntar a formação com uma pequena actividade própria e registar o negócio."
+    },
+    {
+      "nome": "Programa atrasado",
+      "tipo": "piora",
+      "probabilidade": 30,
+      "porque_probabilidade": "A seca prevista até Fevereiro e os atrasos de outros programas públicos pesam, mas o financiamento do Banco Mundial já está aprovado.",
+      "gatilho": "Sem concursos de centros de formação até Março de 2027",
+      "o_que_acontece": "Os desembolsos demoram, a seca aperta o agronegócio e os primeiros cursos só começam em 2028.",
+      "numeros": "Menos de 20 mil formados até final de 2027",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Quem já tem formação privada",
+      "perde": "Jovens rurais e mulheres",
+      "se_acontecer": "Procurar formação curta em centros que já funcionam e guardar o certificado."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Lista de cursos e empresas parceiras do MozJobs",
+      "limiar": "Publicada com datas de arranque",
+      "quando": "até 31 de Março de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Número de empregos do Jobs Now",
+      "limiar": "Divulgado, com mais de mil empregos",
+      "quando": "até Março de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Colocações no estrangeiro até Dezembro",
+      "limiar": "Acima de 25 000 no ano",
+      "quando": "Fevereiro de 2027",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Concursos para centros de formação",
+      "limiar": "Nenhum aberto",
+      "quando": "31 de Março de 2027",
+      "aponta_para": "piora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Jovens sem emprego",
+      "saldo": 1,
+      "porque": "Mais cursos, mas poucas vagas"
+    },
+    {
+      "grupo": "Mulheres e Cabo Delgado",
+      "saldo": 1,
+      "porque": "Prioridade declarada no programa"
+    },
+    {
+      "grupo": "Empresas formais",
+      "saldo": 1,
+      "porque": "Mão-de-obra formada e custo repartido"
+    },
+    {
+      "grupo": "Pequenos negócios informais",
+      "saldo": 0,
+      "porque": "Mais candidatos, mesmo crédito caro"
+    },
+    {
+      "grupo": "Famílias rurais",
+      "saldo": -1,
+      "porque": "Seca pode atrasar cursos agrícolas"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Jovens",
+      "agora": "Registar-se no Portal Emprego e perguntar na administração do distrito como entrar no MozJobs.",
+      "se_piorar": "Fazer formação curta em centros que já funcionam."
+    },
+    {
+      "publico": "Empresas",
+      "agora": "Assinar acordos com centros de formação e reservar vagas para formados.",
+      "se_piorar": "Formar os próprios técnicos com apoio do programa."
+    },
+    {
+      "publico": "Famílias",
+      "agora": "Usar só canais oficiais para trabalhar no estrangeiro e guardar o contrato.",
+      "se_piorar": "Reunir documentos e poupar para custos de viagem."
+    },
+    {
+      "publico": "Governo",
+      "agora": "Publicar a lista de cursos, empresas e metas de contratação.",
+      "se_piorar": "Mostrar os desembolsos em atraso e novas datas."
+    }
+  ],
+  "visao_contraria": "O Governo diz que vai medir o programa pelo número e pela qualidade dos empregos, e o Banco Mundial já financia formação ligada à procura. Isso pode tornar o MozJobs mais exigente do que programas anteriores.",
+  "nao_sabemos": [
+    "Quantos formados terão contrato até ao fim de 2027.",
+    "Que empresas já assinaram acordos com o programa.",
+    "Quando abrem os primeiros cursos em cada província."
+  ],
+  "sinal": "Lista pública de cursos e empresas parceiras do MozJobs até Março de 2027.",
+  "confianca": "media",
+  "base_confianca": "Uma notícia sobre o MozJobs (Forbes Lusófona), dados do Ministério do Trabalho via AIM, câmbio de agregador; Afrobarometer lido só em resumo.",
+  "textos": {
+    "whatsapp": "*EMPREGO: O MOZJOBS CHEGA A QUANTOS JOVENS?*\n\nO Governo lançou em Maputo o MozJobs, um programa de 238 milhões de dólares para formar cerca de 261 mil jovens entre 2026 e 2031. O Banco Mundial paga 150 milhões e o Estado 88 milhões. O Presidente Daniel Chapo disse que cerca de 500 mil jovens entram todos os anos na idade de trabalhar.\n\n*A CONTA*\n261 mil jovens em cinco anos são 52 200 por ano, cerca de 10% dos 500 mil que chegam ao mercado. Cada jovem formado custa em média 912 dólares, perto de 58 mil meticais ao câmbio indicativo de 63,91. É o equivalente a oito meses do salário mínimo da agricultura, fixado em 7 072 meticais desde Abril.\n\n*TRÊS CENÁRIOS*\nMelhora, 25%: os cursos arrancam até Junho de 2027 ligados a empresas de agricultura, energia e turismo, e os formados saem com contrato. Quem ganha são os jovens do Centro e do Norte; quem perde são os que ficam fora das vagas.\n\nFica igual, 45%: a formação chega, mas faltam empregos formais e os jovens vão para o informal ou para a África do Sul, para onde foram 9 918 dos 11 716 trabalhadores colocados no estrangeiro até Junho, mais 32% do que um ano antes.\n\nPiora, 30%: os desembolsos atrasam ou a seca do El Niño trava a agricultura, e o programa fica no papel até 2028.\n\n*A OUTRA VISÃO*\nO Governo diz que vai medir o programa pelo número e pela qualidade dos empregos criados, e não pela despesa. Se o fizer, o MozJobs pode ser mais exigente do que programas anteriores. O Jobs Now, lançado em Setembro com 128 milhões de dólares, ainda não tem número de empregos publicado.\n\n*DIRECÇÃO*\nJovens: registar-se no Portal Emprego e perguntar na administração do distrito como entrar no MozJobs. Quem contrata: guardar vagas para formados com contrato escrito. Famílias: usar só canais oficiais para trabalhar na África do Sul.\n\nSinal: lista de cursos e vagas do MozJobs publicada até Março de 2027.\n\nPartilhe com um jovem que procura trabalho.",
+    "instagram": "O MozJobs vai formar 261 mil jovens até 2031, com 238 milhões de dólares. Mas 500 mil jovens chegam ao mercado todos os anos: o programa cobre cerca de 10%. O que conta é quantos saem com contrato. Veja os três cenários e o que fazer. #Moçambique #Emprego",
+    "facebook": "O Governo lançou o MozJobs, um programa de 238 milhões de dólares para formar cerca de 261 mil jovens até 2031. O Banco Mundial paga 150 milhões e o Estado 88 milhões. O Presidente Daniel Chapo disse que cerca de 500 mil jovens chegam todos os anos à idade de trabalhar.\n\nA conta é simples. São 52 200 jovens por ano, cerca de 10% dos que chegam ao mercado. Cada formação custa em média 912 dólares, perto de 58 mil meticais, o equivalente a oito meses do salário mínimo da agricultura (7 072 meticais).\n\nHá três caminhos. Em 25% dos casos, os cursos arrancam até Junho de 2027 ligados a empresas e os jovens saem com contrato. Em 45%, a formação chega mas faltam empregos formais, e muitos vão para o informal ou para a África do Sul, para onde foram 9 918 trabalhadores até Junho. Em 30%, os desembolsos atrasam ou a seca trava a agricultura.\n\nQuem procura trabalho deve registar-se no Portal Emprego e perguntar na administração do distrito como entrar no programa. Quem vai trabalhar para a África do Sul deve usar só os canais oficiais e guardar o contrato.\n\nA direcção da semana: antes de escolher um curso, perguntar que empresa contrata no fim. #Moçambique #Emprego",
+    "linkedin": "O Governo lançou o MozJobs, um programa de 238 milhões de dólares, financiado pelo Banco Mundial (150 milhões) e pelo Estado (88 milhões), para formar cerca de 261 mil jovens entre 2026 e 2031. Os sectores prioritários são a agricultura, a energia e o turismo, com atenção a Cabo Delgado.\n\nA escala pesa. O Presidente Daniel Chapo disse que cerca de 500 mil jovens entram todos os anos na idade de trabalhar. O programa forma 52 200 por ano, cerca de 10%. Cada formação custa em média 912 dólares, perto de 58 mil meticais ao câmbio indicativo de 63,91, ou oito meses do salário mínimo da agricultura, que é de 7 072 meticais desde Abril.\n\nO mercado já responde por outro lado. Até Junho, 11 716 moçambicanos foram colocados no estrangeiro, mais 32% do que um ano antes, e 9 918 foram para a África do Sul, segundo o Ministério do Trabalho. Os candidatos registados no mercado interno foram 11 150.\n\nCenários até 2028. Melhora, 25%: cursos ligados a empresas e contratos até Junho de 2027. Fica igual, 45%: formação sem emprego formal suficiente, com mais informalidade e emigração. Piora, 30%: atrasos nos desembolsos e seca que trava a agricultura. O Jobs Now, lançado em Setembro com 128 milhões de dólares, ainda não tem número de empregos publicado, e é por isso que o cenário central pesa mais.\n\nDirecção\nEmpresas: assinar acordos com os centros de formação e reservar vagas para formados. Jovens: registar-se no Portal Emprego e perguntar no distrito como entrar no MozJobs. Famílias: usar só canais oficiais para trabalhar no estrangeiro.\n\nConclusão: o MozJobs só muda a vida dos jovens se, até Março de 2027, houver uma lista pública de cursos com empresas que contratam.\n\n#Moçambique #Emprego #Juventude"
+  },
+  "fontes": [
+    {
+      "fonte": "Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=179895",
+      "data": "2026-12-02"
+    },
+    {
+      "fonte": "AIM via allAfrica",
+      "url": "https://allafrica.com/stories/202608100031.html",
+      "data": "2026-08-09"
+    },
+    {
+      "fonte": "AIM",
+      "url": "https://aimnews.org/2026/09/06/chapo-entrega-centro-de-negocios-e-lanca-jobs-now-para-acelerar-emprego-em-mocambique/",
+      "data": "2026-09-05"
+    },
+    {
+      "fonte": "WageIndicator",
+      "url": "https://wageindicator.org/work/minimum-wage/updates/2026/minimum-wage-updated-in-mozambique-from-01-april-2026-may-01-2026",
+      "data": "2026-05-01"
+    },
+    {
+      "fonte": "Afrobarometer",
+      "url": "https://www.afrobarometer.org/wp-content/uploads/2026/06/News-release-Mozambican-youth-struggle-to-find-jobs-Afrobarometer_23jun26.pdf",
+      "data": "2026-06-23"
+    }
+  ],
+  "data": "2026-12-08",
+  "dia_semana": "terca",
+  "semana": "2026-S50",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

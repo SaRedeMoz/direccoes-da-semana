@@ -557,7 +557,7 @@
   },
   {
     "id": "emprego_jovem",
-    "nome": "Emprego jovem",
+    "nome": "Emprego e formação de jovens",
     "estado": "activo",
     "inicio": "2026-11-17",
     "historial": [
@@ -566,6 +566,12 @@
         "semana": "2026-S47",
         "resumo": "Segundo o Afrobarometer, 65% dos jovens de 18 a 35 anos dizem estar sem emprego e à procura. O Portal Emprego do INEP foi acordado em Julho.",
         "direccao": "Juntar formação curta e experiência comprovada, e usar o portal do INEP."
+      },
+      {
+        "data": "2026-12-08",
+        "semana": "2026-S50",
+        "resumo": "O Governo lançou o MozJobs, de 238 milhões de dólares, para formar 261 mil jovens até 2031. Segundo o Afrobarometer, quase dois terços dos jovens inquiridos dizem estar sem emprego e à procura de trabalho.",
+        "direccao": "Registar-se no Portal Emprego e juntar formação curta com experiência comprovada."
       }
     ]
   },
@@ -659,7 +665,7 @@
   },
   {
     "id": "fmi",
-    "nome": "Programa do FMI",
+    "nome": "Novo programa do FMI",
     "estado": "activo",
     "inicio": "2026-11-26",
     "historial": [
@@ -668,6 +674,12 @@
         "semana": "2026-S48",
         "resumo": "A decisão prevista para Novembro passou para a primeira quinzena de Dezembro, por trâmites internos do FMI, segundo o Governo. As equipas técnicas já fecharam os principais entendimentos.",
         "direccao": "Acompanhar o comunicado do FMI e proteger a folga de tesouraria até Janeiro."
+      },
+      {
+        "data": "2026-12-08",
+        "semana": "2026-S50",
+        "resumo": "A missão do FMI está em Maputo de 2 a 15 de Dezembro. O Governo espera a decisão na primeira quinzena do mês, depois de o prazo de Novembro ter sido adiado.",
+        "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
       }
     ]
   },

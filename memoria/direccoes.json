@@ -990,5 +990,29 @@
     "verificar_em": "2027-01-07",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D82",
+    "data": "2026-12-08",
+    "semana": "2026-S50",
+    "publico": "Jovens à procura de emprego",
+    "accao": "Registar-se no Portal Emprego do INEP e perguntar no distrito como entrar no MozJobs.",
+    "tema": "emprego_jovem",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-08",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D83",
+    "data": "2026-12-08",
+    "semana": "2026-S50",
+    "publico": "Famílias com quem trabalha no estrangeiro",
+    "accao": "Usar canais oficiais de contratação e guardar o contrato antes de partir.",
+    "tema": "emprego_jovem",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-08",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]
