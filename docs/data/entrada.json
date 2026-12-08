@@ -1,31 +1,31 @@
 {
   "modo": "diario",
-  "hoje": "2026-12-07",
+  "hoje": "2026-12-08",
   "semana": "2026-S50",
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
-  "dia_semana": "segunda",
+  "dia_semana": "terca",
   "post_do_dia": "dia",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "imprensa_economica",
-    "internacional"
+    "analise_independente",
+    "regional"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
+    "2026-12-07 (dia): Crédito aos pequenos negócios: o registo como primeiro passo",
     "2026-11-26 (dia): Programa do FMI: a decisão que ficou para Dezembro",
     "2026-11-25 (bolso): Milho e arroz custam menos que há um ano, mas o adubo sobe até 41%",
     "2026-11-24 (dia): Oncologia: o que muda para os doentes com o serviço do Hospital Central em ruínas",
-    "2026-11-23 (dia): Orçamento de 2027: o Estado consegue cumprir o défice de 4,6%?",
-    "2026-11-20 (dia): Rovuma LNG: a decisão que falta e o que muda para quem vive de fornecer"
+    "2026-11-23 (dia): Orçamento de 2027: o Estado consegue cumprir o défice de 4,6%?"
   ],
   "ultimas_areas_dia": [
+    "Negócios e PMEs",
     "Região e mundo (SADC, comércio, doadores)",
-    "Saúde",
-    "Finanças públicas e impostos"
+    "Saúde"
   ],
-  "area_sugerida": "Negócios e PMEs",
+  "area_sugerida": "Emprego e trabalho",
   "edicao_anterior": [
     "Matola volta a importar arroz e trigo",
     "CFM investem 42 milhões em vagões",
