@@ -1,13 +1,12 @@
 {
   "semana": "2026-S50",
-  "dia": "2026-12-08",
-  "versao": 2,
+  "dia": "2026-12-09",
+  "versao": 3,
   "aprovada": false,
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
   "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: oficiais, precos, analise_independente",
     "2 notícias sobre combustível ou chapa na edição (máximo 1)",
-    "A edição só cobre 2 dimensões do PESTAL (mínimo 4)"
+    "A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
   ],
   "itens": [
     {
@@ -180,7 +179,7 @@
     },
     {
       "titulo": "Missão do FMI está em Maputo até 15 de Dezembro",
-      "resumo": "A equipa do FMI, chefiada por Wojciech Maliszewski, está em Maputo de 2 a 15 de Dezembro para tentar um acordo ao nível técnico sobre um novo programa de Facilidade de Crédito Alargada. O Governo espera a decisão na primeira quinzena de Dezembro, depois de o prazo de Novembro ter sido adiado.",
+      "resumo": "A equipa do FMI, chefiada por Wojciech Maliszewski, está em Maputo de 2 a 15 de Dezembro para tentar um acordo ao nível técnico sobre um novo programa de Facilidade de Crédito Alargada. O Governo espera a decisão na primeira quinzena de Dezembro, depois de o prazo de Novembro ter sido adiado. Actualização (2026-12-09): Sem acordo técnico anunciado até 9 de Dezembro; a missão termina a 15.",
       "ambito": "nacional",
       "dimensao": "Económica",
       "categoria": "imprensa_nacional",
@@ -191,13 +190,69 @@
       "n": 13,
       "recolhida": "2026-12-08",
       "na_edicao": true
+    },
+    {
+      "titulo": "Tribunal rejeita pela segunda vez pedido da CIM sobre importação de arroz e trigo",
+      "resumo": "O Tribunal Administrativo indeferiu a 12 de Novembro o pedido da Companhia Industrial da Matola e manteve o Instituto de Cereais de Moçambique a coordenar as importações de arroz e trigo. O regime tem como objectivo declarado a estabilidade dos preços.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_economica",
+      "fonte": "Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=179590",
+      "data": "2026-11-25",
+      "confianca": "media",
+      "n": 14,
+      "recolhida": "2026-12-09",
+      "na_edicao": false
+    },
+    {
+      "titulo": "PAM prevê 1,84 milhões de pessoas em crise alimentar e precisa de 80 milhões de dólares",
+      "resumo": "O Programa Alimentar Mundial aponta 663 mil deslocados e 1,84 milhões de pessoas em insegurança alimentar de nível 3 ou pior, com 254 mil em emergência. Precisa de 80 milhões de dólares entre Outubro de 2026 e Março de 2027.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "humanitario",
+      "fonte": "RTP, Lusa",
+      "url": "https://www.rtp.pt/noticias/mundo/programa-alimentar-mundial-alerta-que-mocambique-esta-a-entrar-em-periodo-critico_n1778348",
+      "data": "2026-11-20",
+      "confianca": "media",
+      "n": 15,
+      "recolhida": "2026-12-09",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Setsan: mais de um milhão de pessoas em insegurança alimentar em 24 distritos",
+      "resumo": "A Setsan projecta até 1,8 milhões de pessoas em insegurança alimentar aguda entre Outubro e Março, com cerca de 254 mil em emergência. O Banco de Moçambique estima que as cheias custaram cerca de 2% do PIB.",
+      "ambito": "nacional",
+      "dimensao": "Ambiental",
+      "categoria": "humanitario",
+      "fonte": "RTP, Lusa",
+      "url": "https://www.rtp.pt/noticias/mundo/cheias-afetam-mais-de-um-milhao-de-mocambicanos-e-el-nino-ameaca-agravar-situacao_n1782667",
+      "data": "2026-12-01",
+      "confianca": "media",
+      "n": 16,
+      "recolhida": "2026-12-09",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Taxa sobre combustíveis: proposta de 15 cêntimos de dólar por litro segue no Parlamento",
+      "resumo": "O Governo propõe elevar a taxa para 15 cêntimos de dólar por litro, o que somaria 2,92 meticais à gasolina e 6,36 ao gasóleo. A proposta ainda não foi aprovada.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP, Lusa",
+      "url": "https://www.rtp.pt/noticias/economia/mocambique-preve-aumentar-a-taxa-sobre-combustiveis-para-conservar-estradas_n1777299",
+      "data": "2026-11-13",
+      "confianca": "media",
+      "n": 17,
+      "recolhida": "2026-12-09",
+      "na_edicao": true
     }
   ],
   "lacunas": [
-    "Sem preços novos de milho e arroz por capital",
+    "Sem preços de milho e arroz por capital",
     "Sem tarifa de chapa da Beira",
-    "Sem decisão da ARENE ou do Parlamento sobre a taxa dos combustíveis",
-    "Região (SADC): sem notícias datadas de Dezembro"
+    "Inflação de Novembro do INE ainda não publicada",
+    "Sem decisão do Parlamento sobre a taxa dos combustíveis"
   ],
   "fontes_consultadas": [
     {
@@ -247,12 +302,36 @@
       "fonte": "SADC",
       "url": "https://www.sadc.int",
       "data": "2026-12-08"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FAO/GIEWS e Agroportal",
+      "url": "https://www.fao.org/giews/countrybrief/country.jsp?code=MOZ",
+      "data": "2026-12-09"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP",
+      "url": "https://www.rtp.pt/noticias/economia/mocambique-preve-aumentar-a-taxa-sobre-combustiveis-para-conservar-estradas_n1777299",
+      "data": "2026-12-09"
+    },
+    {
+      "categoria": "humanitario",
+      "fonte": "PAM, via RTP",
+      "url": "https://www.rtp.pt/noticias/mundo/programa-alimentar-mundial-alerta-que-mocambique-esta-a-entrar-em-periodo-critico_n1778348",
+      "data": "2026-12-09"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "INE",
+      "url": "https://www.ine.gov.mz",
+      "data": "2026-12-09"
     }
   ],
   "memoria": {
-    "em": "2026-12-08",
+    "em": "2026-12-09",
     "indicadores": 0,
-    "temas": 2,
+    "temas": 3,
     "direccoes": 2
   },
   "analise": {
@@ -362,7 +441,7 @@
             "origem": "interna"
           },
           {
-            "texto": "Ajuda do PAM só até Dezembro",
+            "texto": "PAM precisa de 80 milhões de dólares",
             "origem": "externa"
           },
           {
@@ -433,7 +512,7 @@
             "origem": "interna"
           },
           {
-            "texto": "Importação de cereais com regras fixas",
+            "texto": "Tribunal mantém regime do ICM",
             "origem": "interna"
           },
           {
@@ -543,7 +622,7 @@
     ],
     "sinal": "Comunicado do FMI até 15 de Dezembro, Brent abaixo de 95 dólares, inflação de Novembro, preços do arroz e do trigo, votação da taxa dos combustíveis e regulamento da Lei 9/2026. Primeiros cursos e vagas do MozJobs.",
     "sintese": "O Brent desceu para 92,94 dólares, mas os combustíveis e os cereais já levaram 25% das divisas vendidas pela banca até Novembro. O Banco de Moçambique manteve a taxa MIMO em 9,25% e o crédito caro continua a travar os pequenos negócios, dos quais só 12% são formais. A decisão do FMI sobre o novo programa ainda está por anunciar.",
-    "o_que_mudou_hoje": "O Governo lançou o MozJobs, de 238 milhões de dólares, para formar cerca de 261 mil jovens até 2031. A missão do FMI está em Maputo até 15 de Dezembro à procura de um acordo técnico sobre o novo programa.",
+    "o_que_mudou_hoje": "O Programa Alimentar Mundial prevê 1,84 milhões de pessoas em crise alimentar até Março e precisa de 80 milhões de dólares. A missão do FMI continua em Maputo até 15 de Dezembro, sem acordo técnico anunciado.",
     "canais": [
       {
         "choque": "Chuva abaixo da média",
@@ -662,7 +741,7 @@
       "grau": "media",
       "base": "dados do Banco de Moçambique e do Governo, e notícias do Diário Económico, da Lusa e do Club of Mozambique de 30 de Novembro a 5 de Dezembro; o valor do programa do FMI não foi divulgado"
     },
-    "continuidade": "O FMI continua a ser o assunto financeiro: a missão está em Maputo até 15 de Dezembro e a decisão ainda não saiu. O emprego jovem entra com facto novo, o programa MozJobs, financiado pelo Banco Mundial e pelo Governo."
+    "continuidade": "O FMI continua a ser o assunto financeiro: a missão está em Maputo até 15 de Dezembro e ainda não há acordo técnico. A segurança alimentar ganha números novos, com 1,84 milhões de pessoas em crise até Março, segundo o PAM e a Setsan."
   },
   "design": {
     "slides": [
@@ -738,9 +817,11 @@
       "Juro médio de 22,26% em Agosto, via Lusa, e prime em 15,5% desde Junho",
       "MozJobs: 238 milhões de dólares, 261 mil jovens, 150 milhões do Banco Mundial, segundo a Forbes África Lusófona de 2 de Dezembro",
       "Missão do FMI em Maputo de 2 a 15 de Dezembro, segundo a RTP/Lusa (data do artigo não visível)",
-      "⚠️ Categorias de fontes não consultadas hoje: oficiais, precos, analise_independente",
+      "Categorias de fontes não consultadas hoje: oficiais, precos, analise_independente",
+      "2 notícias sobre combustível ou chapa na edição (máximo 1)",
+      "A edição só cobre 2 dimensões do PESTAL (mínimo 4)",
       "⚠️ 2 notícias sobre combustível ou chapa na edição (máximo 1)",
-      "⚠️ A edição só cobre 2 dimensões do PESTAL (mínimo 4)"
+      "⚠️ A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
     ],
     "duvidas": [],
     "conformidade": [
@@ -810,59 +891,5 @@
         "nota": "Presente na análise completa."
       }
     ]
-  },
-  "imagens": {
-    "slides": [
-      "data/imagens/feed/slide-01.png",
-      "data/imagens/feed/slide-02.png",
-      "data/imagens/feed/slide-03.png",
-      "data/imagens/feed/slide-04.png",
-      "data/imagens/feed/slide-05.png",
-      "data/imagens/feed/slide-06.png",
-      "data/imagens/feed/slide-07.png",
-      "data/imagens/feed/slide-08.png",
-      "data/imagens/feed/slide-09.png",
-      "data/imagens/feed/slide-10.png",
-      "data/imagens/feed/slide-11.png",
-      "data/imagens/feed/slide-12.png"
-    ],
-    "stories": [
-      "data/imagens/story/slide-01.png",
-      "data/imagens/story/slide-02.png",
-      "data/imagens/story/slide-03.png",
-      "data/imagens/story/slide-04.png",
-      "data/imagens/story/slide-05.png",
-      "data/imagens/story/slide-06.png",
-      "data/imagens/story/slide-07.png",
-      "data/imagens/story/slide-08.png",
-      "data/imagens/story/slide-09.png",
-      "data/imagens/story/slide-10.png",
-      "data/imagens/story/slide-11.png",
-      "data/imagens/story/slide-12.png"
-    ],
-    "tipos": [
-      "capa",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "oportunidades",
-      "oportunidades",
-      "oportunidades",
-      "quem-ganha",
-      "direccao",
-      "sinal"
-    ],
-    "capa": "data/imagens/capa-linkedin.png",
-    "pdf": "data/imagens/linkedin-carrossel.pdf",
-    "creditos": [
-      "Foto: Pierre André Leclercq / Wikimedia Commons, CC BY 4.0",
-      "Foto: Jenny Paul / Wikimedia Commons, CC BY-SA 4.0",
-      "Foto: Walter Siegmund (talk) / Wikimedia Commons, CC BY 2.5",
-      "Foto: IICD from The Hague, The Netherlands / Wikimedia Commons, CC BY 2.0",
-      "Foto: Aml-401 / Wikimedia Commons, CC0"
-    ],
-    "v": 1796720291315
   }
 }

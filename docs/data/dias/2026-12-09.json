@@ -1,0 +1,289 @@
+{
+  "tipo": "bolso",
+  "titulo": "O Seu Bolso",
+  "manchete": "Só 12% dos pequenos negócios são formais, e é isso que trava o crédito",
+  "resumo": "Moçambique tem 5,9 milhões de pequenos negócios e só 12% estão registados, segundo o FinScope. Com juros médios perto de 22% e a comida a pesar nas famílias, o registo e o histórico de pagamentos são o caminho para o crédito.",
+  "indicadores": [
+    "gasolina",
+    "gasoleo",
+    "inflacao",
+    "mimo"
+  ],
+  "comparar": [
+    "chapa",
+    "inflacao"
+  ],
+  "regioes": [
+    {
+      "regiao": "maputo",
+      "destaque": "O chapa mantém-se a 15 meticais, com compensações por três meses.",
+      "direccao": "Pague a tarifa afixada e guarde folga para depois de Fevereiro, quando as compensações acabam."
+    },
+    {
+      "regiao": "beira",
+      "destaque": "A previsão é de chuva abaixo da média no Centro, o que pesa nas compras de comida.",
+      "direccao": "Compare preços em dois mercados e compre básicos aos poucos antes das festas."
+    },
+    {
+      "regiao": "nampula",
+      "destaque": "A tarifa do chapa foi aprovada em 20 meticais em Maio, segundo a Rádio Moçambique.",
+      "direccao": "Quem vende no mercado deve registar o número da carteira móvel e guardar o comprovativo dos pagamentos."
+    }
+  ],
+  "o_que_mudou": [
+    {
+      "titulo": "Só 12% dos negócios são formais",
+      "explicacao": "São 5,9 milhões de pequenos negócios, e a falta de registo é a maior barreira ao crédito, segundo o FinScope.",
+      "canal": "Sem registo, sem crédito, sem capital para crescer"
+    },
+    {
+      "titulo": "Crédito caro",
+      "explicacao": "A taxa MIMO está em 9,25%, mas os juros médios a um ano rondam os 22%, segundo o Banco de Moçambique.",
+      "canal": "Juros altos, prestação pesada, menos investimento no negócio"
+    },
+    {
+      "titulo": "Crise alimentar prevista até Março",
+      "explicacao": "O PAM prevê 1,84 milhões de pessoas em crise alimentar e precisa de 80 milhões de dólares.",
+      "canal": "Comida mais cara, menos dinheiro para comprar no negócio do vizinho"
+    }
+  ],
+  "direccoes": [
+    {
+      "area": "Negócio informal",
+      "classe": "baixa",
+      "accao": "Registe o negócio quando puder e use a carteira móvel nos pagamentos: cria o histórico que os bancos pedem."
+    },
+    {
+      "area": "Crédito",
+      "classe": "ambas",
+      "accao": "Antes de aceitar um empréstimo, pergunte o juro total e quanto vai pagar por mês."
+    },
+    {
+      "area": "Compras",
+      "classe": "ambas",
+      "accao": "Compre básicos aos poucos e compare dois mercados, porque a chuva fraca pode encarecer o milho."
+    },
+    {
+      "area": "Escola e saúde",
+      "classe": "ambas",
+      "accao": "Guarde já o dinheiro das matrículas de Janeiro antes de gastar nas festas."
+    },
+    {
+      "area": "Transporte",
+      "classe": "ambas",
+      "accao": "Se a taxa dos combustíveis passar, o gasóleo sobe 6,36 meticais por litro: guarde folga para transporte e carga."
+    }
+  ],
+  "revisao": [
+    {
+      "direccao": "Guardar reservas de milho e comprar insumos antes de a chuva se confirmar",
+      "resultado": "parcial",
+      "nota": "O risco de seca confirma-se; faltam preços de milho por cidade."
+    }
+  ],
+  "textos": {
+    "whatsapp": "*O SEU BOLSO*\n\n*Só 12% dos pequenos negócios são formais, e é isso que trava o crédito*\n\nMoçambique tem 5,9 milhões de pequenos negócios, segundo o inquérito FinScope MPME 2025. Só 12% estão registados. A falta de registo e as exigências dos bancos são as maiores barreiras ao crédito, e a carteira móvel é o que mais ajuda quem vende na rua e no mercado.\n\n*O QUE MUDOU*\n\nOs juros médios a um ano estão perto de 22%, enquanto a taxa MIMO se mantém em 9,25% desde Setembro, segundo o Banco de Moçambique. A inflação anual está em 6,32%, segundo o INE. Quem pede dinheiro emprestado paga muito mais do que a taxa de referência.\n\nEm Dezembro o Programa Alimentar Mundial prevê 1,84 milhões de pessoas em crise alimentar até Março, por causa do El Niño. Nas famílias mais pobres, a comida come o dinheiro do negócio.\n\n*REGIÕES*\n\nEm Maputo, o chapa mantém-se a 15 meticais, com compensações por três meses. Na Beira e no Centro, a previsão é de chuva abaixo da média, o que pesa nas compras de comida. Em Nampula, o chapa foi aprovado a 20 meticais em Maio, segundo a Rádio Moçambique.\n\n*DIRECÇÃO*\n\nNegócio informal: registe o negócio quando puder e use a carteira móvel para pagamentos, porque cria histórico para pedir crédito mais tarde.\n\nCompras: compre básicos aos poucos e compare dois mercados.\n\nEscola: guarde já o dinheiro das matrículas de Janeiro, antes de gastar nas festas.\n\nCrédito: antes de aceitar um empréstimo, pergunte o juro total e quanto vai pagar por mês.\n\nO Governo ainda não votou a taxa dos combustíveis, que pode juntar 6,36 meticais ao litro de gasóleo. Se passar, conte com transporte e carga mais caros.\n\nPartilhe esta mensagem com quem tem um negócio.",
+    "instagram": "Só 12% dos 5,9 milhões de pequenos negócios são formais, e é isso que trava o crédito. Os juros médios rondam os 22% e a taxa MIMO está em 9,25%. Registe o negócio, use a carteira móvel e guarde já o dinheiro das matrículas de Janeiro. #Moçambique #OSeuBolso",
+    "facebook": "Só 12% dos pequenos negócios em Moçambique estão registados. São 5,9 milhões de negócios, segundo o inquérito FinScope MPME 2025, e a falta de registo é uma das razões pelas quais os bancos dizem não.\n\nOs juros também não ajudam a quem quer crescer. A taxa de referência do Banco de Moçambique está em 9,25%, mas os juros médios a um ano rondam os 22%. A inflação anual é de 6,32%, segundo o INE.\n\nEm Dezembro as famílias gastam mais, e o Programa Alimentar Mundial avisa que 1,84 milhões de pessoas podem estar em crise alimentar até Março, com chuva abaixo da média no Centro e no Sul.\n\nO que fazer:\n\nSe tem um negócio, registe-o quando puder e use a carteira móvel para receber e pagar. Fica um histórico que ajuda a pedir crédito.\n\nCompre comida aos poucos e compare dois mercados.\n\nGuarde já o dinheiro das matrículas de Janeiro.\n\nAntes de pedir um empréstimo, pergunte o juro total e quanto vai pagar por mês.\n\nA direcção desta semana: formalizar e deixar rasto dos pagamentos abre a porta ao crédito. #Moçambique Partilhe com quem vende no mercado.",
+    "linkedin": "Só 12% dos 5,9 milhões de pequenos negócios moçambicanos são formais, segundo o inquérito FinScope MPME 2025. A falta de registo e as exigências dos bancos são as maiores barreiras ao crédito. A carteira móvel é o que mais ajuda estes negócios.\n\nO custo do dinheiro agrava a barreira. A taxa MIMO está em 9,25% desde Setembro, segundo o Banco de Moçambique, mas os juros médios a um ano rondam os 22%. A inflação anual é de 6,32%, segundo o INE, o que aperta as margens de quem vende comida e transporte.\n\nO contexto também pesa. O Programa Alimentar Mundial prevê 1,84 milhões de pessoas em crise alimentar até Março, com a chuva abaixo da média no Centro e no Sul. Quando a comida absorve o rendimento das famílias, as vendas dos pequenos negócios caem.\n\nO ajuste de contas é simples: sem registo e sem histórico, o banco não tem como avaliar o risco, e o crédito, quando chega, vem caro. Quem organiza os pagamentos hoje fica mais bem colocado em 2027.\n\nDirecção\n\nPara quem tem um negócio informal: registar o negócio, usar a carteira móvel nos pagamentos e separar o dinheiro da casa do dinheiro do negócio. Isto cria o histórico que os bancos pedem.\n\nPara famílias: reservar já o dinheiro das matrículas de Janeiro e comparar preços em dois mercados antes de comprar em quantidade.\n\nPara quem pensa pedir crédito: perguntar o juro total e a prestação mensal antes de assinar.\n\nConclusão: o registo e o histórico de pagamentos são o caminho mais curto para o crédito, e começam por um passo que não custa dinheiro. #Moçambique #PMEs"
+  },
+  "fontes": [
+    {
+      "fonte": "INE, via Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=178681"
+    },
+    {
+      "fonte": "PAM, via RTP",
+      "url": "https://www.rtp.pt/noticias/mundo/programa-alimentar-mundial-alerta-que-mocambique-esta-a-entrar-em-periodo-critico_n1778348"
+    },
+    {
+      "fonte": "RTP, taxa sobre combustíveis",
+      "url": "https://www.rtp.pt/noticias/economia/mocambique-preve-aumentar-a-taxa-sobre-combustiveis-para-conservar-estradas_n1777299"
+    },
+    {
+      "fonte": "360 Mozambique, com Rádio Moçambique",
+      "url": "https://360mozambique.com/business/logistics/nampula-approves-new-minibus-fare-at-20-meticais/"
+    }
+  ],
+  "data": "2026-12-09",
+  "dia_semana": "quarta",
+  "semana": "2026-S50",
+  "versao": 1,
+  "aprovada": false,
+  "series": [
+    {
+      "id": "gasolina",
+      "nome": "Gasolina",
+      "unidade": "MT/litro",
+      "ultimo": {
+        "data": "2026-05-07",
+        "valor": 93.69,
+        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
+        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
+        "nota": "Preço fixado em Maio; sem revisão confirmada até 16 de Outubro"
+      },
+      "var4": null,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-05-07",
+          93.69
+        ]
+      ]
+    },
+    {
+      "id": "gasoleo",
+      "nome": "Gasóleo",
+      "unidade": "MT/litro",
+      "ultimo": {
+        "data": "2026-05-07",
+        "valor": 116.25,
+        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
+        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
+        "nota": "Era 79,88; sem revisão confirmada até 16 de Outubro"
+      },
+      "var4": null,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-05-07",
+          116.25
+        ]
+      ]
+    },
+    {
+      "id": "inflacao",
+      "nome": "Inflação anual",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-09",
+        "valor": 6.32,
+        "fonte": "INE, via Forbes África Lusófona",
+        "url": "https://forbesafricalusofona.com/?p=178681",
+        "nota": "Outubro de 2026, taxa homóloga; mensal 0,48%"
+      },
+      "var4": 0.2,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          6.31
+        ],
+        [
+          "2026-11-09",
+          6.32
+        ]
+      ]
+    },
+    {
+      "id": "mimo",
+      "nome": "Taxa MIMO",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-30",
+        "valor": 9.25,
+        "fonte": "Banco de Moçambique",
+        "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
+        "nota": "Mantida pelo Comité de Política Monetária"
+      },
+      "var4": 0,
+      "var12": 0,
+      "pontos": [
+        [
+          "2026-05-25",
+          9.25
+        ],
+        [
+          "2026-09-30",
+          9.25
+        ],
+        [
+          "2026-11-04",
+          9.25
+        ],
+        [
+          "2026-11-30",
+          9.25
+        ]
+      ]
+    }
+  ],
+  "regional": {
+    "regioes": [
+      {
+        "id": "maputo",
+        "nome": "Maputo",
+        "zona": "Sul"
+      },
+      {
+        "id": "beira",
+        "nome": "Beira",
+        "zona": "Centro"
+      },
+      {
+        "id": "nampula",
+        "nome": "Nampula",
+        "zona": "Norte"
+      }
+    ],
+    "linhas": [
+      {
+        "base": "chapa",
+        "nome": "Chapa urbano",
+        "unidade": "MT/viagem",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": 15,
+            "data": "2026-11-06",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": 20,
+            "data": "2026-05-13",
+            "var4": null
+          }
+        ]
+      },
+      {
+        "base": "inflacao",
+        "nome": "Inflação anual",
+        "unidade": "%",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": null,
+            "data": "",
+            "var4": null
+          }
+        ]
+      }
+    ]
+  },
+  "falhas": []
+}

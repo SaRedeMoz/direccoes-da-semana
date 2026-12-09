@@ -240,6 +240,12 @@
         "semana": "2026-S47",
         "resumo": "A FEWS NET prevê chuva abaixo da média entre Dezembro e Fevereiro, e o PAM só mantém a ajuda actual até Dezembro. O Governo aprovou um plano de contingência de 39,8 mil milhões de meticais.",
         "direccao": "Comprar sementes e insumos cedo e guardar reservas de básicos."
+      },
+      {
+        "data": "2026-12-09",
+        "semana": "2026-S50",
+        "resumo": "O PAM e a Setsan projectam até 1,84 milhões de pessoas em crise alimentar entre Outubro e Março, com 254 mil em emergência. O PAM precisa de 80 milhões de dólares até Março.",
+        "direccao": "Guardar reserva de básicos e semear cedo com sementes de ciclo curto."
       }
     ]
   },
@@ -537,7 +543,7 @@
   },
   {
     "id": "pmes_credito",
-    "nome": "PMEs e crédito",
+    "nome": "Pequenos negócios e crédito",
     "estado": "activo",
     "inicio": "2026-11-17",
     "historial": [
@@ -552,6 +558,12 @@
         "semana": "2026-S50",
         "resumo": "Só 12% dos 5,9 milhões de pequenos negócios são formais, segundo o FinScope. A taxa de referência está em 15,5% e os juros médios a um ano ficam perto de 22%.",
         "direccao": "Registar o negócio, separar as contas e juntar o historial de pagamentos móveis antes de pedir crédito."
+      },
+      {
+        "data": "2026-12-09",
+        "semana": "2026-S50",
+        "resumo": "Só 12% dos 5,9 milhões de pequenos negócios são formais, segundo o FinScope, e a falta de registo trava o crédito. A carteira móvel é o que mais ajuda os negócios informais.",
+        "direccao": "Registar o negócio, separar as contas e usar a carteira móvel para ter histórico."
       }
     ]
   },
@@ -699,7 +711,7 @@
   },
   {
     "id": "cereais_importacao",
-    "nome": "Importação de cereais",
+    "nome": "Importação de arroz e trigo",
     "estado": "activo",
     "inicio": "2026-12-06",
     "historial": [
@@ -714,6 +726,12 @@
         "semana": "2026-S50",
         "resumo": "A Matola voltou a importar arroz e trigo. Os cereais levaram 816,6 milhões de dólares em divisas até Novembro.",
         "direccao": "Comparar preços de arroz e trigo nos mercados antes de armazenar."
+      },
+      {
+        "data": "2026-12-09",
+        "semana": "2026-S50",
+        "resumo": "O Tribunal Administrativo rejeitou pela segunda vez, a 12 de Novembro, o pedido da CIM e manteve o ICM a coordenar as importações de arroz e trigo.",
+        "direccao": "Comparar preços de arroz e trigo em dois mercados antes de comprar em quantidade."
       }
     ]
   },

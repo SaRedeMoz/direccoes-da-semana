@@ -346,8 +346,9 @@
     "tema": "el_nino",
     "horizonte": "mes",
     "verificar_em": "2026-12-02",
-    "resultado": "pendente",
-    "nota": ""
+    "resultado": "parcial",
+    "nota": "O PAM e a Setsan confirmam o risco de seca; faltam preços de milho por cidade.",
+    "verificada_em": "2026-12-09"
   },
   {
     "id": "D29",
@@ -1012,6 +1013,30 @@
     "tema": "emprego_jovem",
     "horizonte": "trimestre",
     "verificar_em": "2027-03-08",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D84",
+    "data": "2026-12-09",
+    "semana": "2026-S50",
+    "publico": "Donos de pequenos negócios",
+    "accao": "Registar o negócio e separar o dinheiro da casa do dinheiro da banca.",
+    "tema": "pmes_credito",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-09",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D85",
+    "data": "2026-12-09",
+    "semana": "2026-S50",
+    "publico": "Famílias de classe baixa e média",
+    "accao": "Guardar dinheiro das matrículas de Janeiro antes de gastar nas festas.",
+    "tema": "inflacao_precos",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-11",
     "resultado": "pendente",
     "nota": ""
   }
