@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08",
+  "actualizado": "2026-12-09",
   "indicadores": [
     {
       "id": "gasolina",
@@ -1020,6 +1020,18 @@
       "tema": "conteudo_local",
       "horizonte": "mes",
       "verificar_em": "2026-12-04",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D43",
+      "data": "2026-11-09",
+      "semana": "2026-S46",
+      "publico": "PMEs",
+      "accao": "Comparar propostas de pelo menos dois bancos e negociar prazos com clientes antes de pedir empréstimo.",
+      "tema": "credito",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-09",
       "resultado": "pendente",
       "nota": ""
     }

@@ -1,32 +1,37 @@
 {
   "estagios": {
     "fontes": {
-      "estado": "pronto",
-      "msg": "2 notícias novas; MozJobs e missão do FMI",
-      "em": "2026-12-08T08:55:20.154Z"
+      "estado": "a trabalhar",
+      "msg": "A começar a pesquisa do dia…",
+      "em": "2026-12-09T08:21:20.410Z"
     },
     "analise": {
-      "estado": "pronto",
-      "msg": "Análise e memória gravadas",
-      "em": "2026-12-08T08:55:57.425Z"
+      "estado": "parado",
+      "msg": "À espera da sua vez",
+      "em": "2026-12-09T08:21:20.410Z"
     },
     "design": {
-      "estado": "pronto",
-      "msg": "Capa e slides actualizados com o MozJobs",
-      "em": "2026-12-08T08:55:59.372Z"
+      "estado": "parado",
+      "msg": "À espera da sua vez",
+      "em": "2026-12-09T08:21:20.410Z"
     },
     "editor": {
-      "estado": "pronto",
-      "msg": "Textos finais prontos",
-      "em": "2026-12-08T08:57:25.113Z"
+      "estado": "parado",
+      "msg": "À espera da sua vez",
+      "em": "2026-12-09T08:21:20.410Z"
     },
     "aprovacao": {
-      "estado": "à espera",
-      "msg": "Post do dia à espera da sua aprovação",
-      "em": "2026-12-08T08:58:39.607Z"
+      "estado": "parado",
+      "msg": "Sem edição nova ainda",
+      "em": "2026-12-09T08:21:20.410Z"
     }
   },
   "log": [
+    {
+      "em": "2026-12-09T08:21:20.410Z",
+      "agente": "fontes",
+      "msg": "A começar a pesquisa do dia…"
+    },
     {
       "em": "2026-12-08T08:58:39.607Z",
       "agente": "aprovacao",
@@ -221,16 +226,11 @@
       "em": "2026-12-03T22:40:44.882Z",
       "agente": "fontes",
       "msg": "A ronda falhou. Veja o separador Actions."
-    },
-    {
-      "em": "2026-12-03T22:40:25.427Z",
-      "agente": "fontes",
-      "msg": "A começar a pesquisa do dia…"
     }
   ],
-  "actualizado": "2026-12-08T08:58:39.607Z",
+  "actualizado": "2026-12-09T08:21:20.410Z",
   "semana": "2026-S50",
-  "dia": "2026-12-08",
+  "dia": "2026-12-09",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
   "ultimo_notificado": "dia"
 }
