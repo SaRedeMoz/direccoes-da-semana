@@ -6,9 +6,9 @@
       "em": "2026-12-10T11:55:33.991Z"
     },
     "analise": {
-      "estado": "a trabalhar",
-      "msg": "A actualizar a análise com o gás e as receitas",
-      "em": "2026-12-10T11:56:27.041Z"
+      "estado": "pronto",
+      "msg": "Análise e memória gravadas",
+      "em": "2026-12-10T11:56:41.387Z"
     },
     "design": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-10T11:56:41.387Z",
+      "agente": "analise",
+      "msg": "Análise e memória gravadas"
+    },
     {
       "em": "2026-12-10T11:56:27.041Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-12-07T04:59:10.615Z",
       "agente": "fontes",
       "msg": "A começar a pesquisa do dia…"
-    },
-    {
-      "em": "2026-12-06T04:44:54.445Z",
-      "agente": "aprovacao",
-      "msg": "À espera da sua aprovação"
     }
   ],
-  "actualizado": "2026-12-10T11:56:27.041Z",
+  "actualizado": "2026-12-10T11:56:41.387Z",
   "semana": "2026-S50",
   "dia": "2026-12-10",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
