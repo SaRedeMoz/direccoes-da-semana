@@ -17,8 +17,8 @@
     },
     "editor": {
       "estado": "pronto",
-      "msg": "Textos e post do dia gravados",
-      "em": "2026-12-10T11:57:56.884Z"
+      "msg": "Textos finais prontos",
+      "em": "2026-12-10T11:58:06.311Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,16 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-10T11:58:06.311Z",
+      "agente": "editor",
+      "msg": "Edição versão 4 montada"
+    },
+    {
+      "em": "2026-12-10T11:58:06.311Z",
+      "agente": "editor",
+      "msg": "Direcção do Dia: Rovuma LNG: decisão final e receitas do gás"
+    },
     {
       "em": "2026-12-10T11:57:56.884Z",
       "agente": "editor",
@@ -216,19 +226,9 @@
       "em": "2026-12-07T05:02:19.769Z",
       "agente": "editor",
       "msg": "A escrever os textos da edição"
-    },
-    {
-      "em": "2026-12-07T05:02:17.939Z",
-      "agente": "design",
-      "msg": "Capa e 5 notícias"
-    },
-    {
-      "em": "2026-12-07T05:02:07.276Z",
-      "agente": "design",
-      "msg": "A preparar capa e notícias"
     }
   ],
-  "actualizado": "2026-12-10T11:57:56.884Z",
+  "actualizado": "2026-12-10T11:58:06.311Z",
   "semana": "2026-S50",
   "dia": "2026-12-10",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",

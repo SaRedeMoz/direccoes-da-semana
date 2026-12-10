@@ -1,320 +1,258 @@
 {
-  "tipo": "bolso",
-  "titulo": "O Seu Bolso",
-  "manchete": "Só 12% dos pequenos negócios são formais, e é isso que trava o crédito",
-  "resumo": "Moçambique tem 5,9 milhões de pequenos negócios e só 12% estão registados, segundo o FinScope. Com juros médios perto de 22% e a comida a pesar nas famílias, o registo e o histórico de pagamentos são o caminho para o crédito.",
-  "indicadores": [
-    "gasolina",
-    "gasoleo",
-    "inflacao",
-    "mimo"
-  ],
-  "comparar": [
-    "chapa",
-    "inflacao"
-  ],
-  "regioes": [
+  "tipo": "dia",
+  "area": "Gás, minas e recursos naturais",
+  "tema": "Rovuma LNG: decisão final e receitas do gás",
+  "pergunta": "Quando é que o gás do Rovuma chega ao Orçamento?",
+  "facto": {
+    "texto": "Os parceiros do Rovuma LNG prometem a decisão final de investimento antes do fim de 2026, e a 9 de Dezembro não havia anúncio. O gás que Moçambique já exporta rendeu ao Estado 88,13 milhões de dólares em 2025, menos 2,6% que em 2024, segundo o relatório aprovado no Parlamento.",
+    "numeros": [
+      {
+        "valor": "88,13 M USD",
+        "legenda": "receitas do gás em 2025"
+      },
+      {
+        "valor": "2035",
+        "legenda": "imposto das empresas começa"
+      },
+      {
+        "valor": "44,3%",
+        "legenda": "execução de projectos prioritários"
+      }
+    ],
+    "fonte": "Relatório das receitas do GNL 2025 aprovado no Parlamento (AllAfrica, 13 Nov 2026); Lusa, 12 Ago 2026"
+  },
+  "linha_do_tempo": [
     {
-      "regiao": "maputo",
-      "destaque": "O chapa mantém-se a 15 meticais, com compensações por três meses.",
-      "direccao": "Pague a tarifa afixada e guarde folga para depois de Fevereiro, quando as compensações acabam."
+      "data": "3 Jun",
+      "texto": "Lei de Minas: Estado fica com 15% dos projectos",
+      "futuro": false
     },
     {
-      "regiao": "beira",
-      "destaque": "A previsão é de chuva abaixo da média no Centro, o que pesa nas compras de comida.",
-      "direccao": "Compare preços em dois mercados e compre básicos aos poucos antes das festas."
+      "data": "Ago",
+      "texto": "Meta do Rovuma passa de Setembro para fim de 2026",
+      "futuro": false
     },
     {
-      "regiao": "nampula",
-      "destaque": "A tarifa do chapa foi aprovada em 20 meticais em Maio, segundo a Rádio Moçambique.",
-      "direccao": "Quem vende no mercado deve registar o número da carteira móvel e guardar o comprovativo dos pagamentos."
+      "data": "13 Nov",
+      "texto": "Parlamento aprova relatório das receitas do gás",
+      "futuro": false
+    },
+    {
+      "data": "8 Dez",
+      "texto": "ExxonMobil vai subir a 50% no Rovuma LNG",
+      "futuro": false
+    },
+    {
+      "data": "31 Dez",
+      "texto": "Prazo prometido para a decisão final",
+      "futuro": true
+    },
+    {
+      "data": "2035",
+      "texto": "Imposto das empresas do gás começa a pagar",
+      "futuro": true
     }
   ],
-  "o_que_mudou": [
+  "precedente": {
+    "quando": "2021 a 2026, Mozambique LNG (Área 1)",
+    "o_que_aconteceu": "O projecto da TotalEnergies esteve parado cerca de quatro anos e meio por força maior em Cabo Delgado, retomou as obras em Janeiro e prevê produção a partir de 2029.",
+    "licao": "As datas dos megaprojectos escorregam por segurança e financiamento, e só valem depois da decisão final.",
+    "fonte": "RTP/Lusa"
+  },
+  "porque_importa": "O gás é a maior promessa de receita do Estado, mas só chega em volume depois de 2030. Até lá, o que o país gasta em estradas, água, escolas e saúde depende de outras receitas e de como se gasta o pouco que o gás já rende.",
+  "canal": {
+    "passos": [
+      "Parceiros tomam a decisão final",
+      "Contratos de obra e serviços",
+      "Fornecedores locais subcontratados",
+      "Emprego e impostos depois de 2030"
+    ],
+    "quem_sente": "Fornecedores locais, Cabo Delgado e Orçamento"
+  },
+  "conta": {
+    "titulo": "Do gás de 2025 ao gasto",
+    "pressupostos": "Câmbio indicativo de 63,91 MT por dólar; 60% das receitas para o Orçamento; dotação de 3 mil milhões de meticais a projectos prioritários.",
+    "barras": [
+      {
+        "rotulo": "Receita do gás 2025",
+        "valor": 5.6,
+        "texto": "5,6 mil milhões MT"
+      },
+      {
+        "rotulo": "Parte do Orçamento (60%)",
+        "valor": 3.4,
+        "texto": "3,4 mil milhões MT"
+      },
+      {
+        "rotulo": "Gasto em prioritários",
+        "valor": 1.3,
+        "texto": "1,3 mil milhões MT"
+      }
+    ],
+    "unidade": "mil milhões de meticais",
+    "conclusao": "O gás de 2025 equivale a cerca de 1% da despesa proposta para 2027, de 511,2 mil milhões."
+  },
+  "cenarios": [
     {
-      "titulo": "Só 12% dos negócios são formais",
-      "explicacao": "São 5,9 milhões de pequenos negócios, e a falta de registo é a maior barreira ao crédito, segundo o FinScope.",
-      "canal": "Sem registo, sem crédito, sem capital para crescer"
+      "nome": "Decisão final em Dezembro",
+      "tipo": "melhora",
+      "probabilidade": 30,
+      "porque_probabilidade": "A meta já escorregou uma vez, mas o plano está aprovado e há mais de 1,3 mil milhões de dólares em contratos.",
+      "gatilho": "Comunicado conjunto de ExxonMobil, Eni e CNPC com valor e calendário",
+      "o_que_acontece": "Os parceiros anunciam o investimento e adjudicam as obras principais; os fornecedores locais passam a disputar subcontratos.",
+      "numeros": "Investimento de 26 a 30 mil milhões de dólares; primeiro gás por volta de 2030",
+      "quando": "até 31 de Dezembro de 2026",
+      "ganha": "Fornecedores locais e investidores",
+      "perde": "Quem espera receita rápida",
+      "se_acontecer": "Fornecedores com certidões e registo prontos candidatam-se; o Estado só recebe imposto das empresas depois de 2035."
     },
     {
-      "titulo": "Crédito caro",
-      "explicacao": "A taxa MIMO está em 9,25%, mas os juros médios a um ano rondam os 22%, segundo o Banco de Moçambique.",
-      "canal": "Juros altos, prestação pesada, menos investimento no negócio"
+      "nome": "Decisão no primeiro semestre",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "A meta passou de Setembro para o fim do ano; um terceiro ajuste é o resultado mais comum de projectos assim.",
+      "gatilho": "Parceiros falam em decidir 'em 2027' ou pedem mais prazo ao Governo",
+      "o_que_acontece": "A decisão vai para 2027 por acertos de participações e de contratos, e as obras de pré-investimento continuam.",
+      "numeros": "Atraso de 1 a 6 meses; contratos prévios acima de 1,3 mil milhões de dólares",
+      "quando": "entre Janeiro e Junho de 2027",
+      "ganha": "Quem já tem contratos prévios",
+      "perde": "Fornecedores que esperam adjudicações",
+      "se_acontecer": "Manter certidões em dia e não contar com contratos antes do segundo semestre de 2027."
     },
     {
-      "titulo": "Crise alimentar prevista até Março",
-      "explicacao": "O PAM prevê 1,84 milhões de pessoas em crise alimentar e precisa de 80 milhões de dólares.",
-      "canal": "Comida mais cara, menos dinheiro para comprar no negócio do vizinho"
+      "nome": "Adiamento longo",
+      "tipo": "piora",
+      "probabilidade": 25,
+      "porque_probabilidade": "Mozambique LNG ficou parado quatro anos e meio por segurança; um choque assim é menos provável, mas pesa muito.",
+      "gatilho": "Ataque armado perto de Palma ou nova força maior declarada",
+      "o_que_acontece": "A insegurança em Cabo Delgado ou o aumento de custos fazem os parceiros suspender a decisão sem nova data.",
+      "numeros": "Atraso de mais de 6 meses; receita do gás de 2025 continua perto de 88 milhões de dólares",
+      "quando": "depois de Junho de 2027",
+      "ganha": "Ninguém no curto prazo",
+      "perde": "Cabo Delgado e o Orçamento",
+      "se_acontecer": "Os fornecedores reduzem despesas de preparação e o Governo depende de outras receitas para 2028."
     }
   ],
-  "direccoes": [
+  "sinais": [
     {
-      "area": "Negócio informal",
-      "classe": "baixa",
-      "accao": "Registe o negócio quando puder e use a carteira móvel nos pagamentos: cria o histórico que os bancos pedem."
+      "o_que": "Comunicado de decisão final do Rovuma LNG",
+      "limiar": "Anúncio com valor e calendário",
+      "quando": "até 31 de Dezembro de 2026",
+      "aponta_para": "melhora"
     },
     {
-      "area": "Crédito",
-      "classe": "ambas",
-      "accao": "Antes de aceitar um empréstimo, pergunte o juro total e quanto vai pagar por mês."
+      "o_que": "Declaração dos parceiros sobre o calendário",
+      "limiar": "Decisão adiada para 2027",
+      "quando": "Janeiro de 2027",
+      "aponta_para": "fica_igual"
     },
     {
-      "area": "Compras",
-      "classe": "ambas",
-      "accao": "Compre básicos aos poucos e compare dois mercados, porque a chuva fraca pode encarecer o milho."
+      "o_que": "Ataques armados em Palma ou Mocímboa",
+      "limiar": "Um ataque que pare obras",
+      "quando": "Dezembro a Março",
+      "aponta_para": "piora"
     },
     {
-      "area": "Escola e saúde",
-      "classe": "ambas",
-      "accao": "Guarde já o dinheiro das matrículas de Janeiro antes de gastar nas festas."
-    },
-    {
-      "area": "Transporte",
-      "classe": "ambas",
-      "accao": "Se a taxa dos combustíveis passar, o gasóleo sobe 6,36 meticais por litro: guarde folga para transporte e carga."
+      "o_que": "Regulamento da Lei do Conteúdo Local",
+      "limiar": "Publicado antes de 31 de Dezembro",
+      "quando": "31 de Dezembro de 2026",
+      "aponta_para": "melhora"
     }
   ],
-  "revisao": [
+  "afectados": [
     {
-      "direccao": "Guardar reservas de milho e comprar insumos antes de a chuva se confirmar",
-      "resultado": "parcial",
-      "nota": "O risco de seca confirma-se; faltam preços de milho por cidade."
+      "grupo": "Governo",
+      "saldo": 1,
+      "porque": "receita cresce, mas só depois de 2030"
+    },
+    {
+      "grupo": "Fornecedores locais e PMEs",
+      "saldo": 1,
+      "porque": "contratos só se houver regulamento"
+    },
+    {
+      "grupo": "Famílias de classe baixa",
+      "saldo": 0,
+      "porque": "sem efeito directo antes de 2030"
+    },
+    {
+      "grupo": "Cabo Delgado",
+      "saldo": -1,
+      "porque": "deslocados e insegurança pesam"
+    },
+    {
+      "grupo": "Investidores",
+      "saldo": 1,
+      "porque": "plano aprovado, falta a decisão"
     }
   ],
+  "direccao": [
+    {
+      "publico": "Fornecedores locais",
+      "agora": "Juntar certidões, registar a empresa e esperar o regulamento publicado antes de pagar a intermediários.",
+      "se_piorar": "Não contar com contratos antes de 2027 e diversificar clientes."
+    },
+    {
+      "publico": "Famílias",
+      "agora": "Não contar com o gás para baixar preços ou impostos antes de 2030.",
+      "se_piorar": "Guardar reserva de básicos e comparar preços."
+    },
+    {
+      "publico": "Investidores",
+      "agora": "Esperar o comunicado da decisão final antes de comprometer capital.",
+      "se_piorar": "Rever prazos de retorno para depois de 2031."
+    },
+    {
+      "publico": "Leitores e organizações",
+      "agora": "Acompanhar os relatórios trimestrais do Fundo Soberano pedidos pelo Parlamento.",
+      "se_piorar": "Pedir publicação do acordo de gestão com o Banco de Moçambique."
+    }
+  ],
+  "visao_contraria": "O plano está aprovado, há mais de 1,3 mil milhões de dólares em contratos e a ExxonMobil vai subir a 50%. São passos de quem se prepara para decidir antes do fim do ano.",
+  "nao_sabemos": [
+    "Se ExxonMobil, Eni e CNPC anunciam a decisão final antes de 31 de Dezembro.",
+    "O investimento final: há valores de 26 e de 30 mil milhões de dólares."
+  ],
+  "sinal": "Comunicado da decisão final do Rovuma LNG até 31 de Dezembro",
+  "confianca": "media",
+  "base_confianca": "Receitas do relatório aprovado no Parlamento (via AllAfrica) e Lusa; calendário do Rovuma de Lusa e Energy Intelligence; câmbio de agregador, não oficial; probabilidades de juízo editorial sobre adiamentos anteriores.",
   "textos": {
-    "whatsapp": "*O SEU BOLSO*\n\n*Só 12% dos pequenos negócios são formais, e é isso que trava o crédito*\n\nMoçambique tem 5,9 milhões de pequenos negócios, segundo o inquérito FinScope MPME 2025. Só 12% estão registados. A falta de registo e as exigências dos bancos são as maiores barreiras ao crédito, e a carteira móvel é o que mais ajuda quem vende na rua e no mercado.\n\n*O QUE MUDOU*\n\nOs juros médios a um ano estão perto de 22%, enquanto a taxa MIMO se mantém em 9,25% desde Setembro, segundo o Banco de Moçambique. A inflação anual está em 6,32%, segundo o INE. Quem pede dinheiro emprestado paga muito mais do que a taxa de referência.\n\nEm Dezembro o Programa Alimentar Mundial prevê 1,84 milhões de pessoas em crise alimentar até Março, por causa do El Niño. Nas famílias mais pobres, a comida come o dinheiro do negócio.\n\n*REGIÕES*\n\nEm Maputo, o chapa mantém-se a 15 meticais, com compensações por três meses. Na Beira e no Centro, a previsão é de chuva abaixo da média, o que pesa nas compras de comida. Em Nampula, o chapa foi aprovado a 20 meticais em Maio, segundo a Rádio Moçambique.\n\n*DIRECÇÃO*\n\nNegócio informal: registe o negócio quando puder e use a carteira móvel para pagamentos, porque cria histórico para pedir crédito mais tarde.\n\nCompras: compre básicos aos poucos e compare dois mercados.\n\nEscola: guarde já o dinheiro das matrículas de Janeiro, antes de gastar nas festas.\n\nCrédito: antes de aceitar um empréstimo, pergunte o juro total e quanto vai pagar por mês.\n\nO Governo ainda não votou a taxa dos combustíveis, que pode juntar 6,36 meticais ao litro de gasóleo. Se passar, conte com transporte e carga mais caros.\n\nPartilhe esta mensagem com quem tem um negócio.",
-    "instagram": "Só 12% dos 5,9 milhões de pequenos negócios são formais, e é isso que trava o crédito. Os juros médios rondam os 22% e a taxa MIMO está em 9,25%. Registe o negócio, use a carteira móvel e guarde já o dinheiro das matrículas de Janeiro. #Moçambique #OSeuBolso",
-    "facebook": "Só 12% dos pequenos negócios em Moçambique estão registados. São 5,9 milhões de negócios, segundo o inquérito FinScope MPME 2025, e a falta de registo é uma das razões pelas quais os bancos dizem não.\n\nOs juros também não ajudam a quem quer crescer. A taxa de referência do Banco de Moçambique está em 9,25%, mas os juros médios a um ano rondam os 22%. A inflação anual é de 6,32%, segundo o INE.\n\nEm Dezembro as famílias gastam mais, e o Programa Alimentar Mundial avisa que 1,84 milhões de pessoas podem estar em crise alimentar até Março, com chuva abaixo da média no Centro e no Sul.\n\nO que fazer:\n\nSe tem um negócio, registe-o quando puder e use a carteira móvel para receber e pagar. Fica um histórico que ajuda a pedir crédito.\n\nCompre comida aos poucos e compare dois mercados.\n\nGuarde já o dinheiro das matrículas de Janeiro.\n\nAntes de pedir um empréstimo, pergunte o juro total e quanto vai pagar por mês.\n\nA direcção desta semana: formalizar e deixar rasto dos pagamentos abre a porta ao crédito. #Moçambique Partilhe com quem vende no mercado.",
-    "linkedin": "Só 12% dos 5,9 milhões de pequenos negócios moçambicanos são formais, segundo o inquérito FinScope MPME 2025. A falta de registo e as exigências dos bancos são as maiores barreiras ao crédito. A carteira móvel é o que mais ajuda estes negócios.\n\nO custo do dinheiro agrava a barreira. A taxa MIMO está em 9,25% desde Setembro, segundo o Banco de Moçambique, mas os juros médios a um ano rondam os 22%. A inflação anual é de 6,32%, segundo o INE, o que aperta as margens de quem vende comida e transporte.\n\nO contexto também pesa. O Programa Alimentar Mundial prevê 1,84 milhões de pessoas em crise alimentar até Março, com a chuva abaixo da média no Centro e no Sul. Quando a comida absorve o rendimento das famílias, as vendas dos pequenos negócios caem.\n\nO ajuste de contas é simples: sem registo e sem histórico, o banco não tem como avaliar o risco, e o crédito, quando chega, vem caro. Quem organiza os pagamentos hoje fica mais bem colocado em 2027.\n\nDirecção\n\nPara quem tem um negócio informal: registar o negócio, usar a carteira móvel nos pagamentos e separar o dinheiro da casa do dinheiro do negócio. Isto cria o histórico que os bancos pedem.\n\nPara famílias: reservar já o dinheiro das matrículas de Janeiro e comparar preços em dois mercados antes de comprar em quantidade.\n\nPara quem pensa pedir crédito: perguntar o juro total e a prestação mensal antes de assinar.\n\nConclusão: o registo e o histórico de pagamentos são o caminho mais curto para o crédito, e começam por um passo que não custa dinheiro. #Moçambique #PMEs"
+    "whatsapp": "*A DIRECÇÃO DO DIA: QUANDO O GÁS CHEGA AO ORÇAMENTO?*\n\nOs parceiros do Rovuma LNG prometem a decisão final de investimento antes do fim de 2026. Até 9 de Dezembro não houve anúncio. Entretanto, o gás que Moçambique já exporta rendeu ao Estado 88,13 milhões de dólares em 2025, menos 2,6% que em 2024, segundo o relatório aprovado no Parlamento. O imposto sobre o rendimento das empresas do gás só começa em 2035.\n\n*A CONTA*\nAo câmbio indicativo de 63,91 meticais por dólar, são 5,6 mil milhões de meticais. Pela lei do Fundo Soberano, 60% vão para o Orçamento (3,4 mil milhões) e 40% para o Fundo. O Orçamento proposto para 2027 prevê despesa de 511,2 mil milhões: o gás de 2025 pesa cerca de 1%. Dos cerca de 3 mil milhões dotados a projectos prioritários, só 1,3 mil milhões foram gastos.\n\n*TRÊS CENÁRIOS*\nDecisão em Dezembro, 30%: os parceiros anunciam o valor e o calendário, e abrem-se contratos de obra até 2027.\nDecisão no primeiro semestre de 2027, 45%: a meta escorrega outra vez, como a de Setembro, e os fornecedores esperam.\nAdiamento longo, 25%: um ataque em Cabo Delgado ou mais custos param o processo para além de meados de 2027.\nO Rovuma já deu passos prévios: plano aprovado e mais de 1,3 mil milhões de dólares em contratos.\n\n*DIRECÇÃO*\nFornecedores: juntar certidões e registar a empresa, e esperar o regulamento publicado antes de pagar a intermediários. Famílias: não contar com o gás para baixar preços antes de 2030.\n\n*O QUE OBSERVAR*\nUm comunicado de decisão final até 31 de Dezembro aponta para o primeiro cenário. Falar de 2027 aponta para o segundo.\n\nPartilhe com quem trabalha no sector.",
+    "instagram": "O gás já exportado rendeu 88,13 milhões de dólares ao Estado em 2025. O Rovuma LNG ainda espera a decisão final, e o imposto das empresas do gás só começa em 2035. Fornecedores: juntem certidões já. #Moçambique #Gás",
+    "facebook": "O gás de Moçambique já rende dinheiro ao Estado, mas pouco: 88,13 milhões de dólares em 2025, menos 2,6% que em 2024. O relatório foi aprovado no Parlamento em Novembro.\n\nEm meticais, são cerca de 5,6 mil milhões, ao câmbio indicativo de 63,91. Pela lei, 60% vão para o Orçamento e 40% para o Fundo Soberano. O Orçamento proposto para 2027 prevê despesa de 511,2 mil milhões, por isso o gás de 2025 pesa cerca de 1%.\n\nO grande projecto, o Rovuma LNG, ainda não teve a decisão final. Os parceiros prometem-na antes do fim do ano, mas em Agosto já tinham trocado a meta de Setembro por esta. Vemos três caminhos: decisão em Dezembro (30%), decisão no primeiro semestre de 2027 (45%) ou adiamento longo (25%).\n\nO imposto sobre o rendimento das empresas do gás só começa em 2035. Por isso, ninguém deve contar com o gás para baixar preços ou impostos antes de 2030.\n\nPara fornecedores locais: juntar certidões, registar a empresa e esperar o regulamento publicado antes de pagar a quem promete ajudar no registo.\n\nA direcção do dia: o gás grande vem depois de 2030. Até lá, o que importa é como se gasta o pouco que já entra.",
+    "linkedin": "O Rovuma LNG, de cerca de 30 mil milhões de dólares, é o maior projecto de gás por decidir em Moçambique. Os parceiros prometem a decisão final de investimento antes do fim de 2026 e, a 9 de Dezembro, ainda não havia anúncio. Em Agosto, a meta de Setembro já tinha sido trocada por \"antes do fim do ano\".\n\nPara as finanças públicas, o que conta é o que o gás já exportado rende. Em 2025, 88,13 milhões de dólares, menos 2,6% que em 2024: 56,46 milhões de petróleo lucro e 31,67 milhões de imposto sobre a produção. O imposto sobre o rendimento das empresas do gás só deve começar em 2035 e chegar a cerca de 2,6 mil milhões de dólares em 2042, à medida que as empresas absorvem prejuízos fiscais.\n\nA conta: ao câmbio indicativo de 63,91 meticais por dólar, a receita de 2025 vale 5,6 mil milhões de meticais, cerca de 1% da despesa de 511,2 mil milhões proposta para 2027 (anos diferentes, só como escala). Em 2025, dos cerca de 3 mil milhões dotados a projectos prioritários, só 1,3 mil milhões foram gastos.\n\nCenários. Decisão final em Dezembro, 30%: abre contratos de obra. Decisão no primeiro semestre de 2027, 45%: o calendário escorrega outra vez. Adiamento longo, 25%: segurança em Cabo Delgado ou custos travam o processo.\n\nA outra visão: o plano está aprovado, há mais de 1,3 mil milhões de dólares em contratos adjudicados e a ExxonMobil vai subir a 50%. São passos de quem se prepara para decidir.\n\nDirecção. Fornecedores: certidões e registo prontos, e esperar o regulamento antes de pagar a intermediários. Investidores: esperar o comunicado da decisão final.\n\nO gás vai pesar no Orçamento depois de 2030. Até lá, conta o que já entra.\n\n#Moçambique #Gás"
   },
   "fontes": [
     {
-      "fonte": "INE, via Forbes África Lusófona",
-      "url": "https://forbesafricalusofona.com/?p=178681"
+      "fonte": "AllAfrica, relatório de receitas do GNL 2025",
+      "url": "https://allafrica.com/stories/202611130219.html",
+      "data": "2026-11-13"
     },
     {
-      "fonte": "PAM, via RTP",
-      "url": "https://www.rtp.pt/noticias/mundo/programa-alimentar-mundial-alerta-que-mocambique-esta-a-entrar-em-periodo-critico_n1778348"
+      "fonte": "RTP/Lusa, garantia soberana Mozambique LNG",
+      "url": "https://www.rtp.pt/noticias/mundo/mocambique-reconfirma-garantia-soberana-de-195-mil-me-para-megaprojeto-de-gas_n1774646",
+      "data": "2026-10"
     },
     {
-      "fonte": "RTP, taxa sobre combustíveis",
-      "url": "https://www.rtp.pt/noticias/economia/mocambique-preve-aumentar-a-taxa-sobre-combustiveis-para-conservar-estradas_n1777299"
+      "fonte": "Energy Intelligence, Rovuma LNG",
+      "url": "https://energyintel.com/000001a2-5c7a-defb-abbf-de7a56040000",
+      "data": "2026-12-08"
     },
     {
-      "fonte": "360 Mozambique, com Rádio Moçambique",
-      "url": "https://360mozambique.com/business/logistics/nampula-approves-new-minibus-fare-at-20-meticais/"
+      "fonte": "King & Spalding, Lei de Minas",
+      "url": "https://www.kslaw.com/Insights/Articles/Mozambique-Signs-Landmark-Mining-Law",
+      "data": "2026-06-04"
+    },
+    {
+      "fonte": "CIP, policy brief Gás do Rovuma",
+      "url": "https://www.cipmoz.org/wp-content/uploads/2026/05/Policy-brief-GAS-ROVUMA.pdf",
+      "data": "2026-05-01"
     }
   ],
-  "data": "2026-12-09",
-  "dia_semana": "quarta",
+  "data": "2026-12-10",
+  "dia_semana": "quinta",
   "semana": "2026-S50",
   "versao": 1,
   "aprovada": false,
-  "series": [
-    {
-      "id": "gasolina",
-      "nome": "Gasolina",
-      "unidade": "MT/litro",
-      "ultimo": {
-        "data": "2026-05-07",
-        "valor": 93.69,
-        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
-        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
-        "nota": "Preço fixado em Maio; sem revisão confirmada até 16 de Outubro"
-      },
-      "var4": null,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-05-07",
-          93.69
-        ]
-      ]
-    },
-    {
-      "id": "gasoleo",
-      "nome": "Gasóleo",
-      "unidade": "MT/litro",
-      "ultimo": {
-        "data": "2026-05-07",
-        "valor": 116.25,
-        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
-        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
-        "nota": "Era 79,88; sem revisão confirmada até 16 de Outubro"
-      },
-      "var4": null,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-05-07",
-          116.25
-        ]
-      ]
-    },
-    {
-      "id": "inflacao",
-      "nome": "Inflação anual",
-      "unidade": "%",
-      "ultimo": {
-        "data": "2026-11-09",
-        "valor": 6.32,
-        "fonte": "INE, via Forbes África Lusófona",
-        "url": "https://forbesafricalusofona.com/?p=178681",
-        "nota": "Outubro de 2026, taxa homóloga; mensal 0,48%"
-      },
-      "var4": 0.2,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-10-09",
-          6.31
-        ],
-        [
-          "2026-11-09",
-          6.32
-        ]
-      ]
-    },
-    {
-      "id": "mimo",
-      "nome": "Taxa MIMO",
-      "unidade": "%",
-      "ultimo": {
-        "data": "2026-11-30",
-        "valor": 9.25,
-        "fonte": "Banco de Moçambique",
-        "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
-        "nota": "Mantida pelo Comité de Política Monetária"
-      },
-      "var4": 0,
-      "var12": 0,
-      "pontos": [
-        [
-          "2026-05-25",
-          9.25
-        ],
-        [
-          "2026-09-30",
-          9.25
-        ],
-        [
-          "2026-11-04",
-          9.25
-        ],
-        [
-          "2026-11-30",
-          9.25
-        ]
-      ]
-    }
-  ],
-  "regional": {
-    "regioes": [
-      {
-        "id": "maputo",
-        "nome": "Maputo",
-        "zona": "Sul"
-      },
-      {
-        "id": "beira",
-        "nome": "Beira",
-        "zona": "Centro"
-      },
-      {
-        "id": "nampula",
-        "nome": "Nampula",
-        "zona": "Norte"
-      }
-    ],
-    "linhas": [
-      {
-        "base": "chapa",
-        "nome": "Chapa urbano",
-        "unidade": "MT/viagem",
-        "cidades": [
-          {
-            "regiao": "maputo",
-            "nome": "Maputo",
-            "valor": 15,
-            "data": "2026-11-06",
-            "var4": null
-          },
-          {
-            "regiao": "beira",
-            "nome": "Beira",
-            "valor": null,
-            "data": "",
-            "var4": null
-          },
-          {
-            "regiao": "nampula",
-            "nome": "Nampula",
-            "valor": 20,
-            "data": "2026-05-13",
-            "var4": null
-          }
-        ]
-      },
-      {
-        "base": "inflacao",
-        "nome": "Inflação anual",
-        "unidade": "%",
-        "cidades": [
-          {
-            "regiao": "maputo",
-            "nome": "Maputo",
-            "valor": null,
-            "data": "",
-            "var4": null
-          },
-          {
-            "regiao": "beira",
-            "nome": "Beira",
-            "valor": null,
-            "data": "",
-            "var4": null
-          },
-          {
-            "regiao": "nampula",
-            "nome": "Nampula",
-            "valor": null,
-            "data": "",
-            "var4": null
-          }
-        ]
-      }
-    ]
-  },
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png"
-    ],
-    "tipos": [
-      "capa-bolso",
-      "indicadores",
-      "regioes-precos",
-      "regioes-direccao",
-      "o-que-mudou",
-      "direccoes",
-      "revisao"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1796804719983
-  }
+  "falhas": []
 }

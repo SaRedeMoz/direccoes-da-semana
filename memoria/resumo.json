@@ -639,6 +639,12 @@
           "semana": "2026-S47",
           "resumo": "A ExxonMobil e a Eni reorganizaram as participações: a ExxonMobil sobe a 50% no Rovuma LNG e a Eni fica com 50% dos projectos flutuantes da Área 4. A decisão final do Rovuma LNG está prometida para antes do fim de 2026.",
           "direccao": "Fornecedores locais devem preparar certidões e registo, sem contar com contratos antes de 2027."
+        },
+        {
+          "data": "2026-12-10",
+          "semana": "2026-S50",
+          "resumo": "A ExxonMobil vai subir a 50% no Rovuma LNG e a decisão final de investimento, prometida para antes do fim de 2026, ainda não foi anunciada. O gás já exportado rendeu 88,13 milhões de dólares ao Estado em 2025.",
+          "direccao": "Fornecedores locais devem juntar certidões e não contar com contratos antes de 2027."
         }
       ]
     },
@@ -817,6 +823,12 @@
           "data": "2026-12-08",
           "semana": "2026-S50",
           "resumo": "A missão do FMI está em Maputo de 2 a 15 de Dezembro. O Governo espera a decisão na primeira quinzena do mês, depois de o prazo de Novembro ter sido adiado.",
+          "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
+        },
+        {
+          "data": "2026-12-10",
+          "semana": "2026-S50",
+          "resumo": "A missão do FMI está em Maputo até 15 de Dezembro e a decisão do conselho ainda não foi anunciada. O valor do programa não foi divulgado.",
           "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
         }
       ]
@@ -1040,16 +1052,16 @@
     "confirmada": 1,
     "parcial": 14,
     "nao_confirmada": 1,
-    "pendente": 69
+    "pendente": 71
   },
   "ultimas_licoes": [
-    "- 2026-11-23 (2026-S48): A pesquisa de segunda devolve pouco material datado de 21 a 23 de Novembro; os documentos do Orçamento de 2027 foram a base mais sólida.",
     "- 2026-11-24 (2026-S48): A pesquisa de terça devolve pouco material datado de 23 e 24 de Novembro; as notícias de saúde chegam sem data exacta.",
     "- 2026-11-25 (2026-S48): Às quartas os preços de milho e arroz por cidade continuam sem aparecer datados; o relatório da AGRA dá apenas a variação homóloga nacional.",
     "- 2026-11-26 (2026-S48): As datas do Governo para decisões do FMI escorregam: Novembro passou a Dezembro.",
     "- 2026-12-06 (2026-S49): Os artigos do Club of Mozambique estavam bloqueados à leitura completa e só os títulos foram confirmados.",
     "- 2026-12-07 (2026-S50): As páginas diárias do Club of Mozambique e da Lusa nem sempre abrem; os comunicados do Governo e do Diário Económico são a base mais estável.",
     "- 2026-12-08 (2026-S50): As páginas do Club of Mozambique devolvem erro 403 e a pesquisa de terça trouxe pouco material datado de 7 e 8 de Dezembro.",
-    "- 2026-12-09 (2026-S50): O RTP traz números do PAM e da Setsan sem data exacta, por isso só entram os que têm fonte clara."
+    "- 2026-12-09 (2026-S50): O RTP traz números do PAM e da Setsan sem data exacta, por isso só entram os que têm fonte clara.",
+    "- 2026-12-10 (2026-S50): Os parceiros do Rovuma já trocaram a meta de Setembro por antes do fim de 2026, por isso as datas de decisão devem ser lidas como metas."
   ]
 }

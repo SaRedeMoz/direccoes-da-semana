@@ -49,3 +49,4 @@
 - 2026-12-07 (2026-S50): As páginas diárias do Club of Mozambique e da Lusa nem sempre abrem; os comunicados do Governo e do Diário Económico são a base mais estável.
 - 2026-12-08 (2026-S50): As páginas do Club of Mozambique devolvem erro 403 e a pesquisa de terça trouxe pouco material datado de 7 e 8 de Dezembro.
 - 2026-12-09 (2026-S50): O RTP traz números do PAM e da Setsan sem data exacta, por isso só entram os que têm fonte clara.
+- 2026-12-10 (2026-S50): Os parceiros do Rovuma já trocaram a meta de Setembro por antes do fim de 2026, por isso as datas de decisão devem ser lidas como metas.

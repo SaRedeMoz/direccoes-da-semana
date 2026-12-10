@@ -1,0 +1,936 @@
+{
+  "semana": "2026-S50",
+  "dia": "2026-12-10",
+  "versao": 4,
+  "aprovada": false,
+  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
+  "falhas_conformidade": [
+    "2 notícias sobre combustível ou chapa na edição (máximo 1)",
+    "A edição só cobre 2 dimensões do PESTAL (mínimo 4)"
+  ],
+  "itens": [
+    {
+      "titulo": "Brent fecha a 92,94 dólares com produção recorde nos Estados Unidos",
+      "resumo": "O petróleo Brent desceu 2,5% a 3 de Dezembro, para 92,94 dólares o barril, com a produção norte-americana em máximo e as reservas comerciais a subir. Em 5 de Novembro fechara a 98,29 dólares.",
+      "ambito": "mundo",
+      "dimensao": "Económica",
+      "categoria": "precos",
+      "fonte": "Nation Thailand",
+      "url": "https://www.nationthailand.com/news/world/40074244",
+      "data": "2026-12-03",
+      "confianca": "media",
+      "n": 1,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Combustíveis levaram 1,16 mil milhões de dólares em divisas até Novembro",
+      "resumo": "O governador do Banco de Moçambique disse a 30 de Novembro que combustíveis e cereais, com 816,6 milhões de dólares, somam 25% das divisas vendidas aos clientes pela banca. As vendas totais subiram 12,9% para 7,87 mil milhões.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "oficiais",
+      "fonte": "Banco de Moçambique, via Rio Times",
+      "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
+      "data": "2026-11-30",
+      "confianca": "alta",
+      "n": 2,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Comité de Política Monetária mantém a taxa MIMO em 9,25%",
+      "resumo": "O Banco de Moçambique manteve a taxa de política monetária na última reunião do ano. O banco começou a testar uma plataforma para seguir os fluxos de divisas em tempo real, com controlo total previsto a partir de Janeiro de 2027.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "oficiais",
+      "fonte": "Banco de Moçambique, via Rio Times",
+      "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
+      "data": "2026-11-30",
+      "confianca": "alta",
+      "n": 3,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Lucros da banca caem 7,6% até Junho e economia cresce 1,74% no segundo trimestre",
+      "resumo": "Os lucros dos bancos moçambicanos recuaram 7,6% até Junho. O crescimento do segundo trimestre de 2026 foi de 1,74%, segundo a Lusa.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa, via Notícias ao Minuto",
+      "url": "https://www.noticiasaominuto.com/economia/3092240/lucros-da-banca-mocambicana-cairam-7-6-ate-junho",
+      "data": "2026-11-30",
+      "confianca": "media",
+      "n": 4,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Governo e União Europeia reforçam cooperação em Cabo Delgado e governação",
+      "resumo": "A primeira-ministra Benvinda Levi e a União Europeia comprometeram-se a 4 de Dezembro a reforçar a cooperação em segurança, governação e desenvolvimento. A missão militar europeia EUMAM MOZ foi prolongada até Dezembro de 2028.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "imprensa_economica",
+      "fonte": "Diário Económico",
+      "url": "https://www.diarioeconomico.co.mz/2026/12/05/mundo/ue/governo-e-uniao-europeia-reforcam-cooperacao-na-seguranca-governacao-e-desenvolvimento-economico/",
+      "data": "2026-12-05",
+      "confianca": "media",
+      "n": 5,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Chapo entrega quatro mil computadores a estudantes do ensino superior",
+      "resumo": "Com a segunda edição da iniciativa, já são 20 mil os estudantes beneficiados em dois anos. O Presidente pediu que os computadores sirvam para inovação.",
+      "ambito": "nacional",
+      "dimensao": "Tecnológica",
+      "categoria": "oficiais",
+      "fonte": "Portal do Governo, via APO Group",
+      "url": "https://www.africa-newsroom.com/press/mocambique-presidente-da-republica-quer-estudantes-a-transformar-computadores-em-instrumentos-de-inovacao-e-desenvolvimento?lang=pt",
+      "data": "2026-12-05",
+      "confianca": "media",
+      "n": 6,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Governo prepara plano estratégico para pequenos agricultores com a FAO",
+      "resumo": "O plano surge depois da queda da verba orçamental para o sector familiar. Vai orientar apoios aos pequenos produtores na campanha agrária.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "oficiais",
+      "fonte": "Portal do Governo, via APO Group",
+      "url": "https://www.africa-newsroom.com/press/mocambique-governo-prepara-novo-plano-estrategico-para-impulsionar-pequenos-agricultores?lang=pt",
+      "data": "2026-12-04",
+      "confianca": "media",
+      "n": 7,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Lei de Segurança Cibernética e Lei de Crimes Cibernéticos aprovadas",
+      "resumo": "A primeira-ministra defendeu a aceleração da agenda digital, citando a aprovação das duas leis.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "oficiais",
+      "fonte": "Portal do Governo, via APO Group",
+      "url": "https://www.africa-newsroom.com/press/mocambique-governo-reforca-aposta-na-transformacao-digital?lang=pt",
+      "data": "2026-12-03",
+      "confianca": "media",
+      "n": 8,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Moçambique tem 5,9 milhões de pequenos negócios e só 12% são formais",
+      "resumo": "O inquérito FinScope MPME 2025 aponta a formalização e as exigências dos bancos como as grandes barreiras ao crédito. A carteira móvel é o que mais ajuda a incluir os pequenos negócios.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-5-9-million-businesses-with-only-12-formalised-2025-finscope-msme-survey-finds/",
+      "data": "2026-11-30",
+      "confianca": "media",
+      "n": 9,
+      "recolhida": "2026-12-07",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Chachine empossa comandantes da PRM de Sofala e da Zambézia",
+      "resumo": "O ministro empossou os novos comandantes provinciais da polícia em Sofala e na Zambézia, a 3 de Dezembro.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/2026/12/03/",
+      "data": "2026-12-03",
+      "confianca": "baixa",
+      "n": 10,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Vacina da hepatite B passa a ser dada a todos os recém-nascidos",
+      "resumo": "A vacina contra a hepatite B entra no calendário de vacinação à nascença. O primeiro-ministro apresentou também os números do VIH de 2025.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/2026/12/03/",
+      "data": "2026-12-01",
+      "confianca": "baixa",
+      "n": 11,
+      "recolhida": "2026-12-07",
+      "na_edicao": false
+    },
+    {
+      "titulo": "MozJobs: 238 milhões de dólares para formar 261 mil jovens até 2031",
+      "resumo": "O Presidente Daniel Chapo lançou em Maputo o programa MozJobs, financiado pelo Banco Mundial (150 milhões) e pelo Governo (88 milhões). Visa formar cerca de 261 mil jovens entre 2026 e 2031, com atenção a Cabo Delgado, às mulheres e às pessoas com deficiência.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "imprensa_economica",
+      "fonte": "Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=179895",
+      "data": "2026-12-02",
+      "confianca": "media",
+      "n": 12,
+      "recolhida": "2026-12-08",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Missão do FMI está em Maputo até 15 de Dezembro",
+      "resumo": "A equipa do FMI, chefiada por Wojciech Maliszewski, está em Maputo de 2 a 15 de Dezembro para tentar um acordo ao nível técnico sobre um novo programa de Facilidade de Crédito Alargada. O Governo espera a decisão na primeira quinzena de Dezembro, depois de o prazo de Novembro ter sido adiado. Actualização (2026-12-09): Sem acordo técnico anunciado até 9 de Dezembro; a missão termina a 15.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP/Lusa",
+      "url": "https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822",
+      "data": "2026-12-02",
+      "confianca": "media",
+      "n": 13,
+      "recolhida": "2026-12-08",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Tribunal rejeita pela segunda vez pedido da CIM sobre importação de arroz e trigo",
+      "resumo": "O Tribunal Administrativo indeferiu a 12 de Novembro o pedido da Companhia Industrial da Matola e manteve o Instituto de Cereais de Moçambique a coordenar as importações de arroz e trigo. O regime tem como objectivo declarado a estabilidade dos preços.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_economica",
+      "fonte": "Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=179590",
+      "data": "2026-11-25",
+      "confianca": "media",
+      "n": 14,
+      "recolhida": "2026-12-09",
+      "na_edicao": false
+    },
+    {
+      "titulo": "PAM prevê 1,84 milhões de pessoas em crise alimentar e precisa de 80 milhões de dólares",
+      "resumo": "O Programa Alimentar Mundial aponta 663 mil deslocados e 1,84 milhões de pessoas em insegurança alimentar de nível 3 ou pior, com 254 mil em emergência. Precisa de 80 milhões de dólares entre Outubro de 2026 e Março de 2027.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "humanitario",
+      "fonte": "RTP, Lusa",
+      "url": "https://www.rtp.pt/noticias/mundo/programa-alimentar-mundial-alerta-que-mocambique-esta-a-entrar-em-periodo-critico_n1778348",
+      "data": "2026-11-20",
+      "confianca": "media",
+      "n": 15,
+      "recolhida": "2026-12-09",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Setsan: mais de um milhão de pessoas em insegurança alimentar em 24 distritos",
+      "resumo": "A Setsan projecta até 1,8 milhões de pessoas em insegurança alimentar aguda entre Outubro e Março, com cerca de 254 mil em emergência. O Banco de Moçambique estima que as cheias custaram cerca de 2% do PIB.",
+      "ambito": "nacional",
+      "dimensao": "Ambiental",
+      "categoria": "humanitario",
+      "fonte": "RTP, Lusa",
+      "url": "https://www.rtp.pt/noticias/mundo/cheias-afetam-mais-de-um-milhao-de-mocambicanos-e-el-nino-ameaca-agravar-situacao_n1782667",
+      "data": "2026-12-01",
+      "confianca": "media",
+      "n": 16,
+      "recolhida": "2026-12-09",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Taxa sobre combustíveis: proposta de 15 cêntimos de dólar por litro segue no Parlamento",
+      "resumo": "O Governo propõe elevar a taxa para 15 cêntimos de dólar por litro, o que somaria 2,92 meticais à gasolina e 6,36 ao gasóleo. A proposta ainda não foi aprovada.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP, Lusa",
+      "url": "https://www.rtp.pt/noticias/economia/mocambique-preve-aumentar-a-taxa-sobre-combustiveis-para-conservar-estradas_n1777299",
+      "data": "2026-11-13",
+      "confianca": "media",
+      "n": 17,
+      "recolhida": "2026-12-09",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Receitas do gás em 2025 ficam em 88,13 milhões de dólares, menos 2,6%",
+      "resumo": "O Parlamento aprovou o relatório das receitas do gás natural liquefeito de 2025: 56,46 milhões de dólares de petróleo lucro e 31,67 milhões de imposto sobre a produção. O imposto sobre o rendimento das empresas do gás só deve começar a ser pago em 2035.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_nacional",
+      "fonte": "AllAfrica, a partir de relatório aprovado no Parlamento",
+      "url": "https://allafrica.com/stories/202611130219.html",
+      "data": "2026-11-13",
+      "confianca": "alta",
+      "n": 18,
+      "recolhida": "2026-12-10",
+      "na_edicao": true
+    }
+  ],
+  "lacunas": [
+    "Inflação de Novembro por cidade (INE, perto do dia 10)",
+    "Preços de milho e arroz nas três capitais",
+    "Decisão do conselho do FMI",
+    "Votação da taxa dos combustíveis no Parlamento"
+  ],
+  "fontes_consultadas": [
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Diário Económico",
+      "url": "https://www.diarioeconomico.co.mz",
+      "data": "2026-12-07"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com",
+      "data": "2026-12-07"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "Banco de Moçambique",
+      "url": "https://www.bancomoc.mz",
+      "data": "2026-12-07"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "Nation Thailand (Brent)",
+      "url": "https://www.nationthailand.com",
+      "data": "2026-12-07"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa",
+      "url": "https://www.noticiasaominuto.com",
+      "data": "2026-12-07"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=179895",
+      "data": "2026-12-08"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP/Lusa",
+      "url": "https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822",
+      "data": "2026-12-08"
+    },
+    {
+      "categoria": "regional",
+      "fonte": "SADC",
+      "url": "https://www.sadc.int",
+      "data": "2026-12-08"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FAO/GIEWS e Agroportal",
+      "url": "https://www.fao.org/giews/countrybrief/country.jsp?code=MOZ",
+      "data": "2026-12-09"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP",
+      "url": "https://www.rtp.pt/noticias/economia/mocambique-preve-aumentar-a-taxa-sobre-combustiveis-para-conservar-estradas_n1777299",
+      "data": "2026-12-09"
+    },
+    {
+      "categoria": "humanitario",
+      "fonte": "PAM, via RTP",
+      "url": "https://www.rtp.pt/noticias/mundo/programa-alimentar-mundial-alerta-que-mocambique-esta-a-entrar-em-periodo-critico_n1778348",
+      "data": "2026-12-09"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "INE",
+      "url": "https://www.ine.gov.mz",
+      "data": "2026-12-09"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "AllAfrica",
+      "url": "https://allafrica.com/stories/202611130219.html",
+      "data": "2026-12-10"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "Energy Intelligence",
+      "url": "https://energyintel.com/000001a2-5c7a-defb-abbf-de7a56040000",
+      "data": "2026-12-10"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "King & Spalding",
+      "url": "https://www.kslaw.com/Insights/Articles/Mozambique-Signs-Landmark-Mining-Law",
+      "data": "2026-12-10"
+    },
+    {
+      "categoria": "analise_independente",
+      "fonte": "CIP",
+      "url": "https://www.cipmoz.org/wp-content/uploads/2026/05/Policy-brief-GAS-ROVUMA.pdf",
+      "data": "2026-12-10"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "Trading Economics",
+      "url": "https://tradingeconomics.com/mozambique/inflation-cpi/news/599324",
+      "data": "2026-12-10"
+    }
+  ],
+  "memoria": {
+    "em": "2026-12-10",
+    "indicadores": 0,
+    "temas": 2,
+    "direccoes": 2
+  },
+  "analise": {
+    "destaques": {
+      "mundo": [
+        "Petróleo Brent desce para 92,94 dólares a 3 de Dezembro",
+        "FMI: decisão sobre o novo programa ainda por anunciar",
+        "ExxonMobil vai subir a 50% no Rovuma LNG, sem decisão final anunciada",
+        "El Niño ameaça a época chuvosa na África Austral"
+      ],
+      "nacional": [
+        "Receitas do gás em 2025: 88,13 milhões de dólares, menos 2,6%",
+        "MozJobs: 238 milhões de dólares para formar 261 mil jovens",
+        "Combustíveis levaram 1,16 mil milhões de dólares em divisas até Novembro",
+        "Só 12% dos 5,9 milhões de pequenos negócios são formais",
+        "Banco de Moçambique mantém a taxa MIMO em 9,25%"
+      ]
+    },
+    "pestal": [
+      {
+        "dimensao": "Política",
+        "oportunidades": [
+          {
+            "texto": "Regra dos 20% para PMEs",
+            "origem": "interna"
+          },
+          {
+            "texto": "Corte de subsídios a dirigentes",
+            "origem": "interna"
+          },
+          {
+            "texto": "UE prolonga missão até 2028",
+            "origem": "externa"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Julgamento de Mondlane sem transmissão",
+            "origem": "interna"
+          },
+          {
+            "texto": "Contratações sobem, salários pesam",
+            "origem": "interna"
+          },
+          {
+            "texto": "Mais Estado em cereais e combustíveis",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "Corte de subsídios a dirigentes",
+        "principal_ameaca": "Tensão em torno do julgamento de Mondlane"
+      },
+      {
+        "dimensao": "Económica",
+        "oportunidades": [
+          {
+            "texto": "Programa do FMI em Dezembro",
+            "origem": "externa"
+          },
+          {
+            "texto": "Petróleo desce para 93 dólares",
+            "origem": "externa"
+          },
+          {
+            "texto": "CFM investe 42 milhões em vagões",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Crédito em queda, juros a 22%",
+            "origem": "interna"
+          },
+          {
+            "texto": "Combustíveis levam 1,16 mil milhões em divisas",
+            "origem": "interna"
+          },
+          {
+            "texto": "Gás só paga impostos em 2035",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "Petróleo mais barato e FMI em Dezembro",
+        "principal_ameaca": "Crédito caro e em queda"
+      },
+      {
+        "dimensao": "Social",
+        "oportunidades": [
+          {
+            "texto": "MozJobs forma 261 mil jovens",
+            "origem": "externa"
+          },
+          {
+            "texto": "Hepatite B vacinada à nascença",
+            "origem": "interna"
+          },
+          {
+            "texto": "Contingência de 39,8 mil milhões",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Radioterapia parada, doentes vão ao estrangeiro",
+            "origem": "interna"
+          },
+          {
+            "texto": "PAM precisa de 80 milhões de dólares",
+            "origem": "externa"
+          },
+          {
+            "texto": "Sal impróprio apreendido em Maputo",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "MozJobs: 261 mil jovens formados até 2031",
+        "principal_ameaca": "Radioterapia parada, ajuda do PAM a acabar"
+      },
+      {
+        "dimensao": "Tecnológica",
+        "oportunidades": [
+          {
+            "texto": "INCM: 35 milhões e mais 5G",
+            "origem": "interna"
+          },
+          {
+            "texto": "Quatro mil computadores a estudantes",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Plataformas de apostas sem licença",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 1,
+        "principal_oportunidade": "35 milhões de dólares para o 5G",
+        "principal_ameaca": "Apostas online sem licença"
+      },
+      {
+        "dimensao": "Ambiental",
+        "oportunidades": [
+          {
+            "texto": "Campanha agrária lançada no Niassa",
+            "origem": "interna"
+          },
+          {
+            "texto": "Gálio: mais recurso mineral",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Chuva abaixo da média até Fevereiro",
+            "origem": "externa"
+          },
+          {
+            "texto": "El Niño forte até 2027",
+            "origem": "externa"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "Campanha agrária em marcha",
+        "principal_ameaca": "Chuva abaixo da média até Fevereiro"
+      },
+      {
+        "dimensao": "Legal",
+        "oportunidades": [
+          {
+            "texto": "Lei 9/2026 do conteúdo local",
+            "origem": "interna"
+          },
+          {
+            "texto": "Lei de Minas: 15% para o Estado",
+            "origem": "interna"
+          },
+          {
+            "texto": "Tribunal mantém regime do ICM",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Regulamento ainda por publicar",
+            "origem": "interna"
+          },
+          {
+            "texto": "Importação de cereais centralizada",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "Preferência de 20% a nacionais",
+        "principal_ameaca": "Julgamento de Mondlane pode arrastar-se"
+      }
+    ],
+    "impacto": [
+      {
+        "grupo": "Governo",
+        "saldo": 1,
+        "porque": "receitas sobem, subsídios cortados",
+        "efeito": "positivo",
+        "explicacao": "A proposta de Orçamento de 2027 reduz o défice para 4,6% do PIB e quer baixar a massa salarial para 10,7% do PIB até 2029, mas prevê 5.541 contratações. Receitas subiram 10,3% até Setembro e a despesa caiu 7%. O decreto de 17 de Novembro suspende subsídios a dirigentes. O gás rendeu 88,13 milhões de dólares em 2025, menos 2,6%, e o imposto sobre o rendimento das empresas do gás só começa em 2035."
+      },
+      {
+        "grupo": "Classe baixa",
+        "saldo": -2,
+        "porque": "comida cara e chuva fraca",
+        "efeito": "negativo",
+        "explicacao": "Os preços subiram 0,48% em Outubro, com hortícolas e peixe à cabeça, e a chuva abaixo da média ameaça a colheita antes do fim da ajuda do PAM. Nos hospitais públicos faltam material e pessoal, segundo o Provedor de Justiça, e o único aparelho de radioterapia está parado."
+      },
+      {
+        "grupo": "Classe média",
+        "saldo": -1,
+        "porque": "crédito caro e preços a subir",
+        "efeito": "negativo",
+        "explicacao": "Os juros médios a um ano estão em 22,26% e a inflação anual em 6,32%, o que aperta prestações e compras."
+      },
+      {
+        "grupo": "Classe alta e investidores",
+        "saldo": 1,
+        "porque": "gás e contratos públicos avançam",
+        "efeito": "positivo",
+        "explicacao": "A ENH entra no Coral Norte e o Estado apoia a central de Temane, o que mantém negócios de energia e fornecimento. O Fundo de Abu Dhabi assinou um acordo de 500 milhões de dólares com Moçambique, mas o julgamento político pode pesar na confiança. A ExxonMobil vai subir a 50% no Rovuma LNG, mas a decisão final de investimento ainda não foi anunciada."
+      },
+      {
+        "grupo": "ONGs e parceiros",
+        "saldo": -1,
+        "porque": "mais procura e menos financiamento",
+        "efeito": "negativo",
+        "explicacao": "O PAM só mantém a ajuda actual até Dezembro, enquanto o El Niño aumenta as necessidades."
+      },
+      {
+        "grupo": "Macroeconomia",
+        "saldo": 1,
+        "porque": "receitas fortes, inflação contida",
+        "efeito": "positivo",
+        "explicacao": "A inflação de 6,32% e a taxa MIMO estável em 9,25% dão estabilidade, apesar do petróleo caro e do crédito em queda. Um programa do FMI traria disciplina e confiança, mas a decisão ficou para Dezembro."
+      },
+      {
+        "grupo": "PMEs",
+        "saldo": 0,
+        "porque": "contratos novos, crédito escasso",
+        "efeito": "misto",
+        "explicacao": "Só 12% dos 5,9 milhões de pequenos negócios são formais, segundo o inquérito FinScope, e a falta de registo trava o crédito. Os juros médios a um ano estão perto de 22%, mas a regra dos 20% de preferência no conteúdo local abre contratos."
+      },
+      {
+        "grupo": "Ramos de negócio",
+        "saldo": 0,
+        "porque": "energia ganha, agricultura perde",
+        "efeito": "misto",
+        "explicacao": "Energia, gás, obras públicas, caminhos de ferro, telecomunicações e o porto de Quelimane ganham com o novo investimento. A agricultura de sequeiro e o transporte rodoviário perdem com a seca e o combustível. Os importadores de arroz e trigo trabalham agora sob o mecanismo do Instituto de Cereais."
+      }
+    ],
+    "direccao": [
+      {
+        "publico": "Famílias",
+        "accao": "Comprar básicos aos poucos, comparar dois mercados, evitar sal sem rótulo e guardar uma reserva antes do fim da ajuda do PAM."
+      },
+      {
+        "publico": "Pequenos agricultores",
+        "accao": "Semear cedo, escolher sementes de ciclo curto e pedir apoio do Plano de Contingência no distrito."
+      },
+      {
+        "publico": "PMEs",
+        "accao": "Juntar certidões, registar a empresa e calcular os juros antes de aceitar um subcontrato ou um pedido de exportação."
+      },
+      {
+        "publico": "Jovens à procura de emprego",
+        "accao": "Registar-se no Portal Emprego do INEP, juntar formação curta com experiência comprovada e perguntar no distrito como entrar no MozJobs."
+      },
+      {
+        "publico": "Investidores",
+        "accao": "Esperar o regulamento da Lei 9/2026 e a decisão final do Rovuma LNG antes de comprometer capital."
+      },
+      {
+        "publico": "Doentes e famílias",
+        "accao": "Pedir cedo a referência médica, guardar recibos e perguntar no hospital central onde o tratamento está disponível."
+      }
+    ],
+    "sinal": "Comunicado do FMI até 15 de Dezembro, Brent abaixo de 95 dólares, inflação de Novembro, preços do arroz e do trigo, votação da taxa dos combustíveis e regulamento da Lei 9/2026. Primeiros cursos e vagas do MozJobs. Comunicado da decisão final do Rovuma LNG.",
+    "sintese": "O Brent desceu para 92,94 dólares, mas os combustíveis e os cereais já levaram 25% das divisas vendidas pela banca até Novembro. O gás que Moçambique já exporta rendeu 88,13 milhões de dólares ao Estado em 2025, e o grande projecto do Rovuma ainda espera a decisão final. A decisão do FMI sobre o novo programa continua por anunciar.",
+    "o_que_mudou_hoje": "O relatório das receitas do gás de 2025, aprovado no Parlamento, mostra 88,13 milhões de dólares, menos 2,6% que em 2024. A decisão final do Rovuma LNG, prometida para antes do fim do ano, ainda não foi anunciada.",
+    "canais": [
+      {
+        "choque": "Chuva abaixo da média",
+        "passos": [
+          "El Niño forte",
+          "Menos chuva até Fevereiro",
+          "Colheita fraca",
+          "Milho e arroz mais caros",
+          "Famílias gastam mais em comida"
+        ],
+        "quem_sente": "Pequenos agricultores e classe baixa",
+        "prazo": "meses"
+      },
+      {
+        "choque": "Crédito em queda",
+        "passos": [
+          "Bancos emprestam menos",
+          "Juros a 22%",
+          "PMEs adiam investimento",
+          "Menos emprego"
+        ],
+        "quem_sente": "PMEs, só 12% formais, e jovens",
+        "prazo": "meses"
+      }
+    ],
+    "cenarios": [
+      {
+        "nome": "Melhora",
+        "probabilidade": 20,
+        "descricao": "A chuva chega perto do normal em Janeiro e a inflação fica abaixo de 6,5%.",
+        "sinal": "Chuva acima de 80% do normal em Janeiro"
+      },
+      {
+        "nome": "Fica igual",
+        "probabilidade": 45,
+        "descricao": "Chuva fraca no Sul e no Centro, preços sobem devagar e a inflação fica entre 6% e 7%.",
+        "sinal": "Inflação mensal abaixo de 0,6% em Novembro"
+      },
+      {
+        "nome": "Piora",
+        "probabilidade": 35,
+        "descricao": "A seca atinge a sementeira e o milho sobe, com a ajuda do PAM a acabar em Dezembro.",
+        "sinal": "Milho mais de 10% acima do mês anterior"
+      }
+    ],
+    "riscos": [
+      {
+        "risco": "Seca na época chuvosa",
+        "probabilidade": 3,
+        "impacto": 3,
+        "nota": "A FEWS NET prevê chuva abaixo da média entre Dezembro e Fevereiro."
+      },
+      {
+        "risco": "Taxa dos combustíveis aprovada",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "Pode juntar 2,92 meticais à gasolina e 6,36 ao gasóleo."
+      },
+      {
+        "risco": "Crédito continua a cair",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "Caiu em Agosto pelo terceiro mês seguido."
+      },
+      {
+        "risco": "Atraso no regulamento do conteúdo local",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "Sem regulamento publicado, as PMEs não se podem registar."
+      },
+      {
+        "risco": "Fim da ajuda do PAM em Dezembro",
+        "probabilidade": 2,
+        "impacto": 3,
+        "nota": "Famílias já dependentes de ajuda ficam sem apoio na época de escassez."
+      },
+      {
+        "risco": "Protestos após decisão do julgamento",
+        "probabilidade": 2,
+        "impacto": 3,
+        "nota": "Os protestos de 2024 e 2025 deixaram a economia a recuar 4,87% no último trimestre de 2024."
+      }
+    ],
+    "horizonte": {
+      "imediato": "Comunicado do FMI na primeira quinzena de Dezembro, inflação de Novembro e votação da taxa dos combustíveis.",
+      "tres_meses": "Chuva abaixo da média e fim da ajuda do PAM pressionam os preços do milho e do arroz até Fevereiro.",
+      "um_ano": "Programa do FMI e colheita de 2027 decidem o custo de vida e o crédito às PMEs."
+    },
+    "vulnerabilidade": [
+      {
+        "grupo": "Classe baixa",
+        "exposicao": 3,
+        "margem": 1,
+        "nota": "Gasta a maior parte do rendimento em comida e tem pouca poupança."
+      },
+      {
+        "grupo": "Classe média",
+        "exposicao": 2,
+        "margem": 2,
+        "nota": "Sente os juros e os preços, mas tem alguma poupança."
+      },
+      {
+        "grupo": "Trabalhadores informais e agricultores",
+        "exposicao": 3,
+        "margem": 1,
+        "nota": "Dependem da chuva e do mercado diário, sem rede de protecção."
+      },
+      {
+        "grupo": "PMEs",
+        "exposicao": 2,
+        "margem": 2,
+        "nota": "Juros altos, mas contratos novos podem compensar."
+      }
+    ],
+    "confianca": {
+      "grau": "media",
+      "base": "dados do Banco de Moçambique, do Parlamento e do Governo, e notícias da Lusa e do Diário Económico de 30 de Novembro a 9 de Dezembro; o valor do programa do FMI não foi divulgado"
+    },
+    "continuidade": "O gás do Rovuma passa a ser o assunto de fundo: a ExxonMobil sobe a 50% e a decisão final é esperada até Dezembro. O FMI continua em Maputo até 15 de Dezembro, sem acordo técnico anunciado."
+  },
+  "design": {
+    "slides": [
+      {
+        "titulo": "Direcções da Semana",
+        "texto": "",
+        "tom": "neutro",
+        "imagem_termos": "Mozambique coast landscape"
+      },
+      {
+        "titulo": "Combustíveis levam 1,16 mil milhões",
+        "texto": "Até Novembro, combustíveis e cereais somaram 25% das divisas vendidas pela banca aos clientes, segundo o Banco de Moçambique.",
+        "tom": "alerta",
+        "imagem_termos": "oil tanker port"
+      },
+      {
+        "titulo": "Gás rende 88 milhões ao Estado",
+        "texto": "As receitas do gás em 2025 ficaram em 88,13 milhões de dólares, menos 2,6%. O imposto sobre o rendimento das empresas só começa em 2035.",
+        "tom": "neutro",
+        "imagem_termos": "Cabo Delgado coast"
+      },
+      {
+        "titulo": "Só 12% dos negócios são formais",
+        "texto": "O FinScope conta 5,9 milhões de pequenos negócios. A falta de registo e as exigências dos bancos travam o crédito.",
+        "tom": "alerta",
+        "imagem_termos": "market stall Africa"
+      },
+      {
+        "titulo": "Brent desce para 93 dólares",
+        "texto": "O petróleo fechou a 92,94 dólares a 3 de Dezembro, com a produção norte-americana em máximo.",
+        "tom": "oportunidade",
+        "imagem_termos": "oil refinery"
+      },
+      {
+        "titulo": "MozJobs forma 261 mil jovens",
+        "texto": "O programa de 238 milhões de dólares, com 150 milhões do Banco Mundial, vai formar jovens até 2031, com atenção a Cabo Delgado e às mulheres.",
+        "tom": "oportunidade",
+        "imagem_termos": "vocational training Africa"
+      }
+    ],
+    "manchete": "MozJobs para 261 mil jovens, FMI em Maputo e só 12% dos negócios formais",
+    "destaques_capa": [
+      "Combustíveis levam 1,16 mil milhões",
+      "Gás rende 88 milhões ao Estado",
+      "Só 12% dos negócios são formais"
+    ],
+    "legenda": "O Banco de Moçambique manteve a taxa MIMO em 9,25% e disse que combustíveis e cereais levaram um quarto das divisas vendidas até Novembro. O petróleo desceu para 93 dólares, mas só 12% dos pequenos negócios são formais e o crédito continua caro. Veja o que fazer já.",
+    "hashtags": [
+      "#Moçambique",
+      "#Economia"
+    ],
+    "fontes_usadas": [
+      9,
+      13,
+      15,
+      17,
+      18
+    ]
+  },
+  "textos": {
+    "whatsapp": "*MUNDO*\nO petróleo Brent fechou a 92,94 dólares a 3 de Dezembro, abaixo dos 98 dólares de Novembro, com a produção norte-americana em máximo. A decisão do FMI sobre o novo programa para Moçambique continua por anunciar e o Governo espera-a até meados de Dezembro.\n\n*MOÇAMBIQUE*\nO Banco de Moçambique manteve a taxa MIMO em 9,25% a 30 de Novembro. Combustíveis e cereais levaram um quarto das divisas vendidas até Novembro. O inquérito FinScope conta 5,9 milhões de pequenos negócios e só 12% são formais, o que trava o acesso ao crédito. O gás já exportado rendeu 88,13 milhões de dólares ao Estado em 2025, menos 2,6%, e o imposto das empresas do gás só começa em 2035. O MozJobs, de 238 milhões de dólares, vai formar 261 mil jovens até 2031.\n\n*QUEM GANHA E QUEM PERDE*\nGanham os importadores de cereais, os fornecedores de obras e de telecomunicações e o Estado, com receitas a subir. Perdem as famílias de baixa renda, com comida cara e chuva fraca, e as PMEs, com crédito a 22% ao ano e sem registo formal.\n\n*DIRECÇÃO*\nPequenos negócios: registar o negócio e usar a carteira móvel para criar historial antes de pedir crédito. Jovens: registar-se no Portal Emprego. Agricultores: semear cedo, com sementes de ciclo curto. Transportadores: manter margem para a taxa dos combustíveis, ainda por votar.\n\n*PRÓXIMA SEMANA*\nAcompanhe o comunicado do FMI, a inflação de Novembro e a votação da taxa dos combustíveis.\n\nPartilhe com quem precisa de saber.",
+    "linkedin": "O Banco de Moçambique manteve a taxa MIMO em 9,25% a 30 de Novembro. No mesmo dia, o governador disse que combustíveis e cereais levaram 25% das divisas vendidas aos clientes entre Janeiro e Novembro: 1,16 mil milhões de dólares em combustíveis e 816,6 milhões em cereais.\n\nO Brent desceu para 92,94 dólares a 3 de Dezembro, o que alivia a factura, mas a taxa sobre combustíveis proposta pelo Governo continua por votar. A decisão do FMI sobre o novo programa deve sair até meados de Dezembro e o valor ainda não é conhecido.\n\nO gás que Moçambique já exporta rendeu 88,13 milhões de dólares ao Estado em 2025, menos 2,6%, e o imposto sobre o rendimento das empresas do gás só começa em 2035.\n\nO Governo lançou também o MozJobs, de 238 milhões de dólares, para formar 261 mil jovens até 2031, com 150 milhões do Banco Mundial. Do lado das empresas, o inquérito FinScope MPME 2025 conta 5,9 milhões de pequenos negócios e só 12% são formais. A formalização e as exigências dos bancos são as barreiras principais ao crédito, numa altura em que a taxa de referência está em 15,5% e os juros médios a um ano rondam os 22%.\n\nDirecção\nEmpresas pequenas devem registar o negócio, separar as contas da família e usar a carteira móvel para construir historial de pagamentos. Fornecedores do Estado e do gás devem juntar certidões antes do prazo de 31 de Dezembro para os planos de aquisição. Quem tem transporte próprio deve manter margem para a taxa dos combustíveis.\n\nConclusão: com juros altos, o registo formal é hoje o passo mais barato para um pequeno negócio chegar ao crédito.\n\n#Moçambique #Economia #PMEs",
+    "instagram": "O Banco de Moçambique manteve a taxa em 9,25% e disse que combustíveis e cereais levaram um quarto das divisas até Novembro. O gás rendeu 88 milhões de dólares ao Estado em 2025. Só 12% dos pequenos negócios são formais. Veja o que fazer já. #Moçambique #Economia",
+    "facebook": "O Banco de Moçambique manteve a taxa MIMO em 9,25% e explicou onde vão os dólares do país: de Janeiro a Novembro, os combustíveis levaram 1,16 mil milhões de dólares e os cereais 816,6 milhões, um quarto de tudo o que os bancos venderam aos clientes.\n\nO petróleo ajudou um pouco. O Brent fechou a 92,94 dólares a 3 de Dezembro, contra 98 dólares no início de Novembro. Mesmo assim, o Governo ainda não votou a taxa sobre os combustíveis.\n\nO gás que já sai do país rendeu 88,13 milhões de dólares ao Estado em 2025, menos 2,6%. O Governo lançou o MozJobs para formar 261 mil jovens até 2031, com 238 milhões de dólares. Para quem tem um pequeno negócio, o problema é outro: o inquérito FinScope diz que há 5,9 milhões de negócios em Moçambique e só 12% estão registados. Sem registo, o banco não empresta, ou empresta caro: os juros médios a um ano andam perto de 22%.\n\nFamílias devem comparar o preço do arroz em dois mercados. Pequenos negócios devem registar-se e usar a carteira móvel para criar historial.\n\nA direcção da semana: registar o negócio é o passo mais barato para chegar ao crédito. #Moçambique #Economia",
+    "analise_completa": "Resumo da semana\nO Brent desceu para 92,94 dólares, mas os combustíveis e os cereais já levaram 25% das divisas vendidas pela banca até Novembro. O Banco de Moçambique manteve a taxa MIMO em 9,25% e o crédito caro continua a travar os pequenos negócios, dos quais só 12% são formais. A decisão do FMI sobre o novo programa ainda está por anunciar. O Governo espera a decisão do FMI até meados de Dezembro, mas o valor do programa não foi divulgado. O Banco de Moçambique manteve a taxa MIMO em 9,25% e a inflação anual de Outubro foi de 6,3%. A economia cresceu 1,74% no segundo trimestre e os lucros da banca caíram 7,6% até Junho.\n\nO que mudou face às semanas anteriores\nO FMI continua a ser o assunto financeiro: a decisão prevista para a primeira quinzena de Dezembro ainda não saiu. O petróleo volta com facto novo, a descida do Brent para 92,94 dólares, e os pequenos negócios com o inquérito FinScope. A Companhia Industrial da Matola mantém-se a importar arroz e trigo desde a semana passada. Os cereais e os combustíveis juntos levaram 25% das divisas vendidas pela banca até Novembro.\n\nMundo\nO Brent fechou a 92,94 dólares a 3 de Dezembro, depois de cair 2,5% num dia, com a produção norte-americana em máximo e as reservas comerciais a subir. Em 5 de Novembro estava em 98,29 dólares. O FMI ainda não anunciou o novo programa. A União Europeia prolongou até Dezembro de 2028 a missão militar EUMAM MOZ, e o Governo e Bruxelas comprometeram-se a 4 de Dezembro a reforçar a cooperação em Cabo Delgado. O El Niño continua a ameaçar a época chuvosa no Centro e no Sul.\n\nMoçambique\nO gás que Moçambique já exporta rendeu 88,13 milhões de dólares ao Estado em 2025, menos 2,6%, e o imposto sobre o rendimento das empresas do gás só começa em 2035. O relatório foi aprovado no Parlamento.\nO governador do Banco de Moçambique disse a 30 de Novembro que as vendas de divisas aos clientes somaram 7,87 mil milhões de dólares até Novembro, mais 12,9% do que um ano antes. Os combustíveis levaram 1,16 mil milhões e os cereais 816,6 milhões. O banco começou a testar uma plataforma para seguir os fluxos de divisas em tempo real, com controlo total previsto a partir de Janeiro de 2027. O inquérito FinScope MPME 2025 conta 5,9 milhões de pequenos negócios e só 12% são formais. O Governo prepara com a FAO um plano para os pequenos agricultores, depois da queda da verba orçamental do sector. O Presidente Chapo entregou quatro mil computadores a estudantes, e já são 20 mil em dois anos. No Centro, foram empossados os novos comandantes da polícia em Sofala e na Zambézia.\n\nPESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Regra dos 20% para PMEs (int.); Corte de subsídios a dirigentes (int.); UE prolonga missão até 2028 (ext.) | Julgamento de Mondlane sem transmissão (int.); Contratações sobem, salários pesam (int.); Mais Estado em cereais e combustíveis (int.) |\n| Económica | Programa do FMI em Dezembro (ext.); Petróleo desce para 93 dólares (ext.); CFM investe 42 milhões em vagões (int.) | Crédito em queda, juros a 22% (int.); Combustíveis levam 1,16 mil milhões em divisas (int.) |\n| Social | Hepatite B vacinada à nascença (int.); Contingência de 39,8 mil milhões (int.) | Radioterapia parada, doentes vão ao estrangeiro (int.); Ajuda do PAM só até Dezembro (ext.); Sal impróprio apreendido em Maputo (int.) |\n| Tecnológica | INCM: 35 milhões e mais 5G (int.); Quatro mil computadores a estudantes (int.) | Plataformas de apostas sem licença (int.) |\n| Ambiental | Campanha agrária lançada no Niassa (int.); Gálio: mais recurso mineral (int.) | Chuva abaixo da média até Fevereiro (ext.); El Niño forte até 2027 (ext.) |\n| Legal | Lei 9/2026 do conteúdo local (int.); Importação de cereais com regras fixas (int.); Leis do ciberespaço aprovadas (int.) | Regulamento ainda por publicar (int.); Importação de cereais centralizada (int.) |\n\nComo chega ao seu bolso (canais)\nChuva abaixo da média: El Niño forte, Menos chuva até Fevereiro, Colheita fraca, Milho e arroz mais caros, Famílias gastam mais em comida. Quem sente: Pequenos agricultores e classe baixa, em meses.\nCrédito em queda: Bancos emprestam menos, Juros a 22%, PMEs adiam investimento, Menos emprego. Quem sente: PMEs, só 12% formais, e jovens, em meses.\n\nCenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | A chuva chega perto do normal em Janeiro e a inflação fica abaixo de 6,5%. | Chuva acima de 80% do normal em Janeiro |\n| Fica igual | 45% | Chuva fraca no Sul e no Centro, preços sobem devagar e a inflação fica entre 6% e 7%. | Inflação mensal abaixo de 0,6% em Novembro |\n| Piora | 35% | A seca atinge a sementeira e o milho sobe, com a ajuda do PAM a acabar em Dezembro. | Milho mais de 10% acima do mês anterior |\n\nRiscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Seca na época chuvosa | alta | alto |\n| Taxa dos combustíveis aprovada | média | médio |\n| Crédito continua a cair | média | médio |\n| Atraso no regulamento do conteúdo local | média | médio |\n| Fim da ajuda do PAM em Dezembro | média | alto |\n| Protestos após decisão do julgamento | média | alto |\n\nHorizonte\nImediato: Comunicado do FMI na primeira quinzena de Dezembro, inflação de Novembro e votação da taxa dos combustíveis.\n3 meses: Chuva abaixo da média e fim da ajuda do PAM pressionam os preços do milho e do arroz até Fevereiro.\n1 ano: Programa do FMI e colheita de 2027 decidem o custo de vida e o crédito às PMEs.\n\nQuem está mais exposto (vulnerabilidade)\nClasse baixa: exposição 3, margem 1.\nClasse média: exposição 2, margem 2.\nTrabalhadores informais e agricultores: exposição 3, margem 1.\nPMEs: exposição 2, margem 2.\n\nQuem ganha, quem perde\nGoverno (positivo): receitas sobem, subsídios cortados.\nClasse baixa (negativo): comida cara e chuva fraca.\nClasse média (negativo): crédito caro e preços a subir.\nClasse alta e investidores (positivo): gás e contratos públicos avançam.\nONGs e parceiros (negativo): mais procura e menos financiamento.\nMacroeconomia (positivo): receitas fortes, inflação contida.\nPMEs (misto): contratos novos, crédito escasso.\nRamos de negócio (misto): energia ganha, agricultura perde.\n\nDirecção\nFamílias: Comprar básicos aos poucos, comparar dois mercados, evitar sal sem rótulo e guardar uma reserva antes do fim da ajuda do PAM.\nPequenos agricultores: Semear cedo, escolher sementes de ciclo curto e pedir apoio do Plano de Contingência no distrito.\nPMEs: Juntar certidões, registar a empresa e calcular os juros antes de aceitar um subcontrato ou um pedido de exportação.\nJovens à procura de emprego: Registar-se no Portal Emprego do INEP e juntar formação curta com experiência comprovada.\nInvestidores: Esperar o regulamento da Lei 9/2026 e a decisão final do Rovuma LNG antes de comprometer capital.\nDoentes e famílias: Pedir cedo a referência médica, guardar recibos e perguntar no hospital central onde o tratamento está disponível.\n\nDirecções anteriores: o que se confirmou\nA direcção de guardar margem enquanto o Brent estivesse acima de 105 dólares confirma-se em parte: o petróleo desceu para 92,94 dólares, mas a taxa dos combustíveis continua por votar.\n\nSinal a acompanhar\nComunicado do FMI até 15 de Dezembro, Brent abaixo de 95 dólares, inflação de Novembro, preços do arroz e do trigo, votação da taxa dos combustíveis e regulamento da Lei 9/2026.\n\nGrau de confiança\nMédia. dados do Banco de Moçambique e do Governo, e notícias do Diário Económico, da Lusa e do Club of Mozambique de 30 de Novembro a 5 de Dezembro; o valor do programa do FMI não foi divulgado.\n\nFontes\nDados oficiais: Banco de Moçambique, via Rio Times (https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/); Portal do Governo, via APO Group (https://www.africa-newsroom.com/press/mocambique-governo-prepara-novo-plano-estrategico-para-impulsionar-pequenos-agricultores?lang=pt).\nPreços: Nation Thailand sobre o Brent (https://www.nationthailand.com/news/world/40074244).\nImprensa nacional: Lusa, via Notícias ao Minuto (https://www.noticiasaominuto.com/economia/3092240/lucros-da-banca-mocambicana-cairam-7-6-ate-junho).\nImprensa económica: Diário Económico (https://www.diarioeconomico.co.mz/2026/12/05/mundo/ue/governo-e-uniao-europeia-reforcam-cooperacao-na-seguranca-governacao-e-desenvolvimento-economico/); Club of Mozambique (https://clubofmozambique.com/news/mozambique-5-9-million-businesses-with-only-12-formalised-2025-finscope-msme-survey-finds/).\n\nPara os jovens, o facto novo é o MozJobs, de 238 milhões de dólares, para formar 261 mil jovens até 2031.",
+    "verificar": [
+      "Receitas do gás de 2025: 88,13 milhões de dólares, menos 2,6%, segundo relatório aprovado no Parlamento (AllAfrica, 13 de Novembro)",
+      "IRPC do gás a partir de 2035: valor lido no mesmo relatório",
+      "Brent a 92,94 dólares a 3 de Dezembro, segundo a Nation Thailand",
+      "1,16 mil milhões de dólares em combustíveis e 816,6 milhões em cereais, até Novembro, segundo o Banco de Moçambique",
+      "5,9 milhões de pequenos negócios e 12% formais (FinScope)",
+      "MozJobs: 238 milhões de dólares, 261 mil jovens",
+      "Missão do FMI em Maputo de 2 a 15 de Dezembro",
+      "⚠️ 2 notícias sobre combustível ou chapa na edição (máximo 1)",
+      "⚠️ A edição só cobre 2 dimensões do PESTAL (mínimo 4)"
+    ],
+    "duvidas": [],
+    "conformidade": [
+      {
+        "criterio": "Notícias do mundo",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Notícias de Moçambique",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "PESTAL completo (6 dimensões, oportunidades e ameaças, externas e internas)",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Canais de transmissão: como os acontecimentos principais chegam ao bolso",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Três cenários (melhora, fica igual, piora) com probabilidade e sinal",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Riscos com probabilidade e impacto",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Horizonte: imediato, 3 meses, 1 ano",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Vulnerabilidade por grupo",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Impacto em cada um dos 8 grupos",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Direcção prática por público",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Sinal a acompanhar",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Grau de confiança e fontes por categoria",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "O que mudou face às semanas anteriores, só quando o assunto volta com facto novo",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      }
+    ]
+  }
+}

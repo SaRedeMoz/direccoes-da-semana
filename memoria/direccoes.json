@@ -1039,5 +1039,29 @@
     "verificar_em": "2027-01-11",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D86",
+    "data": "2026-12-10",
+    "semana": "2026-S50",
+    "publico": "Fornecedores locais de gás e minas",
+    "accao": "Juntar certidões e registar a empresa, esperando o regulamento publicado antes de pagar a intermediários.",
+    "tema": "gas_rovuma",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-10",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D87",
+    "data": "2026-12-10",
+    "semana": "2026-S50",
+    "publico": "Famílias",
+    "accao": "Não contar com o gás para baixar preços ou impostos antes de 2030; guardar reserva de básicos.",
+    "tema": "gas_rovuma",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-10",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]
