@@ -7,8 +7,8 @@
     },
     "analise": {
       "estado": "pronto",
-      "msg": "Análise actualizada com Cabo Delgado e FMI",
-      "em": "2026-12-11T12:40:41.902Z"
+      "msg": "Memória gravada",
+      "em": "2026-12-11T12:43:03.191Z"
     },
     "design": {
       "estado": "a trabalhar",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-11T12:43:03.191Z",
+      "agente": "analise",
+      "msg": "Memória gravada"
+    },
     {
       "em": "2026-12-11T12:43:01.680Z",
       "agente": "design",
@@ -221,14 +226,9 @@
       "em": "2026-12-08T08:55:34.137Z",
       "agente": "analise",
       "msg": "A juntar MozJobs e a missão do FMI à análise"
-    },
-    {
-      "em": "2026-12-08T08:55:20.154Z",
-      "agente": "fontes",
-      "msg": "2 notícias novas; MozJobs e missão do FMI"
     }
   ],
-  "actualizado": "2026-12-11T12:43:01.680Z",
+  "actualizado": "2026-12-11T12:43:03.191Z",
   "semana": "2026-S50",
   "dia": "2026-12-11",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
