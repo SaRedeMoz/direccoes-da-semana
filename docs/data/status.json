@@ -17,8 +17,8 @@
     },
     "editor": {
       "estado": "a trabalhar",
-      "msg": "A preparar o post do dia sobre El Niño e a campanha agrária",
-      "em": "2026-12-11T12:40:50.773Z"
+      "msg": "A escrever os textos da edição",
+      "em": "2026-12-11T12:43:06.055Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-11T12:43:06.055Z",
+      "agente": "editor",
+      "msg": "A escrever os textos da edição"
+    },
     {
       "em": "2026-12-11T12:43:04.612Z",
       "agente": "design",
@@ -221,14 +226,9 @@
       "em": "2026-12-08T08:55:59.372Z",
       "agente": "design",
       "msg": "Capa e slides actualizados com o MozJobs"
-    },
-    {
-      "em": "2026-12-08T08:55:57.425Z",
-      "agente": "analise",
-      "msg": "Análise e memória gravadas"
     }
   ],
-  "actualizado": "2026-12-11T12:43:04.612Z",
+  "actualizado": "2026-12-11T12:43:06.055Z",
   "semana": "2026-S50",
   "dia": "2026-12-11",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
