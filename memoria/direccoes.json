@@ -107,8 +107,8 @@
     "horizonte": "mes",
     "verificar_em": "2026-11-19",
     "resultado": "pendente",
-    "nota": "A taxa sobre os combustíveis continua por votar e a ARENE não anunciou novo preço.",
-    "verificada_em": "2026-11-19"
+    "nota": "A taxa sobre os combustíveis continua por votar.",
+    "verificada_em": "2026-12-11"
   },
   {
     "id": "D10",
@@ -459,8 +459,9 @@
     "tema": "combustivel",
     "horizonte": "mes",
     "verificar_em": "2026-11-30",
-    "resultado": "pendente",
-    "nota": ""
+    "resultado": "parcial",
+    "nota": "O Brent desceu para 92,94 dólares e a ARENE não anunciou nova revisão, por isso a margem não foi precisa.",
+    "verificada_em": "2026-12-11"
   },
   {
     "id": "D38",
@@ -1061,6 +1062,42 @@
     "tema": "gas_rovuma",
     "horizonte": "trimestre",
     "verificar_em": "2027-03-10",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D88",
+    "data": "2026-12-11",
+    "semana": "2026-S50",
+    "publico": "Pequenos agricultores",
+    "accao": "Semear cedo com sementes de ciclo curto e pedir o kit de insumos no distrito.",
+    "tema": "el_nino",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-15",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D89",
+    "data": "2026-12-11",
+    "semana": "2026-S50",
+    "publico": "Famílias",
+    "accao": "Comprar milho aos poucos, comparar dois mercados e guardar uma reserva de um mês.",
+    "tema": "el_nino",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-15",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D90",
+    "data": "2026-12-11",
+    "semana": "2026-S50",
+    "publico": "ONGs e parceiros",
+    "accao": "Registar os deslocados de Balama e Namuno e reforçar água e saneamento contra a cólera.",
+    "tema": "cabo_delgado_deslocados",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-11",
     "resultado": "pendente",
     "nota": ""
   }

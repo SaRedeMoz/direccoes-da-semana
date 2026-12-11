@@ -1,0 +1,270 @@
+{
+  "tipo": "dia",
+  "area": "Alimentos e agricultura",
+  "tema": "El Niño e o milho de 2027",
+  "pergunta": "Vai faltar milho em 2027 se a chuva continuar fraca?",
+  "facto": {
+    "texto": "A FEWS NET prevê chuva abaixo da média e calor acima do normal no Sul e no Centro entre Dezembro e Fevereiro, e o Banco Mundial dá 98% de probabilidade de o El Niño durar até ao início de 2027. A Setsan projecta 1,8 milhões de pessoas em insegurança alimentar aguda até Março, e o Governo calcula 2,22 milhões de afectados.",
+    "numeros": [
+      {
+        "valor": "1,8 milhões",
+        "legenda": "em insegurança alimentar até Março"
+      },
+      {
+        "valor": "76",
+        "legenda": "distritos com risco de seca severa"
+      },
+      {
+        "valor": "98%",
+        "legenda": "El Niño até 2027"
+      }
+    ],
+    "fonte": "FEWS NET, Banco Mundial, Setsan e Governo, Novembro e Dezembro de 2026"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "2015/16",
+      "texto": "Último El Niño forte: colheita 25% abaixo da média",
+      "futuro": false
+    },
+    {
+      "data": "5 Nov",
+      "texto": "Governo apresenta plano de mitigação de 27 mil milhões de meticais",
+      "futuro": false
+    },
+    {
+      "data": "Dez a Fev",
+      "texto": "Chuva abaixo da média prevista no Sul e Centro",
+      "futuro": true
+    },
+    {
+      "data": "15 Jan",
+      "texto": "Primeiro teste: chuva acumulada na sementeira",
+      "futuro": true
+    },
+    {
+      "data": "Mar",
+      "texto": "O PAM precisa de 80 milhões de dólares até aqui",
+      "futuro": true
+    },
+    {
+      "data": "Abr 2027",
+      "texto": "Início da colheita de cereais",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "2015/16",
+    "o_que_aconteceu": "A colheita de cereais ficou 25% abaixo da média de cinco anos, segundo a FAO. Entre Dezembro de 2015 e Janeiro de 2016, o milho subiu 34% em média e 82% em Maputo.",
+    "licao": "Os preços sobem antes da colheita falhar, e o Sul sente primeiro.",
+    "fonte": "FAO e FEWS NET, 2016"
+  },
+  "porque_importa": "O milho é a base da comida de grande parte das famílias do Sul e do Centro, e a chuva de Janeiro decide a sementeira. Se falhar, os agricultores perdem rendimento e os compradores pagam mais ao mesmo tempo.",
+  "canal": {
+    "passos": [
+      "Chuva fraca no Sul e Centro",
+      "Sementeira falha ou atrasa",
+      "Menos milho nos mercados",
+      "Preço do milho sobe",
+      "Família gasta mais em comida"
+    ],
+    "quem_sente": "Pequenos agricultores de sequeiro e famílias de baixa renda"
+  },
+  "conta": {
+    "titulo": "Milho mensal de uma família de cinco",
+    "pressupostos": "60 kg por mês a 25 MT/kg, preço de exemplo. Subidas de 34% e 82%, medidas em 2015/16.",
+    "barras": [
+      {
+        "rotulo": "Hoje (exemplo)",
+        "valor": 1500,
+        "texto": "1500 MT/mês"
+      },
+      {
+        "rotulo": "Subida de 34%",
+        "valor": 2010,
+        "texto": "2010 MT/mês"
+      },
+      {
+        "rotulo": "Subida de 82%",
+        "valor": 2730,
+        "texto": "2730 MT/mês"
+      }
+    ],
+    "unidade": "MT por mês",
+    "conclusao": "Uma subida como a de Maputo em 2016 custaria mais 1230 meticais por mês só em milho."
+  },
+  "cenarios": [
+    {
+      "nome": "A chuva chega a tempo",
+      "tipo": "melhora",
+      "probabilidade": 15,
+      "porque_probabilidade": "Com El Niño forte em curso, chuva normal é rara: 2015/16 e 1991/92 falharam. A humidade do solo acima da média dá alguma folga.",
+      "gatilho": "Chuva de Janeiro acima de 80% do normal no Sul e no Centro",
+      "o_que_acontece": "A sementeira de Janeiro recupera, a colheita de Abril fica perto da média e o milho só sobe com a sazão.",
+      "numeros": "Milho sobe 0 a 10% até Abril",
+      "quando": "até Abril de 2027",
+      "ganha": "Agricultores do Sul e do Centro",
+      "perde": "Quem comprou reserva a preço alto",
+      "se_acontecer": "Vender excedentes cedo e manter a reserva de um mês."
+    },
+    {
+      "nome": "O milho da região cobre a falha",
+      "tipo": "fica_igual",
+      "probabilidade": 50,
+      "porque_probabilidade": "A colheita de 2026 foi forte, o solo do Centro e do Sul tem humidade e a África do Sul e a Zâmbia tiveram boas safras, que cobrem parte da falha.",
+      "gatilho": "Quebra parcial nas machambas, com milho regional a chegar aos mercados",
+      "o_que_acontece": "Os agricultores colhem menos, mas o milho importado da região enche os mercados e o preço sobe devagar, sobretudo no Sul.",
+      "numeros": "Milho sobe 10 a 25% de Janeiro a Março",
+      "quando": "de Janeiro a Março de 2027",
+      "ganha": "Comerciantes e importadores de cereais",
+      "perde": "Famílias do Sul sem rendimento agrícola",
+      "se_acontecer": "Comprar aos poucos, comparar dois mercados e evitar dívida para comida."
+    },
+    {
+      "nome": "A sementeira seca e o preço salta",
+      "tipo": "piora",
+      "probabilidade": 35,
+      "porque_probabilidade": "Em 2015/16 a seca atingiu o Sul e o milho subiu 34% em dois meses. Hoje as reservas são maiores, por isso o cenário fica abaixo de metade.",
+      "gatilho": "Sem chuva firme até meados de Janeiro nas zonas semeadas em Dezembro",
+      "o_que_acontece": "As culturas secam e é preciso semear de novo; sem semente suficiente a quebra alarga-se, a região também aperta e os preços saltam.",
+      "numeros": "Milho sobe 30 a 80% no Sul",
+      "quando": "de Fevereiro a Abril de 2027",
+      "ganha": "Quem tem reserva de milho",
+      "perde": "Famílias pobres e agricultores de sequeiro",
+      "se_acontecer": "Pedir apoio no distrito, juntar mandioca e feijão ao milho e vender menos bens."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Chuva acumulada no Sul e no Centro",
+      "limiar": "abaixo de 60% do normal",
+      "quando": "até 15 de Janeiro de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Preço do milho em Maputo e Gaza",
+      "limiar": "subida de mais de 10% num mês",
+      "quando": "em Janeiro de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Boletim da FEWS NET sobre a chuva",
+      "limiar": "continua a prever chuva abaixo da média",
+      "quando": "em Janeiro de 2027",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Kits de insumos entregues no distrito",
+      "limiar": "entrega antes da sementeira de Janeiro",
+      "quando": "até 31 de Dezembro",
+      "aponta_para": "melhora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Pequenos agricultores do Sul e Centro",
+      "saldo": -2,
+      "porque": "sementeira em risco e menos colheita"
+    },
+    {
+      "grupo": "Classe baixa",
+      "saldo": -2,
+      "porque": "milho mais caro pesa no prato"
+    },
+    {
+      "grupo": "Classe média",
+      "saldo": -1,
+      "porque": "comida mais cara, pouca folga"
+    },
+    {
+      "grupo": "Importadores e comerciantes de cereais",
+      "saldo": 1,
+      "porque": "vendem mais milho trazido da região"
+    },
+    {
+      "grupo": "Governo",
+      "saldo": -1,
+      "porque": "gasta mais em apoio alimentar"
+    },
+    {
+      "grupo": "ONGs e parceiros",
+      "saldo": -1,
+      "porque": "precisam de 80 milhões de dólares"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Pequenos agricultores",
+      "agora": "Semear cedo com sementes de ciclo curto e pedir o kit de insumos na administração do distrito.",
+      "se_piorar": "Semear de novo só com chuva firme e guardar semente."
+    },
+    {
+      "publico": "Famílias",
+      "agora": "Comprar milho aos poucos, comparar dois mercados e guardar uma reserva de um mês.",
+      "se_piorar": "Juntar mandioca, feijão e batata-doce ao milho para gastar menos."
+    },
+    {
+      "publico": "Comerciantes e PMEs",
+      "agora": "Encomendar milho cedo a fornecedores da região e fixar preços por escrito.",
+      "se_piorar": "Cortar margem em vez de subir preços de repente."
+    },
+    {
+      "publico": "Autoridades distritais e ONGs",
+      "agora": "Registar as famílias vulneráveis e entregar os kits antes da sementeira de Janeiro.",
+      "se_piorar": "Pré-posicionar comida nos distritos de seca severa."
+    }
+  ],
+  "visao_contraria": "O El Niño aumenta o risco, mas não decide a chuva em cada distrito. A colheita de 2026 foi forte, o solo está húmido no Centro e no Sul e a chuva de Janeiro ainda pode salvar a sementeira.",
+  "nao_sabemos": [
+    "Quanto dos 27 mil milhões de meticais do plano de mitigação vai para sementes.",
+    "Como se somam o plano de 27 mil milhões e o de contingência de 39,8 mil milhões.",
+    "Os preços de milho de Dezembro por cidade ainda não foram publicados."
+  ],
+  "sinal": "Chuva acumulada abaixo de 60% do normal até 15 de Janeiro de 2027",
+  "confianca": "media",
+  "base_confianca": "FEWS NET, Banco Mundial, Setsan e plano do Governo; precedente de 2015/16 com FAO e FEWS NET; sem preços de milho por cidade de Dezembro; preço de 25 MT/kg é exemplo.",
+  "textos": {
+    "whatsapp": "*EL NIÑO E O MILHO*\nVai faltar milho em 2027 se a chuva continuar fraca? A FEWS NET prevê chuva abaixo da média no Sul e no Centro de Dezembro a Fevereiro, e o Banco Mundial dá 98% de probabilidade de o El Niño durar até ao início de 2027. A Setsan projecta 1,8 milhões de pessoas em insegurança alimentar aguda até Março.\n\n*O QUE ACONTECEU ANTES*\nEm 2015/16, o último El Niño forte, a colheita de cereais ficou 25% abaixo da média de cinco anos, segundo a FAO. Entre Dezembro de 2015 e Janeiro de 2016 o milho subiu 34% em média e 82% em Maputo, segundo a FEWS NET.\n\n*A CONTA*\nUma família de cinco que compra 60 quilos de milho por mês a 25 meticais o quilo (valor de exemplo) gasta 1500 meticais. Com a subida de 34%, paga 2010. Com a de Maputo, 2730.\n\n*TRÊS CAMINHOS*\nMelhora, 15%: a chuva de Janeiro chega a mais de 80% do normal, a sementeira recupera e o milho sobe até 10% até Abril.\nFica igual, 50%: a falha no Sul e no Centro é parcial e o milho da África do Sul e da Zâmbia enche o mercado. O preço sobe 10% a 25% de Janeiro a Março.\nPiora, 35%: a sementeira seca e sem chuva até meados de Janeiro. É preciso semear de novo, a falta de semente alarga a quebra e o milho sobe 30% a 80% no Sul até Abril.\n\n*O QUE OBSERVAR*\nChuva abaixo de 60% do normal até 15 de Janeiro e subida de mais de 10% num mês no milho de Maputo e Gaza apontam para o pior caminho.\n\n*DIRECÇÃO*\nAgricultores: semear cedo com sementes de ciclo curto e pedir o kit de insumos no distrito. Famílias: comprar aos poucos, comparar dois mercados e guardar um mês de reserva. Comerciantes: encomendar cedo e fixar preços por escrito.\n\nA outra visão: a colheita de 2026 foi forte e a chuva de Janeiro ainda pode salvar a sementeira.\n\nPartilhe com quem semeia ou vende milho na sua zona.",
+    "instagram": "Vai faltar milho em 2027? Com El Niño forte, o milho pode subir de 10% a 80% até Abril, conforme a chuva de Janeiro. Em 2015/16 subiu 34% em dois meses. Semeie cedo, compre aos poucos e guarde um mês de reserva. #Moçambique #Agricultura",
+    "facebook": "Vai faltar milho em 2027 se a chuva continuar fraca?\n\nA FEWS NET prevê chuva abaixo da média no Sul e no Centro entre Dezembro e Fevereiro. O Banco Mundial diz que há 98% de probabilidade de o El Niño durar até ao início de 2027.\n\nEm 2015/16, no último El Niño forte, o milho subiu 34% em média em dois meses e 82% em Maputo, segundo a FEWS NET.\n\nA conta de uma família de cinco: 60 quilos de milho por mês a 25 meticais (valor de exemplo) custam 1500. Com 34% a mais, 2010. Com 82% a mais, 2730.\n\nVemos três caminhos. Melhora, 15%: a chuva de Janeiro chega e o milho sobe pouco. Fica igual, 50%: a falha é parcial e o milho da região enche o mercado, com subida de 10% a 25%. Piora, 35%: a sementeira seca, tem de se semear de novo e o milho sobe 30% a 80% no Sul.\n\nA outra visão: a colheita de 2026 foi forte e o solo está húmido no Centro e no Sul.\n\nDirecção principal: semear cedo com sementes de ciclo curto, pedir o kit de insumos no distrito e comprar milho aos poucos, guardando um mês de reserva.\n\n#Moçambique #Agricultura",
+    "linkedin": "O milho de 2027 depende da chuva de Janeiro\n\nA FEWS NET prevê chuva abaixo da média no Sul e no Centro de Moçambique de Dezembro a Fevereiro. O Banco Mundial dá 98% de probabilidade de o El Niño durar até ao início de 2027. A Setsan projecta 1,8 milhões de pessoas em insegurança alimentar aguda até Março, e o PAM precisa de 80 milhões de dólares.\n\nO precedente é 2015/16. A FAO registou uma colheita de cereais 25% abaixo da média de cinco anos, e a FEWS NET mediu uma subida de 34% no milho entre Dezembro e Janeiro, com 82% em Maputo. Hoje há diferenças: a colheita de 2026 foi forte, o solo do Centro e do Sul tem humidade e a África do Sul e a Zâmbia tiveram boas safras.\n\nPara um comerciante ou uma PME, a conta é simples. Um compromisso de 60 quilos de milho por mês a 25 meticais custa 1500 meticais. Com 34% a mais, custa 2010; com 82%, 2730.\n\nEstimamos três caminhos. Melhora, 15%: a chuva de Janeiro passa de 80% do normal. Fica igual, 50%: a falha é parcial e o milho regional cobre, com subida de 10% a 25% até Março. Piora, 35%: a sementeira seca, é preciso semear de novo e o milho sobe 30% a 80% no Sul até Abril.\n\nDirecção: negociar cedo com fornecedores regionais, fixar preços por escrito, cortar margem antes de subir preço de repente e acompanhar o milho em Maputo e Gaza. Uma subida de mais de 10% num mês, ou chuva abaixo de 60% do normal até 15 de Janeiro, indica o pior caminho.\n\nO Governo apresentou a 5 de Novembro um plano de cerca de 27 mil milhões de meticais, com kits de insumos para mais de 185 mil famílias. A decisão que conta agora é a data de entrega dos kits, antes da sementeira de Janeiro.\n\n#Moçambique #Agricultura #ElNiño"
+  },
+  "fontes": [
+    {
+      "fonte": "FEWS NET via Lusa/RTP, campanha agrícola 2026/27",
+      "url": "https://www.rtp.pt/noticias/mundo/temperaturas-acima-da-media-e-menos-chuva-ameacam-campanha-agricola-mocambicana_n1777826",
+      "data": "2026-12"
+    },
+    {
+      "fonte": "Banco Mundial e IASC via RTP, El Niño e colheitas",
+      "url": "http://www.rtp.pt/noticias/economia/banco-mundial-diz-que-el-nino-ameaca-colheitas-em-mocambique-e-seguranca-alimentar_n1781714",
+      "data": "2026-11"
+    },
+    {
+      "fonte": "Setsan via RTP, cheias e El Niño",
+      "url": "https://www.rtp.pt/noticias/mundo/cheias-afetam-mais-de-um-milhao-de-mocambicanos-e-el-nino-ameaca-agravar-situacao_n1782667",
+      "data": "2026-12"
+    },
+    {
+      "fonte": "Governo de Moçambique via AllAfrica, plano de mitigação do El Niño",
+      "url": "https://allafrica.com/stories/202611050335.html",
+      "data": "2026-11-05"
+    },
+    {
+      "fonte": "FEWS NET, boletim de Janeiro de 2016",
+      "url": "https://fews.net/southern-africa/mozambique/key-message-update/january-2016",
+      "data": "2016-01"
+    },
+    {
+      "fonte": "FEWS NET, perspectiva de Fevereiro de 2016",
+      "url": "https://fews.net/southern-africa/mozambique/food-security-outlook/february-2016",
+      "data": "2016-02"
+    }
+  ],
+  "data": "2026-12-11",
+  "dia_semana": "sexta",
+  "semana": "2026-S50",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}
