@@ -16,9 +16,9 @@
       "em": "2026-12-11T12:38:27.413Z"
     },
     "editor": {
-      "estado": "parado",
-      "msg": "À espera da sua vez",
-      "em": "2026-12-11T12:38:27.413Z"
+      "estado": "a trabalhar",
+      "msg": "A preparar o post do dia sobre El Niño e a campanha agrária",
+      "em": "2026-12-11T12:40:50.773Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-11T12:40:50.773Z",
+      "agente": "editor",
+      "msg": "A preparar o post do dia sobre El Niño e a campanha agrária"
+    },
     {
       "em": "2026-12-11T12:40:41.902Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-12-08T08:54:24.843Z",
       "agente": "fontes",
       "msg": "A pesquisar notícias de 7 e 8 de Dezembro"
-    },
-    {
-      "em": "2026-12-08T08:53:57.486Z",
-      "agente": "fontes",
-      "msg": "A começar a pesquisa do dia…"
     }
   ],
-  "actualizado": "2026-12-11T12:40:41.902Z",
+  "actualizado": "2026-12-11T12:40:50.773Z",
   "semana": "2026-S50",
   "dia": "2026-12-11",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
