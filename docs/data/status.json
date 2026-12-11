@@ -16,9 +16,9 @@
       "em": "2026-12-11T12:43:04.612Z"
     },
     "editor": {
-      "estado": "a trabalhar",
-      "msg": "A escrever os textos da edição",
-      "em": "2026-12-11T12:43:06.055Z"
+      "estado": "pronto",
+      "msg": "Textos e post do dia gravados",
+      "em": "2026-12-11T12:43:41.102Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-11T12:43:41.102Z",
+      "agente": "editor",
+      "msg": "Textos e post do dia gravados"
+    },
     {
       "em": "2026-12-11T12:43:06.055Z",
       "agente": "editor",
@@ -221,14 +226,9 @@
       "em": "2026-12-08T08:56:01.027Z",
       "agente": "editor",
       "msg": "A preparar o post do dia sobre emprego"
-    },
-    {
-      "em": "2026-12-08T08:55:59.372Z",
-      "agente": "design",
-      "msg": "Capa e slides actualizados com o MozJobs"
     }
   ],
-  "actualizado": "2026-12-11T12:43:06.055Z",
+  "actualizado": "2026-12-11T12:43:41.102Z",
   "semana": "2026-S50",
   "dia": "2026-12-11",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
