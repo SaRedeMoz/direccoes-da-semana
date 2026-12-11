@@ -1,9 +1,9 @@
 {
   "estagios": {
     "fontes": {
-      "estado": "a trabalhar",
-      "msg": "A pesquisar notícias de 10 e 11 de Dezembro",
-      "em": "2026-12-11T12:38:59.277Z"
+      "estado": "pronto",
+      "msg": "3 notícias novas e 2 actualizações",
+      "em": "2026-12-11T12:40:21.086Z"
     },
     "analise": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-11T12:40:21.086Z",
+      "agente": "fontes",
+      "msg": "3 notícias novas e 2 actualizações"
+    },
     {
       "em": "2026-12-11T12:38:59.277Z",
       "agente": "fontes",
@@ -221,14 +226,9 @@
       "em": "2026-12-07T05:04:50.708Z",
       "agente": "editor",
       "msg": "Edição versão 1 montada"
-    },
-    {
-      "em": "2026-12-07T05:04:50.708Z",
-      "agente": "editor",
-      "msg": "Direcção do Dia: Crédito aos pequenos negócios: o registo como primeiro passo"
     }
   ],
-  "actualizado": "2026-12-11T12:38:59.277Z",
+  "actualizado": "2026-12-11T12:40:21.086Z",
   "semana": "2026-S50",
   "dia": "2026-12-11",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
