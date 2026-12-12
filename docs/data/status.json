@@ -1,9 +1,9 @@
 {
   "estagios": {
     "fontes": {
-      "estado": "a trabalhar",
-      "msg": "A pesquisar notícias do dia",
-      "em": "2026-12-12T12:49:48.394Z"
+      "estado": "pronto",
+      "msg": "5 notícias novas",
+      "em": "2026-12-12T12:50:58.895Z"
     },
     "analise": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-12T12:50:58.895Z",
+      "agente": "fontes",
+      "msg": "5 notícias novas"
+    },
     {
       "em": "2026-12-12T12:49:48.394Z",
       "agente": "fontes",
@@ -221,14 +226,9 @@
       "em": "2026-12-09T08:22:01.720Z",
       "agente": "fontes",
       "msg": "A pesquisar notícias e preços do dia"
-    },
-    {
-      "em": "2026-12-09T08:21:20.410Z",
-      "agente": "fontes",
-      "msg": "A começar a pesquisa do dia…"
     }
   ],
-  "actualizado": "2026-12-12T12:49:48.394Z",
+  "actualizado": "2026-12-12T12:50:58.895Z",
   "semana": "2026-S50",
   "dia": "2026-12-12",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
