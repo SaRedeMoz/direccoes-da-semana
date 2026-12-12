@@ -778,5 +778,19 @@
         "direccao": "Fornecedores locais devem acompanhar os concursos."
       }
     ]
+  },
+  {
+    "id": "orcamento",
+    "nome": "Orçamento do Estado",
+    "estado": "activo",
+    "inicio": "2026-12-12",
+    "historial": [
+      {
+        "data": "2026-12-12",
+        "semana": "2026-S50",
+        "resumo": "O Parlamento aprovou o Orçamento de 2027 a 11 de Dezembro, com crescimento de 1,6% e défice de 4,6% do PIB, sem os votos da oposição. O bónus de fim de ano fica em 40%.",
+        "direccao": "Funcionários devem contar só com 40% do bónus e planear Janeiro a Março."
+      }
+    ]
   }
 ]

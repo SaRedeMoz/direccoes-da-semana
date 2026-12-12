@@ -51,3 +51,4 @@
 - 2026-12-09 (2026-S50): O RTP traz números do PAM e da Setsan sem data exacta, por isso só entram os que têm fonte clara.
 - 2026-12-10 (2026-S50): Os parceiros do Rovuma já trocaram a meta de Setembro por antes do fim de 2026, por isso as datas de decisão devem ser lidas como metas.
 - 2026-12-11 (2026-S50): As páginas do Club of Mozambique devolvem 403 e muitas notícias da Lusa chegam sem data, por isso a OCHA e o The Defense Post serviram de base datada.
+- 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido.
