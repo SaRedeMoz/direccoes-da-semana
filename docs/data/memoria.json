@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11",
+  "actualizado": "2026-12-12",
   "indicadores": [
     {
       "id": "gasolina",
@@ -1038,6 +1038,18 @@
       "tema": "credito",
       "horizonte": "mes",
       "verificar_em": "2026-12-09",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D51",
+      "data": "2026-11-12",
+      "semana": "2026-S46",
+      "publico": "Famílias",
+      "accao": "Comparar preços de hortícolas e peixe, que lideraram a subida de Outubro",
+      "tema": "inflacao_precos",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-12",
       "resultado": "pendente",
       "nota": ""
     }

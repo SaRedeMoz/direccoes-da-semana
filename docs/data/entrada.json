@@ -1,31 +1,32 @@
 {
   "modo": "diario",
-  "hoje": "2026-12-11",
+  "hoje": "2026-12-12",
   "semana": "2026-S50",
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
-  "dia_semana": "sexta",
-  "post_do_dia": "dia",
+  "dia_semana": "sabado",
+  "post_do_dia": "nenhum",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "regional",
-    "humanitario"
+    "imprensa_economica",
+    "analise_independente",
+    "internacional"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
+    "2026-12-11 (dia): El Niño e o milho de 2027",
     "2026-12-10 (dia): Rovuma LNG: decisão final e receitas do gás",
     "2026-12-09 (bolso): Só 12% dos pequenos negócios são formais, e é isso que trava o crédito",
     "2026-12-08 (dia): MozJobs: quantos jovens chegam a um emprego",
-    "2026-12-07 (dia): Crédito aos pequenos negócios: o registo como primeiro passo",
-    "2026-11-26 (dia): Programa do FMI: a decisão que ficou para Dezembro"
+    "2026-12-07 (dia): Crédito aos pequenos negócios: o registo como primeiro passo"
   ],
   "ultimas_areas_dia": [
+    "Alimentos e agricultura",
     "Gás, minas e recursos naturais",
-    "Emprego e trabalho",
-    "Negócios e PMEs"
+    "Emprego e trabalho"
   ],
-  "area_sugerida": "Alimentos e agricultura",
+  "area_sugerida": "",
   "edicao_anterior": [
     "Matola volta a importar arroz e trigo",
     "CFM investem 42 milhões em vagões",
