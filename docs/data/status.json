@@ -6,9 +6,9 @@
       "em": "2026-12-12T12:50:58.895Z"
     },
     "analise": {
-      "estado": "a trabalhar",
-      "msg": "A actualizar a análise com o PESOE 2027 e o bónus",
-      "em": "2026-12-12T12:51:26.216Z"
+      "estado": "pronto",
+      "msg": "Edição de 12 de Dezembro actualizada",
+      "em": "2026-12-12T12:51:36.383Z"
     },
     "design": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-12T12:51:36.383Z",
+      "agente": "analise",
+      "msg": "Edição de 12 de Dezembro actualizada"
+    },
     {
       "em": "2026-12-12T12:51:26.216Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-12-09T08:23:06.843Z",
       "agente": "analise",
       "msg": "A actualizar análise e memória"
-    },
-    {
-      "em": "2026-12-09T08:23:05.112Z",
-      "agente": "fontes",
-      "msg": "Pesquisa feita: cereais, taxa dos combustíveis, PAM e El Niño"
     }
   ],
-  "actualizado": "2026-12-12T12:51:26.216Z",
+  "actualizado": "2026-12-12T12:51:36.383Z",
   "semana": "2026-S50",
   "dia": "2026-12-12",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/12",
