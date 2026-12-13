@@ -337,17 +337,55 @@
       "confianca": "baixa",
       "n": 26,
       "recolhida": "2026-12-12"
+    },
+    {
+      "titulo": "Fábrica de material eléctrico de 20 milhões de dólares no parque de Beluluane",
+      "resumo": "Está prevista uma fábrica de material eléctrico no Parque Industrial de Beluluane, no valor de 20 milhões de dólares. O projecto junta indústria e energia no Sul.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/2026/12/11/",
+      "data": "2026-12-11",
+      "confianca": "media",
+      "n": 27,
+      "recolhida": "2026-12-13"
+    },
+    {
+      "titulo": "Renamo pede inquérito às mortes em Namuno, Cabo Delgado",
+      "resumo": "A Renamo pediu um inquérito às mortes ocorridas em Namuno, um dos distritos onde a ONU registou deslocados desde 28 de Novembro.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/2026/12/11/",
+      "data": "2026-12-11",
+      "confianca": "media",
+      "n": 28,
+      "recolhida": "2026-12-13"
+    },
+    {
+      "titulo": "Chapo pede à polícia que use a força só quando estritamente necessário",
+      "resumo": "O Presidente disse que a polícia deve usar a força apenas quando for estritamente necessário.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/2026/12/11/",
+      "data": "2026-12-11",
+      "confianca": "media",
+      "n": 29,
+      "recolhida": "2026-12-13"
     }
   ],
   "processados": [],
   "sugestoes_semana": [],
-  "versao": 6,
-  "proximo_n": 27,
+  "versao": 7,
+  "proximo_n": 30,
   "lacunas": [
+    "Comunicado do FMI",
     "Inflação de Novembro do INE",
-    "Preços de milho e arroz por cidade",
-    "Votação da taxa dos combustíveis",
-    "Avaliação da Setsan: cerca de 1,8 milhões de pessoas em insegurança alimentar no Centro e no Sul"
+    "Preços de milho e arroz por cidade"
   ],
   "fontes_consultadas": [
     {
@@ -487,6 +525,18 @@
       "fonte": "Rio Times (FMI)",
       "url": "https://www.riotimesonline.com/mozambique-imf-loan-delayed-december-mozal-mines/",
       "data": "2026-12-12"
+    },
+    {
+      "categoria": "regional",
+      "fonte": "SADC / SAnews",
+      "url": "https://www.sadc.int",
+      "data": "2026-12-13"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FEWS NET",
+      "url": "https://fews.net/southern-africa/mozambique",
+      "data": "2026-12-13"
     }
   ],
   "analise": {
@@ -505,7 +555,8 @@
         "Combustíveis levaram 1,16 mil milhões de dólares em divisas até Novembro",
         "Só 12% dos 5,9 milhões de pequenos negócios são formais",
         "Banco de Moçambique mantém a taxa MIMO em 9,25%",
-        "Bónus de fim de ano dos funcionários fixado em 40%"
+        "Bónus de fim de ano dos funcionários fixado em 40%",
+        "Fábrica de 20 milhões de dólares prevista em Beluluane"
       ]
     },
     "pestal": [
@@ -786,7 +837,7 @@
     ],
     "sinal": "Comunicado do FMI até 15 de Dezembro, publicação do Orçamento de 2027, Brent abaixo de 95 dólares, inflação de Novembro, preços do arroz e do trigo, votação da taxa dos combustíveis e regulamento da Lei 9/2026. Primeiros cursos e vagas do MozJobs. Comunicado da decisão final do Rovuma LNG.",
     "sintese": "O Brent desceu para 92,94 dólares, mas os combustíveis e os cereais já levaram 25% das divisas vendidas pela banca até Novembro. No Norte, os ataques em Cabo Delgado deslocaram quase 55 mil pessoas em dez dias, enquanto a chuva abaixo da média ameaça a campanha agrária no Sul e no Centro. A decisão do FMI sobre o novo programa continua por anunciar.",
-    "o_que_mudou_hoje": "O Parlamento aprovou o Orçamento de 2027, com crescimento de 1,6% e défice de 4,6% do PIB, sem os votos da oposição. O Governo fixou o bónus de fim de ano dos funcionários em 40% e o FMI continua em Maputo até 15 de Dezembro.",
+    "o_que_mudou_hoje": "Em Namuno, um dos distritos de onde fugiram milhares de pessoas, a Renamo pediu um inquérito às mortes, e o Presidente Chapo disse que a polícia só deve usar a força quando for estritamente necessário. Em Beluluane está prevista uma fábrica de material eléctrico de 20 milhões de dólares.",
     "canais": [
       {
         "choque": "Chuva abaixo da média",
@@ -916,7 +967,7 @@
       "grau": "media",
       "base": "dados do Banco de Moçambique, do Parlamento e do Governo, e notícias da Lusa e do Diário Económico de 30 de Novembro a 9 de Dezembro; o valor do programa do FMI não foi divulgado; os dados de Cabo Delgado vêm da OCHA e do The Defense Post"
     },
-    "continuidade": "O Orçamento de 2027 passou no Parlamento, o que dá ao FMI um quadro fiscal para discutir até 15 de Dezembro. O Norte e a chuva fraca mantêm-se como as principais ameaças desta semana."
+    "continuidade": "O Orçamento de 2027 já passou no Parlamento e o comunicado do FMI continua à espera, com a meta de 15 de Dezembro. No Norte, às mortes e deslocações juntou-se um pedido de inquérito em Namuno."
   },
   "design": {
     "slides": [
@@ -975,17 +1026,17 @@
       "#Economia"
     ],
     "fontes_usadas": [
-      19,
-      15,
-      16,
+      1,
       8,
       13,
-      1,
+      15,
+      16,
+      19,
       23
     ]
   },
   "textos": {
-    "whatsapp": "*MUNDO*\nO petróleo Brent fechou a 92,94 dólares a 3 de Dezembro, com a produção norte-americana em máximo. O FMI está em Maputo até 15 de Dezembro e o Governo espera a decisão sobre o novo programa na primeira quinzena do mês. A FEWS NET prevê chuva abaixo da média até Fevereiro.\n\n*MOÇAMBIQUE*\nEm Cabo Delgado, a ONU contou 54.880 deslocados entre 28 de Novembro e 7 de Dezembro, com pelo menos 17 mortos em Balama, Namuno e Montepuez. Em Ancuabe, o surto de cólera tem 78 casos. O Parlamento aprovou o Orçamento de 2027, com défice de 4,6% do PIB, e os funcionários públicos recebem só 40% do bónus de fim de ano. O Banco de Moçambique manteve a taxa MIMO em 9,25%. O Parlamento aprovou duas leis contra o crime digital.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias de baixa renda e os agricultores de sequeiro, com comida mais cara e chuva fraca, e as famílias deslocadas do Norte. Ganham os importadores de cereais, o gás e as obras públicas. As PMEs ficam no meio: só 12% estão registadas e o crédito continua caro.\n\n*DIRECÇÃO*\nSemear cedo com sementes de ciclo curto, guardar um mês de reserva de milho e registar a empresa antes de pedir crédito. ONGs e autoridades devem registar os deslocados e reforçar água e saneamento antes das chuvas.\n\n*PRÓXIMA SEMANA*\nComunicado do FMI até 15 de Dezembro, publicação do Orçamento de 2027, inflação de Novembro e a votação da taxa dos combustíveis.\n\nPartilhe com quem precisa de saber o que fazer.",
+    "whatsapp": "*MUNDO*\nO petróleo Brent fechou a 92,94 dólares a 3 de Dezembro, com a produção norte-americana em máximo. O FMI está em Maputo até 15 de Dezembro e o Governo espera a decisão sobre o novo programa na primeira quinzena do mês. A FEWS NET prevê chuva abaixo da média até Fevereiro.\n\n*MOÇAMBIQUE*\nEm Cabo Delgado, a ONU contou 54.880 deslocados entre 28 de Novembro e 7 de Dezembro, com pelo menos 17 mortos em Balama, Namuno e Montepuez. Em Ancuabe, o surto de cólera tem 78 casos. O Parlamento aprovou o Orçamento de 2027, com défice de 4,6% do PIB, e os funcionários públicos recebem só 40% do bónus de fim de ano. O Banco de Moçambique manteve a taxa MIMO em 9,25%. O Parlamento aprovou duas leis contra o crime digital. A Renamo pediu um inquérito às mortes em Namuno e o Presidente disse que a polícia só deve usar a força quando for estritamente necessário.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias de baixa renda e os agricultores de sequeiro, com comida mais cara e chuva fraca, e as famílias deslocadas do Norte. Ganham os importadores de cereais, o gás e as obras públicas. As PMEs ficam no meio: só 12% estão registadas e o crédito continua caro.\n\n*DIRECÇÃO*\nSemear cedo com sementes de ciclo curto, guardar um mês de reserva de milho e registar a empresa antes de pedir crédito. ONGs e autoridades devem registar os deslocados e reforçar água e saneamento antes das chuvas.\n\n*PRÓXIMA SEMANA*\nComunicado do FMI até 15 de Dezembro, publicação do Orçamento de 2027, inflação de Novembro e a votação da taxa dos combustíveis.\n\nPartilhe com quem precisa de saber o que fazer.",
     "linkedin": "Cabo Delgado, chuva fraca e FMI: o que a semana pede\n\nA ONU contou 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro, quase todos de Balama, Namuno e Montepuez, com pelo menos 17 mortos. Os distritos não constam das prioridades dos planos humanitários da ONU para 2026 e 2027, o que obriga as organizações a desviar recursos. Em Ancuabe, o surto de cólera soma 78 casos e cinco mortes.\n\nNo resto do país, a chuva deve ficar abaixo da média até Fevereiro, segundo a FEWS NET, e o PAM precisa de 80 milhões de dólares até Março para 1,84 milhões de pessoas em crise alimentar. O Brent desceu para 92,94 dólares, mas combustíveis e cereais levaram 25% das divisas vendidas pela banca até Novembro.\n\nNa economia, a missão do FMI está em Maputo até 15 de Dezembro e o Governo diz que os principais entendimentos técnicos estão fechados. O Banco de Moçambique manteve a taxa MIMO em 9,25%. Só 12% dos 5,9 milhões de pequenos negócios são formais, e os juros médios a um ano rondam 22%.\n\nO Parlamento aprovou o Orçamento de 2027, com crescimento de 1,6% e défice de 4,6% do PIB.\n\nDirecção: os pequenos agricultores devem semear cedo com sementes de ciclo curto. As PMEs devem registar-se e juntar certidões antes de pedir crédito ou concorrer à preferência de 20% do conteúdo local. As ONGs devem reforçar água e saneamento nos distritos de acolhimento antes das chuvas. Os investidores devem esperar o comunicado do FMI e o regulamento da Lei 9/2026.\n\nA conclusão: o risco desta semana está menos nos preços do petróleo e mais no Norte e na chuva do Sul.\n\n#Moçambique #Economia #Agricultura",
     "instagram": "Quase 55 mil deslocados em Cabo Delgado em dez dias, chuva abaixo da média até Fevereiro e FMI em Maputo até 15 de Dezembro. O Brent desceu para 93 dólares. Semeie cedo, guarde reserva e registe o seu negócio. #Moçambique #Economia",
     "facebook": "O que a semana pede em Moçambique\n\nNo Norte, a ONU contou 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro, com pelo menos 17 mortos em Balama, Namuno e Montepuez. Em Ancuabe há 78 casos de cólera.\n\nNo Sul e no Centro, a FEWS NET prevê chuva abaixo da média até Fevereiro. O PAM precisa de 80 milhões de dólares até Março para 1,84 milhões de pessoas em crise alimentar.\n\nNa economia, o FMI está em Maputo até 15 de Dezembro, e o Governo espera a decisão sobre o novo programa na primeira quinzena. O Brent desceu para 92,94 dólares e o Banco de Moçambique manteve a taxa MIMO em 9,25%.\n\nQuem perde mais: famílias de baixa renda e agricultores de sequeiro. Quem pode ganhar: importadores de cereais e obras públicas.\n\nDirecção principal: semear cedo com sementes de ciclo curto, guardar um mês de reserva de milho e, para quem tem negócio, registar a empresa antes de pedir crédito.\n\n#Moçambique #Economia",
@@ -998,7 +1049,9 @@
       "Chapo e a LAM: só confirmado o título da notícia",
       "Orçamento de 2027: crescimento de 1,6% e défice de 4,6% (Club of Mozambique, 11 de Dezembro), votação da oposição por confirmar",
       "Bónus de fim de ano a 40% e custo de 7 mil milhões de meticais (Club of Mozambique e Rio Times)",
-      "⚠️ Categorias de fontes não consultadas hoje: oficiais, precos, analise_independente, internacional"
+      "Pedido da Renamo de inquérito em Namuno e declaração do Presidente sobre o uso da força (Club of Mozambique, 11 de Dezembro)",
+      "Fábrica de 20 milhões de dólares em Beluluane (Club of Mozambique, 11 de Dezembro)",
+      "⚠️ Categorias de fontes não consultadas hoje: oficiais, imprensa_nacional"
     ],
     "duvidas": [],
     "conformidade": [
@@ -1070,13 +1123,13 @@
     ]
   },
   "memoria_actualizada": {
-    "em": "2026-12-12",
+    "em": "2026-12-13",
     "indicadores": 0,
     "temas": 1,
     "direccoes": 0
   },
   "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: oficiais, precos, analise_independente, internacional"
+    "Categorias de fontes não consultadas hoje: oficiais, imprensa_nacional"
   ],
   "incluir_itens": []
 }

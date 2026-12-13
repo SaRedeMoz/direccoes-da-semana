@@ -902,6 +902,19 @@
           "direccao": "Funcionários devem contar só com 40% do bónus e planear Janeiro a Março."
         }
       ]
+    },
+    {
+      "id": "conflito_norte",
+      "nome": "Cabo Delgado e Nampula",
+      "desde": "2026-12-13",
+      "ultimos": [
+        {
+          "data": "2026-12-13",
+          "semana": "2026-S50",
+          "resumo": "A ONU contou 54.880 deslocados entre 28 de Novembro e 7 de Dezembro em Balama, Namuno e Montepuez. A Renamo pediu um inquérito às mortes em Namuno e o Presidente pediu uso da força só quando necessário.",
+          "direccao": "Registar famílias deslocadas e reforçar água e saneamento antes das chuvas."
+        }
+      ]
     }
   ],
   "direccoes_a_verificar": [
