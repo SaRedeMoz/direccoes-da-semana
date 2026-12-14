@@ -499,15 +499,9 @@
     },
     {
       "id": "orcamento_2027",
-      "nome": "Orçamento do Estado 2027",
+      "nome": "Orçamento de 2027",
       "desde": "2026-10-17",
       "ultimos": [
-        {
-          "data": "2026-11-03",
-          "semana": "2026-S45",
-          "resumo": "A proposta tem despesa de 511,2 mil milhões e receitas de 427,8 mil milhões, com défice de 4,6% do PIB. Com inflação de 7%, a despesa cai cerca de 8% em termos reais.",
-          "direccao": "Acompanhar o debate no Parlamento e confirmar se o FDEL de 1,5 mil milhões chega ao distrito."
-        },
         {
           "data": "2026-11-23",
           "semana": "2026-S48",
@@ -519,6 +513,12 @@
           "semana": "2026-S48",
           "resumo": "A proposta prevê 5.541 admissões, com 2.978 na educação e 598 na saúde. Falta a votação no Parlamento.",
           "direccao": "Acompanhar a votação e o peso da saúde e da educação."
+        },
+        {
+          "data": "2026-12-14",
+          "semana": "2026-S51",
+          "resumo": "O Parlamento aprovou o Orçamento a 10 de Dezembro, com défice de 4,6% do PIB e 61,2% dos custos em pessoal. O Governo prevê crescimento de 1,6% e inflação média de 7,0%.",
+          "direccao": "Contar com menos investimento público e pagamentos do Estado lentos."
         }
       ]
     },
@@ -915,6 +915,19 @@
           "direccao": "Registar famílias deslocadas e reforçar água e saneamento antes das chuvas."
         }
       ]
+    },
+    {
+      "id": "divisas",
+      "nome": "Divisas e câmbio",
+      "desde": "2026-12-14",
+      "ultimos": [
+        {
+          "data": "2026-12-14",
+          "semana": "2026-S51",
+          "resumo": "O Banco de Moçambique testa a partir de 15 de Dezembro uma plataforma que segue as divisas em tempo real, primeiro com exportadores e depois com importadores.",
+          "direccao": "Importadores devem ter a documentação das compras em ordem."
+        }
+      ]
     }
   ],
   "direccoes_a_verificar": [
@@ -1084,16 +1097,16 @@
     "confirmada": 1,
     "parcial": 15,
     "nao_confirmada": 1,
-    "pendente": 73
+    "pendente": 75
   },
   "ultimas_licoes": [
-    "- 2026-11-26 (2026-S48): As datas do Governo para decisões do FMI escorregam: Novembro passou a Dezembro.",
     "- 2026-12-06 (2026-S49): Os artigos do Club of Mozambique estavam bloqueados à leitura completa e só os títulos foram confirmados.",
     "- 2026-12-07 (2026-S50): As páginas diárias do Club of Mozambique e da Lusa nem sempre abrem; os comunicados do Governo e do Diário Económico são a base mais estável.",
     "- 2026-12-08 (2026-S50): As páginas do Club of Mozambique devolvem erro 403 e a pesquisa de terça trouxe pouco material datado de 7 e 8 de Dezembro.",
     "- 2026-12-09 (2026-S50): O RTP traz números do PAM e da Setsan sem data exacta, por isso só entram os que têm fonte clara.",
     "- 2026-12-10 (2026-S50): Os parceiros do Rovuma já trocaram a meta de Setembro por antes do fim de 2026, por isso as datas de decisão devem ser lidas como metas.",
     "- 2026-12-11 (2026-S50): As páginas do Club of Mozambique devolvem 403 e muitas notícias da Lusa chegam sem data, por isso a OCHA e o The Defense Post serviram de base datada.",
-    "- 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido."
+    "- 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido.",
+    "- 2026-12-14 (2026-S51): As pesquisas por data trazem pouco material de 12 e 13 de Dezembro; o Observador e o O País deram a base datada."
   ]
 }

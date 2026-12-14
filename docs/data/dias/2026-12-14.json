@@ -1,0 +1,254 @@
+{
+  "tipo": "dia",
+  "area": "Finanças públicas e impostos",
+  "tema": "Orçamento de 2027 e os pagamentos do Estado a fornecedores",
+  "pergunta": "O Orçamento de 2027 deixa o Estado pagar a quem lhe vende?",
+  "facto": {
+    "texto": "O Parlamento aprovou a 10 de Dezembro o Orçamento de 2027, com receita de 427.750 milhões de meticais, despesa de 511.162 milhões e défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento. O Estado deve cerca de 81 mil milhões de meticais a fornecedores e quer pagá-los em cinco anos.",
+    "numeros": [
+      {
+        "valor": "4,6%",
+        "legenda": "défice do PIB em 2027"
+      },
+      {
+        "valor": "61,2%",
+        "legenda": "do funcionamento em pessoal"
+      },
+      {
+        "valor": "81 mil milhões",
+        "legenda": "de meticais em dívida a fornecedores"
+      }
+    ],
+    "fonte": "Observador/Lusa, 10 de Dezembro de 2026; Club of Mozambique, Outubro de 2026"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "Set 2026",
+      "texto": "Estado executa só 55% da despesa aprovada",
+      "futuro": false
+    },
+    {
+      "data": "8 Out",
+      "texto": "Governo apresenta plano para pagar dívida a fornecedores",
+      "futuro": false
+    },
+    {
+      "data": "10 Dez",
+      "texto": "Parlamento aprova o Orçamento de 2027",
+      "futuro": false
+    },
+    {
+      "data": "15 Dez",
+      "texto": "Termina a missão do FMI em Maputo",
+      "futuro": true
+    },
+    {
+      "data": "1 Jan",
+      "texto": "Orçamento de 2027 entra em vigor",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "Janeiro a Setembro de 2026",
+    "o_que_aconteceu": "A receita do Estado subiu 10,3%, mas só 55% da despesa aprovada foi executada, contra 71,5% da receita prevista.",
+    "licao": "Quando a caixa aperta, o Estado adia primeiro obras e pagamentos.",
+    "fonte": "Lusa/Executive Digest, Outubro de 2026"
+  },
+  "porque_importa": "O Estado é cliente de milhares de empresas, de empreiteiros a vendedores de material de escritório. Um atraso de meses obriga-as a pedir crédito a juros altos, a despedir ou a fechar. O Orçamento de 2027 fixa salários e dívida primeiro, e deixa menos folga para pagar o resto.",
+  "canal": {
+    "passos": [
+      "Salários e dívida passam primeiro",
+      "Pouca caixa para fornecedores",
+      "Pagamentos atrasam meses",
+      "PMEs pedem crédito caro",
+      "Menos emprego e investimento"
+    ],
+    "quem_sente": "PMEs fornecedoras, empreiteiros e os seus trabalhadores"
+  },
+  "conta": {
+    "titulo": "Quanto custa esperar pelo Estado",
+    "pressupostos": "Contrato de 1 milhão de meticais, margem de 15%, crédito a 22% ao ano, juro simples.",
+    "barras": [
+      {
+        "rotulo": "Margem do contrato",
+        "valor": 150000,
+        "texto": "150 000 MT"
+      },
+      {
+        "rotulo": "Juros de 6 meses",
+        "valor": 110000,
+        "texto": "110 000 MT"
+      },
+      {
+        "rotulo": "Juros de 12 meses",
+        "valor": 220000,
+        "texto": "220 000 MT"
+      }
+    ],
+    "unidade": "MT por milhão de contrato",
+    "conclusao": "Seis meses de espera comem quase três quartos da margem. Um ano transforma o lucro em prejuízo."
+  },
+  "cenarios": [
+    {
+      "nome": "Atrasos continuam",
+      "tipo": "piora",
+      "probabilidade": 40,
+      "porque_probabilidade": "Em 2026 o Estado executou 55% da despesa até Setembro e a dívida a fornecedores chegou a 81 mil milhões. O hábito pesa.",
+      "gatilho": "Execução do primeiro trimestre de 2027 abaixo de 20% da despesa aprovada",
+      "o_que_acontece": "A caixa vai para salários e dívida externa e os fornecedores esperam. A dívida a fornecedores volta a crescer em vez de baixar.",
+      "numeros": "Atraso de 9 a 12 meses; juros de 165 a 220 mil MT por milhão",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Bancos que emprestam a PMEs",
+      "perde": "PMEs e empreiteiros do Estado",
+      "se_acontecer": "Reduzir o peso do Estado na carteira e cobrar adiantamentos."
+    },
+    {
+      "nome": "Pagamento em prestações",
+      "tipo": "fica_igual",
+      "probabilidade": 40,
+      "porque_probabilidade": "O plano de cinco anos já existe e prevê pagar 27,5 mil milhões a 45.617 fornecedores, mas sem calendário fino.",
+      "gatilho": "Primeiros pagamentos do plano a fornecedores antigos até Junho",
+      "o_que_acontece": "O Estado paga primeiro os fornecedores de 2007 a 2017 e converte 20,7 mil milhões em Obrigações do Tesouro. Os recentes esperam.",
+      "numeros": "Atraso de 4 a 6 meses; juros de 73 a 110 mil MT por milhão",
+      "quando": "até Setembro de 2027",
+      "ganha": "Fornecedores antigos e a banca",
+      "perde": "Fornecedores com contratos novos",
+      "se_acontecer": "Negociar prazos por escrito e vender as facturas ao banco, se o custo couber na margem."
+    },
+    {
+      "nome": "Dinheiro externo desbloqueia pagamentos",
+      "tipo": "melhora",
+      "probabilidade": 20,
+      "porque_probabilidade": "O programa do FMI ainda não tem acordo técnico anunciado e o Governo já adiou a decisão de Novembro para Dezembro.",
+      "gatilho": "Acordo técnico com o FMI anunciado até 31 de Janeiro de 2027",
+      "o_que_acontece": "Um programa abre financiamento externo, e os 48.633 milhões previstos no Orçamento chegam a tempo. Parte do dinheiro vai para pagar dívidas.",
+      "numeros": "Atraso de 1 a 3 meses; juros de 18 a 55 mil MT por milhão",
+      "quando": "a partir de Março de 2027",
+      "ganha": "PMEs e construção civil",
+      "perde": "Quem esperava gastos sem reformas",
+      "se_acontecer": "Voltar a concorrer a contratos públicos, mantendo adiantamento no preço."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Comunicado do FMI sobre acordo técnico",
+      "limiar": "Acordo anunciado e valor do programa divulgado",
+      "quando": "até 31 de Janeiro de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Execução da despesa no primeiro trimestre",
+      "limiar": "Abaixo de 20% da despesa aprovada",
+      "quando": "até 30 de Abril de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Pagamentos do plano a fornecedores",
+      "limiar": "Menos de 2,7 mil milhões de meticais pagos",
+      "quando": "até 30 de Junho de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Pagamentos aos fornecedores mais antigos",
+      "limiar": "Lista de fornecedores pagos publicada",
+      "quando": "até 30 de Junho de 2027",
+      "aponta_para": "fica_igual"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "PMEs fornecedoras do Estado",
+      "saldo": -2,
+      "porque": "esperam meses por pagamentos"
+    },
+    {
+      "grupo": "Empreiteiros e construção",
+      "saldo": -2,
+      "porque": "investimento público desce"
+    },
+    {
+      "grupo": "Funcionários públicos",
+      "saldo": 1,
+      "porque": "salários e bónus de 40% garantidos"
+    },
+    {
+      "grupo": "Bancos",
+      "saldo": 1,
+      "porque": "compram títulos e financiam PMEs"
+    },
+    {
+      "grupo": "Famílias nas escolas e hospitais",
+      "saldo": 0,
+      "porque": "27,5% para educação, 16% para saúde"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "PMEs fornecedoras",
+      "agora": "Pôr o juro de atraso no preço, pedir adiantamento e não depender só de clientes públicos.",
+      "se_piorar": "Parar novos contratos sem adiantamento e cobrar por escrito."
+    },
+    {
+      "publico": "Empreiteiros",
+      "agora": "Pedir calendário de pagamentos antes de começar a obra e evitar crédito curto.",
+      "se_piorar": "Suspender obras sem pagamento previsto."
+    },
+    {
+      "publico": "Funcionários públicos",
+      "agora": "Contar com o bónus de 40% e guardar uma parte para Janeiro.",
+      "se_piorar": "Evitar dívidas de curto prazo."
+    },
+    {
+      "publico": "Famílias",
+      "agora": "Perguntar na escola e no centro de saúde o que muda em 2027.",
+      "se_piorar": "Guardar recibos e pedir reclamação formal."
+    }
+  ],
+  "visao_contraria": "Com o défice a cair de 7,0% para 4,6% e a receita a subir 10,3%, o Estado pode ganhar folga para pagar. Um acordo com o FMI melhoraria tudo depressa.",
+  "nao_sabemos": [
+    "O calendário exacto de pagamentos do plano a fornecedores ainda não foi publicado.",
+    "O valor do programa do FMI ainda não foi anunciado."
+  ],
+  "sinal": "Acordo técnico do FMI até 31 de Janeiro e execução da despesa no primeiro trimestre.",
+  "confianca": "media",
+  "base_confianca": "Números do Orçamento via Lusa/Observador; dívida a fornecedores e execução de 2026 vistas só em resumos de pesquisa; probabilidades são estimativas.",
+  "textos": {
+    "whatsapp": "*ORÇAMENTO DE 2027*\n\nO Estado vai gastar mais em salários e menos em obras. Quem lhe vende vai ser pago a tempo?\n\n*O QUE SE SABE*\nO Parlamento aprovou a 10 de Dezembro um Orçamento de 511.162 milhões de meticais, com receita de 427.750 milhões e défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento. O Estado deve cerca de 81 mil milhões a fornecedores e prometeu pagar em cinco anos.\n\n*O QUE ACONTECEU ANTES*\nAté Setembro de 2026, a receita subiu 10,3%, mas o Estado só executou 55% da despesa aprovada. Quando a caixa aperta, adia-se o que se pode adiar: obras e pagamentos.\n\n*TRÊS CAMINHOS*\nAtrasos continuam, 40%: o Estado paga em 9 a 12 meses. Por cada milhão de meticais de contrato, os juros custam 165 a 220 mil.\nPagamento em prestações, 40%: só os fornecedores mais antigos são pagos, com atrasos de 4 a 6 meses. Os juros custam 73 a 110 mil por milhão.\nAcordo com o FMI e dinheiro externo, 20%: atrasos de 1 a 3 meses e juros de 18 a 55 mil por milhão.\n\n*A CONTA*\nUma PME vende ao Estado por um milhão de meticais, com margem de 15%, ou 150 mil. Se pedir crédito a 22% ao ano e esperar seis meses, paga 110 mil de juros. Se esperar um ano, paga 220 mil e fica com prejuízo.\n\n*DIRECÇÃO*\nQuem vende ao Estado deve pôr os juros no preço, pedir adiantamento e não depender de um só cliente público. Funcionários podem contar com o bónus de 40%, mas não devem fazer dívidas de curto prazo.\n\n*PRÓXIMA SEMANA*\nO comunicado do FMI deve sair depois de a missão terminar, a 15 de Dezembro. É o primeiro sinal.\n\nPartilhe com quem vende ao Estado.",
+    "instagram": "O Estado deve cerca de 81 mil milhões de meticais a fornecedores e o Orçamento de 2027 gasta 61,2% em salários. Por cada milhão de contrato, um atraso de um ano custa 220 mil em juros a 22%. Ponha os juros no preço e peça adiantamento. Os três cenários estão no site.",
+    "facebook": "Orçamento de 2027: o Estado paga a quem lhe vende?\n\nO Parlamento aprovou a 10 de Dezembro um Orçamento de 511.162 milhões de meticais, com défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento e o investimento público fica em cerca de 79,6 mil milhões, menos de um quinto do total.\n\nO Estado deve cerca de 81 mil milhões de meticais a fornecedores e quer pagar em cinco anos. Até Setembro de 2026, a receita subiu 10,3%, mas só 55% da despesa aprovada foi executada.\n\nVemos três caminhos. Com 40%, os atrasos continuam e duram 9 a 12 meses. Com 40%, o Estado paga em prestações, só aos fornecedores mais antigos. Com 20%, um acordo com o FMI traz dinheiro externo e os atrasos baixam para 1 a 3 meses.\n\nUm exemplo: uma PME vende por um milhão de meticais com margem de 150 mil. Se esperar um ano e pagar juros de 22%, perde 220 mil.\n\nDirecção: ponha os juros no preço, peça adiantamento e procure também clientes privados. Se o FMI não anunciar acordo até Janeiro, reduza a dependência do Estado.\n\n#Moçambique #Orçamento",
+    "linkedin": "Orçamento de 2027: o risco para quem vende ao Estado\n\nO Parlamento aprovou a 10 de Dezembro o Orçamento de 2027: receita de 427.750 milhões de meticais, despesa de 511.162 milhões e défice de 4,6% do PIB, abaixo dos 7,0% de 2026. O Governo projecta crescimento de 1,6% e inflação média de 7,0%.\n\nOs salários levam 222.705 milhões de meticais, 61,2% da despesa de funcionamento, e os encargos da dívida mais 13,8%. O investimento público ronda 79,6 mil milhões, menos 21,1% do que em 2026, segundo um deputado da oposição.\n\nO precedente é 2026. Até Setembro, a receita subiu 10,3% e a despesa executada ficou em 55% do aprovado, segundo a Lusa. Ao mesmo tempo, o Estado deve cerca de 81 mil milhões a fornecedores e prometeu pagá-los em cinco anos.\n\nEstimamos 40% para atrasos de 9 a 12 meses, 40% para pagamento em prestações com prioridade aos mais antigos e 20% para uma melhoria depois de um acordo com o FMI. A missão do Fundo termina a 15 de Dezembro.\n\nA conta: num contrato de um milhão com margem de 15%, seis meses de espera financiados a 22% custam 110 mil de juros; um ano custa 220 mil e apaga a margem.\n\nDirecção: quem vende ao Estado deve incluir o custo do atraso no preço, pedir adiantamento e distribuir a carteira de clientes. O sinal a seguir é a execução do primeiro trimestre de 2027: abaixo de 20% da despesa aprovada, o cenário de atrasos ganha força. Se o FMI anunciar acordo até Janeiro, a probabilidade de melhoria sobe.\n\n#Moçambique #Orçamento #PMEs"
+  },
+  "fontes": [
+    {
+      "fonte": "Observador/Lusa, Parlamento aprova Orçamento de 2027",
+      "url": "https://observador.pt/2026/12/10/parlamento-mocambicano-aprova-orcamento-para-2027-apesar-de-chumbo-da-oposicao/",
+      "data": "2026-12-10"
+    },
+    {
+      "fonte": "Notícias ao Minuto, despesas com pessoal em 2027",
+      "url": "https://www.noticiasaominuto.com/economia/3097052/despesas-com-pessoal-absorvem-61-2-dos-custos-do-estado-mocambicano-em-2027",
+      "data": "2026-12-10"
+    },
+    {
+      "fonte": "Club of Mozambique, plano para pagar dívida a fornecedores",
+      "url": "https://clubofmozambique.com/news/mozambique-government-announces-plan-to-pay-its-81-3-billion-meticais-debt-to-suppliers-aim/",
+      "data": "2026-10-08"
+    },
+    {
+      "fonte": "Executive Digest/Lusa, execução até Setembro",
+      "url": "https://executivedigest.sapo.pt/?p=834868",
+      "data": "2026-10"
+    },
+    {
+      "fonte": "RTP/Lusa, missão do FMI",
+      "url": "https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822",
+      "data": "2026-12"
+    }
+  ],
+  "data": "2026-12-14",
+  "dia_semana": "segunda",
+  "semana": "2026-S51",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

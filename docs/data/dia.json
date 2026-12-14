@@ -1,322 +1,254 @@
 {
   "tipo": "dia",
-  "area": "Alimentos e agricultura",
-  "tema": "El Niño e o milho de 2027",
-  "pergunta": "Vai faltar milho em 2027 se a chuva continuar fraca?",
+  "area": "Finanças públicas e impostos",
+  "tema": "Orçamento de 2027 e os pagamentos do Estado a fornecedores",
+  "pergunta": "O Orçamento de 2027 deixa o Estado pagar a quem lhe vende?",
   "facto": {
-    "texto": "A FEWS NET prevê chuva abaixo da média e calor acima do normal no Sul e no Centro entre Dezembro e Fevereiro, e o Banco Mundial dá 98% de probabilidade de o El Niño durar até ao início de 2027. A Setsan projecta 1,8 milhões de pessoas em insegurança alimentar aguda até Março, e o Governo calcula 2,22 milhões de afectados.",
+    "texto": "O Parlamento aprovou a 10 de Dezembro o Orçamento de 2027, com receita de 427.750 milhões de meticais, despesa de 511.162 milhões e défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento. O Estado deve cerca de 81 mil milhões de meticais a fornecedores e quer pagá-los em cinco anos.",
     "numeros": [
       {
-        "valor": "1,8 milhões",
-        "legenda": "em insegurança alimentar até Março"
+        "valor": "4,6%",
+        "legenda": "défice do PIB em 2027"
       },
       {
-        "valor": "76",
-        "legenda": "distritos com risco de seca severa"
+        "valor": "61,2%",
+        "legenda": "do funcionamento em pessoal"
       },
       {
-        "valor": "98%",
-        "legenda": "El Niño até 2027"
+        "valor": "81 mil milhões",
+        "legenda": "de meticais em dívida a fornecedores"
       }
     ],
-    "fonte": "FEWS NET, Banco Mundial, Setsan e Governo, Novembro e Dezembro de 2026"
+    "fonte": "Observador/Lusa, 10 de Dezembro de 2026; Club of Mozambique, Outubro de 2026"
   },
   "linha_do_tempo": [
     {
-      "data": "2015/16",
-      "texto": "Último El Niño forte: colheita 25% abaixo da média",
+      "data": "Set 2026",
+      "texto": "Estado executa só 55% da despesa aprovada",
       "futuro": false
     },
     {
-      "data": "5 Nov",
-      "texto": "Governo apresenta plano de mitigação de 27 mil milhões de meticais",
+      "data": "8 Out",
+      "texto": "Governo apresenta plano para pagar dívida a fornecedores",
       "futuro": false
     },
     {
-      "data": "Dez a Fev",
-      "texto": "Chuva abaixo da média prevista no Sul e Centro",
+      "data": "10 Dez",
+      "texto": "Parlamento aprova o Orçamento de 2027",
+      "futuro": false
+    },
+    {
+      "data": "15 Dez",
+      "texto": "Termina a missão do FMI em Maputo",
       "futuro": true
     },
     {
-      "data": "15 Jan",
-      "texto": "Primeiro teste: chuva acumulada na sementeira",
-      "futuro": true
-    },
-    {
-      "data": "Mar",
-      "texto": "O PAM precisa de 80 milhões de dólares até aqui",
-      "futuro": true
-    },
-    {
-      "data": "Abr 2027",
-      "texto": "Início da colheita de cereais",
+      "data": "1 Jan",
+      "texto": "Orçamento de 2027 entra em vigor",
       "futuro": true
     }
   ],
   "precedente": {
-    "quando": "2015/16",
-    "o_que_aconteceu": "A colheita de cereais ficou 25% abaixo da média de cinco anos, segundo a FAO. Entre Dezembro de 2015 e Janeiro de 2016, o milho subiu 34% em média e 82% em Maputo.",
-    "licao": "Os preços sobem antes da colheita falhar, e o Sul sente primeiro.",
-    "fonte": "FAO e FEWS NET, 2016"
+    "quando": "Janeiro a Setembro de 2026",
+    "o_que_aconteceu": "A receita do Estado subiu 10,3%, mas só 55% da despesa aprovada foi executada, contra 71,5% da receita prevista.",
+    "licao": "Quando a caixa aperta, o Estado adia primeiro obras e pagamentos.",
+    "fonte": "Lusa/Executive Digest, Outubro de 2026"
   },
-  "porque_importa": "O milho é a base da comida de grande parte das famílias do Sul e do Centro, e a chuva de Janeiro decide a sementeira. Se falhar, os agricultores perdem rendimento e os compradores pagam mais ao mesmo tempo.",
+  "porque_importa": "O Estado é cliente de milhares de empresas, de empreiteiros a vendedores de material de escritório. Um atraso de meses obriga-as a pedir crédito a juros altos, a despedir ou a fechar. O Orçamento de 2027 fixa salários e dívida primeiro, e deixa menos folga para pagar o resto.",
   "canal": {
     "passos": [
-      "Chuva fraca no Sul e Centro",
-      "Sementeira falha ou atrasa",
-      "Menos milho nos mercados",
-      "Preço do milho sobe",
-      "Família gasta mais em comida"
+      "Salários e dívida passam primeiro",
+      "Pouca caixa para fornecedores",
+      "Pagamentos atrasam meses",
+      "PMEs pedem crédito caro",
+      "Menos emprego e investimento"
     ],
-    "quem_sente": "Pequenos agricultores de sequeiro e famílias de baixa renda"
+    "quem_sente": "PMEs fornecedoras, empreiteiros e os seus trabalhadores"
   },
   "conta": {
-    "titulo": "Milho mensal de uma família de cinco",
-    "pressupostos": "60 kg por mês a 25 MT/kg, preço de exemplo. Subidas de 34% e 82%, medidas em 2015/16.",
+    "titulo": "Quanto custa esperar pelo Estado",
+    "pressupostos": "Contrato de 1 milhão de meticais, margem de 15%, crédito a 22% ao ano, juro simples.",
     "barras": [
       {
-        "rotulo": "Hoje (exemplo)",
-        "valor": 1500,
-        "texto": "1500 MT/mês"
+        "rotulo": "Margem do contrato",
+        "valor": 150000,
+        "texto": "150 000 MT"
       },
       {
-        "rotulo": "Subida de 34%",
-        "valor": 2010,
-        "texto": "2010 MT/mês"
+        "rotulo": "Juros de 6 meses",
+        "valor": 110000,
+        "texto": "110 000 MT"
       },
       {
-        "rotulo": "Subida de 82%",
-        "valor": 2730,
-        "texto": "2730 MT/mês"
+        "rotulo": "Juros de 12 meses",
+        "valor": 220000,
+        "texto": "220 000 MT"
       }
     ],
-    "unidade": "MT por mês",
-    "conclusao": "Uma subida como a de Maputo em 2016 custaria mais 1230 meticais por mês só em milho."
+    "unidade": "MT por milhão de contrato",
+    "conclusao": "Seis meses de espera comem quase três quartos da margem. Um ano transforma o lucro em prejuízo."
   },
   "cenarios": [
     {
-      "nome": "A chuva chega a tempo",
-      "tipo": "melhora",
-      "probabilidade": 15,
-      "porque_probabilidade": "Com El Niño forte em curso, chuva normal é rara: 2015/16 e 1991/92 falharam. A humidade do solo acima da média dá alguma folga.",
-      "gatilho": "Chuva de Janeiro acima de 80% do normal no Sul e no Centro",
-      "o_que_acontece": "A sementeira de Janeiro recupera, a colheita de Abril fica perto da média e o milho só sobe com a sazão.",
-      "numeros": "Milho sobe 0 a 10% até Abril",
-      "quando": "até Abril de 2027",
-      "ganha": "Agricultores do Sul e do Centro",
-      "perde": "Quem comprou reserva a preço alto",
-      "se_acontecer": "Vender excedentes cedo e manter a reserva de um mês."
-    },
-    {
-      "nome": "O milho da região cobre a falha",
-      "tipo": "fica_igual",
-      "probabilidade": 50,
-      "porque_probabilidade": "A colheita de 2026 foi forte, o solo do Centro e do Sul tem humidade e a África do Sul e a Zâmbia tiveram boas safras, que cobrem parte da falha.",
-      "gatilho": "Quebra parcial nas machambas, com milho regional a chegar aos mercados",
-      "o_que_acontece": "Os agricultores colhem menos, mas o milho importado da região enche os mercados e o preço sobe devagar, sobretudo no Sul.",
-      "numeros": "Milho sobe 10 a 25% de Janeiro a Março",
-      "quando": "de Janeiro a Março de 2027",
-      "ganha": "Comerciantes e importadores de cereais",
-      "perde": "Famílias do Sul sem rendimento agrícola",
-      "se_acontecer": "Comprar aos poucos, comparar dois mercados e evitar dívida para comida."
-    },
-    {
-      "nome": "A sementeira seca e o preço salta",
+      "nome": "Atrasos continuam",
       "tipo": "piora",
-      "probabilidade": 35,
-      "porque_probabilidade": "Em 2015/16 a seca atingiu o Sul e o milho subiu 34% em dois meses. Hoje as reservas são maiores, por isso o cenário fica abaixo de metade.",
-      "gatilho": "Sem chuva firme até meados de Janeiro nas zonas semeadas em Dezembro",
-      "o_que_acontece": "As culturas secam e é preciso semear de novo; sem semente suficiente a quebra alarga-se, a região também aperta e os preços saltam.",
-      "numeros": "Milho sobe 30 a 80% no Sul",
-      "quando": "de Fevereiro a Abril de 2027",
-      "ganha": "Quem tem reserva de milho",
-      "perde": "Famílias pobres e agricultores de sequeiro",
-      "se_acontecer": "Pedir apoio no distrito, juntar mandioca e feijão ao milho e vender menos bens."
+      "probabilidade": 40,
+      "porque_probabilidade": "Em 2026 o Estado executou 55% da despesa até Setembro e a dívida a fornecedores chegou a 81 mil milhões. O hábito pesa.",
+      "gatilho": "Execução do primeiro trimestre de 2027 abaixo de 20% da despesa aprovada",
+      "o_que_acontece": "A caixa vai para salários e dívida externa e os fornecedores esperam. A dívida a fornecedores volta a crescer em vez de baixar.",
+      "numeros": "Atraso de 9 a 12 meses; juros de 165 a 220 mil MT por milhão",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Bancos que emprestam a PMEs",
+      "perde": "PMEs e empreiteiros do Estado",
+      "se_acontecer": "Reduzir o peso do Estado na carteira e cobrar adiantamentos."
+    },
+    {
+      "nome": "Pagamento em prestações",
+      "tipo": "fica_igual",
+      "probabilidade": 40,
+      "porque_probabilidade": "O plano de cinco anos já existe e prevê pagar 27,5 mil milhões a 45.617 fornecedores, mas sem calendário fino.",
+      "gatilho": "Primeiros pagamentos do plano a fornecedores antigos até Junho",
+      "o_que_acontece": "O Estado paga primeiro os fornecedores de 2007 a 2017 e converte 20,7 mil milhões em Obrigações do Tesouro. Os recentes esperam.",
+      "numeros": "Atraso de 4 a 6 meses; juros de 73 a 110 mil MT por milhão",
+      "quando": "até Setembro de 2027",
+      "ganha": "Fornecedores antigos e a banca",
+      "perde": "Fornecedores com contratos novos",
+      "se_acontecer": "Negociar prazos por escrito e vender as facturas ao banco, se o custo couber na margem."
+    },
+    {
+      "nome": "Dinheiro externo desbloqueia pagamentos",
+      "tipo": "melhora",
+      "probabilidade": 20,
+      "porque_probabilidade": "O programa do FMI ainda não tem acordo técnico anunciado e o Governo já adiou a decisão de Novembro para Dezembro.",
+      "gatilho": "Acordo técnico com o FMI anunciado até 31 de Janeiro de 2027",
+      "o_que_acontece": "Um programa abre financiamento externo, e os 48.633 milhões previstos no Orçamento chegam a tempo. Parte do dinheiro vai para pagar dívidas.",
+      "numeros": "Atraso de 1 a 3 meses; juros de 18 a 55 mil MT por milhão",
+      "quando": "a partir de Março de 2027",
+      "ganha": "PMEs e construção civil",
+      "perde": "Quem esperava gastos sem reformas",
+      "se_acontecer": "Voltar a concorrer a contratos públicos, mantendo adiantamento no preço."
     }
   ],
   "sinais": [
     {
-      "o_que": "Chuva acumulada no Sul e no Centro",
-      "limiar": "abaixo de 60% do normal",
-      "quando": "até 15 de Janeiro de 2027",
-      "aponta_para": "piora"
-    },
-    {
-      "o_que": "Preço do milho em Maputo e Gaza",
-      "limiar": "subida de mais de 10% num mês",
-      "quando": "em Janeiro de 2027",
-      "aponta_para": "piora"
-    },
-    {
-      "o_que": "Boletim da FEWS NET sobre a chuva",
-      "limiar": "continua a prever chuva abaixo da média",
-      "quando": "em Janeiro de 2027",
-      "aponta_para": "fica_igual"
-    },
-    {
-      "o_que": "Kits de insumos entregues no distrito",
-      "limiar": "entrega antes da sementeira de Janeiro",
-      "quando": "até 31 de Dezembro",
+      "o_que": "Comunicado do FMI sobre acordo técnico",
+      "limiar": "Acordo anunciado e valor do programa divulgado",
+      "quando": "até 31 de Janeiro de 2027",
       "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Execução da despesa no primeiro trimestre",
+      "limiar": "Abaixo de 20% da despesa aprovada",
+      "quando": "até 30 de Abril de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Pagamentos do plano a fornecedores",
+      "limiar": "Menos de 2,7 mil milhões de meticais pagos",
+      "quando": "até 30 de Junho de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Pagamentos aos fornecedores mais antigos",
+      "limiar": "Lista de fornecedores pagos publicada",
+      "quando": "até 30 de Junho de 2027",
+      "aponta_para": "fica_igual"
     }
   ],
   "afectados": [
     {
-      "grupo": "Pequenos agricultores do Sul e Centro",
+      "grupo": "PMEs fornecedoras do Estado",
       "saldo": -2,
-      "porque": "sementeira em risco e menos colheita"
+      "porque": "esperam meses por pagamentos"
     },
     {
-      "grupo": "Classe baixa",
+      "grupo": "Empreiteiros e construção",
       "saldo": -2,
-      "porque": "milho mais caro pesa no prato"
+      "porque": "investimento público desce"
     },
     {
-      "grupo": "Classe média",
-      "saldo": -1,
-      "porque": "comida mais cara, pouca folga"
-    },
-    {
-      "grupo": "Importadores e comerciantes de cereais",
+      "grupo": "Funcionários públicos",
       "saldo": 1,
-      "porque": "vendem mais milho trazido da região"
+      "porque": "salários e bónus de 40% garantidos"
     },
     {
-      "grupo": "Governo",
-      "saldo": -1,
-      "porque": "gasta mais em apoio alimentar"
+      "grupo": "Bancos",
+      "saldo": 1,
+      "porque": "compram títulos e financiam PMEs"
     },
     {
-      "grupo": "ONGs e parceiros",
-      "saldo": -1,
-      "porque": "precisam de 80 milhões de dólares"
+      "grupo": "Famílias nas escolas e hospitais",
+      "saldo": 0,
+      "porque": "27,5% para educação, 16% para saúde"
     }
   ],
   "direccao": [
     {
-      "publico": "Pequenos agricultores",
-      "agora": "Semear cedo com sementes de ciclo curto e pedir o kit de insumos na administração do distrito.",
-      "se_piorar": "Semear de novo só com chuva firme e guardar semente."
+      "publico": "PMEs fornecedoras",
+      "agora": "Pôr o juro de atraso no preço, pedir adiantamento e não depender só de clientes públicos.",
+      "se_piorar": "Parar novos contratos sem adiantamento e cobrar por escrito."
+    },
+    {
+      "publico": "Empreiteiros",
+      "agora": "Pedir calendário de pagamentos antes de começar a obra e evitar crédito curto.",
+      "se_piorar": "Suspender obras sem pagamento previsto."
+    },
+    {
+      "publico": "Funcionários públicos",
+      "agora": "Contar com o bónus de 40% e guardar uma parte para Janeiro.",
+      "se_piorar": "Evitar dívidas de curto prazo."
     },
     {
       "publico": "Famílias",
-      "agora": "Comprar milho aos poucos, comparar dois mercados e guardar uma reserva de um mês.",
-      "se_piorar": "Juntar mandioca, feijão e batata-doce ao milho para gastar menos."
-    },
-    {
-      "publico": "Comerciantes e PMEs",
-      "agora": "Encomendar milho cedo a fornecedores da região e fixar preços por escrito.",
-      "se_piorar": "Cortar margem em vez de subir preços de repente."
-    },
-    {
-      "publico": "Autoridades distritais e ONGs",
-      "agora": "Registar as famílias vulneráveis e entregar os kits antes da sementeira de Janeiro.",
-      "se_piorar": "Pré-posicionar comida nos distritos de seca severa."
+      "agora": "Perguntar na escola e no centro de saúde o que muda em 2027.",
+      "se_piorar": "Guardar recibos e pedir reclamação formal."
     }
   ],
-  "visao_contraria": "O El Niño aumenta o risco, mas não decide a chuva em cada distrito. A colheita de 2026 foi forte, o solo está húmido no Centro e no Sul e a chuva de Janeiro ainda pode salvar a sementeira.",
+  "visao_contraria": "Com o défice a cair de 7,0% para 4,6% e a receita a subir 10,3%, o Estado pode ganhar folga para pagar. Um acordo com o FMI melhoraria tudo depressa.",
   "nao_sabemos": [
-    "Quanto dos 27 mil milhões de meticais do plano de mitigação vai para sementes.",
-    "Como se somam o plano de 27 mil milhões e o de contingência de 39,8 mil milhões.",
-    "Os preços de milho de Dezembro por cidade ainda não foram publicados."
+    "O calendário exacto de pagamentos do plano a fornecedores ainda não foi publicado.",
+    "O valor do programa do FMI ainda não foi anunciado."
   ],
-  "sinal": "Chuva acumulada abaixo de 60% do normal até 15 de Janeiro de 2027",
+  "sinal": "Acordo técnico do FMI até 31 de Janeiro e execução da despesa no primeiro trimestre.",
   "confianca": "media",
-  "base_confianca": "FEWS NET, Banco Mundial, Setsan e plano do Governo; precedente de 2015/16 com FAO e FEWS NET; sem preços de milho por cidade de Dezembro; preço de 25 MT/kg é exemplo.",
+  "base_confianca": "Números do Orçamento via Lusa/Observador; dívida a fornecedores e execução de 2026 vistas só em resumos de pesquisa; probabilidades são estimativas.",
   "textos": {
-    "whatsapp": "*EL NIÑO E O MILHO*\nVai faltar milho em 2027 se a chuva continuar fraca? A FEWS NET prevê chuva abaixo da média no Sul e no Centro de Dezembro a Fevereiro, e o Banco Mundial dá 98% de probabilidade de o El Niño durar até ao início de 2027. A Setsan projecta 1,8 milhões de pessoas em insegurança alimentar aguda até Março.\n\n*O QUE ACONTECEU ANTES*\nEm 2015/16, o último El Niño forte, a colheita de cereais ficou 25% abaixo da média de cinco anos, segundo a FAO. Entre Dezembro de 2015 e Janeiro de 2016 o milho subiu 34% em média e 82% em Maputo, segundo a FEWS NET.\n\n*A CONTA*\nUma família de cinco que compra 60 quilos de milho por mês a 25 meticais o quilo (valor de exemplo) gasta 1500 meticais. Com a subida de 34%, paga 2010. Com a de Maputo, 2730.\n\n*TRÊS CAMINHOS*\nMelhora, 15%: a chuva de Janeiro chega a mais de 80% do normal, a sementeira recupera e o milho sobe até 10% até Abril.\nFica igual, 50%: a falha no Sul e no Centro é parcial e o milho da África do Sul e da Zâmbia enche o mercado. O preço sobe 10% a 25% de Janeiro a Março.\nPiora, 35%: a sementeira seca e sem chuva até meados de Janeiro. É preciso semear de novo, a falta de semente alarga a quebra e o milho sobe 30% a 80% no Sul até Abril.\n\n*O QUE OBSERVAR*\nChuva abaixo de 60% do normal até 15 de Janeiro e subida de mais de 10% num mês no milho de Maputo e Gaza apontam para o pior caminho.\n\n*DIRECÇÃO*\nAgricultores: semear cedo com sementes de ciclo curto e pedir o kit de insumos no distrito. Famílias: comprar aos poucos, comparar dois mercados e guardar um mês de reserva. Comerciantes: encomendar cedo e fixar preços por escrito.\n\nA outra visão: a colheita de 2026 foi forte e a chuva de Janeiro ainda pode salvar a sementeira.\n\nPartilhe com quem semeia ou vende milho na sua zona.",
-    "instagram": "Vai faltar milho em 2027? Com El Niño forte, o milho pode subir de 10% a 80% até Abril, conforme a chuva de Janeiro. Em 2015/16 subiu 34% em dois meses. Semeie cedo, compre aos poucos e guarde um mês de reserva. #Moçambique #Agricultura",
-    "facebook": "Vai faltar milho em 2027 se a chuva continuar fraca?\n\nA FEWS NET prevê chuva abaixo da média no Sul e no Centro entre Dezembro e Fevereiro. O Banco Mundial diz que há 98% de probabilidade de o El Niño durar até ao início de 2027.\n\nEm 2015/16, no último El Niño forte, o milho subiu 34% em média em dois meses e 82% em Maputo, segundo a FEWS NET.\n\nA conta de uma família de cinco: 60 quilos de milho por mês a 25 meticais (valor de exemplo) custam 1500. Com 34% a mais, 2010. Com 82% a mais, 2730.\n\nVemos três caminhos. Melhora, 15%: a chuva de Janeiro chega e o milho sobe pouco. Fica igual, 50%: a falha é parcial e o milho da região enche o mercado, com subida de 10% a 25%. Piora, 35%: a sementeira seca, tem de se semear de novo e o milho sobe 30% a 80% no Sul.\n\nA outra visão: a colheita de 2026 foi forte e o solo está húmido no Centro e no Sul.\n\nDirecção principal: semear cedo com sementes de ciclo curto, pedir o kit de insumos no distrito e comprar milho aos poucos, guardando um mês de reserva.\n\n#Moçambique #Agricultura",
-    "linkedin": "O milho de 2027 depende da chuva de Janeiro\n\nA FEWS NET prevê chuva abaixo da média no Sul e no Centro de Moçambique de Dezembro a Fevereiro. O Banco Mundial dá 98% de probabilidade de o El Niño durar até ao início de 2027. A Setsan projecta 1,8 milhões de pessoas em insegurança alimentar aguda até Março, e o PAM precisa de 80 milhões de dólares.\n\nO precedente é 2015/16. A FAO registou uma colheita de cereais 25% abaixo da média de cinco anos, e a FEWS NET mediu uma subida de 34% no milho entre Dezembro e Janeiro, com 82% em Maputo. Hoje há diferenças: a colheita de 2026 foi forte, o solo do Centro e do Sul tem humidade e a África do Sul e a Zâmbia tiveram boas safras.\n\nPara um comerciante ou uma PME, a conta é simples. Um compromisso de 60 quilos de milho por mês a 25 meticais custa 1500 meticais. Com 34% a mais, custa 2010; com 82%, 2730.\n\nEstimamos três caminhos. Melhora, 15%: a chuva de Janeiro passa de 80% do normal. Fica igual, 50%: a falha é parcial e o milho regional cobre, com subida de 10% a 25% até Março. Piora, 35%: a sementeira seca, é preciso semear de novo e o milho sobe 30% a 80% no Sul até Abril.\n\nDirecção: negociar cedo com fornecedores regionais, fixar preços por escrito, cortar margem antes de subir preço de repente e acompanhar o milho em Maputo e Gaza. Uma subida de mais de 10% num mês, ou chuva abaixo de 60% do normal até 15 de Janeiro, indica o pior caminho.\n\nO Governo apresentou a 5 de Novembro um plano de cerca de 27 mil milhões de meticais, com kits de insumos para mais de 185 mil famílias. A decisão que conta agora é a data de entrega dos kits, antes da sementeira de Janeiro.\n\n#Moçambique #Agricultura #ElNiño"
+    "whatsapp": "*ORÇAMENTO DE 2027*\n\nO Estado vai gastar mais em salários e menos em obras. Quem lhe vende vai ser pago a tempo?\n\n*O QUE SE SABE*\nO Parlamento aprovou a 10 de Dezembro um Orçamento de 511.162 milhões de meticais, com receita de 427.750 milhões e défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento. O Estado deve cerca de 81 mil milhões a fornecedores e prometeu pagar em cinco anos.\n\n*O QUE ACONTECEU ANTES*\nAté Setembro de 2026, a receita subiu 10,3%, mas o Estado só executou 55% da despesa aprovada. Quando a caixa aperta, adia-se o que se pode adiar: obras e pagamentos.\n\n*TRÊS CAMINHOS*\nAtrasos continuam, 40%: o Estado paga em 9 a 12 meses. Por cada milhão de meticais de contrato, os juros custam 165 a 220 mil.\nPagamento em prestações, 40%: só os fornecedores mais antigos são pagos, com atrasos de 4 a 6 meses. Os juros custam 73 a 110 mil por milhão.\nAcordo com o FMI e dinheiro externo, 20%: atrasos de 1 a 3 meses e juros de 18 a 55 mil por milhão.\n\n*A CONTA*\nUma PME vende ao Estado por um milhão de meticais, com margem de 15%, ou 150 mil. Se pedir crédito a 22% ao ano e esperar seis meses, paga 110 mil de juros. Se esperar um ano, paga 220 mil e fica com prejuízo.\n\n*DIRECÇÃO*\nQuem vende ao Estado deve pôr os juros no preço, pedir adiantamento e não depender de um só cliente público. Funcionários podem contar com o bónus de 40%, mas não devem fazer dívidas de curto prazo.\n\n*PRÓXIMA SEMANA*\nO comunicado do FMI deve sair depois de a missão terminar, a 15 de Dezembro. É o primeiro sinal.\n\nPartilhe com quem vende ao Estado.",
+    "instagram": "O Estado deve cerca de 81 mil milhões de meticais a fornecedores e o Orçamento de 2027 gasta 61,2% em salários. Por cada milhão de contrato, um atraso de um ano custa 220 mil em juros a 22%. Ponha os juros no preço e peça adiantamento. Os três cenários estão no site.",
+    "facebook": "Orçamento de 2027: o Estado paga a quem lhe vende?\n\nO Parlamento aprovou a 10 de Dezembro um Orçamento de 511.162 milhões de meticais, com défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento e o investimento público fica em cerca de 79,6 mil milhões, menos de um quinto do total.\n\nO Estado deve cerca de 81 mil milhões de meticais a fornecedores e quer pagar em cinco anos. Até Setembro de 2026, a receita subiu 10,3%, mas só 55% da despesa aprovada foi executada.\n\nVemos três caminhos. Com 40%, os atrasos continuam e duram 9 a 12 meses. Com 40%, o Estado paga em prestações, só aos fornecedores mais antigos. Com 20%, um acordo com o FMI traz dinheiro externo e os atrasos baixam para 1 a 3 meses.\n\nUm exemplo: uma PME vende por um milhão de meticais com margem de 150 mil. Se esperar um ano e pagar juros de 22%, perde 220 mil.\n\nDirecção: ponha os juros no preço, peça adiantamento e procure também clientes privados. Se o FMI não anunciar acordo até Janeiro, reduza a dependência do Estado.\n\n#Moçambique #Orçamento",
+    "linkedin": "Orçamento de 2027: o risco para quem vende ao Estado\n\nO Parlamento aprovou a 10 de Dezembro o Orçamento de 2027: receita de 427.750 milhões de meticais, despesa de 511.162 milhões e défice de 4,6% do PIB, abaixo dos 7,0% de 2026. O Governo projecta crescimento de 1,6% e inflação média de 7,0%.\n\nOs salários levam 222.705 milhões de meticais, 61,2% da despesa de funcionamento, e os encargos da dívida mais 13,8%. O investimento público ronda 79,6 mil milhões, menos 21,1% do que em 2026, segundo um deputado da oposição.\n\nO precedente é 2026. Até Setembro, a receita subiu 10,3% e a despesa executada ficou em 55% do aprovado, segundo a Lusa. Ao mesmo tempo, o Estado deve cerca de 81 mil milhões a fornecedores e prometeu pagá-los em cinco anos.\n\nEstimamos 40% para atrasos de 9 a 12 meses, 40% para pagamento em prestações com prioridade aos mais antigos e 20% para uma melhoria depois de um acordo com o FMI. A missão do Fundo termina a 15 de Dezembro.\n\nA conta: num contrato de um milhão com margem de 15%, seis meses de espera financiados a 22% custam 110 mil de juros; um ano custa 220 mil e apaga a margem.\n\nDirecção: quem vende ao Estado deve incluir o custo do atraso no preço, pedir adiantamento e distribuir a carteira de clientes. O sinal a seguir é a execução do primeiro trimestre de 2027: abaixo de 20% da despesa aprovada, o cenário de atrasos ganha força. Se o FMI anunciar acordo até Janeiro, a probabilidade de melhoria sobe.\n\n#Moçambique #Orçamento #PMEs"
   },
   "fontes": [
     {
-      "fonte": "FEWS NET via Lusa/RTP, campanha agrícola 2026/27",
-      "url": "https://www.rtp.pt/noticias/mundo/temperaturas-acima-da-media-e-menos-chuva-ameacam-campanha-agricola-mocambicana_n1777826",
+      "fonte": "Observador/Lusa, Parlamento aprova Orçamento de 2027",
+      "url": "https://observador.pt/2026/12/10/parlamento-mocambicano-aprova-orcamento-para-2027-apesar-de-chumbo-da-oposicao/",
+      "data": "2026-12-10"
+    },
+    {
+      "fonte": "Notícias ao Minuto, despesas com pessoal em 2027",
+      "url": "https://www.noticiasaominuto.com/economia/3097052/despesas-com-pessoal-absorvem-61-2-dos-custos-do-estado-mocambicano-em-2027",
+      "data": "2026-12-10"
+    },
+    {
+      "fonte": "Club of Mozambique, plano para pagar dívida a fornecedores",
+      "url": "https://clubofmozambique.com/news/mozambique-government-announces-plan-to-pay-its-81-3-billion-meticais-debt-to-suppliers-aim/",
+      "data": "2026-10-08"
+    },
+    {
+      "fonte": "Executive Digest/Lusa, execução até Setembro",
+      "url": "https://executivedigest.sapo.pt/?p=834868",
+      "data": "2026-10"
+    },
+    {
+      "fonte": "RTP/Lusa, missão do FMI",
+      "url": "https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822",
       "data": "2026-12"
-    },
-    {
-      "fonte": "Banco Mundial e IASC via RTP, El Niño e colheitas",
-      "url": "http://www.rtp.pt/noticias/economia/banco-mundial-diz-que-el-nino-ameaca-colheitas-em-mocambique-e-seguranca-alimentar_n1781714",
-      "data": "2026-11"
-    },
-    {
-      "fonte": "Setsan via RTP, cheias e El Niño",
-      "url": "https://www.rtp.pt/noticias/mundo/cheias-afetam-mais-de-um-milhao-de-mocambicanos-e-el-nino-ameaca-agravar-situacao_n1782667",
-      "data": "2026-12"
-    },
-    {
-      "fonte": "Governo de Moçambique via AllAfrica, plano de mitigação do El Niño",
-      "url": "https://allafrica.com/stories/202611050335.html",
-      "data": "2026-11-05"
-    },
-    {
-      "fonte": "FEWS NET, boletim de Janeiro de 2016",
-      "url": "https://fews.net/southern-africa/mozambique/key-message-update/january-2016",
-      "data": "2016-01"
-    },
-    {
-      "fonte": "FEWS NET, perspectiva de Fevereiro de 2016",
-      "url": "https://fews.net/southern-africa/mozambique/food-security-outlook/february-2016",
-      "data": "2016-02"
     }
   ],
-  "data": "2026-12-11",
-  "dia_semana": "sexta",
-  "semana": "2026-S50",
+  "data": "2026-12-14",
+  "dia_semana": "segunda",
+  "semana": "2026-S51",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1796993103931
-  }
+  "falhas": []
 }

@@ -1100,5 +1100,29 @@
     "verificar_em": "2027-01-11",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D91",
+    "data": "2026-12-14",
+    "semana": "2026-S51",
+    "publico": "Importadores e PMEs",
+    "accao": "Ter facturas e documentos das importações organizados para a nova plataforma de divisas.",
+    "tema": "divisas",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-15",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D92",
+    "data": "2026-12-14",
+    "semana": "2026-S51",
+    "publico": "Fornecedores do Estado",
+    "accao": "Não contar com pagamentos rápidos em 2027 e negociar prazos por escrito.",
+    "tema": "orcamento_2027",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-15",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]
