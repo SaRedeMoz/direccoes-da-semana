@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-14",
+  "actualizado": "2026-12-15",
   "indicadores": [
     {
       "id": "gasolina",
@@ -932,71 +932,6 @@
   ],
   "direccoes_a_verificar": [
     {
-      "id": "D1",
-      "data": "2026-10-16",
-      "semana": "2026-S42",
-      "publico": "Famílias",
-      "accao": "Planear viagens, comparar preços e guardar recibos de tarifas novas.",
-      "tema": "combustivel",
-      "horizonte": "mes",
-      "verificar_em": "2026-11-16",
-      "resultado": "pendente",
-      "nota": "A taxa dos combustíveis ainda não foi votada.",
-      "verificada_em": "2026-11-16"
-    },
-    {
-      "id": "D2",
-      "data": "2026-10-16",
-      "semana": "2026-S42",
-      "publico": "Transportadores",
-      "accao": "Licenciar a viatura e confirmar a inscrição no subsídio.",
-      "tema": "combustivel",
-      "horizonte": "mes",
-      "verificar_em": "2026-11-16",
-      "resultado": "pendente",
-      "nota": "Sem decisão final sobre o subsídio.",
-      "verificada_em": "2026-11-16"
-    },
-    {
-      "id": "D9",
-      "data": "2026-10-19",
-      "semana": "2026-S43",
-      "publico": "Transportadores e comerciantes",
-      "accao": "Guardar margem para novo aumento do combustível e acompanhar os boletins da ARENE",
-      "tema": "combustivel",
-      "horizonte": "mes",
-      "verificar_em": "2026-11-19",
-      "resultado": "pendente",
-      "nota": "A taxa sobre os combustíveis continua por votar.",
-      "verificada_em": "2026-12-11"
-    },
-    {
-      "id": "D11",
-      "data": "2026-10-20",
-      "semana": "2026-S43",
-      "publico": "Transportadores e comerciantes",
-      "accao": "Guardar margem para novo aumento do combustível e acompanhar os boletins da ARENE.",
-      "tema": "combustivel",
-      "horizonte": "mes",
-      "verificar_em": "2026-11-20",
-      "resultado": "pendente",
-      "nota": "A taxa sobre os combustíveis continua por votar e a ARENE não anunciou novo preço.",
-      "verificada_em": "2026-11-20"
-    },
-    {
-      "id": "D13",
-      "data": "2026-10-21",
-      "semana": "2026-S43",
-      "publico": "Famílias e pequenos negócios",
-      "accao": "Comprar milho e arroz em quantidades pequenas e comparar mercados, porque o milho subiu 10,4% num mês",
-      "tema": "inflacao_precos",
-      "horizonte": "mes",
-      "verificar_em": "2026-11-12",
-      "resultado": "pendente",
-      "nota": "Continuam a faltar preços de milho por cidade.",
-      "verificada_em": "2026-11-24"
-    },
-    {
       "id": "D15",
       "data": "2026-10-22",
       "semana": "2026-S43",
@@ -1005,6 +940,18 @@
       "tema": "combustivel",
       "horizonte": "mes",
       "verificar_em": "2026-11-22",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D18",
+      "data": "2026-10-23",
+      "semana": "2026-S43",
+      "publico": "ONGs e parceiros",
+      "accao": "Concentrar a ajuda nas zonas de maior vulnerabilidade e planear a redução de Janeiro.",
+      "tema": "el_nino",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-15",
       "resultado": "pendente",
       "nota": ""
     },
@@ -1029,6 +976,30 @@
       "tema": "combustivel",
       "horizonte": "mes",
       "verificar_em": "2026-11-30",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D29",
+      "data": "2026-11-02",
+      "semana": "2026-S45",
+      "publico": "Governo e parceiros",
+      "accao": "Fechar o financiamento do PAM para Janeiro antes de 15 de Dezembro",
+      "tema": "el_nino",
+      "horizonte": "trimestre",
+      "verificar_em": "2026-12-15",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D32",
+      "data": "2026-11-03",
+      "semana": "2026-S45",
+      "publico": "PMEs",
+      "accao": "Perguntar na administração do distrito como se pede o FDEL e preparar os documentos antes da aprovação.",
+      "tema": "orcamento_2027",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-15",
       "resultado": "pendente",
       "nota": ""
     },
@@ -1081,6 +1052,18 @@
       "nota": ""
     },
     {
+      "id": "D49",
+      "data": "2026-11-11",
+      "semana": "2026-S46",
+      "publico": "Famílias",
+      "accao": "Guardar reserva de básicos antes de Janeiro, quando o PAM prevê cortes.",
+      "tema": "el_nino",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-15",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
       "id": "D51",
       "data": "2026-11-12",
       "semana": "2026-S46",
@@ -1089,6 +1072,42 @@
       "tema": "inflacao_precos",
       "horizonte": "mes",
       "verificar_em": "2026-12-12",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D52",
+      "data": "2026-11-13",
+      "semana": "2026-S46",
+      "publico": "Agricultores do Centro e do Sul",
+      "accao": "Semear só com chuva instalada, preferir variedades de ciclo curto e comprar sementes cedo",
+      "tema": "el_nino",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-15",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D54",
+      "data": "2026-11-14",
+      "semana": "2026-S46",
+      "publico": "Agricultores",
+      "accao": "Comprar sementes cedo e semear só quando a chuva se instalar",
+      "tema": "el_nino",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-15",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D56",
+      "data": "2026-11-15",
+      "semana": "2026-S46",
+      "publico": "Agricultores",
+      "accao": "Comprar sementes cedo e semear só quando a chuva se instalar",
+      "tema": "el_nino",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-15",
       "resultado": "pendente",
       "nota": ""
     }

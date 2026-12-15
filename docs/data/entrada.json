@@ -1,31 +1,31 @@
 {
   "modo": "diario",
-  "hoje": "2026-12-14",
+  "hoje": "2026-12-15",
   "semana": "2026-S51",
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",
-  "dia_semana": "segunda",
+  "dia_semana": "terca",
   "post_do_dia": "dia",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "imprensa_economica",
-    "internacional"
+    "analise_independente",
+    "regional"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
+    "2026-12-14 (dia): Orçamento de 2027 e os pagamentos do Estado a fornecedores",
     "2026-12-11 (dia): El Niño e o milho de 2027",
     "2026-12-10 (dia): Rovuma LNG: decisão final e receitas do gás",
     "2026-12-09 (bolso): Só 12% dos pequenos negócios são formais, e é isso que trava o crédito",
-    "2026-12-08 (dia): MozJobs: quantos jovens chegam a um emprego",
-    "2026-12-07 (dia): Crédito aos pequenos negócios: o registo como primeiro passo"
+    "2026-12-08 (dia): MozJobs: quantos jovens chegam a um emprego"
   ],
   "ultimas_areas_dia": [
+    "Finanças públicas e impostos",
     "Alimentos e agricultura",
-    "Gás, minas e recursos naturais",
-    "Emprego e trabalho"
+    "Gás, minas e recursos naturais"
   ],
-  "area_sugerida": "Finanças públicas e impostos",
+  "area_sugerida": "Saúde",
   "edicao_anterior": [
     "54.880 deslocados em Cabo Delgado",
     "Chuva fraca ameaça a colheita",
