@@ -1,0 +1,254 @@
+{
+  "tipo": "dia",
+  "area": "Saúde",
+  "tema": "Cólera: o surto de Ancuabe e a época das chuvas",
+  "pergunta": "A cólera vai voltar a espalhar-se nesta época chuvosa?",
+  "facto": {
+    "texto": "As autoridades de saúde declararam um surto de cólera em Ancuabe, em Cabo Delgado, a 26 de Novembro, depois de casos confirmados em laboratório. Na zona, a OCHA aponta ataques e acesso humanitário limitado.",
+    "numeros": [
+      {
+        "valor": "32.869",
+        "legenda": "deslocados até 30 de Novembro"
+      },
+      {
+        "valor": "9.708",
+        "legenda": "casos desde Setembro de 2025"
+      },
+      {
+        "valor": "91",
+        "legenda": "mortes na epidemia passada"
+      }
+    ],
+    "fonte": "OCHA e Direcção Nacional de Saúde Pública, via RTP/Lusa"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "3 Set 2025",
+      "texto": "Começa a epidemia de cólera anterior",
+      "futuro": false
+    },
+    {
+      "data": "29 Nov 2025",
+      "texto": "559 casos acumulados",
+      "futuro": false
+    },
+    {
+      "data": "4 Jan",
+      "texto": "1.721 casos, letalidade de 1,5%",
+      "futuro": false
+    },
+    {
+      "data": "29 Ago",
+      "texto": "9.708 casos e 91 mortes no total",
+      "futuro": false
+    },
+    {
+      "data": "26 Nov",
+      "texto": "Surto declarado em Ancuabe",
+      "futuro": false
+    },
+    {
+      "data": "31 Mar 2027",
+      "texto": "Fim do período de chuvas fortes",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "Setembro de 2025 a Agosto de 2026",
+    "o_que_aconteceu": "A epidemia passou de 559 casos em 29 de Novembro para 1.721 em 4 de Janeiro, chegou a 42 distritos com mais de 100 casos por dia e fechou com 9.708 casos e 91 mortes.",
+    "licao": "Nas primeiras semanas de chuva, os casos podem triplicar em pouco mais de um mês.",
+    "fonte": "RTP, Direcção Nacional de Saúde Pública"
+  },
+  "porque_importa": "A cólera mata sobretudo quem demora a chegar ao tratamento e quem não tem água tratada. As famílias deslocadas do Norte vivem sem água segura e com serviços de saúde sob pressão, e uma época de chuvas pode levar o surto a outros distritos.",
+  "canal": {
+    "passos": [
+      "Deslocados sem água segura",
+      "Surto em Ancuabe",
+      "Casos seguem estradas e mercados",
+      "Unidades sanitárias sobrecarregadas",
+      "Mais mortes e dias sem trabalho"
+    ],
+    "quem_sente": "Famílias deslocadas, agricultores do Norte e bairros sem água canalizada"
+  },
+  "conta": {
+    "titulo": "Quantas mortes por cada tamanho de surto",
+    "pressupostos": "Letalidade de 0,9%, média da epidemia passada, e de 1,5%, a taxa de Janeiro. Casos de cada cenário.",
+    "barras": [
+      {
+        "rotulo": "Contido, 400 casos",
+        "valor": 4,
+        "texto": "4 mortes"
+      },
+      {
+        "rotulo": "Alastra, 2.500 casos",
+        "valor": 23,
+        "texto": "23 a 38 mortes"
+      },
+      {
+        "rotulo": "Grande, 7.000 casos",
+        "valor": 63,
+        "texto": "63 a 105 mortes"
+      }
+    ],
+    "unidade": "mortes",
+    "conclusao": "Cada mil casos a mais custa entre 9 e 15 vidas, por isso a rapidez do tratamento pesa mais que a dimensão do surto."
+  },
+  "cenarios": [
+    {
+      "nome": "Surto contido em Ancuabe",
+      "tipo": "melhora",
+      "probabilidade": 25,
+      "porque_probabilidade": "A epidemia passada alastrou, mas esta época tem chuva abaixo da média e já há equipas no terreno desde 26 de Novembro.",
+      "gatilho": "Menos de 10 distritos com casos até 31 de Dezembro",
+      "o_que_acontece": "Água tratada, cloração de poços e tratamento rápido fecham o surto em Ancuabe antes das chuvas fortes.",
+      "numeros": "Menos de 500 casos e menos de 5 mortes",
+      "quando": "até 31 de Março de 2027",
+      "ganha": "Deslocados e unidades sanitárias",
+      "perde": "Ninguém a curto prazo",
+      "se_acontecer": "Manter a cloração e a vacinação até ao fim das chuvas, sem relaxar a vigilância."
+    },
+    {
+      "nome": "A cólera segue as estradas",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "As duas últimas épocas passaram dos 4.000 casos, mas o surto actual começou mais cedo e com resposta já activa.",
+      "gatilho": "Casos em Pemba, Montepuez ou Nampula até 31 de Janeiro",
+      "o_que_acontece": "Comerciantes e viajantes levam a cólera para outros distritos, e cada um abre um novo foco que o sistema consegue tratar.",
+      "numeros": "1.500 a 4.000 casos e 15 a 60 mortes",
+      "quando": "até 31 de Março de 2027",
+      "ganha": "Quem tem água tratada em casa",
+      "perde": "Bairros sem água canalizada",
+      "se_acontecer": "Reforçar postos de tratamento ao longo das estradas e levar cloro aos mercados."
+    },
+    {
+      "nome": "Epidemia grande nos campos",
+      "tipo": "piora",
+      "probabilidade": 30,
+      "porque_probabilidade": "A epidemia 2025 e 2026 chegou a 9.708 casos, e os ataques impedem acesso humanitário em Ancuabe e Balama.",
+      "gatilho": "Mais de 100 casos por dia no país em Janeiro",
+      "o_que_acontece": "Os deslocados vivem sem água segura e sem acesso de equipas de saúde, e o surto salta para as cidades e para outras províncias.",
+      "numeros": "Mais de 5.000 casos e 45 a 100 mortes",
+      "quando": "até 31 de Março de 2027",
+      "ganha": "Ninguém",
+      "perde": "Deslocados, crianças e idosos",
+      "se_acontecer": "Pedir apoio de emergência e distribuir cloro e sais de rehidratação por campos e bairros."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Distritos com transmissão de cólera no boletim",
+      "limiar": "Mais de 10 distritos",
+      "quando": "até 31 de Dezembro",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Casos diários no país",
+      "limiar": "Mais de 100 por dia",
+      "quando": "durante Janeiro",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Acesso humanitário em Ancuabe e Balama",
+      "limiar": "Equipas a entrar sem interrupção",
+      "quando": "até 31 de Dezembro",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Letalidade nos boletins",
+      "limiar": "Acima de 1,5%",
+      "quando": "durante Janeiro",
+      "aponta_para": "piora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Famílias deslocadas",
+      "saldo": -2,
+      "porque": "sem água segura nem tratamento perto"
+    },
+    {
+      "grupo": "Classe baixa urbana",
+      "saldo": -1,
+      "porque": "bairros sem água canalizada"
+    },
+    {
+      "grupo": "Classe média",
+      "saldo": 0,
+      "porque": "água tratada, mas dias de trabalho perdidos"
+    },
+    {
+      "grupo": "PMEs do Norte",
+      "saldo": -1,
+      "porque": "menos clientes e trabalhadores doentes"
+    },
+    {
+      "grupo": "ONGs e parceiros",
+      "saldo": -1,
+      "porque": "mais custos de emergência e acesso limitado"
+    },
+    {
+      "grupo": "Governo",
+      "saldo": -1,
+      "porque": "pressão sobre o orçamento da saúde"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Famílias",
+      "agora": "Ferver ou tratar a água de beber, lavar as mãos com sabão e ir à unidade sanitária logo que houver diarreia aquosa.",
+      "se_piorar": "Guardar sais de rehidratação e evitar mercados cheios."
+    },
+    {
+      "publico": "ONGs e parceiros",
+      "agora": "Levar cloro e sais de rehidratação aos campos de deslocados antes das chuvas fortes.",
+      "se_piorar": "Pedir fundos de emergência e abrir postos de tratamento."
+    },
+    {
+      "publico": "Governo e distritos",
+      "agora": "Manter vigilância em Ancuabe e nos distritos vizinhos, com tratamento gratuito e rápido.",
+      "se_piorar": "Reforçar a vacinação oral nas zonas com casos."
+    },
+    {
+      "publico": "PMEs e empregadores",
+      "agora": "Garantir água tratada no local de trabalho e dispensa para tratamento.",
+      "se_piorar": "Reduzir deslocações de equipas ao Norte."
+    }
+  ],
+  "visao_contraria": "A chuva abaixo da média prevista pode trazer menos cheias e menos casos que na época passada, e a resposta começou logo depois de declarado o surto. Mas a seca também empurra as pessoas para fontes sujas.",
+  "nao_sabemos": [
+    "O número de casos do surto de Ancuabe ainda não foi publicado em boletim oficial.",
+    "Ainda não se sabe se haverá nova campanha de vacinação oral antes de Janeiro."
+  ],
+  "sinal": "Casos diários no país acima de 100 em Janeiro",
+  "confianca": "media",
+  "base_confianca": "Números da epidemia passada vêm do boletim da DNSP via RTP; o surto de Ancuabe tem só uma fonte (OCHA via RTP) e sem casos publicados.",
+  "textos": {
+    "whatsapp": "*CÓLERA: A ÉPOCA CHUVOSA COMEÇA COM UM SURTO NOVO*\n\nAs autoridades de saúde declararam um surto de cólera em Ancuabe, em Cabo Delgado, a 26 de Novembro. Ancuabe está entre os distritos onde a OCHA aponta ataques e acesso humanitário limitado. A OCHA conta 32.869 pessoas deslocadas em Namuno, Balama e Montepuez até 30 de Novembro.\n\n*O QUE JÁ SE VIU*\nA epidemia anterior começou a 3 de Setembro de 2025. Tinha 559 casos a 29 de Novembro e 1.721 a 4 de Janeiro, três vezes mais em cinco semanas. No pico, no início de 2026, 42 distritos tinham transmissão e passaram os 100 casos por dia. Até 29 de Agosto de 2026 foram 9.708 casos e 91 mortes, segundo a Direcção Nacional de Saúde Pública.\n\n*TRÊS CAMINHOS ATÉ MARÇO*\nContido, 25%: Ancuabe fecha o surto com água tratada e tratamento rápido, menos de 500 casos até 31 de Março.\nAlastra, 45%: a cólera segue estradas e mercados e chega a 1.500 a 4.000 casos.\nEpidemia grande, 30%: o surto salta dos campos de deslocados para Pemba e Nampula e passa os 5.000 casos, com 45 a 100 mortes.\n\n*A CONTA*\nCom letalidade de 0,9%, como na epidemia passada, 5.000 casos dão 45 mortes. Com 1,5%, a taxa de Janeiro, 7.000 casos dão 105.\n\n*O QUE FAZER*\nFerver ou tratar a água de beber, lavar as mãos com sabão e ir à unidade sanitária logo que houver diarreia aquosa. Quem trabalha com deslocados deve levar cloro e sais de rehidratação antes das chuvas fortes.\n\n*A OUTRA VISÃO*\nCom chuva abaixo da média prevista, pode haver menos cheias e menos casos. Mas a falta de água também empurra as pessoas para fontes sujas.\n\n*SINAIS*\nMais de 100 casos por dia no país em Janeiro aponta para o cenário grande. Menos de 10 distritos com casos até 31 de Dezembro aponta para o contido.\n\nPartilhe com quem vive perto de uma zona afectada.",
+    "instagram": "Surto de cólera em Ancuabe desde 26 de Novembro. Na época passada, os casos triplicaram em cinco semanas, de 559 para 1.721. Ferva ou trate a água, lave as mãos e vá à unidade sanitária à primeira diarreia aquosa. #Moçambique #Saúde",
+    "facebook": "Há um surto de cólera novo em Ancuabe, em Cabo Delgado, declarado a 26 de Novembro. A zona sofre ataques e a OCHA diz que o acesso das equipas humanitárias é limitado. Em Namuno, Balama e Montepuez, 32.869 pessoas estavam deslocadas a 30 de Novembro.\n\nNa época passada, a cólera começou a 3 de Setembro de 2025. Em Novembro tinha 559 casos, em Janeiro já eram 1.721. Até Agosto de 2026 foram 9.708 casos e 91 mortes, segundo a Direcção Nacional de Saúde Pública.\n\nO que pode acontecer até 31 de Março: o surto fica contido, com menos de 500 casos (25%); alastra por estradas e mercados, com 1.500 a 4.000 casos (45%); ou torna-se uma epidemia grande, com mais de 5.000 casos e 45 a 100 mortes (30%).\n\nA conta é simples: com 0,9% de mortes entre os doentes, 5.000 casos dão 45 mortes.\n\nO que fazer já: ferver ou tratar a água de beber, lavar as mãos com sabão e ir à unidade sanitária logo que houver diarreia aquosa. Se o caso aumentar na zona, não espere em casa.\n\n#Moçambique #Saúde",
+    "linkedin": "Cólera em Moçambique: o que a epidemia passada ensina sobre a época que começa\n\nA 26 de Novembro, as autoridades de saúde declararam um surto de cólera em Ancuabe, em Cabo Delgado, onde a OCHA aponta ataques e limites ao acesso humanitário. Em Namuno, Balama e Montepuez, 32.869 pessoas estavam deslocadas a 30 de Novembro.\n\nO precedente é recente. A epidemia que começou a 3 de Setembro de 2025 tinha 559 casos a 29 de Novembro e 1.721 a 4 de Janeiro. No pico, 42 distritos tinham transmissão e os casos passaram os 100 por dia. Até 29 de Agosto de 2026 somaram-se 9.708 casos e 91 mortes, 0,9% dos doentes, segundo a Direcção Nacional de Saúde Pública. Nampula teve 3.986 casos, Tete 2.974 e Sofala 1.076.\n\nTrês cenários até 31 de Março de 2027. Contido, 25%: menos de 500 casos, com água tratada e tratamento rápido. Alastra, 45%: 1.500 a 4.000 casos, pelas estradas e mercados. Epidemia grande, 30%: mais de 5.000 casos e 45 a 100 mortes, se o surto chegar a campos de deslocados e a cidades. A epidemia passada foi maior do que a anterior, de 2024 e 2025, que teve 4.420 casos e 64 mortes, e por isso o cenário grande pesa 30%.\n\nDirecção: ONGs e distritos devem pré-posicionar cloro e sais de rehidratação antes das chuvas fortes. Empresas com trabalhadores no Norte devem garantir água tratada e dias de dispensa para tratamento. Famílias devem ferver a água e procurar a unidade sanitária à primeira diarreia aquosa.\n\nO sinal que decide é o número de casos diários em Janeiro: acima de 100, o cenário grande ganha força.\n\n#Moçambique #Saúde"
+  },
+  "fontes": [
+    {
+      "fonte": "RTP/Lusa: Epidemia de cólera com mais de 9.700 infectados e 91 mortos",
+      "url": "https://www.rtp.pt/noticias/mundo/epidemia-de-colera-em-mocambique-com-mais-de-9700-infetados-e-91-mortos-num-ano_n1762897",
+      "data": "2026-09"
+    },
+    {
+      "fonte": "RTP/OCHA: Quase 33 mil pessoas fugiram de ataques em Cabo Delgado",
+      "url": "https://www.rtp.pt/noticias/mundo/quase-33-mil-pessoas-fugiram-de-ataques-em-cabo-delgado-em-15-dias_n1782828",
+      "data": "2026-12-14"
+    },
+    {
+      "fonte": "RTP: Surto de cólera com quase 1.200 casos num mês",
+      "url": "https://www.rtp.pt/noticias/mundo/surto-de-colera-em-mocambique-com-quase-1200-casos-num-mes-e-letalidade-a-subir_n1708361",
+      "data": "2026-01"
+    }
+  ],
+  "data": "2026-12-15",
+  "dia_semana": "terca",
+  "semana": "2026-S51",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

@@ -707,7 +707,7 @@
   },
   {
     "id": "fmi",
-    "nome": "Novo programa do FMI",
+    "nome": "Programa do FMI",
     "estado": "activo",
     "inicio": "2026-11-26",
     "historial": [
@@ -728,6 +728,12 @@
         "semana": "2026-S50",
         "resumo": "A missão do FMI está em Maputo até 15 de Dezembro e a decisão do conselho ainda não foi anunciada. O valor do programa não foi divulgado.",
         "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
+      },
+      {
+        "data": "2026-12-15",
+        "semana": "2026-S51",
+        "resumo": "A missão do FMI em Maputo termina a 15 de Dezembro, e o acordo ao nível dos técnicos ainda não foi anunciado. O Governo esperava uma decisão na primeira quinzena de Dezembro.",
+        "direccao": "Contar com crédito caro até haver acordo."
       }
     ]
   },
@@ -824,6 +830,20 @@
         "semana": "2026-S51",
         "resumo": "O Banco de Moçambique testa a partir de 15 de Dezembro uma plataforma que segue as divisas em tempo real, primeiro com exportadores e depois com importadores.",
         "direccao": "Importadores devem ter a documentação das compras em ordem."
+      }
+    ]
+  },
+  {
+    "id": "saude",
+    "nome": "Saúde e cólera",
+    "estado": "activo",
+    "inicio": "2026-12-15",
+    "historial": [
+      {
+        "data": "2026-12-15",
+        "semana": "2026-S51",
+        "resumo": "A cólera foi declarada em Ancuabe a 26 de Novembro, no meio de ataques que fizeram fugir quase 33 mil pessoas em 15 dias. O Governo prometeu cumprir o co-financiamento do Fundo Global em 2027 a 2029.",
+        "direccao": "Ferver ou tratar a água e ir cedo à unidade sanitária com diarreia."
       }
     ]
   }

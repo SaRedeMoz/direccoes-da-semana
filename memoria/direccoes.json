@@ -222,7 +222,8 @@
     "horizonte": "mes",
     "verificar_em": "2026-12-15",
     "resultado": "pendente",
-    "nota": ""
+    "nota": "Sem notícia de financiamento do PAM para Janeiro até hoje.",
+    "verificada_em": "2026-12-15"
   },
   {
     "id": "D19",
@@ -360,7 +361,8 @@
     "horizonte": "trimestre",
     "verificar_em": "2026-12-15",
     "resultado": "pendente",
-    "nota": ""
+    "nota": "Sem notícia de financiamento do PAM para Janeiro até hoje.",
+    "verificada_em": "2026-12-15"
   },
   {
     "id": "D30",
@@ -1120,6 +1122,30 @@
     "publico": "Fornecedores do Estado",
     "accao": "Não contar com pagamentos rápidos em 2027 e negociar prazos por escrito.",
     "tema": "orcamento_2027",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-15",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D93",
+    "data": "2026-12-15",
+    "semana": "2026-S51",
+    "publico": "Famílias em zonas com cólera",
+    "accao": "Ferver ou tratar a água e ir cedo à unidade sanitária se houver diarreia",
+    "tema": "saude",
+    "horizonte": "semana",
+    "verificar_em": "2026-12-22",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D94",
+    "data": "2026-12-15",
+    "semana": "2026-S51",
+    "publico": "Governo e parceiros",
+    "accao": "Fechar o co-financiamento do Fundo Global e o plano de saúde para 2027",
+    "tema": "saude",
     "horizonte": "trimestre",
     "verificar_em": "2027-03-15",
     "resultado": "pendente",

@@ -53,3 +53,4 @@
 - 2026-12-11 (2026-S50): As páginas do Club of Mozambique devolvem 403 e muitas notícias da Lusa chegam sem data, por isso a OCHA e o The Defense Post serviram de base datada.
 - 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido.
 - 2026-12-14 (2026-S51): As pesquisas por data trazem pouco material de 12 e 13 de Dezembro; o Observador e o O País deram a base datada.
+- 2026-12-15 (2026-S51): As pesquisas por data trazem pouco de 14 e 15 de Dezembro e vários artigos vêm sem ano, por isso só entram os que têm data clara.

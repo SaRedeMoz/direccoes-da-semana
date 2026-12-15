@@ -816,15 +816,9 @@
     },
     {
       "id": "fmi",
-      "nome": "Novo programa do FMI",
+      "nome": "Programa do FMI",
       "desde": "2026-11-26",
       "ultimos": [
-        {
-          "data": "2026-11-26",
-          "semana": "2026-S48",
-          "resumo": "A decisão prevista para Novembro passou para a primeira quinzena de Dezembro, por trâmites internos do FMI, segundo o Governo. As equipas técnicas já fecharam os principais entendimentos.",
-          "direccao": "Acompanhar o comunicado do FMI e proteger a folga de tesouraria até Janeiro."
-        },
         {
           "data": "2026-12-08",
           "semana": "2026-S50",
@@ -836,6 +830,12 @@
           "semana": "2026-S50",
           "resumo": "A missão do FMI está em Maputo até 15 de Dezembro e a decisão do conselho ainda não foi anunciada. O valor do programa não foi divulgado.",
           "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
+        },
+        {
+          "data": "2026-12-15",
+          "semana": "2026-S51",
+          "resumo": "A missão do FMI em Maputo termina a 15 de Dezembro, e o acordo ao nível dos técnicos ainda não foi anunciado. O Governo esperava uma decisão na primeira quinzena de Dezembro.",
+          "direccao": "Contar com crédito caro até haver acordo."
         }
       ]
     },
@@ -928,6 +928,19 @@
           "direccao": "Importadores devem ter a documentação das compras em ordem."
         }
       ]
+    },
+    {
+      "id": "saude",
+      "nome": "Saúde e cólera",
+      "desde": "2026-12-15",
+      "ultimos": [
+        {
+          "data": "2026-12-15",
+          "semana": "2026-S51",
+          "resumo": "A cólera foi declarada em Ancuabe a 26 de Novembro, no meio de ataques que fizeram fugir quase 33 mil pessoas em 15 dias. O Governo prometeu cumprir o co-financiamento do Fundo Global em 2027 a 2029.",
+          "direccao": "Ferver ou tratar a água e ir cedo à unidade sanitária com diarreia."
+        }
+      ]
     }
   ],
   "direccoes_a_verificar": [
@@ -953,7 +966,8 @@
       "horizonte": "mes",
       "verificar_em": "2026-12-15",
       "resultado": "pendente",
-      "nota": ""
+      "nota": "Sem notícia de financiamento do PAM para Janeiro até hoje.",
+      "verificada_em": "2026-12-15"
     },
     {
       "id": "D20",
@@ -989,7 +1003,8 @@
       "horizonte": "trimestre",
       "verificar_em": "2026-12-15",
       "resultado": "pendente",
-      "nota": ""
+      "nota": "Sem notícia de financiamento do PAM para Janeiro até hoje.",
+      "verificada_em": "2026-12-15"
     },
     {
       "id": "D32",
@@ -1116,16 +1131,16 @@
     "confirmada": 1,
     "parcial": 15,
     "nao_confirmada": 1,
-    "pendente": 75
+    "pendente": 77
   },
   "ultimas_licoes": [
-    "- 2026-12-06 (2026-S49): Os artigos do Club of Mozambique estavam bloqueados à leitura completa e só os títulos foram confirmados.",
     "- 2026-12-07 (2026-S50): As páginas diárias do Club of Mozambique e da Lusa nem sempre abrem; os comunicados do Governo e do Diário Económico são a base mais estável.",
     "- 2026-12-08 (2026-S50): As páginas do Club of Mozambique devolvem erro 403 e a pesquisa de terça trouxe pouco material datado de 7 e 8 de Dezembro.",
     "- 2026-12-09 (2026-S50): O RTP traz números do PAM e da Setsan sem data exacta, por isso só entram os que têm fonte clara.",
     "- 2026-12-10 (2026-S50): Os parceiros do Rovuma já trocaram a meta de Setembro por antes do fim de 2026, por isso as datas de decisão devem ser lidas como metas.",
     "- 2026-12-11 (2026-S50): As páginas do Club of Mozambique devolvem 403 e muitas notícias da Lusa chegam sem data, por isso a OCHA e o The Defense Post serviram de base datada.",
     "- 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido.",
-    "- 2026-12-14 (2026-S51): As pesquisas por data trazem pouco material de 12 e 13 de Dezembro; o Observador e o O País deram a base datada."
+    "- 2026-12-14 (2026-S51): As pesquisas por data trazem pouco material de 12 e 13 de Dezembro; o Observador e o O País deram a base datada.",
+    "- 2026-12-15 (2026-S51): As pesquisas por data trazem pouco de 14 e 15 de Dezembro e vários artigos vêm sem ano, por isso só entram os que têm data clara."
   ]
 }
