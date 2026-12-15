@@ -11,9 +11,9 @@
       "em": "2026-12-15T17:26:54.492Z"
     },
     "design": {
-      "estado": "a trabalhar",
-      "msg": "Slides",
-      "em": "2026-12-15T17:26:56.258Z"
+      "estado": "pronto",
+      "msg": "Capa e slides",
+      "em": "2026-12-15T17:27:10.659Z"
     },
     "editor": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-15T17:27:10.659Z",
+      "agente": "design",
+      "msg": "Capa e slides"
+    },
     {
       "em": "2026-12-15T17:26:56.258Z",
       "agente": "design",
@@ -221,14 +226,9 @@
       "em": "2026-12-11T12:43:51.781Z",
       "agente": "editor",
       "msg": "Edição versão 5 montada"
-    },
-    {
-      "em": "2026-12-11T12:43:51.781Z",
-      "agente": "editor",
-      "msg": "Direcção do Dia: El Niño e o milho de 2027"
     }
   ],
-  "actualizado": "2026-12-15T17:26:56.258Z",
+  "actualizado": "2026-12-15T17:27:10.659Z",
   "semana": "2026-S51",
   "dia": "2026-12-15",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",
