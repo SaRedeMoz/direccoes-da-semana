@@ -1,9 +1,9 @@
 {
   "estagios": {
     "fontes": {
-      "estado": "a trabalhar",
-      "msg": "A pesquisar notícias de 14 e 15 de Dezembro",
-      "em": "2026-12-15T17:25:57.012Z"
+      "estado": "pronto",
+      "msg": "3 notícias novas, sem indicadores novos",
+      "em": "2026-12-15T17:26:38.337Z"
     },
     "analise": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-15T17:26:38.337Z",
+      "agente": "fontes",
+      "msg": "3 notícias novas, sem indicadores novos"
+    },
     {
       "em": "2026-12-15T17:25:57.012Z",
       "agente": "fontes",
@@ -221,14 +226,9 @@
       "em": "2026-12-11T12:43:04.612Z",
       "agente": "design",
       "msg": "Capa e 5 notícias"
-    },
-    {
-      "em": "2026-12-11T12:43:03.191Z",
-      "agente": "analise",
-      "msg": "Memória gravada"
     }
   ],
-  "actualizado": "2026-12-15T17:25:57.012Z",
+  "actualizado": "2026-12-15T17:26:38.337Z",
   "semana": "2026-S51",
   "dia": "2026-12-15",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",
