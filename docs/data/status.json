@@ -1,9 +1,9 @@
 {
   "estagios": {
     "fontes": {
-      "estado": "a trabalhar",
-      "msg": "A pesquisar preços e notícias do bolso",
-      "em": "2026-12-16T10:30:06.455Z"
+      "estado": "pronto",
+      "msg": "Sem preços novos por cidade; pouca novidade datada",
+      "em": "2026-12-16T10:31:22.786Z"
     },
     "analise": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-16T10:31:22.786Z",
+      "agente": "fontes",
+      "msg": "Sem preços novos por cidade; pouca novidade datada"
+    },
     {
       "em": "2026-12-16T10:30:06.455Z",
       "agente": "fontes",
@@ -221,14 +226,9 @@
       "em": "2026-12-12T12:51:39.220Z",
       "agente": "editor",
       "msg": "Edição de 12 de Dezembro actualizada"
-    },
-    {
-      "em": "2026-12-12T12:51:37.804Z",
-      "agente": "design",
-      "msg": "Edição de 12 de Dezembro actualizada"
     }
   ],
-  "actualizado": "2026-12-16T10:30:06.455Z",
+  "actualizado": "2026-12-16T10:31:22.786Z",
   "semana": "2026-S51",
   "dia": "2026-12-16",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",
