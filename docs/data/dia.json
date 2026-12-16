@@ -1,306 +1,326 @@
 {
-  "tipo": "dia",
-  "area": "Saúde",
-  "tema": "Cólera: o surto de Ancuabe e a época das chuvas",
-  "pergunta": "A cólera vai voltar a espalhar-se nesta época chuvosa?",
-  "facto": {
-    "texto": "As autoridades de saúde declararam um surto de cólera em Ancuabe, em Cabo Delgado, a 26 de Novembro, depois de casos confirmados em laboratório. Na zona, a OCHA aponta ataques e acesso humanitário limitado.",
-    "numeros": [
-      {
-        "valor": "32.869",
-        "legenda": "deslocados até 30 de Novembro"
-      },
-      {
-        "valor": "9.708",
-        "legenda": "casos desde Setembro de 2025"
-      },
-      {
-        "valor": "91",
-        "legenda": "mortes na epidemia passada"
-      }
-    ],
-    "fonte": "OCHA e Direcção Nacional de Saúde Pública, via RTP/Lusa"
-  },
-  "linha_do_tempo": [
+  "tipo": "bolso",
+  "titulo": "O Seu Bolso",
+  "manchete": "O Orçamento de 2027 conta com preços a subir 7%: o que isso custa à família",
+  "resumo": "O Parlamento aprovou a 10 de Dezembro um Orçamento que prevê inflação média de 7,0% em 2027, contra 6,32% em Outubro. Com o Brent a 93 dólares e a chuva abaixo da média até Fevereiro, a comida e o transporte são o que mais pesa.",
+  "indicadores": [
+    "inflacao",
+    "mimo",
+    "brent",
+    "gasoleo"
+  ],
+  "comparar": [
+    "chapa",
+    "inflacao"
+  ],
+  "regioes": [
     {
-      "data": "3 Set 2025",
-      "texto": "Começa a epidemia de cólera anterior",
-      "futuro": false
+      "regiao": "maputo",
+      "destaque": "O chapa mantém-se a 15 meticais, segundo a Lusa, e a folga das compensações acaba em Fevereiro.",
+      "direccao": "Pague a tarifa afixada e guarde folga para o transporte depois de Fevereiro."
     },
     {
-      "data": "29 Nov 2025",
-      "texto": "559 casos acumulados",
-      "futuro": false
+      "regiao": "beira",
+      "destaque": "A previsão é de chuva abaixo da média no Centro, o que pode encarecer o milho e as hortícolas.",
+      "direccao": "Compare preços em dois mercados e compre básicos aos poucos antes das festas."
     },
     {
-      "data": "4 Jan",
-      "texto": "1.721 casos, letalidade de 1,5%",
-      "futuro": false
-    },
-    {
-      "data": "29 Ago",
-      "texto": "9.708 casos e 91 mortes no total",
-      "futuro": false
-    },
-    {
-      "data": "26 Nov",
-      "texto": "Surto declarado em Ancuabe",
-      "futuro": false
-    },
-    {
-      "data": "31 Mar 2027",
-      "texto": "Fim do período de chuvas fortes",
-      "futuro": true
+      "regiao": "nampula",
+      "destaque": "A tarifa do chapa foi aprovada em 20 meticais em Maio, segundo a Rádio Moçambique, e o Norte tem surto de cólera em Ancuabe.",
+      "direccao": "Ferva ou trate a água de beber e guarde dinheiro para o transporte até ao mercado."
     }
   ],
-  "precedente": {
-    "quando": "Setembro de 2025 a Agosto de 2026",
-    "o_que_aconteceu": "A epidemia passou de 559 casos em 29 de Novembro para 1.721 em 4 de Janeiro, chegou a 42 distritos com mais de 100 casos por dia e fechou com 9.708 casos e 91 mortes.",
-    "licao": "Nas primeiras semanas de chuva, os casos podem triplicar em pouco mais de um mês.",
-    "fonte": "RTP, Direcção Nacional de Saúde Pública"
-  },
-  "porque_importa": "A cólera mata sobretudo quem demora a chegar ao tratamento e quem não tem água tratada. As famílias deslocadas do Norte vivem sem água segura e com serviços de saúde sob pressão, e uma época de chuvas pode levar o surto a outros distritos.",
-  "canal": {
-    "passos": [
-      "Deslocados sem água segura",
-      "Surto em Ancuabe",
-      "Casos seguem estradas e mercados",
-      "Unidades sanitárias sobrecarregadas",
-      "Mais mortes e dias sem trabalho"
-    ],
-    "quem_sente": "Famílias deslocadas, agricultores do Norte e bairros sem água canalizada"
-  },
-  "conta": {
-    "titulo": "Quantas mortes por cada tamanho de surto",
-    "pressupostos": "Letalidade de 0,9%, média da epidemia passada, e de 1,5%, a taxa de Janeiro. Casos de cada cenário.",
-    "barras": [
-      {
-        "rotulo": "Contido, 400 casos",
-        "valor": 4,
-        "texto": "4 mortes"
-      },
-      {
-        "rotulo": "Alastra, 2.500 casos",
-        "valor": 23,
-        "texto": "23 a 38 mortes"
-      },
-      {
-        "rotulo": "Grande, 7.000 casos",
-        "valor": 63,
-        "texto": "63 a 105 mortes"
-      }
-    ],
-    "unidade": "mortes",
-    "conclusao": "Cada mil casos a mais custa entre 9 e 15 vidas, por isso a rapidez do tratamento pesa mais que a dimensão do surto."
-  },
-  "cenarios": [
+  "o_que_mudou": [
     {
-      "nome": "Surto contido em Ancuabe",
-      "tipo": "melhora",
-      "probabilidade": 25,
-      "porque_probabilidade": "A epidemia passada alastrou, mas esta época tem chuva abaixo da média e já há equipas no terreno desde 26 de Novembro.",
-      "gatilho": "Menos de 10 distritos com casos até 31 de Dezembro",
-      "o_que_acontece": "Água tratada, cloração de poços e tratamento rápido fecham o surto em Ancuabe antes das chuvas fortes.",
-      "numeros": "Menos de 500 casos e menos de 5 mortes",
-      "quando": "até 31 de Março de 2027",
-      "ganha": "Deslocados e unidades sanitárias",
-      "perde": "Ninguém a curto prazo",
-      "se_acontecer": "Manter a cloração e a vacinação até ao fim das chuvas, sem relaxar a vigilância."
+      "titulo": "Orçamento prevê inflação de 7,0%",
+      "explicacao": "O Governo conta com preços a subir em média 7,0% em 2027, contra 6,32% em Outubro, segundo o INE.",
+      "canal": "Preços sobem, o salário compra menos, sobra menos no fim do mês"
     },
     {
-      "nome": "A cólera segue as estradas",
-      "tipo": "fica_igual",
-      "probabilidade": 45,
-      "porque_probabilidade": "As duas últimas épocas passaram dos 4.000 casos, mas o surto actual começou mais cedo e com resposta já activa.",
-      "gatilho": "Casos em Pemba, Montepuez ou Nampula até 31 de Janeiro",
-      "o_que_acontece": "Comerciantes e viajantes levam a cólera para outros distritos, e cada um abre um novo foco que o sistema consegue tratar.",
-      "numeros": "1.500 a 4.000 casos e 15 a 60 mortes",
-      "quando": "até 31 de Março de 2027",
-      "ganha": "Quem tem água tratada em casa",
-      "perde": "Bairros sem água canalizada",
-      "se_acontecer": "Reforçar postos de tratamento ao longo das estradas e levar cloro aos mercados."
+      "titulo": "Petróleo desce para 93 dólares",
+      "explicacao": "O Brent fechou a 92,94 dólares a 3 de Dezembro, menos que os 115 dólares de fins de Outubro.",
+      "canal": "Petróleo mais barato alivia o gasóleo, mas a taxa dos combustíveis ainda não foi votada"
     },
     {
-      "nome": "Epidemia grande nos campos",
-      "tipo": "piora",
-      "probabilidade": 30,
-      "porque_probabilidade": "A epidemia 2025 e 2026 chegou a 9.708 casos, e os ataques impedem acesso humanitário em Ancuabe e Balama.",
-      "gatilho": "Mais de 100 casos por dia no país em Janeiro",
-      "o_que_acontece": "Os deslocados vivem sem água segura e sem acesso de equipas de saúde, e o surto salta para as cidades e para outras províncias.",
-      "numeros": "Mais de 5.000 casos e 45 a 100 mortes",
-      "quando": "até 31 de Março de 2027",
-      "ganha": "Ninguém",
-      "perde": "Deslocados, crianças e idosos",
-      "se_acontecer": "Pedir apoio de emergência e distribuir cloro e sais de rehidratação por campos e bairros."
+      "titulo": "Cólera em Cabo Delgado",
+      "explicacao": "As autoridades de saúde declararam um surto em Ancuabe a 26 de Novembro, no início da época das chuvas.",
+      "canal": "Água insegura, doença, dias sem trabalho e despesa com saúde"
     }
   ],
-  "sinais": [
+  "direccoes": [
     {
-      "o_que": "Distritos com transmissão de cólera no boletim",
-      "limiar": "Mais de 10 distritos",
-      "quando": "até 31 de Dezembro",
-      "aponta_para": "fica_igual"
+      "area": "Compras",
+      "classe": "ambas",
+      "accao": "Com preços a subir cerca de 7%, compre básicos aos poucos e compare dois mercados antes de encher a despensa."
     },
     {
-      "o_que": "Casos diários no país",
-      "limiar": "Mais de 100 por dia",
-      "quando": "durante Janeiro",
-      "aponta_para": "piora"
+      "area": "Poupança",
+      "classe": "media",
+      "accao": "Reserve em Janeiro uma pequena folga mensal, perto de 7% das despesas, para cobrir a subida dos preços."
     },
     {
-      "o_que": "Acesso humanitário em Ancuabe e Balama",
-      "limiar": "Equipas a entrar sem interrupção",
-      "quando": "até 31 de Dezembro",
-      "aponta_para": "melhora"
+      "area": "Escola e saúde",
+      "classe": "ambas",
+      "accao": "Ferva ou trate a água de beber na época das chuvas e guarde o dinheiro das matrículas de Janeiro."
     },
     {
-      "o_que": "Letalidade nos boletins",
-      "limiar": "Acima de 1,5%",
-      "quando": "durante Janeiro",
-      "aponta_para": "piora"
+      "area": "Transporte",
+      "classe": "ambas",
+      "accao": "Se a taxa dos combustíveis passar, o gasóleo sobe 6,36 meticais por litro: guarde folga para o transporte."
+    },
+    {
+      "area": "Crédito",
+      "classe": "ambas",
+      "accao": "Adie dívida nova enquanto os juros a um ano rondam 22% e peça sempre o valor total a pagar."
+    },
+    {
+      "area": "Negócio informal",
+      "classe": "baixa",
+      "accao": "Quem vende comida deve comprar stock em pequenas quantidades, porque a chuva fraca pode subir o milho."
     }
   ],
-  "afectados": [
+  "revisao": [
     {
-      "grupo": "Famílias deslocadas",
-      "saldo": -2,
-      "porque": "sem água segura nem tratamento perto"
-    },
-    {
-      "grupo": "Classe baixa urbana",
-      "saldo": -1,
-      "porque": "bairros sem água canalizada"
-    },
-    {
-      "grupo": "Classe média",
-      "saldo": 0,
-      "porque": "água tratada, mas dias de trabalho perdidos"
-    },
-    {
-      "grupo": "PMEs do Norte",
-      "saldo": -1,
-      "porque": "menos clientes e trabalhadores doentes"
-    },
-    {
-      "grupo": "ONGs e parceiros",
-      "saldo": -1,
-      "porque": "mais custos de emergência e acesso limitado"
-    },
-    {
-      "grupo": "Governo",
-      "saldo": -1,
-      "porque": "pressão sobre o orçamento da saúde"
+      "direccao": "Guardar reserva de básicos antes de Janeiro",
+      "resultado": "parcial",
+      "nota": "A chuva fraca confirma-se; o PAM ainda não anunciou fundos para Janeiro."
     }
   ],
-  "direccao": [
-    {
-      "publico": "Famílias",
-      "agora": "Ferver ou tratar a água de beber, lavar as mãos com sabão e ir à unidade sanitária logo que houver diarreia aquosa.",
-      "se_piorar": "Guardar sais de rehidratação e evitar mercados cheios."
-    },
-    {
-      "publico": "ONGs e parceiros",
-      "agora": "Levar cloro e sais de rehidratação aos campos de deslocados antes das chuvas fortes.",
-      "se_piorar": "Pedir fundos de emergência e abrir postos de tratamento."
-    },
-    {
-      "publico": "Governo e distritos",
-      "agora": "Manter vigilância em Ancuabe e nos distritos vizinhos, com tratamento gratuito e rápido.",
-      "se_piorar": "Reforçar a vacinação oral nas zonas com casos."
-    },
-    {
-      "publico": "PMEs e empregadores",
-      "agora": "Garantir água tratada no local de trabalho e dispensa para tratamento.",
-      "se_piorar": "Reduzir deslocações de equipas ao Norte."
-    }
-  ],
-  "visao_contraria": "A chuva abaixo da média prevista pode trazer menos cheias e menos casos que na época passada, e a resposta começou logo depois de declarado o surto. Mas a seca também empurra as pessoas para fontes sujas.",
-  "nao_sabemos": [
-    "O número de casos do surto de Ancuabe ainda não foi publicado em boletim oficial.",
-    "Ainda não se sabe se haverá nova campanha de vacinação oral antes de Janeiro."
-  ],
-  "sinal": "Casos diários no país acima de 100 em Janeiro",
-  "confianca": "media",
-  "base_confianca": "Números da epidemia passada vêm do boletim da DNSP via RTP; o surto de Ancuabe tem só uma fonte (OCHA via RTP) e sem casos publicados.",
   "textos": {
-    "whatsapp": "*CÓLERA: A ÉPOCA CHUVOSA COMEÇA COM UM SURTO NOVO*\n\nAs autoridades de saúde declararam um surto de cólera em Ancuabe, em Cabo Delgado, a 26 de Novembro. Ancuabe está entre os distritos onde a OCHA aponta ataques e acesso humanitário limitado. A OCHA conta 32.869 pessoas deslocadas em Namuno, Balama e Montepuez até 30 de Novembro.\n\n*O QUE JÁ SE VIU*\nA epidemia anterior começou a 3 de Setembro de 2025. Tinha 559 casos a 29 de Novembro e 1.721 a 4 de Janeiro, três vezes mais em cinco semanas. No pico, no início de 2026, 42 distritos tinham transmissão e passaram os 100 casos por dia. Até 29 de Agosto de 2026 foram 9.708 casos e 91 mortes, segundo a Direcção Nacional de Saúde Pública.\n\n*TRÊS CAMINHOS ATÉ MARÇO*\nContido, 25%: Ancuabe fecha o surto com água tratada e tratamento rápido, menos de 500 casos até 31 de Março.\nAlastra, 45%: a cólera segue estradas e mercados e chega a 1.500 a 4.000 casos.\nEpidemia grande, 30%: o surto salta dos campos de deslocados para Pemba e Nampula e passa os 5.000 casos, com 45 a 100 mortes.\n\n*A CONTA*\nCom letalidade de 0,9%, como na epidemia passada, 5.000 casos dão 45 mortes. Com 1,5%, a taxa de Janeiro, 7.000 casos dão 105.\n\n*O QUE FAZER*\nFerver ou tratar a água de beber, lavar as mãos com sabão e ir à unidade sanitária logo que houver diarreia aquosa. Quem trabalha com deslocados deve levar cloro e sais de rehidratação antes das chuvas fortes.\n\n*A OUTRA VISÃO*\nCom chuva abaixo da média prevista, pode haver menos cheias e menos casos. Mas a falta de água também empurra as pessoas para fontes sujas.\n\n*SINAIS*\nMais de 100 casos por dia no país em Janeiro aponta para o cenário grande. Menos de 10 distritos com casos até 31 de Dezembro aponta para o contido.\n\nPartilhe com quem vive perto de uma zona afectada.",
-    "instagram": "Surto de cólera em Ancuabe desde 26 de Novembro. Na época passada, os casos triplicaram em cinco semanas, de 559 para 1.721. Ferva ou trate a água, lave as mãos e vá à unidade sanitária à primeira diarreia aquosa. #Moçambique #Saúde",
-    "facebook": "Há um surto de cólera novo em Ancuabe, em Cabo Delgado, declarado a 26 de Novembro. A zona sofre ataques e a OCHA diz que o acesso das equipas humanitárias é limitado. Em Namuno, Balama e Montepuez, 32.869 pessoas estavam deslocadas a 30 de Novembro.\n\nNa época passada, a cólera começou a 3 de Setembro de 2025. Em Novembro tinha 559 casos, em Janeiro já eram 1.721. Até Agosto de 2026 foram 9.708 casos e 91 mortes, segundo a Direcção Nacional de Saúde Pública.\n\nO que pode acontecer até 31 de Março: o surto fica contido, com menos de 500 casos (25%); alastra por estradas e mercados, com 1.500 a 4.000 casos (45%); ou torna-se uma epidemia grande, com mais de 5.000 casos e 45 a 100 mortes (30%).\n\nA conta é simples: com 0,9% de mortes entre os doentes, 5.000 casos dão 45 mortes.\n\nO que fazer já: ferver ou tratar a água de beber, lavar as mãos com sabão e ir à unidade sanitária logo que houver diarreia aquosa. Se o caso aumentar na zona, não espere em casa.\n\n#Moçambique #Saúde",
-    "linkedin": "Cólera em Moçambique: o que a epidemia passada ensina sobre a época que começa\n\nA 26 de Novembro, as autoridades de saúde declararam um surto de cólera em Ancuabe, em Cabo Delgado, onde a OCHA aponta ataques e limites ao acesso humanitário. Em Namuno, Balama e Montepuez, 32.869 pessoas estavam deslocadas a 30 de Novembro.\n\nO precedente é recente. A epidemia que começou a 3 de Setembro de 2025 tinha 559 casos a 29 de Novembro e 1.721 a 4 de Janeiro. No pico, 42 distritos tinham transmissão e os casos passaram os 100 por dia. Até 29 de Agosto de 2026 somaram-se 9.708 casos e 91 mortes, 0,9% dos doentes, segundo a Direcção Nacional de Saúde Pública. Nampula teve 3.986 casos, Tete 2.974 e Sofala 1.076.\n\nTrês cenários até 31 de Março de 2027. Contido, 25%: menos de 500 casos, com água tratada e tratamento rápido. Alastra, 45%: 1.500 a 4.000 casos, pelas estradas e mercados. Epidemia grande, 30%: mais de 5.000 casos e 45 a 100 mortes, se o surto chegar a campos de deslocados e a cidades. A epidemia passada foi maior do que a anterior, de 2024 e 2025, que teve 4.420 casos e 64 mortes, e por isso o cenário grande pesa 30%.\n\nDirecção: ONGs e distritos devem pré-posicionar cloro e sais de rehidratação antes das chuvas fortes. Empresas com trabalhadores no Norte devem garantir água tratada e dias de dispensa para tratamento. Famílias devem ferver a água e procurar a unidade sanitária à primeira diarreia aquosa.\n\nO sinal que decide é o número de casos diários em Janeiro: acima de 100, o cenário grande ganha força.\n\n#Moçambique #Saúde"
+    "whatsapp": "*O SEU BOLSO*\n\n*O Orçamento de 2027 conta com preços a subir 7%: o que isso custa à família*\n\nO Parlamento aprovou a 10 de Dezembro o Orçamento de 2027. O Governo prevê inflação média de 7,0% e crescimento de 1,6%. Em Outubro a inflação anual era de 6,32%, segundo o INE. Na prática, uma família que gasta 15 000 meticais por mês precisa de cerca de 16 050 para comprar o mesmo em 2027, ou seja, mais 1 050 meticais por mês.\n\n*O QUE MUDOU*\n\nO petróleo Brent fechou a 92,94 dólares a 3 de Dezembro, contra 115 dólares no fim de Outubro. Isso alivia o gasóleo, mas a taxa dos combustíveis, que pode juntar 6,36 meticais ao litro, ainda não foi votada. A taxa MIMO continua em 9,25%, segundo o Banco de Moçambique, e os juros médios a um ano rondam os 22%.\n\nNo Norte, as autoridades de saúde declararam um surto de cólera em Ancuabe a 26 de Novembro, e a época das chuvas está a começar. A chuva deve ficar abaixo da média no Sul e no Centro até Fevereiro, segundo a FEWS NET.\n\n*REGIÕES*\n\nEm Maputo, o chapa mantém-se a 15 meticais, segundo a Lusa. Na Beira, a chuva fraca pode encarecer o milho e as hortícolas. Em Nampula, o chapa custa 20 meticais desde Maio, segundo a Rádio Moçambique.\n\n*DIRECÇÃO*\n\nCompras: compre básicos aos poucos e compare dois mercados.\n\nPoupança: em Janeiro, reserve uma folga de cerca de 7% das despesas.\n\nSaúde: ferva ou trate a água de beber e guarde o dinheiro das matrículas de Janeiro.\n\nTransporte: guarde folga para o gasóleo, caso a taxa passe.\n\nCrédito: adie dívida nova com juros perto de 22%.\n\nA conta é um exemplo com 15 000 meticais de despesa mensal e inflação de 7,0%. Partilhe esta mensagem com a sua família.",
+    "instagram": "O Orçamento de 2027 conta com preços a subir 7%. Uma família que gasta 15 000 meticais por mês precisa de 16 050 para comprar o mesmo. Compre aos poucos, ferva a água e guarde folga em Janeiro. #Moçambique #OSeuBolso",
+    "facebook": "O Parlamento aprovou a 10 de Dezembro o Orçamento de 2027, e o Governo conta com inflação média de 7,0% no próximo ano. Em Outubro, segundo o INE, a inflação anual era de 6,32%.\n\nPara uma família que gasta 15 000 meticais por mês, uma subida de 7% quer dizer mais 1 050 meticais para comprar o mesmo. É um exemplo, mas mostra porque a folga do fim do mês importa.\n\nHá alívio no petróleo: o Brent fechou a 92,94 dólares a 3 de Dezembro, contra 115 dólares no fim de Outubro. Mas a taxa dos combustíveis, que pode juntar 6,36 meticais ao litro de gasóleo, ainda não foi votada. A chuva deve ficar abaixo da média no Sul e no Centro até Fevereiro, segundo a FEWS NET, o que pode encarecer o milho.\n\nNo Norte há surto de cólera em Ancuabe desde 26 de Novembro. Ferva ou trate a água de beber.\n\nEm Maputo o chapa continua a 15 meticais, segundo a Lusa, e em Nampula a 20 meticais, segundo a Rádio Moçambique.\n\nDirecção: compre básicos aos poucos, compare dois mercados e comece Janeiro com uma folga de cerca de 7% das despesas. #Moçambique #OSeuBolso",
+    "linkedin": "O Orçamento de 2027, aprovado a 10 de Dezembro, assenta em inflação média de 7,0%, crescimento de 1,6% e défice de 4,6% do PIB. Em Outubro a inflação anual foi de 6,32%, segundo o INE, e a taxa MIMO está em 9,25% desde Setembro, segundo o Banco de Moçambique.\n\nPara as famílias, a conta é simples. Com uma despesa de 15 000 meticais por mês e inflação de 7,0%, o mesmo cabaz custa 16 050 meticais, mais 1 050 por mês. Para as PMEs, os juros médios a um ano perto de 22% tornam o crédito novo caro.\n\nHá dois alívios e dois riscos. O Brent desceu para 92,94 dólares a 3 de Dezembro, o que ajuda o gasóleo. A missão do FMI terminou a 15 de Dezembro e um acordo pode dar confiança. Mas a taxa dos combustíveis ainda não foi votada, e a chuva abaixo da média até Fevereiro pode encarecer o milho.\n\nPara quem fornece ao Estado, o Orçamento aponta para menos investimento público e pagamentos lentos, por isso convém planear a tesouraria com margem. Os importadores devem seguir a nova plataforma do Banco de Moçambique, que começou os testes a 15 de Dezembro.\n\nO Orçamento tem ainda 61,2% dos custos de funcionamento em pessoal, o que deixa pouca margem para obras novas.\n\nDirecção: rever preços de venda e custos em Janeiro, evitar dívida nova a juros de 22% e manter uma folga de cerca de 7% nas despesas. A inflação de Novembro e a decisão do FMI dirão se a previsão do Governo se mantém. #Moçambique #OSeuBolso"
   },
   "fontes": [
     {
-      "fonte": "RTP/Lusa: Epidemia de cólera com mais de 9.700 infectados e 91 mortos",
-      "url": "https://www.rtp.pt/noticias/mundo/epidemia-de-colera-em-mocambique-com-mais-de-9700-infetados-e-91-mortos-num-ano_n1762897",
-      "data": "2026-09"
+      "fonte": "Observador/Lusa, Orçamento de 2027",
+      "url": "https://observador.pt/2026/12/10/parlamento-mocambicano-aprova-orcamento-para-2027-apesar-de-chumbo-da-oposicao/"
     },
     {
-      "fonte": "RTP/OCHA: Quase 33 mil pessoas fugiram de ataques em Cabo Delgado",
-      "url": "https://www.rtp.pt/noticias/mundo/quase-33-mil-pessoas-fugiram-de-ataques-em-cabo-delgado-em-15-dias_n1782828",
-      "data": "2026-12-14"
+      "fonte": "INE, via Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=178681"
     },
     {
-      "fonte": "RTP: Surto de cólera com quase 1.200 casos num mês",
-      "url": "https://www.rtp.pt/noticias/mundo/surto-de-colera-em-mocambique-com-quase-1200-casos-num-mes-e-letalidade-a-subir_n1708361",
-      "data": "2026-01"
+      "fonte": "Banco de Moçambique, taxa MIMO, via Financial Afrik",
+      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/"
+    },
+    {
+      "fonte": "Nation Thailand, Brent",
+      "url": "https://www.nationthailand.com/news/world/40074244"
+    },
+    {
+      "fonte": "RTP/OCHA, Cabo Delgado",
+      "url": "https://www.rtp.pt/noticias/mundo/quase-33-mil-pessoas-fugiram-de-ataques-em-cabo-delgado-em-15-dias_n1782828"
     }
   ],
-  "data": "2026-12-15",
-  "dia_semana": "terca",
+  "data": "2026-12-16",
+  "dia_semana": "quarta",
   "semana": "2026-S51",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
+  "series": [
+    {
+      "id": "inflacao",
+      "nome": "Inflação anual",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-09",
+        "valor": 6.32,
+        "fonte": "INE, via Forbes África Lusófona",
+        "url": "https://forbesafricalusofona.com/?p=178681",
+        "nota": "Outubro de 2026, taxa homóloga; mensal 0,48%"
+      },
+      "var4": 0.2,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          6.31
+        ],
+        [
+          "2026-11-09",
+          6.32
+        ]
+      ]
+    },
+    {
+      "id": "mimo",
+      "nome": "Taxa MIMO",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-30",
+        "valor": 9.25,
+        "fonte": "Banco de Moçambique",
+        "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
+        "nota": "Mantida pelo Comité de Política Monetária"
+      },
+      "var4": 0,
+      "var12": 0,
+      "pontos": [
+        [
+          "2026-05-25",
+          9.25
+        ],
+        [
+          "2026-09-30",
+          9.25
+        ],
+        [
+          "2026-11-04",
+          9.25
+        ],
+        [
+          "2026-11-30",
+          9.25
+        ]
+      ]
+    },
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "unidade": "USD/barril",
+      "ultimo": {
+        "data": "2026-12-03",
+        "valor": 92.94,
+        "fonte": "Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40074244",
+        "nota": "Fecho de 3 de Dezembro"
+      },
+      "var4": -5.4,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          104.43
+        ],
+        [
+          "2026-10-16",
+          109.86
+        ],
+        [
+          "2026-10-19",
+          109.55
+        ],
+        [
+          "2026-10-21",
+          108.31
+        ],
+        [
+          "2026-10-22",
+          111.24
+        ],
+        [
+          "2026-10-28",
+          115.32
+        ],
+        [
+          "2026-11-05",
+          98.29
+        ],
+        [
+          "2026-12-03",
+          92.94
+        ]
+      ]
+    },
+    {
+      "id": "gasoleo",
+      "nome": "Gasóleo",
+      "unidade": "MT/litro",
+      "ultimo": {
+        "data": "2026-05-07",
+        "valor": 116.25,
+        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
+        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
+        "nota": "Era 79,88; sem revisão confirmada até 16 de Outubro"
+      },
+      "var4": null,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-05-07",
+          116.25
+        ]
+      ]
+    }
+  ],
+  "regional": {
+    "regioes": [
+      {
+        "id": "maputo",
+        "nome": "Maputo",
+        "zona": "Sul"
+      },
+      {
+        "id": "beira",
+        "nome": "Beira",
+        "zona": "Centro"
+      },
+      {
+        "id": "nampula",
+        "nome": "Nampula",
+        "zona": "Norte"
+      }
     ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1797355785077
-  }
+    "linhas": [
+      {
+        "base": "chapa",
+        "nome": "Chapa urbano",
+        "unidade": "MT/viagem",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": 15,
+            "data": "2026-11-06",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": 20,
+            "data": "2026-05-13",
+            "var4": null
+          }
+        ]
+      },
+      {
+        "base": "inflacao",
+        "nome": "Inflação anual",
+        "unidade": "%",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": null,
+            "data": "",
+            "var4": null
+          }
+        ]
+      }
+    ]
+  },
+  "falhas": []
 }

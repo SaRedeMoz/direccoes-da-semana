@@ -346,6 +346,12 @@
         "semana": "2026-S51",
         "resumo": "O Parlamento aprovou o Orçamento a 10 de Dezembro, com défice de 4,6% do PIB e 61,2% dos custos em pessoal. O Governo prevê crescimento de 1,6% e inflação média de 7,0%.",
         "direccao": "Contar com menos investimento público e pagamentos do Estado lentos."
+      },
+      {
+        "data": "2026-12-16",
+        "semana": "2026-S51",
+        "resumo": "O Orçamento aprovado a 10 de Dezembro conta com inflação média de 7,0% e crescimento de 1,6% em 2027. A inflação anual está em 6,32% desde Outubro.",
+        "direccao": "Contar com preços a subir cerca de 7% e rever o orçamento da casa em Janeiro."
       }
     ]
   },
@@ -621,7 +627,7 @@
   },
   {
     "id": "fmi_programa",
-    "nome": "Novo programa do FMI",
+    "nome": "Programa do FMI",
     "estado": "activo",
     "inicio": "2026-11-21",
     "historial": [
@@ -654,6 +660,12 @@
         "semana": "2026-S50",
         "resumo": "A missão do FMI está em Maputo até 15 de Dezembro e o Governo diz que os principais entendimentos técnicos estão fechados. A decisão ficou para a primeira quinzena de Dezembro.",
         "direccao": "Esperar o comunicado do FMI antes de decidir investimentos sensíveis ao câmbio."
+      },
+      {
+        "data": "2026-12-16",
+        "semana": "2026-S51",
+        "resumo": "A missão do FMI terminou a 15 de Dezembro sem acordo anunciado. O Governo esperava a decisão na primeira quinzena do mês.",
+        "direccao": "Acompanhar o comunicado do FMI e o custo do crédito."
       }
     ]
   },

@@ -17,8 +17,8 @@
     },
     "editor": {
       "estado": "pronto",
-      "msg": "Post O Seu Bolso pronto",
-      "em": "2026-12-16T10:31:59.909Z"
+      "msg": "Textos finais prontos",
+      "em": "2026-12-16T10:32:17.836Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,16 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-16T10:32:17.836Z",
+      "agente": "editor",
+      "msg": "Edição versão 3 montada"
+    },
+    {
+      "em": "2026-12-16T10:32:17.836Z",
+      "agente": "editor",
+      "msg": "O Seu Bolso pronto"
+    },
     {
       "em": "2026-12-16T10:31:59.909Z",
       "agente": "editor",
@@ -216,19 +226,9 @@
       "em": "2026-12-13T10:39:29.272Z",
       "agente": "fontes",
       "msg": "3 notícias novas de 11 de Dezembro"
-    },
-    {
-      "em": "2026-12-13T10:38:50.299Z",
-      "agente": "fontes",
-      "msg": "A pesquisar notícias de 11 a 13 de Dezembro"
-    },
-    {
-      "em": "2026-12-13T10:38:29.159Z",
-      "agente": "fontes",
-      "msg": "A começar a pesquisa do dia…"
     }
   ],
-  "actualizado": "2026-12-16T10:31:59.909Z",
+  "actualizado": "2026-12-16T10:32:17.836Z",
   "semana": "2026-S51",
   "dia": "2026-12-16",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",

@@ -222,8 +222,8 @@
     "horizonte": "mes",
     "verificar_em": "2026-12-15",
     "resultado": "pendente",
-    "nota": "Sem notícia de financiamento do PAM para Janeiro até hoje.",
-    "verificada_em": "2026-12-15"
+    "nota": "O PAM ainda não anunciou financiamento para Janeiro.",
+    "verificada_em": "2026-12-16"
   },
   {
     "id": "D19",
@@ -1148,6 +1148,30 @@
     "tema": "saude",
     "horizonte": "trimestre",
     "verificar_em": "2027-03-15",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D95",
+    "data": "2026-12-16",
+    "semana": "2026-S51",
+    "publico": "Famílias de classe média e baixa",
+    "accao": "Contar com preços a subir cerca de 7% em 2027 e rever o orçamento da casa em Janeiro",
+    "tema": "orcamento_2027",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-01-20",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D96",
+    "data": "2026-12-16",
+    "semana": "2026-S51",
+    "publico": "Famílias",
+    "accao": "Ferver ou tratar a água de beber durante a época das chuvas",
+    "tema": "cabo_delgado_deslocados",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-15",
     "resultado": "pendente",
     "nota": ""
   }

@@ -1,0 +1,326 @@
+{
+  "tipo": "bolso",
+  "titulo": "O Seu Bolso",
+  "manchete": "O Orçamento de 2027 conta com preços a subir 7%: o que isso custa à família",
+  "resumo": "O Parlamento aprovou a 10 de Dezembro um Orçamento que prevê inflação média de 7,0% em 2027, contra 6,32% em Outubro. Com o Brent a 93 dólares e a chuva abaixo da média até Fevereiro, a comida e o transporte são o que mais pesa.",
+  "indicadores": [
+    "inflacao",
+    "mimo",
+    "brent",
+    "gasoleo"
+  ],
+  "comparar": [
+    "chapa",
+    "inflacao"
+  ],
+  "regioes": [
+    {
+      "regiao": "maputo",
+      "destaque": "O chapa mantém-se a 15 meticais, segundo a Lusa, e a folga das compensações acaba em Fevereiro.",
+      "direccao": "Pague a tarifa afixada e guarde folga para o transporte depois de Fevereiro."
+    },
+    {
+      "regiao": "beira",
+      "destaque": "A previsão é de chuva abaixo da média no Centro, o que pode encarecer o milho e as hortícolas.",
+      "direccao": "Compare preços em dois mercados e compre básicos aos poucos antes das festas."
+    },
+    {
+      "regiao": "nampula",
+      "destaque": "A tarifa do chapa foi aprovada em 20 meticais em Maio, segundo a Rádio Moçambique, e o Norte tem surto de cólera em Ancuabe.",
+      "direccao": "Ferva ou trate a água de beber e guarde dinheiro para o transporte até ao mercado."
+    }
+  ],
+  "o_que_mudou": [
+    {
+      "titulo": "Orçamento prevê inflação de 7,0%",
+      "explicacao": "O Governo conta com preços a subir em média 7,0% em 2027, contra 6,32% em Outubro, segundo o INE.",
+      "canal": "Preços sobem, o salário compra menos, sobra menos no fim do mês"
+    },
+    {
+      "titulo": "Petróleo desce para 93 dólares",
+      "explicacao": "O Brent fechou a 92,94 dólares a 3 de Dezembro, menos que os 115 dólares de fins de Outubro.",
+      "canal": "Petróleo mais barato alivia o gasóleo, mas a taxa dos combustíveis ainda não foi votada"
+    },
+    {
+      "titulo": "Cólera em Cabo Delgado",
+      "explicacao": "As autoridades de saúde declararam um surto em Ancuabe a 26 de Novembro, no início da época das chuvas.",
+      "canal": "Água insegura, doença, dias sem trabalho e despesa com saúde"
+    }
+  ],
+  "direccoes": [
+    {
+      "area": "Compras",
+      "classe": "ambas",
+      "accao": "Com preços a subir cerca de 7%, compre básicos aos poucos e compare dois mercados antes de encher a despensa."
+    },
+    {
+      "area": "Poupança",
+      "classe": "media",
+      "accao": "Reserve em Janeiro uma pequena folga mensal, perto de 7% das despesas, para cobrir a subida dos preços."
+    },
+    {
+      "area": "Escola e saúde",
+      "classe": "ambas",
+      "accao": "Ferva ou trate a água de beber na época das chuvas e guarde o dinheiro das matrículas de Janeiro."
+    },
+    {
+      "area": "Transporte",
+      "classe": "ambas",
+      "accao": "Se a taxa dos combustíveis passar, o gasóleo sobe 6,36 meticais por litro: guarde folga para o transporte."
+    },
+    {
+      "area": "Crédito",
+      "classe": "ambas",
+      "accao": "Adie dívida nova enquanto os juros a um ano rondam 22% e peça sempre o valor total a pagar."
+    },
+    {
+      "area": "Negócio informal",
+      "classe": "baixa",
+      "accao": "Quem vende comida deve comprar stock em pequenas quantidades, porque a chuva fraca pode subir o milho."
+    }
+  ],
+  "revisao": [
+    {
+      "direccao": "Guardar reserva de básicos antes de Janeiro",
+      "resultado": "parcial",
+      "nota": "A chuva fraca confirma-se; o PAM ainda não anunciou fundos para Janeiro."
+    }
+  ],
+  "textos": {
+    "whatsapp": "*O SEU BOLSO*\n\n*O Orçamento de 2027 conta com preços a subir 7%: o que isso custa à família*\n\nO Parlamento aprovou a 10 de Dezembro o Orçamento de 2027. O Governo prevê inflação média de 7,0% e crescimento de 1,6%. Em Outubro a inflação anual era de 6,32%, segundo o INE. Na prática, uma família que gasta 15 000 meticais por mês precisa de cerca de 16 050 para comprar o mesmo em 2027, ou seja, mais 1 050 meticais por mês.\n\n*O QUE MUDOU*\n\nO petróleo Brent fechou a 92,94 dólares a 3 de Dezembro, contra 115 dólares no fim de Outubro. Isso alivia o gasóleo, mas a taxa dos combustíveis, que pode juntar 6,36 meticais ao litro, ainda não foi votada. A taxa MIMO continua em 9,25%, segundo o Banco de Moçambique, e os juros médios a um ano rondam os 22%.\n\nNo Norte, as autoridades de saúde declararam um surto de cólera em Ancuabe a 26 de Novembro, e a época das chuvas está a começar. A chuva deve ficar abaixo da média no Sul e no Centro até Fevereiro, segundo a FEWS NET.\n\n*REGIÕES*\n\nEm Maputo, o chapa mantém-se a 15 meticais, segundo a Lusa. Na Beira, a chuva fraca pode encarecer o milho e as hortícolas. Em Nampula, o chapa custa 20 meticais desde Maio, segundo a Rádio Moçambique.\n\n*DIRECÇÃO*\n\nCompras: compre básicos aos poucos e compare dois mercados.\n\nPoupança: em Janeiro, reserve uma folga de cerca de 7% das despesas.\n\nSaúde: ferva ou trate a água de beber e guarde o dinheiro das matrículas de Janeiro.\n\nTransporte: guarde folga para o gasóleo, caso a taxa passe.\n\nCrédito: adie dívida nova com juros perto de 22%.\n\nA conta é um exemplo com 15 000 meticais de despesa mensal e inflação de 7,0%. Partilhe esta mensagem com a sua família.",
+    "instagram": "O Orçamento de 2027 conta com preços a subir 7%. Uma família que gasta 15 000 meticais por mês precisa de 16 050 para comprar o mesmo. Compre aos poucos, ferva a água e guarde folga em Janeiro. #Moçambique #OSeuBolso",
+    "facebook": "O Parlamento aprovou a 10 de Dezembro o Orçamento de 2027, e o Governo conta com inflação média de 7,0% no próximo ano. Em Outubro, segundo o INE, a inflação anual era de 6,32%.\n\nPara uma família que gasta 15 000 meticais por mês, uma subida de 7% quer dizer mais 1 050 meticais para comprar o mesmo. É um exemplo, mas mostra porque a folga do fim do mês importa.\n\nHá alívio no petróleo: o Brent fechou a 92,94 dólares a 3 de Dezembro, contra 115 dólares no fim de Outubro. Mas a taxa dos combustíveis, que pode juntar 6,36 meticais ao litro de gasóleo, ainda não foi votada. A chuva deve ficar abaixo da média no Sul e no Centro até Fevereiro, segundo a FEWS NET, o que pode encarecer o milho.\n\nNo Norte há surto de cólera em Ancuabe desde 26 de Novembro. Ferva ou trate a água de beber.\n\nEm Maputo o chapa continua a 15 meticais, segundo a Lusa, e em Nampula a 20 meticais, segundo a Rádio Moçambique.\n\nDirecção: compre básicos aos poucos, compare dois mercados e comece Janeiro com uma folga de cerca de 7% das despesas. #Moçambique #OSeuBolso",
+    "linkedin": "O Orçamento de 2027, aprovado a 10 de Dezembro, assenta em inflação média de 7,0%, crescimento de 1,6% e défice de 4,6% do PIB. Em Outubro a inflação anual foi de 6,32%, segundo o INE, e a taxa MIMO está em 9,25% desde Setembro, segundo o Banco de Moçambique.\n\nPara as famílias, a conta é simples. Com uma despesa de 15 000 meticais por mês e inflação de 7,0%, o mesmo cabaz custa 16 050 meticais, mais 1 050 por mês. Para as PMEs, os juros médios a um ano perto de 22% tornam o crédito novo caro.\n\nHá dois alívios e dois riscos. O Brent desceu para 92,94 dólares a 3 de Dezembro, o que ajuda o gasóleo. A missão do FMI terminou a 15 de Dezembro e um acordo pode dar confiança. Mas a taxa dos combustíveis ainda não foi votada, e a chuva abaixo da média até Fevereiro pode encarecer o milho.\n\nPara quem fornece ao Estado, o Orçamento aponta para menos investimento público e pagamentos lentos, por isso convém planear a tesouraria com margem. Os importadores devem seguir a nova plataforma do Banco de Moçambique, que começou os testes a 15 de Dezembro.\n\nO Orçamento tem ainda 61,2% dos custos de funcionamento em pessoal, o que deixa pouca margem para obras novas.\n\nDirecção: rever preços de venda e custos em Janeiro, evitar dívida nova a juros de 22% e manter uma folga de cerca de 7% nas despesas. A inflação de Novembro e a decisão do FMI dirão se a previsão do Governo se mantém. #Moçambique #OSeuBolso"
+  },
+  "fontes": [
+    {
+      "fonte": "Observador/Lusa, Orçamento de 2027",
+      "url": "https://observador.pt/2026/12/10/parlamento-mocambicano-aprova-orcamento-para-2027-apesar-de-chumbo-da-oposicao/"
+    },
+    {
+      "fonte": "INE, via Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=178681"
+    },
+    {
+      "fonte": "Banco de Moçambique, taxa MIMO, via Financial Afrik",
+      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/"
+    },
+    {
+      "fonte": "Nation Thailand, Brent",
+      "url": "https://www.nationthailand.com/news/world/40074244"
+    },
+    {
+      "fonte": "RTP/OCHA, Cabo Delgado",
+      "url": "https://www.rtp.pt/noticias/mundo/quase-33-mil-pessoas-fugiram-de-ataques-em-cabo-delgado-em-15-dias_n1782828"
+    }
+  ],
+  "data": "2026-12-16",
+  "dia_semana": "quarta",
+  "semana": "2026-S51",
+  "versao": 1,
+  "aprovada": false,
+  "series": [
+    {
+      "id": "inflacao",
+      "nome": "Inflação anual",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-09",
+        "valor": 6.32,
+        "fonte": "INE, via Forbes África Lusófona",
+        "url": "https://forbesafricalusofona.com/?p=178681",
+        "nota": "Outubro de 2026, taxa homóloga; mensal 0,48%"
+      },
+      "var4": 0.2,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          6.31
+        ],
+        [
+          "2026-11-09",
+          6.32
+        ]
+      ]
+    },
+    {
+      "id": "mimo",
+      "nome": "Taxa MIMO",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-30",
+        "valor": 9.25,
+        "fonte": "Banco de Moçambique",
+        "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
+        "nota": "Mantida pelo Comité de Política Monetária"
+      },
+      "var4": 0,
+      "var12": 0,
+      "pontos": [
+        [
+          "2026-05-25",
+          9.25
+        ],
+        [
+          "2026-09-30",
+          9.25
+        ],
+        [
+          "2026-11-04",
+          9.25
+        ],
+        [
+          "2026-11-30",
+          9.25
+        ]
+      ]
+    },
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "unidade": "USD/barril",
+      "ultimo": {
+        "data": "2026-12-03",
+        "valor": 92.94,
+        "fonte": "Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40074244",
+        "nota": "Fecho de 3 de Dezembro"
+      },
+      "var4": -5.4,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          104.43
+        ],
+        [
+          "2026-10-16",
+          109.86
+        ],
+        [
+          "2026-10-19",
+          109.55
+        ],
+        [
+          "2026-10-21",
+          108.31
+        ],
+        [
+          "2026-10-22",
+          111.24
+        ],
+        [
+          "2026-10-28",
+          115.32
+        ],
+        [
+          "2026-11-05",
+          98.29
+        ],
+        [
+          "2026-12-03",
+          92.94
+        ]
+      ]
+    },
+    {
+      "id": "gasoleo",
+      "nome": "Gasóleo",
+      "unidade": "MT/litro",
+      "ultimo": {
+        "data": "2026-05-07",
+        "valor": 116.25,
+        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
+        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
+        "nota": "Era 79,88; sem revisão confirmada até 16 de Outubro"
+      },
+      "var4": null,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-05-07",
+          116.25
+        ]
+      ]
+    }
+  ],
+  "regional": {
+    "regioes": [
+      {
+        "id": "maputo",
+        "nome": "Maputo",
+        "zona": "Sul"
+      },
+      {
+        "id": "beira",
+        "nome": "Beira",
+        "zona": "Centro"
+      },
+      {
+        "id": "nampula",
+        "nome": "Nampula",
+        "zona": "Norte"
+      }
+    ],
+    "linhas": [
+      {
+        "base": "chapa",
+        "nome": "Chapa urbano",
+        "unidade": "MT/viagem",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": 15,
+            "data": "2026-11-06",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": 20,
+            "data": "2026-05-13",
+            "var4": null
+          }
+        ]
+      },
+      {
+        "base": "inflacao",
+        "nome": "Inflação anual",
+        "unidade": "%",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": null,
+            "data": "",
+            "var4": null
+          }
+        ]
+      }
+    ]
+  },
+  "falhas": []
+}
