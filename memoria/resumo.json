@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-16",
   "indicadores": [
     {
       "id": "gasolina",
@@ -945,18 +945,6 @@
   ],
   "direccoes_a_verificar": [
     {
-      "id": "D15",
-      "data": "2026-10-22",
-      "semana": "2026-S43",
-      "publico": "Transportadores e comerciantes",
-      "accao": "Guardar margem para nova revisão do combustível e acompanhar o boletim da ARENE",
-      "tema": "combustivel",
-      "horizonte": "mes",
-      "verificar_em": "2026-11-22",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
       "id": "D18",
       "data": "2026-10-23",
       "semana": "2026-S43",
@@ -1123,6 +1111,18 @@
       "tema": "el_nino",
       "horizonte": "mes",
       "verificar_em": "2026-12-15",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D58",
+      "data": "2026-11-16",
+      "semana": "2026-S47",
+      "publico": "Famílias e pequenos negócios",
+      "accao": "Comparar preços e comprar em pequenas quantidades enquanto a inflação sobe.",
+      "tema": "inflacao_precos",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-16",
       "resultado": "pendente",
       "nota": ""
     }
