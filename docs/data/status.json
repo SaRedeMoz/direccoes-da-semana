@@ -17,8 +17,8 @@
     },
     "editor": {
       "estado": "pronto",
-      "msg": "Textos e post do dia prontos",
-      "em": "2026-12-17T03:51:45.607Z"
+      "msg": "Textos finais prontos",
+      "em": "2026-12-17T03:51:54.413Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,16 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-17T03:51:54.413Z",
+      "agente": "editor",
+      "msg": "Edição versão 4 montada"
+    },
+    {
+      "em": "2026-12-17T03:51:54.413Z",
+      "agente": "editor",
+      "msg": "Direcção do Dia: Julgamento de Mondlane: a sentença e o seu bolso"
+    },
     {
       "em": "2026-12-17T03:51:45.607Z",
       "agente": "editor",
@@ -216,19 +226,9 @@
       "em": "2026-12-14T11:24:11.768Z",
       "agente": "analise",
       "msg": "Análise e memória actualizadas"
-    },
-    {
-      "em": "2026-12-14T11:23:57.146Z",
-      "agente": "analise",
-      "msg": "Actualizar análise"
-    },
-    {
-      "em": "2026-12-14T11:23:55.415Z",
-      "agente": "fontes",
-      "msg": "2 notícias novas, 2 actualizações"
     }
   ],
-  "actualizado": "2026-12-17T03:51:45.607Z",
+  "actualizado": "2026-12-17T03:51:54.413Z",
   "semana": "2026-S51",
   "dia": "2026-12-17",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",

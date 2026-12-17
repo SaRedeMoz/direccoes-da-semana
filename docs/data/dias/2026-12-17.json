@@ -1,0 +1,265 @@
+{
+  "tipo": "dia",
+  "area": "Governação e política",
+  "tema": "Julgamento de Mondlane: a sentença e o seu bolso",
+  "pergunta": "Se a sentença de Mondlane sair, a rua pára?",
+  "facto": {
+    "texto": "O Tribunal Supremo julga Venâncio Mondlane desde 17 de Novembro por cinco crimes ligados às manifestações de 2024, entre eles instigação ao terrorismo. Ele nega todos. A prova devia fechar a 14 de Dezembro e faltam as alegações finais e a sentença, sem data.",
+    "numeros": [
+      {
+        "valor": "27",
+        "legenda": "testemunhas já ouvidas"
+      },
+      {
+        "valor": "5",
+        "legenda": "crimes imputados"
+      },
+      {
+        "valor": "2,45 mil M MT",
+        "legenda": "perda diária estimada em 2024"
+      }
+    ],
+    "fonte": "Rio Times, 14 de Dezembro de 2026; CIP, 2024"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "9 Out 2024",
+      "texto": "Eleição presidencial; Mondlane fica em segundo",
+      "futuro": false
+    },
+    {
+      "data": "23 Dez 2024",
+      "texto": "Conselho Constitucional proclama Chapo vencedor",
+      "futuro": false
+    },
+    {
+      "data": "10 Jun",
+      "texto": "Conselho de Estado suspende a imunidade de Mondlane",
+      "futuro": false
+    },
+    {
+      "data": "17 Nov",
+      "texto": "Começa o julgamento no Tribunal Supremo",
+      "futuro": false
+    },
+    {
+      "data": "14 Dez",
+      "texto": "Última sessão prevista para testemunhas e peritos",
+      "futuro": false
+    },
+    {
+      "data": "2027",
+      "texto": "Alegações finais e sentença, sem data marcada",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "6 de Novembro de 2026, Tanzânia",
+    "o_que_aconteceu": "O Tribunal Superior de Dar es Salaam absolveu Tundu Lissu de traição e condenou-o a quatro anos de prisão por incitamento, um crime que não constava da acusação inicial.",
+    "licao": "O tribunal pode afastar a acusação mais grave e condenar por outra, menor.",
+    "fonte": "AP e allAfrica, 6 de Novembro de 2026"
+  },
+  "porque_importa": "Em 2024, as manifestações e os ciclones deixaram o PIB cerca de 10% abaixo do potencial, segundo o Governo, e a economia cresceu só 1,9%. Quando a rua pára, o transporte, o mercado e as entregas pagam primeiro. A sentença decide também se Mondlane pode concorrer em 2029.",
+  "canal": {
+    "passos": [
+      "Sentença conhecida",
+      "Marchas ou boatos nas redes",
+      "Paragens e estradas cortadas",
+      "Chapa e mercado fecham",
+      "Preços e entregas atrasam"
+    ],
+    "quem_sente": "Comércio de rua, transportadores, PMEs urbanas e famílias de baixa renda"
+  },
+  "conta": {
+    "titulo": "Quanto custa parar o país",
+    "pressupostos": "Perda diária igual à estimativa do CIP para 2024 (24,5 mil milhões em dez dias), calculada por modelo e não oficial.",
+    "barras": [
+      {
+        "rotulo": "3 dias de paragem",
+        "valor": 7350,
+        "texto": "7 350 milhões MT"
+      },
+      {
+        "rotulo": "7 dias de paragem",
+        "valor": 17150,
+        "texto": "17 150 milhões MT"
+      },
+      {
+        "rotulo": "10 dias (2024)",
+        "valor": 24500,
+        "texto": "24 500 milhões MT"
+      }
+    ],
+    "unidade": "milhões de meticais",
+    "conclusao": "Cada dia de paralisação custa cerca de 2 450 milhões de meticais, e quem vive do dia paga primeiro."
+  },
+  "cenarios": [
+    {
+      "nome": "Absolvição do terrorismo",
+      "tipo": "melhora",
+      "probabilidade": 25,
+      "porque_probabilidade": "Há poucos precedentes regionais de absolvição total; subimos um pouco porque a defesa contesta as provas militares.",
+      "gatilho": "Acusação retira ou o tribunal afasta os crimes de terrorismo nas alegações finais",
+      "o_que_acontece": "O tribunal afasta o terrorismo e fica, no máximo, pena leve ou suspensa. A dúvida sobre 2029 reduz-se e as ruas ficam calmas.",
+      "numeros": "Perda de actividade perto de zero; risco de paragem abaixo de 10%",
+      "quando": "até Março de 2027",
+      "ganha": "Comércio, transportadores e investidores",
+      "perde": "Quem apostava na condenação",
+      "se_acontecer": "Retomar investimentos adiados e manter a rotina normal de entregas e deslocações."
+    },
+    {
+      "nome": "Condenação parcial e recurso",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "Na Tanzânia, em Novembro, o tribunal afastou a acusação mais grave e condenou por outra; é o precedente mais próximo.",
+      "gatilho": "Sentença sem terrorismo e anúncio de recurso pela defesa em 48 horas",
+      "o_que_acontece": "Condenação por desobediência ou incitamento, com recurso. Há tensão e manifestações pontuais, mas sem paralisação nacional.",
+      "numeros": "Paragens locais de 1 a 2 dias; perda de 2 a 5 mil milhões MT",
+      "quando": "até Março de 2027",
+      "ganha": "Governo, que mostra a lei a funcionar",
+      "perde": "Comércio nas zonas de marcha",
+      "se_acontecer": "Manter reserva de uma semana e evitar o centro das cidades nos dias de marcha."
+    },
+    {
+      "nome": "Condenação por terrorismo",
+      "tipo": "piora",
+      "probabilidade": 30,
+      "porque_probabilidade": "A acusação sustenta o terrorismo e o tribunal rejeitou anular a acusação; mas o precedente regional é de condenação parcial.",
+      "gatilho": "Sentença com terrorismo e pena acima de 20 anos",
+      "o_que_acontece": "A condenação mobiliza apoiantes e há marchas e bloqueios em Maputo e no Centro. Investidores adiam decisões e o risco de repressão sobe.",
+      "numeros": "Paragens de 3 a 7 dias; perda de 7 a 17 mil milhões MT",
+      "quando": "nas duas semanas a seguir à sentença",
+      "ganha": "Ninguém de forma clara",
+      "perde": "PMEs, transportadores e famílias pobres",
+      "se_acontecer": "Activar o plano de três dias sem entregas, guardar comida e seguir só fontes oficiais."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Tribunal marca as alegações finais",
+      "limiar": "Data marcada antes de 31 de Janeiro",
+      "quando": "até 31 de Janeiro de 2027",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Acusação retira ou reduz o crime de terrorismo",
+      "limiar": "Qualquer retirada nas alegações finais",
+      "quando": "nas alegações finais",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Pena pedida pela acusação",
+      "limiar": "Mais de 20 anos",
+      "quando": "nas alegações finais",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Convocatórias de marchas após a sentença",
+      "limiar": "Marchas convocadas em mais de 2 cidades",
+      "quando": "nas 48 horas seguintes",
+      "aponta_para": "piora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Comércio de rua e PMEs urbanas",
+      "saldo": -2,
+      "porque": "perdem vendas em cada dia de paragem"
+    },
+    {
+      "grupo": "Classe baixa",
+      "saldo": -1,
+      "porque": "chapa e comida falham ou sobem"
+    },
+    {
+      "grupo": "Investidores no gás",
+      "saldo": -1,
+      "porque": "adiam decisões se o risco sobe"
+    },
+    {
+      "grupo": "Classe média",
+      "saldo": -1,
+      "porque": "entregas e salários atrasam"
+    },
+    {
+      "grupo": "Governo",
+      "saldo": 0,
+      "porque": "ganha ordem, arrisca contestação"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Famílias",
+      "agora": "Ter comida e dinheiro para uma semana em casa antes da data da sentença.",
+      "se_piorar": "Ficar em casa nos dias de marcha e usar só fontes oficiais."
+    },
+    {
+      "publico": "PMEs e transportadores",
+      "agora": "Preparar um plano para três dias sem entregas e combinar horários com o pessoal.",
+      "se_piorar": "Avisar clientes e fornecedores cedo e guardar recibos das perdas."
+    },
+    {
+      "publico": "Investidores",
+      "agora": "Esperar a sentença e a reacção nas ruas antes de comprometer capital novo.",
+      "se_piorar": "Adiar assinaturas até haver calma durante pelo menos duas semanas."
+    },
+    {
+      "publico": "Trabalhadores informais",
+      "agora": "Pôr de lado o rendimento de dois dias e planear rotas alternativas.",
+      "se_piorar": "Trabalhar perto de casa e evitar o centro nos dias de marcha."
+    }
+  ],
+  "visao_contraria": "Parte dos analistas vê instrumentalização da justiça contra a oposição. Outros lembram que o processo cumpre prazos, que há presunção de inocência e que condenações parciais reduzem o risco de revolta.",
+  "nao_sabemos": [
+    "A data das alegações finais e da sentença ainda não foi marcada.",
+    "Falta saber o que foi ouvido na sessão de 14 de Dezembro.",
+    "A pena máxima por instigação ao terrorismo não está confirmada: há quem fale em 20 anos e quem fale em 24."
+  ],
+  "sinal": "Data das alegações finais e pena pedida pela acusação.",
+  "confianca": "media",
+  "base_confianca": "Rio Times e RTP/Lusa de 14 de Dezembro, AP/allAfrica sobre a Tanzânia, CIP e RTP sobre 2024; pena máxima e conteúdo da sessão de 14 não confirmados",
+  "textos": {
+    "whatsapp": "*Direcção do Dia: o julgamento de Mondlane e o que ele muda na sua vida*\n\nO Tribunal Supremo ouviu 27 testemunhas desde 17 de Novembro no julgamento de Venâncio Mondlane, acusado de cinco crimes ligados às manifestações de 2024, entre eles instigação ao terrorismo. Ele nega todos. A fase da prova devia fechar a 14 de Dezembro. Faltam as alegações finais e a sentença, sem data.\n\n*PORQUE IMPORTA*\nOs protestos de 2024 custaram caro. A CTA falou em mais de 32 mil milhões de meticais de prejuízo e o Governo em 50 mil desempregados. Quando a rua pára, o chapa, o mercado e as entregas pagam primeiro.\n\n*TRÊS CAMINHOS*\n1. Absolvição das acusações de terrorismo, 25%. Aponta para calma e para o fim da dúvida sobre 2029.\n2. Condenação parcial, sem terrorismo, e recurso, 45%. Na Tanzânia, a 6 de Novembro, Tundu Lissu foi absolvido de traição e condenado a quatro anos por incitamento. Aqui seria tensão, mas sem paralisação.\n3. Condenação por terrorismo, 30%. Um especialista citado fala em até 24 anos de prisão. É o caminho com mais risco de marchas e paragens.\n\n*A CONTA*\nPara o cenário mau, use a estimativa do CIP para 2024: 24,5 mil milhões de meticais em dez dias, ou cerca de 2,45 mil milhões por dia. Três dias de paralisação seriam 7,35 mil milhões. Sete dias, 17,15 mil milhões. É uma estimativa por modelo, não um número oficial.\n\n*A OUTRA VISÃO*\nHá quem diga que o processo é político e quem diga que é só justiça. Só a sentença e os seus fundamentos dirão qual.\n\n*DIRECÇÃO*\nFamílias: comida e dinheiro para uma semana em casa antes da data da sentença. Pequenos negócios: plano para três dias sem entregas. Investidores: esperar a sentença e a reacção nas ruas. Todos: confiar só em fontes oficiais e na imprensa, não em boatos.\n\nPartilhe com quem precisa de se preparar.",
+    "instagram": "A sentença de Mondlane ainda não tem data. Se houver paralisações, o transporte e o mercado pagam primeiro: cerca de 2,45 mil milhões de meticais por dia, segundo a estimativa de 2024. Guarde comida e dinheiro para uma semana. #Moçambique #Governação",
+    "facebook": "O julgamento de Venâncio Mondlane está a chegar à recta final. Desde 17 de Novembro, o Tribunal Supremo ouviu 27 testemunhas. Ele responde por cinco crimes ligados às manifestações de 2024 e nega todos. Faltam as alegações finais e a sentença, sem data marcada.\n\nPorque nos toca a todos: quando há paralisações, o transporte, o mercado e as entregas são os primeiros a sofrer. Em 2024, a CTA falou em mais de 32 mil milhões de meticais de prejuízo, e o CIP estimou 24,5 mil milhões em dez dias de paragens, cerca de 2,45 mil milhões por dia.\n\nO que pode acontecer. Absolvição das acusações de terrorismo, 25%. Condenação parcial, sem terrorismo, com recurso, 45%: foi o que se viu na Tanzânia a 6 de Novembro com Tundu Lissu. Condenação por terrorismo, 30%, o caminho com mais risco de marchas.\n\nSinais a seguir: a data das alegações finais e a pena que a acusação pedir. Se pedir mais de 20 anos, o risco de tensão sobe.\n\nDirecção: guarde comida e dinheiro para uma semana em casa, planeie três dias sem entregas se tem um negócio e confie só em fontes oficiais.\n\n#Moçambique #Governação",
+    "linkedin": "O julgamento de Venâncio Mondlane entra na fase final no Tribunal Supremo, e a sentença é a variável política mais importante dos próximos meses para quem faz negócios em Moçambique.\n\nOs factos. O julgamento começou a 17 de Novembro. Foram ouvidas 27 testemunhas, incluindo Graça Machel por declaração escrita. Ele responde por cinco crimes, entre eles instigação ao terrorismo, e nega todos. Não há data para as alegações finais nem para a sentença.\n\nO precedente. A 6 de Novembro, o Tribunal Superior da Tanzânia absolveu Tundu Lissu de traição e condenou-o a quatro anos por incitamento. O tribunal afastou a acusação mais grave e manteve uma menor. Por isso damos 45% a uma condenação parcial, 30% a uma condenação por terrorismo e 25% a uma absolvição das acusações de terrorismo.\n\nO custo da paragem. Em 2024, o CIP estimou perdas de 24,5 mil milhões de meticais em dez dias de paralisações, cerca de 2,45 mil milhões por dia. Três dias de paragem hoje custariam à volta de 7,35 mil milhões, com o mesmo ritmo de perda. É uma estimativa por modelo.\n\nA outra visão. Parte dos analistas fala em instrumentalização da justiça. Outros lembram que o processo cumpre prazos e que Mondlane mantém a presunção de inocência.\n\nDirecção. Empresas: plano para três dias sem entregas e horários combinados com o pessoal. Investidores: esperar a sentença e a reacção nas ruas antes de comprometer capital novo.\n\nA decisão do tribunal e o pedido de pena da acusação são os dois sinais que vale a pena marcar no calendário.\n\n#Moçambique #Governação #Risco"
+  },
+  "fontes": [
+    {
+      "fonte": "Rio Times, fase de testemunhas",
+      "url": "https://riotimesonline.com/mozambique-mondlane-trial-nears-end-of-witness-phase",
+      "data": "2026-12-14"
+    },
+    {
+      "fonte": "RTP/Lusa, defesa pede anulação",
+      "url": "https://www.rtp.pt/noticias/mundo/venancio-diz-que-acusacao-pelas-manifestacoes-em-mocambique-devia-ter-caido-hoje_n1779776",
+      "data": "2026-11-17"
+    },
+    {
+      "fonte": "Al Jazeera, julgamento",
+      "url": "https://www.aljazeera.com/news/2026/11/17/mozambiques-opposition-leader-stands-trial-over-deadly-2024-protests",
+      "data": "2026-11-17"
+    },
+    {
+      "fonte": "allAfrica, Lissu condenado",
+      "url": "https://allafrica.com/stories/202611060310.html",
+      "data": "2026-11-06"
+    },
+    {
+      "fonte": "RTP, prejuízos das manifestações",
+      "url": "https://www.rtp.pt/noticias/economia/prejuizos-de-456-milhoes-e-50-mil-desempregados-apos-manifestacoes-em-mocambique_n1646738",
+      "data": "2025"
+    },
+    {
+      "fonte": "RTP, PIB 10% abaixo em 2024",
+      "url": "https://www.rtp.pt/noticias/mundo/pib-de-mocambique-ficou-10-abaixo-devido-a-manifestacoes-e-ciclones-em-2024_n1676384",
+      "data": "2025"
+    }
+  ],
+  "data": "2026-12-17",
+  "dia_semana": "quinta",
+  "semana": "2026-S51",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

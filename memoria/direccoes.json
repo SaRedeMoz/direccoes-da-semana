@@ -716,8 +716,9 @@
     "tema": "inflacao_precos",
     "horizonte": "mes",
     "verificar_em": "2026-12-16",
-    "resultado": "pendente",
-    "nota": ""
+    "resultado": "parcial",
+    "nota": "A inflação anual ficou em 6,3% desde Agosto, mas a mensal subiu 0,48% em Outubro.",
+    "verificada_em": "2026-12-17"
   },
   {
     "id": "D59",
@@ -1172,6 +1173,42 @@
     "tema": "cabo_delgado_deslocados",
     "horizonte": "mes",
     "verificar_em": "2027-01-15",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D97",
+    "data": "2026-12-17",
+    "semana": "2026-S51",
+    "publico": "Famílias",
+    "accao": "Ter comida e dinheiro para uma semana em casa antes da data da sentença de Mondlane.",
+    "tema": "julgamento_mondlane",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D98",
+    "data": "2026-12-17",
+    "semana": "2026-S51",
+    "publico": "PMEs urbanas",
+    "accao": "Preparar um plano para três dias sem entregas e combinar horários com o pessoal.",
+    "tema": "julgamento_mondlane",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D99",
+    "data": "2026-12-17",
+    "semana": "2026-S51",
+    "publico": "Investidores",
+    "accao": "Esperar a sentença e a reacção nas ruas antes de comprometer capital novo.",
+    "tema": "julgamento_mondlane",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-31",
     "resultado": "pendente",
     "nota": ""
   }

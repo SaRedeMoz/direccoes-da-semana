@@ -1,357 +1,265 @@
 {
-  "tipo": "bolso",
-  "titulo": "O Seu Bolso",
-  "manchete": "O Orçamento de 2027 conta com preços a subir 7%: o que isso custa à família",
-  "resumo": "O Parlamento aprovou a 10 de Dezembro um Orçamento que prevê inflação média de 7,0% em 2027, contra 6,32% em Outubro. Com o Brent a 93 dólares e a chuva abaixo da média até Fevereiro, a comida e o transporte são o que mais pesa.",
-  "indicadores": [
-    "inflacao",
-    "mimo",
-    "brent",
-    "gasoleo"
-  ],
-  "comparar": [
-    "chapa",
-    "inflacao"
-  ],
-  "regioes": [
+  "tipo": "dia",
+  "area": "Governação e política",
+  "tema": "Julgamento de Mondlane: a sentença e o seu bolso",
+  "pergunta": "Se a sentença de Mondlane sair, a rua pára?",
+  "facto": {
+    "texto": "O Tribunal Supremo julga Venâncio Mondlane desde 17 de Novembro por cinco crimes ligados às manifestações de 2024, entre eles instigação ao terrorismo. Ele nega todos. A prova devia fechar a 14 de Dezembro e faltam as alegações finais e a sentença, sem data.",
+    "numeros": [
+      {
+        "valor": "27",
+        "legenda": "testemunhas já ouvidas"
+      },
+      {
+        "valor": "5",
+        "legenda": "crimes imputados"
+      },
+      {
+        "valor": "2,45 mil M MT",
+        "legenda": "perda diária estimada em 2024"
+      }
+    ],
+    "fonte": "Rio Times, 14 de Dezembro de 2026; CIP, 2024"
+  },
+  "linha_do_tempo": [
     {
-      "regiao": "maputo",
-      "destaque": "O chapa mantém-se a 15 meticais, segundo a Lusa, e a folga das compensações acaba em Fevereiro.",
-      "direccao": "Pague a tarifa afixada e guarde folga para o transporte depois de Fevereiro."
+      "data": "9 Out 2024",
+      "texto": "Eleição presidencial; Mondlane fica em segundo",
+      "futuro": false
     },
     {
-      "regiao": "beira",
-      "destaque": "A previsão é de chuva abaixo da média no Centro, o que pode encarecer o milho e as hortícolas.",
-      "direccao": "Compare preços em dois mercados e compre básicos aos poucos antes das festas."
+      "data": "23 Dez 2024",
+      "texto": "Conselho Constitucional proclama Chapo vencedor",
+      "futuro": false
     },
     {
-      "regiao": "nampula",
-      "destaque": "A tarifa do chapa foi aprovada em 20 meticais em Maio, segundo a Rádio Moçambique, e o Norte tem surto de cólera em Ancuabe.",
-      "direccao": "Ferva ou trate a água de beber e guarde dinheiro para o transporte até ao mercado."
+      "data": "10 Jun",
+      "texto": "Conselho de Estado suspende a imunidade de Mondlane",
+      "futuro": false
+    },
+    {
+      "data": "17 Nov",
+      "texto": "Começa o julgamento no Tribunal Supremo",
+      "futuro": false
+    },
+    {
+      "data": "14 Dez",
+      "texto": "Última sessão prevista para testemunhas e peritos",
+      "futuro": false
+    },
+    {
+      "data": "2027",
+      "texto": "Alegações finais e sentença, sem data marcada",
+      "futuro": true
     }
   ],
-  "o_que_mudou": [
+  "precedente": {
+    "quando": "6 de Novembro de 2026, Tanzânia",
+    "o_que_aconteceu": "O Tribunal Superior de Dar es Salaam absolveu Tundu Lissu de traição e condenou-o a quatro anos de prisão por incitamento, um crime que não constava da acusação inicial.",
+    "licao": "O tribunal pode afastar a acusação mais grave e condenar por outra, menor.",
+    "fonte": "AP e allAfrica, 6 de Novembro de 2026"
+  },
+  "porque_importa": "Em 2024, as manifestações e os ciclones deixaram o PIB cerca de 10% abaixo do potencial, segundo o Governo, e a economia cresceu só 1,9%. Quando a rua pára, o transporte, o mercado e as entregas pagam primeiro. A sentença decide também se Mondlane pode concorrer em 2029.",
+  "canal": {
+    "passos": [
+      "Sentença conhecida",
+      "Marchas ou boatos nas redes",
+      "Paragens e estradas cortadas",
+      "Chapa e mercado fecham",
+      "Preços e entregas atrasam"
+    ],
+    "quem_sente": "Comércio de rua, transportadores, PMEs urbanas e famílias de baixa renda"
+  },
+  "conta": {
+    "titulo": "Quanto custa parar o país",
+    "pressupostos": "Perda diária igual à estimativa do CIP para 2024 (24,5 mil milhões em dez dias), calculada por modelo e não oficial.",
+    "barras": [
+      {
+        "rotulo": "3 dias de paragem",
+        "valor": 7350,
+        "texto": "7 350 milhões MT"
+      },
+      {
+        "rotulo": "7 dias de paragem",
+        "valor": 17150,
+        "texto": "17 150 milhões MT"
+      },
+      {
+        "rotulo": "10 dias (2024)",
+        "valor": 24500,
+        "texto": "24 500 milhões MT"
+      }
+    ],
+    "unidade": "milhões de meticais",
+    "conclusao": "Cada dia de paralisação custa cerca de 2 450 milhões de meticais, e quem vive do dia paga primeiro."
+  },
+  "cenarios": [
     {
-      "titulo": "Orçamento prevê inflação de 7,0%",
-      "explicacao": "O Governo conta com preços a subir em média 7,0% em 2027, contra 6,32% em Outubro, segundo o INE.",
-      "canal": "Preços sobem, o salário compra menos, sobra menos no fim do mês"
+      "nome": "Absolvição do terrorismo",
+      "tipo": "melhora",
+      "probabilidade": 25,
+      "porque_probabilidade": "Há poucos precedentes regionais de absolvição total; subimos um pouco porque a defesa contesta as provas militares.",
+      "gatilho": "Acusação retira ou o tribunal afasta os crimes de terrorismo nas alegações finais",
+      "o_que_acontece": "O tribunal afasta o terrorismo e fica, no máximo, pena leve ou suspensa. A dúvida sobre 2029 reduz-se e as ruas ficam calmas.",
+      "numeros": "Perda de actividade perto de zero; risco de paragem abaixo de 10%",
+      "quando": "até Março de 2027",
+      "ganha": "Comércio, transportadores e investidores",
+      "perde": "Quem apostava na condenação",
+      "se_acontecer": "Retomar investimentos adiados e manter a rotina normal de entregas e deslocações."
     },
     {
-      "titulo": "Petróleo desce para 93 dólares",
-      "explicacao": "O Brent fechou a 92,94 dólares a 3 de Dezembro, menos que os 115 dólares de fins de Outubro.",
-      "canal": "Petróleo mais barato alivia o gasóleo, mas a taxa dos combustíveis ainda não foi votada"
+      "nome": "Condenação parcial e recurso",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "Na Tanzânia, em Novembro, o tribunal afastou a acusação mais grave e condenou por outra; é o precedente mais próximo.",
+      "gatilho": "Sentença sem terrorismo e anúncio de recurso pela defesa em 48 horas",
+      "o_que_acontece": "Condenação por desobediência ou incitamento, com recurso. Há tensão e manifestações pontuais, mas sem paralisação nacional.",
+      "numeros": "Paragens locais de 1 a 2 dias; perda de 2 a 5 mil milhões MT",
+      "quando": "até Março de 2027",
+      "ganha": "Governo, que mostra a lei a funcionar",
+      "perde": "Comércio nas zonas de marcha",
+      "se_acontecer": "Manter reserva de uma semana e evitar o centro das cidades nos dias de marcha."
     },
     {
-      "titulo": "Cólera em Cabo Delgado",
-      "explicacao": "As autoridades de saúde declararam um surto em Ancuabe a 26 de Novembro, no início da época das chuvas.",
-      "canal": "Água insegura, doença, dias sem trabalho e despesa com saúde"
+      "nome": "Condenação por terrorismo",
+      "tipo": "piora",
+      "probabilidade": 30,
+      "porque_probabilidade": "A acusação sustenta o terrorismo e o tribunal rejeitou anular a acusação; mas o precedente regional é de condenação parcial.",
+      "gatilho": "Sentença com terrorismo e pena acima de 20 anos",
+      "o_que_acontece": "A condenação mobiliza apoiantes e há marchas e bloqueios em Maputo e no Centro. Investidores adiam decisões e o risco de repressão sobe.",
+      "numeros": "Paragens de 3 a 7 dias; perda de 7 a 17 mil milhões MT",
+      "quando": "nas duas semanas a seguir à sentença",
+      "ganha": "Ninguém de forma clara",
+      "perde": "PMEs, transportadores e famílias pobres",
+      "se_acontecer": "Activar o plano de três dias sem entregas, guardar comida e seguir só fontes oficiais."
     }
   ],
-  "direccoes": [
+  "sinais": [
     {
-      "area": "Compras",
-      "classe": "ambas",
-      "accao": "Com preços a subir cerca de 7%, compre básicos aos poucos e compare dois mercados antes de encher a despensa."
+      "o_que": "Tribunal marca as alegações finais",
+      "limiar": "Data marcada antes de 31 de Janeiro",
+      "quando": "até 31 de Janeiro de 2027",
+      "aponta_para": "fica_igual"
     },
     {
-      "area": "Poupança",
-      "classe": "media",
-      "accao": "Reserve em Janeiro uma pequena folga mensal, perto de 7% das despesas, para cobrir a subida dos preços."
+      "o_que": "Acusação retira ou reduz o crime de terrorismo",
+      "limiar": "Qualquer retirada nas alegações finais",
+      "quando": "nas alegações finais",
+      "aponta_para": "melhora"
     },
     {
-      "area": "Escola e saúde",
-      "classe": "ambas",
-      "accao": "Ferva ou trate a água de beber na época das chuvas e guarde o dinheiro das matrículas de Janeiro."
+      "o_que": "Pena pedida pela acusação",
+      "limiar": "Mais de 20 anos",
+      "quando": "nas alegações finais",
+      "aponta_para": "piora"
     },
     {
-      "area": "Transporte",
-      "classe": "ambas",
-      "accao": "Se a taxa dos combustíveis passar, o gasóleo sobe 6,36 meticais por litro: guarde folga para o transporte."
-    },
-    {
-      "area": "Crédito",
-      "classe": "ambas",
-      "accao": "Adie dívida nova enquanto os juros a um ano rondam 22% e peça sempre o valor total a pagar."
-    },
-    {
-      "area": "Negócio informal",
-      "classe": "baixa",
-      "accao": "Quem vende comida deve comprar stock em pequenas quantidades, porque a chuva fraca pode subir o milho."
+      "o_que": "Convocatórias de marchas após a sentença",
+      "limiar": "Marchas convocadas em mais de 2 cidades",
+      "quando": "nas 48 horas seguintes",
+      "aponta_para": "piora"
     }
   ],
-  "revisao": [
+  "afectados": [
     {
-      "direccao": "Guardar reserva de básicos antes de Janeiro",
-      "resultado": "parcial",
-      "nota": "A chuva fraca confirma-se; o PAM ainda não anunciou fundos para Janeiro."
+      "grupo": "Comércio de rua e PMEs urbanas",
+      "saldo": -2,
+      "porque": "perdem vendas em cada dia de paragem"
+    },
+    {
+      "grupo": "Classe baixa",
+      "saldo": -1,
+      "porque": "chapa e comida falham ou sobem"
+    },
+    {
+      "grupo": "Investidores no gás",
+      "saldo": -1,
+      "porque": "adiam decisões se o risco sobe"
+    },
+    {
+      "grupo": "Classe média",
+      "saldo": -1,
+      "porque": "entregas e salários atrasam"
+    },
+    {
+      "grupo": "Governo",
+      "saldo": 0,
+      "porque": "ganha ordem, arrisca contestação"
     }
   ],
+  "direccao": [
+    {
+      "publico": "Famílias",
+      "agora": "Ter comida e dinheiro para uma semana em casa antes da data da sentença.",
+      "se_piorar": "Ficar em casa nos dias de marcha e usar só fontes oficiais."
+    },
+    {
+      "publico": "PMEs e transportadores",
+      "agora": "Preparar um plano para três dias sem entregas e combinar horários com o pessoal.",
+      "se_piorar": "Avisar clientes e fornecedores cedo e guardar recibos das perdas."
+    },
+    {
+      "publico": "Investidores",
+      "agora": "Esperar a sentença e a reacção nas ruas antes de comprometer capital novo.",
+      "se_piorar": "Adiar assinaturas até haver calma durante pelo menos duas semanas."
+    },
+    {
+      "publico": "Trabalhadores informais",
+      "agora": "Pôr de lado o rendimento de dois dias e planear rotas alternativas.",
+      "se_piorar": "Trabalhar perto de casa e evitar o centro nos dias de marcha."
+    }
+  ],
+  "visao_contraria": "Parte dos analistas vê instrumentalização da justiça contra a oposição. Outros lembram que o processo cumpre prazos, que há presunção de inocência e que condenações parciais reduzem o risco de revolta.",
+  "nao_sabemos": [
+    "A data das alegações finais e da sentença ainda não foi marcada.",
+    "Falta saber o que foi ouvido na sessão de 14 de Dezembro.",
+    "A pena máxima por instigação ao terrorismo não está confirmada: há quem fale em 20 anos e quem fale em 24."
+  ],
+  "sinal": "Data das alegações finais e pena pedida pela acusação.",
+  "confianca": "media",
+  "base_confianca": "Rio Times e RTP/Lusa de 14 de Dezembro, AP/allAfrica sobre a Tanzânia, CIP e RTP sobre 2024; pena máxima e conteúdo da sessão de 14 não confirmados",
   "textos": {
-    "whatsapp": "*O SEU BOLSO*\n\n*O Orçamento de 2027 conta com preços a subir 7%: o que isso custa à família*\n\nO Parlamento aprovou a 10 de Dezembro o Orçamento de 2027. O Governo prevê inflação média de 7,0% e crescimento de 1,6%. Em Outubro a inflação anual era de 6,32%, segundo o INE. Na prática, uma família que gasta 15 000 meticais por mês precisa de cerca de 16 050 para comprar o mesmo em 2027, ou seja, mais 1 050 meticais por mês.\n\n*O QUE MUDOU*\n\nO petróleo Brent fechou a 92,94 dólares a 3 de Dezembro, contra 115 dólares no fim de Outubro. Isso alivia o gasóleo, mas a taxa dos combustíveis, que pode juntar 6,36 meticais ao litro, ainda não foi votada. A taxa MIMO continua em 9,25%, segundo o Banco de Moçambique, e os juros médios a um ano rondam os 22%.\n\nNo Norte, as autoridades de saúde declararam um surto de cólera em Ancuabe a 26 de Novembro, e a época das chuvas está a começar. A chuva deve ficar abaixo da média no Sul e no Centro até Fevereiro, segundo a FEWS NET.\n\n*REGIÕES*\n\nEm Maputo, o chapa mantém-se a 15 meticais, segundo a Lusa. Na Beira, a chuva fraca pode encarecer o milho e as hortícolas. Em Nampula, o chapa custa 20 meticais desde Maio, segundo a Rádio Moçambique.\n\n*DIRECÇÃO*\n\nCompras: compre básicos aos poucos e compare dois mercados.\n\nPoupança: em Janeiro, reserve uma folga de cerca de 7% das despesas.\n\nSaúde: ferva ou trate a água de beber e guarde o dinheiro das matrículas de Janeiro.\n\nTransporte: guarde folga para o gasóleo, caso a taxa passe.\n\nCrédito: adie dívida nova com juros perto de 22%.\n\nA conta é um exemplo com 15 000 meticais de despesa mensal e inflação de 7,0%. Partilhe esta mensagem com a sua família.",
-    "instagram": "O Orçamento de 2027 conta com preços a subir 7%. Uma família que gasta 15 000 meticais por mês precisa de 16 050 para comprar o mesmo. Compre aos poucos, ferva a água e guarde folga em Janeiro. #Moçambique #OSeuBolso",
-    "facebook": "O Parlamento aprovou a 10 de Dezembro o Orçamento de 2027, e o Governo conta com inflação média de 7,0% no próximo ano. Em Outubro, segundo o INE, a inflação anual era de 6,32%.\n\nPara uma família que gasta 15 000 meticais por mês, uma subida de 7% quer dizer mais 1 050 meticais para comprar o mesmo. É um exemplo, mas mostra porque a folga do fim do mês importa.\n\nHá alívio no petróleo: o Brent fechou a 92,94 dólares a 3 de Dezembro, contra 115 dólares no fim de Outubro. Mas a taxa dos combustíveis, que pode juntar 6,36 meticais ao litro de gasóleo, ainda não foi votada. A chuva deve ficar abaixo da média no Sul e no Centro até Fevereiro, segundo a FEWS NET, o que pode encarecer o milho.\n\nNo Norte há surto de cólera em Ancuabe desde 26 de Novembro. Ferva ou trate a água de beber.\n\nEm Maputo o chapa continua a 15 meticais, segundo a Lusa, e em Nampula a 20 meticais, segundo a Rádio Moçambique.\n\nDirecção: compre básicos aos poucos, compare dois mercados e comece Janeiro com uma folga de cerca de 7% das despesas. #Moçambique #OSeuBolso",
-    "linkedin": "O Orçamento de 2027, aprovado a 10 de Dezembro, assenta em inflação média de 7,0%, crescimento de 1,6% e défice de 4,6% do PIB. Em Outubro a inflação anual foi de 6,32%, segundo o INE, e a taxa MIMO está em 9,25% desde Setembro, segundo o Banco de Moçambique.\n\nPara as famílias, a conta é simples. Com uma despesa de 15 000 meticais por mês e inflação de 7,0%, o mesmo cabaz custa 16 050 meticais, mais 1 050 por mês. Para as PMEs, os juros médios a um ano perto de 22% tornam o crédito novo caro.\n\nHá dois alívios e dois riscos. O Brent desceu para 92,94 dólares a 3 de Dezembro, o que ajuda o gasóleo. A missão do FMI terminou a 15 de Dezembro e um acordo pode dar confiança. Mas a taxa dos combustíveis ainda não foi votada, e a chuva abaixo da média até Fevereiro pode encarecer o milho.\n\nPara quem fornece ao Estado, o Orçamento aponta para menos investimento público e pagamentos lentos, por isso convém planear a tesouraria com margem. Os importadores devem seguir a nova plataforma do Banco de Moçambique, que começou os testes a 15 de Dezembro.\n\nO Orçamento tem ainda 61,2% dos custos de funcionamento em pessoal, o que deixa pouca margem para obras novas.\n\nDirecção: rever preços de venda e custos em Janeiro, evitar dívida nova a juros de 22% e manter uma folga de cerca de 7% nas despesas. A inflação de Novembro e a decisão do FMI dirão se a previsão do Governo se mantém. #Moçambique #OSeuBolso"
+    "whatsapp": "*Direcção do Dia: o julgamento de Mondlane e o que ele muda na sua vida*\n\nO Tribunal Supremo ouviu 27 testemunhas desde 17 de Novembro no julgamento de Venâncio Mondlane, acusado de cinco crimes ligados às manifestações de 2024, entre eles instigação ao terrorismo. Ele nega todos. A fase da prova devia fechar a 14 de Dezembro. Faltam as alegações finais e a sentença, sem data.\n\n*PORQUE IMPORTA*\nOs protestos de 2024 custaram caro. A CTA falou em mais de 32 mil milhões de meticais de prejuízo e o Governo em 50 mil desempregados. Quando a rua pára, o chapa, o mercado e as entregas pagam primeiro.\n\n*TRÊS CAMINHOS*\n1. Absolvição das acusações de terrorismo, 25%. Aponta para calma e para o fim da dúvida sobre 2029.\n2. Condenação parcial, sem terrorismo, e recurso, 45%. Na Tanzânia, a 6 de Novembro, Tundu Lissu foi absolvido de traição e condenado a quatro anos por incitamento. Aqui seria tensão, mas sem paralisação.\n3. Condenação por terrorismo, 30%. Um especialista citado fala em até 24 anos de prisão. É o caminho com mais risco de marchas e paragens.\n\n*A CONTA*\nPara o cenário mau, use a estimativa do CIP para 2024: 24,5 mil milhões de meticais em dez dias, ou cerca de 2,45 mil milhões por dia. Três dias de paralisação seriam 7,35 mil milhões. Sete dias, 17,15 mil milhões. É uma estimativa por modelo, não um número oficial.\n\n*A OUTRA VISÃO*\nHá quem diga que o processo é político e quem diga que é só justiça. Só a sentença e os seus fundamentos dirão qual.\n\n*DIRECÇÃO*\nFamílias: comida e dinheiro para uma semana em casa antes da data da sentença. Pequenos negócios: plano para três dias sem entregas. Investidores: esperar a sentença e a reacção nas ruas. Todos: confiar só em fontes oficiais e na imprensa, não em boatos.\n\nPartilhe com quem precisa de se preparar.",
+    "instagram": "A sentença de Mondlane ainda não tem data. Se houver paralisações, o transporte e o mercado pagam primeiro: cerca de 2,45 mil milhões de meticais por dia, segundo a estimativa de 2024. Guarde comida e dinheiro para uma semana. #Moçambique #Governação",
+    "facebook": "O julgamento de Venâncio Mondlane está a chegar à recta final. Desde 17 de Novembro, o Tribunal Supremo ouviu 27 testemunhas. Ele responde por cinco crimes ligados às manifestações de 2024 e nega todos. Faltam as alegações finais e a sentença, sem data marcada.\n\nPorque nos toca a todos: quando há paralisações, o transporte, o mercado e as entregas são os primeiros a sofrer. Em 2024, a CTA falou em mais de 32 mil milhões de meticais de prejuízo, e o CIP estimou 24,5 mil milhões em dez dias de paragens, cerca de 2,45 mil milhões por dia.\n\nO que pode acontecer. Absolvição das acusações de terrorismo, 25%. Condenação parcial, sem terrorismo, com recurso, 45%: foi o que se viu na Tanzânia a 6 de Novembro com Tundu Lissu. Condenação por terrorismo, 30%, o caminho com mais risco de marchas.\n\nSinais a seguir: a data das alegações finais e a pena que a acusação pedir. Se pedir mais de 20 anos, o risco de tensão sobe.\n\nDirecção: guarde comida e dinheiro para uma semana em casa, planeie três dias sem entregas se tem um negócio e confie só em fontes oficiais.\n\n#Moçambique #Governação",
+    "linkedin": "O julgamento de Venâncio Mondlane entra na fase final no Tribunal Supremo, e a sentença é a variável política mais importante dos próximos meses para quem faz negócios em Moçambique.\n\nOs factos. O julgamento começou a 17 de Novembro. Foram ouvidas 27 testemunhas, incluindo Graça Machel por declaração escrita. Ele responde por cinco crimes, entre eles instigação ao terrorismo, e nega todos. Não há data para as alegações finais nem para a sentença.\n\nO precedente. A 6 de Novembro, o Tribunal Superior da Tanzânia absolveu Tundu Lissu de traição e condenou-o a quatro anos por incitamento. O tribunal afastou a acusação mais grave e manteve uma menor. Por isso damos 45% a uma condenação parcial, 30% a uma condenação por terrorismo e 25% a uma absolvição das acusações de terrorismo.\n\nO custo da paragem. Em 2024, o CIP estimou perdas de 24,5 mil milhões de meticais em dez dias de paralisações, cerca de 2,45 mil milhões por dia. Três dias de paragem hoje custariam à volta de 7,35 mil milhões, com o mesmo ritmo de perda. É uma estimativa por modelo.\n\nA outra visão. Parte dos analistas fala em instrumentalização da justiça. Outros lembram que o processo cumpre prazos e que Mondlane mantém a presunção de inocência.\n\nDirecção. Empresas: plano para três dias sem entregas e horários combinados com o pessoal. Investidores: esperar a sentença e a reacção nas ruas antes de comprometer capital novo.\n\nA decisão do tribunal e o pedido de pena da acusação são os dois sinais que vale a pena marcar no calendário.\n\n#Moçambique #Governação #Risco"
   },
   "fontes": [
     {
-      "fonte": "Observador/Lusa, Orçamento de 2027",
-      "url": "https://observador.pt/2026/12/10/parlamento-mocambicano-aprova-orcamento-para-2027-apesar-de-chumbo-da-oposicao/"
+      "fonte": "Rio Times, fase de testemunhas",
+      "url": "https://riotimesonline.com/mozambique-mondlane-trial-nears-end-of-witness-phase",
+      "data": "2026-12-14"
     },
     {
-      "fonte": "INE, via Forbes África Lusófona",
-      "url": "https://forbesafricalusofona.com/?p=178681"
+      "fonte": "RTP/Lusa, defesa pede anulação",
+      "url": "https://www.rtp.pt/noticias/mundo/venancio-diz-que-acusacao-pelas-manifestacoes-em-mocambique-devia-ter-caido-hoje_n1779776",
+      "data": "2026-11-17"
     },
     {
-      "fonte": "Banco de Moçambique, taxa MIMO, via Financial Afrik",
-      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/"
+      "fonte": "Al Jazeera, julgamento",
+      "url": "https://www.aljazeera.com/news/2026/11/17/mozambiques-opposition-leader-stands-trial-over-deadly-2024-protests",
+      "data": "2026-11-17"
     },
     {
-      "fonte": "Nation Thailand, Brent",
-      "url": "https://www.nationthailand.com/news/world/40074244"
+      "fonte": "allAfrica, Lissu condenado",
+      "url": "https://allafrica.com/stories/202611060310.html",
+      "data": "2026-11-06"
     },
     {
-      "fonte": "RTP/OCHA, Cabo Delgado",
-      "url": "https://www.rtp.pt/noticias/mundo/quase-33-mil-pessoas-fugiram-de-ataques-em-cabo-delgado-em-15-dias_n1782828"
+      "fonte": "RTP, prejuízos das manifestações",
+      "url": "https://www.rtp.pt/noticias/economia/prejuizos-de-456-milhoes-e-50-mil-desempregados-apos-manifestacoes-em-mocambique_n1646738",
+      "data": "2025"
+    },
+    {
+      "fonte": "RTP, PIB 10% abaixo em 2024",
+      "url": "https://www.rtp.pt/noticias/mundo/pib-de-mocambique-ficou-10-abaixo-devido-a-manifestacoes-e-ciclones-em-2024_n1676384",
+      "data": "2025"
     }
   ],
-  "data": "2026-12-16",
-  "dia_semana": "quarta",
+  "data": "2026-12-17",
+  "dia_semana": "quinta",
   "semana": "2026-S51",
   "versao": 1,
   "aprovada": false,
-  "series": [
-    {
-      "id": "inflacao",
-      "nome": "Inflação anual",
-      "unidade": "%",
-      "ultimo": {
-        "data": "2026-11-09",
-        "valor": 6.32,
-        "fonte": "INE, via Forbes África Lusófona",
-        "url": "https://forbesafricalusofona.com/?p=178681",
-        "nota": "Outubro de 2026, taxa homóloga; mensal 0,48%"
-      },
-      "var4": 0.2,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-10-09",
-          6.31
-        ],
-        [
-          "2026-11-09",
-          6.32
-        ]
-      ]
-    },
-    {
-      "id": "mimo",
-      "nome": "Taxa MIMO",
-      "unidade": "%",
-      "ultimo": {
-        "data": "2026-11-30",
-        "valor": 9.25,
-        "fonte": "Banco de Moçambique",
-        "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
-        "nota": "Mantida pelo Comité de Política Monetária"
-      },
-      "var4": 0,
-      "var12": 0,
-      "pontos": [
-        [
-          "2026-05-25",
-          9.25
-        ],
-        [
-          "2026-09-30",
-          9.25
-        ],
-        [
-          "2026-11-04",
-          9.25
-        ],
-        [
-          "2026-11-30",
-          9.25
-        ]
-      ]
-    },
-    {
-      "id": "brent",
-      "nome": "Petróleo Brent",
-      "unidade": "USD/barril",
-      "ultimo": {
-        "data": "2026-12-03",
-        "valor": 92.94,
-        "fonte": "Nation Thailand",
-        "url": "https://www.nationthailand.com/news/world/40074244",
-        "nota": "Fecho de 3 de Dezembro"
-      },
-      "var4": -5.4,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-10-09",
-          104.43
-        ],
-        [
-          "2026-10-16",
-          109.86
-        ],
-        [
-          "2026-10-19",
-          109.55
-        ],
-        [
-          "2026-10-21",
-          108.31
-        ],
-        [
-          "2026-10-22",
-          111.24
-        ],
-        [
-          "2026-10-28",
-          115.32
-        ],
-        [
-          "2026-11-05",
-          98.29
-        ],
-        [
-          "2026-12-03",
-          92.94
-        ]
-      ]
-    },
-    {
-      "id": "gasoleo",
-      "nome": "Gasóleo",
-      "unidade": "MT/litro",
-      "ultimo": {
-        "data": "2026-05-07",
-        "valor": 116.25,
-        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
-        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
-        "nota": "Era 79,88; sem revisão confirmada até 16 de Outubro"
-      },
-      "var4": null,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-05-07",
-          116.25
-        ]
-      ]
-    }
-  ],
-  "regional": {
-    "regioes": [
-      {
-        "id": "maputo",
-        "nome": "Maputo",
-        "zona": "Sul"
-      },
-      {
-        "id": "beira",
-        "nome": "Beira",
-        "zona": "Centro"
-      },
-      {
-        "id": "nampula",
-        "nome": "Nampula",
-        "zona": "Norte"
-      }
-    ],
-    "linhas": [
-      {
-        "base": "chapa",
-        "nome": "Chapa urbano",
-        "unidade": "MT/viagem",
-        "cidades": [
-          {
-            "regiao": "maputo",
-            "nome": "Maputo",
-            "valor": 15,
-            "data": "2026-11-06",
-            "var4": null
-          },
-          {
-            "regiao": "beira",
-            "nome": "Beira",
-            "valor": null,
-            "data": "",
-            "var4": null
-          },
-          {
-            "regiao": "nampula",
-            "nome": "Nampula",
-            "valor": 20,
-            "data": "2026-05-13",
-            "var4": null
-          }
-        ]
-      },
-      {
-        "base": "inflacao",
-        "nome": "Inflação anual",
-        "unidade": "%",
-        "cidades": [
-          {
-            "regiao": "maputo",
-            "nome": "Maputo",
-            "valor": null,
-            "data": "",
-            "var4": null
-          },
-          {
-            "regiao": "beira",
-            "nome": "Beira",
-            "valor": null,
-            "data": "",
-            "var4": null
-          },
-          {
-            "regiao": "nampula",
-            "nome": "Nampula",
-            "valor": null,
-            "data": "",
-            "var4": null
-          }
-        ]
-      }
-    ]
-  },
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png"
-    ],
-    "tipos": [
-      "capa-bolso",
-      "indicadores",
-      "regioes-precos",
-      "regioes-direccao",
-      "o-que-mudou",
-      "direccoes",
-      "revisao"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1797417186951
-  }
+  "falhas": []
 }

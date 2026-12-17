@@ -319,9 +319,9 @@
       "ultimo": {
         "data": "2026-11-30",
         "valor": 9.25,
-        "fonte": "Banco de Moçambique",
-        "url": "https://www.riotimesonline.com/mozambique-fuel-imports-us1-16-billion-central-bank/",
-        "nota": "Mantida pelo Comité de Política Monetária"
+        "fonte": "Banco de Moçambique via FinancialAfrik",
+        "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
+        "nota": "Mantida; inflação de Outubro 6,3%"
       },
       "variacao_4_semanas_pct": 0,
       "variacao_12_semanas_pct": 0,
@@ -377,19 +377,15 @@
       "base": "brent",
       "regiao": "",
       "ultimo": {
-        "data": "2026-12-03",
-        "valor": 92.94,
-        "fonte": "Nation Thailand",
-        "url": "https://www.nationthailand.com/news/world/40074244",
-        "nota": "Fecho de 3 de Dezembro"
+        "data": "2026-12-11",
+        "valor": 84.77,
+        "fonte": "SpaceMoney",
+        "url": "https://www.spacemoney.com.br/commodities/petroleo-despenca-minima-desde-agosto-guerra-ira/",
+        "nota": "Fecho do contrato de Fevereiro de 2027"
       },
-      "variacao_4_semanas_pct": -5.4,
+      "variacao_4_semanas_pct": -13.8,
       "variacao_12_semanas_pct": null,
       "ultimos": [
-        [
-          "2026-10-09",
-          104.43
-        ],
         [
           "2026-10-16",
           109.86
@@ -417,6 +413,10 @@
         [
           "2026-12-03",
           92.94
+        ],
+        [
+          "2026-12-11",
+          84.77
         ]
       ]
     }
@@ -428,12 +428,6 @@
       "desde": "2026-10-16",
       "ultimos": [
         {
-          "data": "2026-11-13",
-          "semana": "2026-S46",
-          "resumo": "O Governo propôs uma taxa de 15 cêntimos de dólar por litro, que pode juntar 6,36 meticais ao gasóleo. O chapa de Maputo fica a 15 meticais com compensações por três meses.",
-          "direccao": "Pagar a tarifa afixada e guardar folga para depois de Fevereiro."
-        },
-        {
           "data": "2026-11-14",
           "semana": "2026-S46",
           "resumo": "O Governo propôs uma taxa de 15 cêntimos de dólar por litro, que pode juntar 6,36 meticais ao gasóleo. O chapa de Maputo fica a 15 meticais com compensações por três meses.",
@@ -444,6 +438,12 @@
           "semana": "2026-S50",
           "resumo": "O Brent desceu para 92,94 dólares a 3 de Dezembro. Combustíveis levaram 1,16 mil milhões de dólares em divisas até Novembro.",
           "direccao": "Manter margem para a taxa dos combustíveis ainda por votar."
+        },
+        {
+          "data": "2026-12-17",
+          "semana": "2026-S51",
+          "resumo": "O Brent caiu para 84,77 dólares a 11 de Dezembro, o nível mais baixo desde Agosto. Os preços internos dependem ainda da votação da taxa dos combustíveis.",
+          "direccao": "Esperar a votação da taxa antes de rever preços de transporte e entregas."
         }
       ]
     },
@@ -741,6 +741,12 @@
           "semana": "2026-S47",
           "resumo": "O julgamento no Tribunal Supremo arrancou a 17 de Novembro, com cinco crimes em causa, dois deles de terrorismo. A defesa entregou uma contestação de 223 páginas e pediu a anulação da acusação.",
           "direccao": "Acompanhar as sessões em fontes de imprensa e planear negócios e deslocações sem depender de um calendário de decisão."
+        },
+        {
+          "data": "2026-12-17",
+          "semana": "2026-S51",
+          "resumo": "Desde 17 de Novembro, o Tribunal Supremo ouviu 27 testemunhas e a fase de prova devia fechar a 14 de Dezembro. Faltam as alegações finais e a sentença, sem data.",
+          "direccao": "Planear negócios e deslocações para uma sentença que pode sair em qualquer semana do primeiro trimestre."
         }
       ]
     },
@@ -945,6 +951,19 @@
   ],
   "direccoes_a_verificar": [
     {
+      "id": "D18",
+      "data": "2026-10-23",
+      "semana": "2026-S43",
+      "publico": "ONGs e parceiros",
+      "accao": "Concentrar a ajuda nas zonas de maior vulnerabilidade e planear a redução de Janeiro.",
+      "tema": "el_nino",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-15",
+      "resultado": "pendente",
+      "nota": "O PAM ainda não anunciou financiamento para Janeiro.",
+      "verificada_em": "2026-12-16"
+    },
+    {
       "id": "D20",
       "data": "2026-10-26",
       "semana": "2026-S44",
@@ -1102,18 +1121,6 @@
       "nota": ""
     },
     {
-      "id": "D58",
-      "data": "2026-11-16",
-      "semana": "2026-S47",
-      "publico": "Famílias e pequenos negócios",
-      "accao": "Comparar preços e comprar em pequenas quantidades enquanto a inflação sobe.",
-      "tema": "inflacao_precos",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-16",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
       "id": "D60",
       "data": "2026-11-17",
       "semana": "2026-S47",
@@ -1128,18 +1135,18 @@
   ],
   "balanco_direccoes": {
     "confirmada": 1,
-    "parcial": 15,
+    "parcial": 16,
     "nao_confirmada": 1,
-    "pendente": 79
+    "pendente": 81
   },
   "ultimas_licoes": [
-    "- 2026-12-08 (2026-S50): As páginas do Club of Mozambique devolvem erro 403 e a pesquisa de terça trouxe pouco material datado de 7 e 8 de Dezembro.",
     "- 2026-12-09 (2026-S50): O RTP traz números do PAM e da Setsan sem data exacta, por isso só entram os que têm fonte clara.",
     "- 2026-12-10 (2026-S50): Os parceiros do Rovuma já trocaram a meta de Setembro por antes do fim de 2026, por isso as datas de decisão devem ser lidas como metas.",
     "- 2026-12-11 (2026-S50): As páginas do Club of Mozambique devolvem 403 e muitas notícias da Lusa chegam sem data, por isso a OCHA e o The Defense Post serviram de base datada.",
     "- 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido.",
     "- 2026-12-14 (2026-S51): As pesquisas por data trazem pouco material de 12 e 13 de Dezembro; o Observador e o O País deram a base datada.",
     "- 2026-12-15 (2026-S51): As pesquisas por data trazem pouco de 14 e 15 de Dezembro e vários artigos vêm sem ano, por isso só entram os que têm data clara.",
-    "- 2026-12-16 (2026-S51): O Club of Mozambique continua a devolver erro 403 e as pesquisas não dão preços datados de milho e arroz nas capitais."
+    "- 2026-12-16 (2026-S51): O Club of Mozambique continua a devolver erro 403 e as pesquisas não dão preços datados de milho e arroz nas capitais.",
+    "- 2026-12-17 (2026-S51): O Brent de 11 de Dezembro vem de um agregador brasileiro, por isso convém confirmar com Reuters ou Trading Economics quando abrirem."
   ]
 }
