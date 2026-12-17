@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-17",
   "indicadores": [
     {
       "id": "gasolina",
@@ -945,19 +945,6 @@
   ],
   "direccoes_a_verificar": [
     {
-      "id": "D18",
-      "data": "2026-10-23",
-      "semana": "2026-S43",
-      "publico": "ONGs e parceiros",
-      "accao": "Concentrar a ajuda nas zonas de maior vulnerabilidade e planear a redução de Janeiro.",
-      "tema": "el_nino",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-15",
-      "resultado": "pendente",
-      "nota": "O PAM ainda não anunciou financiamento para Janeiro.",
-      "verificada_em": "2026-12-16"
-    },
-    {
       "id": "D20",
       "data": "2026-10-26",
       "semana": "2026-S44",
@@ -1123,6 +1110,18 @@
       "tema": "inflacao_precos",
       "horizonte": "mes",
       "verificar_em": "2026-12-16",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D60",
+      "data": "2026-11-17",
+      "semana": "2026-S47",
+      "publico": "Jovens com negócio próprio",
+      "accao": "Comparar o custo total do crédito em dois bancos antes de pedir 100 000 meticais.",
+      "tema": "emprego_jovem",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-17",
       "resultado": "pendente",
       "nota": ""
     }
