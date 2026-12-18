@@ -11,9 +11,9 @@
       "em": "2026-12-18T03:02:53.942Z"
     },
     "design": {
-      "estado": "parado",
-      "msg": "À espera da sua vez",
-      "em": "2026-12-18T03:00:50.078Z"
+      "estado": "a trabalhar",
+      "msg": "Capa e notícias",
+      "em": "2026-12-18T03:02:55.267Z"
     },
     "editor": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-18T03:02:55.267Z",
+      "agente": "design",
+      "msg": "Capa e notícias"
+    },
     {
       "em": "2026-12-18T03:02:53.942Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-12-14T11:26:36.226Z",
       "agente": "editor",
       "msg": "Edição versão 1 montada"
-    },
-    {
-      "em": "2026-12-14T11:26:36.226Z",
-      "agente": "editor",
-      "msg": "Direcção do Dia: Orçamento de 2027 e os pagamentos do Estado a fornecedores"
     }
   ],
-  "actualizado": "2026-12-18T03:02:53.942Z",
+  "actualizado": "2026-12-18T03:02:55.267Z",
   "semana": "2026-S51",
   "dia": "2026-12-18",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",
