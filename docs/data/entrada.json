@@ -1,31 +1,31 @@
 {
   "modo": "diario",
-  "hoje": "2026-12-17",
+  "hoje": "2026-12-18",
   "semana": "2026-S51",
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",
-  "dia_semana": "quinta",
+  "dia_semana": "sexta",
   "post_do_dia": "dia",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "internacional",
-    "analise_independente"
+    "regional",
+    "humanitario"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
+    "2026-12-17 (dia): Julgamento de Mondlane: a sentença e o seu bolso",
     "2026-12-16 (bolso): O Orçamento de 2027 conta com preços a subir 7%: o que isso custa à família",
     "2026-12-15 (dia): Cólera: o surto de Ancuabe e a época das chuvas",
     "2026-12-14 (dia): Orçamento de 2027 e os pagamentos do Estado a fornecedores",
-    "2026-12-11 (dia): El Niño e o milho de 2027",
-    "2026-12-10 (dia): Rovuma LNG: decisão final e receitas do gás"
+    "2026-12-11 (dia): El Niño e o milho de 2027"
   ],
   "ultimas_areas_dia": [
+    "Governação e política",
     "Saúde",
-    "Finanças públicas e impostos",
-    "Alimentos e agricultura"
+    "Finanças públicas e impostos"
   ],
-  "area_sugerida": "Governação e política",
+  "area_sugerida": "Clima e desastres",
   "edicao_anterior": [
     "54.880 deslocados em Cabo Delgado",
     "Chuva fraca ameaça a colheita",
