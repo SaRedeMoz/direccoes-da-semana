@@ -361,8 +361,8 @@
     "horizonte": "trimestre",
     "verificar_em": "2026-12-15",
     "resultado": "pendente",
-    "nota": "Sem notícia de financiamento do PAM para Janeiro até hoje.",
-    "verificada_em": "2026-12-15"
+    "nota": "Sem anúncio de financiamento do PAM para Janeiro até hoje.",
+    "verificada_em": "2026-12-18"
   },
   {
     "id": "D30",
@@ -1207,6 +1207,30 @@
     "publico": "Investidores",
     "accao": "Esperar a sentença e a reacção nas ruas antes de comprometer capital novo.",
     "tema": "julgamento_mondlane",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D100",
+    "data": "2026-12-18",
+    "semana": "2026-S51",
+    "publico": "Agricultores de sequeiro no Sul e no Centro",
+    "accao": "Semear com sementes de ciclo curto logo que a chuva de Janeiro assentar e pedir os insumos do plano na administração do distrito.",
+    "tema": "el_nino",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-31",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D101",
+    "data": "2026-12-18",
+    "semana": "2026-S51",
+    "publico": "Governo e parceiros",
+    "accao": "Publicar o calendário de gastos do plano contra o El Niño antes da colheita de Abril.",
+    "tema": "el_nino",
     "horizonte": "trimestre",
     "verificar_em": "2027-03-31",
     "resultado": "pendente",

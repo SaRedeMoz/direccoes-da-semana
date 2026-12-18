@@ -1,317 +1,259 @@
 {
   "tipo": "dia",
-  "area": "Governação e política",
-  "tema": "Julgamento de Mondlane: a sentença e o seu bolso",
-  "pergunta": "Se a sentença de Mondlane sair, a rua pára?",
+  "area": "Clima e desastres",
+  "tema": "O plano de 27 mil milhões contra o El Niño",
+  "pergunta": "O plano contra o El Niño chega antes da fome?",
   "facto": {
-    "texto": "O Tribunal Supremo julga Venâncio Mondlane desde 17 de Novembro por cinco crimes ligados às manifestações de 2024, entre eles instigação ao terrorismo. Ele nega todos. A prova devia fechar a 14 de Dezembro e faltam as alegações finais e a sentença, sem data.",
+    "texto": "A 4 de Novembro, a primeira-ministra Benvinda Levi apresentou ao Parlamento um plano de cerca de 27 mil milhões de meticais para 2026/27. Cobre 76 distritos em risco de seca severa no Sul e no Centro, com insumos para mais de 185 mil famílias e água para mais de um milhão de pessoas.",
     "numeros": [
       {
-        "valor": "27",
-        "legenda": "testemunhas já ouvidas"
+        "valor": "27 mil M MT",
+        "legenda": "plano contra o El Niño"
       },
       {
-        "valor": "5",
-        "legenda": "crimes imputados"
+        "valor": "76",
+        "legenda": "distritos em risco severo"
       },
       {
-        "valor": "2,45 mil M MT",
-        "legenda": "perda diária estimada em 2024"
+        "valor": "2,2 milhões",
+        "legenda": "pessoas ameaçadas"
       }
     ],
-    "fonte": "Rio Times, 14 de Dezembro de 2026; CIP, 2024"
+    "fonte": "Rio Times, 23 de Novembro de 2026; RTP; Banco Mundial"
   },
   "linha_do_tempo": [
     {
-      "data": "9 Out 2024",
-      "texto": "Eleição presidencial; Mondlane fica em segundo",
+      "data": "3 Set",
+      "texto": "A OMM declara o alerta de El Niño",
       "futuro": false
     },
     {
-      "data": "23 Dez 2024",
-      "texto": "Conselho Constitucional proclama Chapo vencedor",
+      "data": "4 Nov",
+      "texto": "Governo apresenta o plano ao Parlamento",
       "futuro": false
     },
     {
-      "data": "10 Jun",
-      "texto": "Conselho de Estado suspende a imunidade de Mondlane",
-      "futuro": false
+      "data": "Jan",
+      "texto": "Mês decisivo para a chuva no Sul e no Centro",
+      "futuro": true
     },
     {
-      "data": "17 Nov",
-      "texto": "Começa o julgamento no Tribunal Supremo",
-      "futuro": false
+      "data": "Fev 2027",
+      "texto": "Fim previsto do El Niño segundo a OMM",
+      "futuro": true
     },
     {
-      "data": "14 Dez",
-      "texto": "Última sessão prevista para testemunhas e peritos",
-      "futuro": false
+      "data": "Abr 2027",
+      "texto": "Colheita mostra o tamanho da perda",
+      "futuro": true
     },
     {
-      "data": "2027",
-      "texto": "Alegações finais e sentença, sem data marcada",
+      "data": "Nov 2027",
+      "texto": "Pico previsto das necessidades humanitárias",
       "futuro": true
     }
   ],
   "precedente": {
-    "quando": "6 de Novembro de 2026, Tanzânia",
-    "o_que_aconteceu": "O Tribunal Superior de Dar es Salaam absolveu Tundu Lissu de traição e condenou-o a quatro anos de prisão por incitamento, um crime que não constava da acusação inicial.",
-    "licao": "O tribunal pode afastar a acusação mais grave e condenar por outra, menor.",
-    "fonte": "AP e allAfrica, 6 de Novembro de 2026"
+    "quando": "2015 e 2016, último El Niño forte",
+    "o_que_aconteceu": "O Setsan contou cerca de 1,5 milhões de pessoas em insegurança alimentar. Em Junho de 2016 o milho estava 125% acima da média de cinco anos, e em Agosto 177%.",
+    "licao": "O preço sobe meses depois da seca, quando a colheita falha.",
+    "fonte": "FEWS NET, 2016; Setsan"
   },
-  "porque_importa": "Em 2024, as manifestações e os ciclones deixaram o PIB cerca de 10% abaixo do potencial, segundo o Governo, e a economia cresceu só 1,9%. Quando a rua pára, o transporte, o mercado e as entregas pagam primeiro. A sentença decide também se Mondlane pode concorrer em 2029.",
+  "porque_importa": "A maioria das famílias do Sul e do Centro vive da machamba de sequeiro e compra milho no mercado quando a colheita acaba. Se o plano chegar tarde, o custo recai sobre quem tem menos margem, e a ajuda humanitária só cobriu 30% das necessidades de 2026.",
   "canal": {
     "passos": [
-      "Sentença conhecida",
-      "Marchas ou boatos nas redes",
-      "Paragens e estradas cortadas",
-      "Chapa e mercado fecham",
-      "Preços e entregas atrasam"
+      "Chuva fraca em Janeiro",
+      "Sementeira e colheita falham",
+      "Milho sobe no mercado",
+      "Família gasta mais em comida"
     ],
-    "quem_sente": "Comércio de rua, transportadores, PMEs urbanas e famílias de baixa renda"
+    "quem_sente": "Famílias de sequeiro e classe baixa urbana"
   },
   "conta": {
-    "titulo": "Quanto custa parar o país",
-    "pressupostos": "Perda diária igual à estimativa do CIP para 2024 (24,5 mil milhões em dez dias), calculada por modelo e não oficial.",
+    "titulo": "O que o plano dá a cada pessoa",
+    "pressupostos": "27 mil milhões de meticais divididos pelas pessoas ameaçadas, sem separar água, saúde e comida.",
     "barras": [
       {
-        "rotulo": "3 dias de paragem",
-        "valor": 7350,
-        "texto": "7 350 milhões MT"
+        "rotulo": "Por pessoa ameaçada (2,22 milhões)",
+        "valor": 12162,
+        "texto": "12 162 MT"
       },
       {
-        "rotulo": "7 dias de paragem",
-        "valor": 17150,
-        "texto": "17 150 milhões MT"
-      },
-      {
-        "rotulo": "10 dias (2024)",
-        "valor": 24500,
-        "texto": "24 500 milhões MT"
+        "rotulo": "Por pessoa em crise (1,84 milhões)",
+        "valor": 14674,
+        "texto": "14 674 MT"
       }
     ],
-    "unidade": "milhões de meticais",
-    "conclusao": "Cada dia de paralisação custa cerca de 2 450 milhões de meticais, e quem vive do dia paga primeiro."
+    "unidade": "meticais por pessoa",
+    "conclusao": "Cerca de 12 mil meticais por pessoa, e só ajudam se forem gastos antes da colheita de Abril."
   },
   "cenarios": [
     {
-      "nome": "Absolvição do terrorismo",
+      "nome": "Chuva volta em Janeiro",
       "tipo": "melhora",
-      "probabilidade": 25,
-      "porque_probabilidade": "Há poucos precedentes regionais de absolvição total; subimos um pouco porque a defesa contesta as provas militares.",
-      "gatilho": "Acusação retira ou o tribunal afasta os crimes de terrorismo nas alegações finais",
-      "o_que_acontece": "O tribunal afasta o terrorismo e fica, no máximo, pena leve ou suspensa. A dúvida sobre 2029 reduz-se e as ruas ficam calmas.",
-      "numeros": "Perda de actividade perto de zero; risco de paragem abaixo de 10%",
-      "quando": "até Março de 2027",
-      "ganha": "Comércio, transportadores e investidores",
-      "perde": "Quem apostava na condenação",
-      "se_acontecer": "Retomar investimentos adiados e manter a rotina normal de entregas e deslocações."
+      "probabilidade": 20,
+      "porque_probabilidade": "Em 2016 a seca foi severa. Subimos um pouco porque as colheitas regionais de 2026 foram fortes e o Norte tem chuva normal.",
+      "gatilho": "Chuva acima de 80% do normal em Janeiro no Sul e no Centro",
+      "o_que_acontece": "A sementeira tardia recupera parte da campanha e o plano serve de reforço, não de socorro. O milho fica perto da média.",
+      "numeros": "Milho perto da média de cinco anos; perdas abaixo de 15%",
+      "quando": "até Abril de 2027",
+      "ganha": "Agricultores de sequeiro e famílias pobres",
+      "perde": "Quem apostou em revender milho caro",
+      "se_acontecer": "Guardar o excedente e vender só depois da colheita de Abril, quando o preço assenta."
     },
     {
-      "nome": "Condenação parcial e recurso",
+      "nome": "Seca parcial, plano a funcionar",
       "tipo": "fica_igual",
-      "probabilidade": 45,
-      "porque_probabilidade": "Na Tanzânia, em Novembro, o tribunal afastou a acusação mais grave e condenou por outra; é o precedente mais próximo.",
-      "gatilho": "Sentença sem terrorismo e anúncio de recurso pela defesa em 48 horas",
-      "o_que_acontece": "Condenação por desobediência ou incitamento, com recurso. Há tensão e manifestações pontuais, mas sem paralisação nacional.",
-      "numeros": "Paragens locais de 1 a 2 dias; perda de 2 a 5 mil milhões MT",
-      "quando": "até Março de 2027",
-      "ganha": "Governo, que mostra a lei a funcionar",
-      "perde": "Comércio nas zonas de marcha",
-      "se_acontecer": "Manter reserva de uma semana e evitar o centro das cidades nos dias de marcha."
+      "probabilidade": 40,
+      "porque_probabilidade": "O alerta é forte, mas o stock regional de 2026 e os insumos pré-posicionados amortecem. É um cenário de perdas locais.",
+      "gatilho": "Chuva entre 60% e 80% do normal em Janeiro",
+      "o_que_acontece": "As perdas ficam nos distritos mais secos de Gaza, Inhambane e Sofala. Silos e insumos reduzem o choque e o milho sobe de forma moderada.",
+      "numeros": "Milho 20% a 50% acima da média; perdas de 15% a 40% nos distritos secos",
+      "quando": "Fevereiro a Maio de 2027",
+      "ganha": "Distritos que recebem insumos cedo",
+      "perde": "Distritos fora do plano",
+      "se_acontecer": "Pedir os insumos no distrito já e guardar milho para dois meses, não para um."
     },
     {
-      "nome": "Condenação por terrorismo",
+      "nome": "Seca forte, plano atrasado",
       "tipo": "piora",
-      "probabilidade": 30,
-      "porque_probabilidade": "A acusação sustenta o terrorismo e o tribunal rejeitou anular a acusação; mas o precedente regional é de condenação parcial.",
-      "gatilho": "Sentença com terrorismo e pena acima de 20 anos",
-      "o_que_acontece": "A condenação mobiliza apoiantes e há marchas e bloqueios em Maputo e no Centro. Investidores adiam decisões e o risco de repressão sobe.",
-      "numeros": "Paragens de 3 a 7 dias; perda de 7 a 17 mil milhões MT",
-      "quando": "nas duas semanas a seguir à sentença",
-      "ganha": "Ninguém de forma clara",
-      "perde": "PMEs, transportadores e famílias pobres",
-      "se_acontecer": "Activar o plano de três dias sem entregas, guardar comida e seguir só fontes oficiais."
+      "probabilidade": 40,
+      "porque_probabilidade": "Em 2016 a seca foi severa e o preço disparou. Mantemos 40% porque o plano ainda não tem calendário de gastos conhecido.",
+      "gatilho": "Chuva abaixo de 60% do normal em Janeiro e dinheiro do plano ainda por libertar",
+      "o_que_acontece": "A colheita de Abril falha, o stock regional baixa e o dinheiro chega depois do pico da fome. Como em 2016, o preço do milho dispara meses depois.",
+      "numeros": "Milho 100% a 180% acima da média, como em 2016; perdas acima de 40%",
+      "quando": "Abril a Agosto de 2027",
+      "ganha": "Comerciantes com stock",
+      "perde": "Famílias de sequeiro e classe baixa urbana",
+      "se_acontecer": "Comprar milho antes de Abril, cortar gastos não essenciais e procurar a rede de apoio do distrito."
     }
   ],
   "sinais": [
     {
-      "o_que": "Tribunal marca as alegações finais",
-      "limiar": "Data marcada antes de 31 de Janeiro",
-      "quando": "até 31 de Janeiro de 2027",
+      "o_que": "Chuva acumulada no Sul e no Centro",
+      "limiar": "Abaixo de 60% do normal aponta para o pior",
+      "quando": "até 31 de Janeiro",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Preço do milho nos mercados",
+      "limiar": "Mais de 10% acima do mês anterior",
+      "quando": "Fevereiro de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Calendário de gastos do plano publicado",
+      "limiar": "Primeiros insumos entregues nos distritos",
+      "quando": "até 15 de Janeiro",
       "aponta_para": "fica_igual"
     },
     {
-      "o_que": "Acusação retira ou reduz o crime de terrorismo",
-      "limiar": "Qualquer retirada nas alegações finais",
-      "quando": "nas alegações finais",
+      "o_que": "Chuva acima de 80% do normal",
+      "limiar": "Duas semanas seguidas em Janeiro",
+      "quando": "até 31 de Janeiro",
       "aponta_para": "melhora"
-    },
-    {
-      "o_que": "Pena pedida pela acusação",
-      "limiar": "Mais de 20 anos",
-      "quando": "nas alegações finais",
-      "aponta_para": "piora"
-    },
-    {
-      "o_que": "Convocatórias de marchas após a sentença",
-      "limiar": "Marchas convocadas em mais de 2 cidades",
-      "quando": "nas 48 horas seguintes",
-      "aponta_para": "piora"
     }
   ],
   "afectados": [
     {
-      "grupo": "Comércio de rua e PMEs urbanas",
+      "grupo": "Agricultores de sequeiro",
       "saldo": -2,
-      "porque": "perdem vendas em cada dia de paragem"
+      "porque": "colheita falha e comida cara"
     },
     {
-      "grupo": "Classe baixa",
-      "saldo": -1,
-      "porque": "chapa e comida falham ou sobem"
-    },
-    {
-      "grupo": "Investidores no gás",
-      "saldo": -1,
-      "porque": "adiam decisões se o risco sobe"
+      "grupo": "Classe baixa urbana",
+      "saldo": -2,
+      "porque": "milho sobe depois da colheita"
     },
     {
       "grupo": "Classe média",
       "saldo": -1,
-      "porque": "entregas e salários atrasam"
+      "porque": "comida mais cara no orçamento"
+    },
+    {
+      "grupo": "PMEs agrícolas",
+      "saldo": -1,
+      "porque": "menos produto e crédito mais caro"
+    },
+    {
+      "grupo": "Comerciantes de cereais",
+      "saldo": 1,
+      "porque": "preços sobem com stock guardado"
     },
     {
       "grupo": "Governo",
-      "saldo": 0,
-      "porque": "ganha ordem, arrisca contestação"
+      "saldo": -1,
+      "porque": "despesa humanitária sobe"
     }
   ],
   "direccao": [
     {
+      "publico": "Agricultores de sequeiro",
+      "agora": "Semear cedo com sementes de ciclo curto e pedir os insumos do plano na administração do distrito.",
+      "se_piorar": "Reservar semente para nova sementeira e procurar trabalho de água ou obras."
+    },
+    {
       "publico": "Famílias",
-      "agora": "Ter comida e dinheiro para uma semana em casa antes da data da sentença.",
-      "se_piorar": "Ficar em casa nos dias de marcha e usar só fontes oficiais."
+      "agora": "Guardar um mês de milho enquanto o preço está estável e evitar dívida nova para comida.",
+      "se_piorar": "Comprar antes de Abril e cortar gastos não essenciais."
     },
     {
-      "publico": "PMEs e transportadores",
-      "agora": "Preparar um plano para três dias sem entregas e combinar horários com o pessoal.",
-      "se_piorar": "Avisar clientes e fornecedores cedo e guardar recibos das perdas."
+      "publico": "PMEs de alimentos e transporte",
+      "agora": "Contar com milho e frete mais caros a partir de Fevereiro e negociar prazos com fornecedores.",
+      "se_piorar": "Rever preços de entrega e reduzir stock de produtos perecíveis."
     },
     {
-      "publico": "Investidores",
-      "agora": "Esperar a sentença e a reacção nas ruas antes de comprometer capital novo.",
-      "se_piorar": "Adiar assinaturas até haver calma durante pelo menos duas semanas."
-    },
-    {
-      "publico": "Trabalhadores informais",
-      "agora": "Pôr de lado o rendimento de dois dias e planear rotas alternativas.",
-      "se_piorar": "Trabalhar perto de casa e evitar o centro nos dias de marcha."
+      "publico": "Governo e parceiros",
+      "agora": "Publicar o calendário de gastos do plano e entregar insumos antes do fim de Janeiro.",
+      "se_piorar": "Antecipar a compra de cereais e a ajuda alimentar para antes de Abril."
     }
   ],
-  "visao_contraria": "Parte dos analistas vê instrumentalização da justiça contra a oposição. Outros lembram que o processo cumpre prazos, que há presunção de inocência e que condenações parciais reduzem o risco de revolta.",
+  "visao_contraria": "Os stocks regionais de 2026 são fortes e a África do Sul tem milho para exportar, por isso o preço pode subir menos do que em 2016. Os efeitos mais duros só aparecem em 2027/28.",
   "nao_sabemos": [
-    "A data das alegações finais e da sentença ainda não foi marcada.",
-    "Falta saber o que foi ouvido na sessão de 14 de Dezembro.",
-    "A pena máxima por instigação ao terrorismo não está confirmada: há quem fale em 20 anos e quem fale em 24."
+    "Quando o Governo liberta o dinheiro do plano e para que distritos primeiro.",
+    "Quanta chuva cai em Janeiro no Sul e no Centro.",
+    "Quem paga a parte do plano que o Orçamento do Estado não cobre."
   ],
-  "sinal": "Data das alegações finais e pena pedida pela acusação.",
+  "sinal": "A chuva de Janeiro no Sul e no Centro: abaixo de 60% do normal aponta para o pior cenário.",
   "confianca": "media",
-  "base_confianca": "Rio Times e RTP/Lusa de 14 de Dezembro, AP/allAfrica sobre a Tanzânia, CIP e RTP sobre 2024; pena máxima e conteúdo da sessão de 14 não confirmados",
+  "base_confianca": "Plano reportado por um órgão e confirmado por previsões da INAM, OMM e Banco Mundial; precedente de 2016 com FEWS NET e Setsan.",
   "textos": {
-    "whatsapp": "*Direcção do Dia: o julgamento de Mondlane e o que ele muda na sua vida*\n\nO Tribunal Supremo ouviu 27 testemunhas desde 17 de Novembro no julgamento de Venâncio Mondlane, acusado de cinco crimes ligados às manifestações de 2024, entre eles instigação ao terrorismo. Ele nega todos. A fase da prova devia fechar a 14 de Dezembro. Faltam as alegações finais e a sentença, sem data.\n\n*PORQUE IMPORTA*\nOs protestos de 2024 custaram caro. A CTA falou em mais de 32 mil milhões de meticais de prejuízo e o Governo em 50 mil desempregados. Quando a rua pára, o chapa, o mercado e as entregas pagam primeiro.\n\n*TRÊS CAMINHOS*\n1. Absolvição das acusações de terrorismo, 25%. Aponta para calma e para o fim da dúvida sobre 2029.\n2. Condenação parcial, sem terrorismo, e recurso, 45%. Na Tanzânia, a 6 de Novembro, Tundu Lissu foi absolvido de traição e condenado a quatro anos por incitamento. Aqui seria tensão, mas sem paralisação.\n3. Condenação por terrorismo, 30%. Um especialista citado fala em até 24 anos de prisão. É o caminho com mais risco de marchas e paragens.\n\n*A CONTA*\nPara o cenário mau, use a estimativa do CIP para 2024: 24,5 mil milhões de meticais em dez dias, ou cerca de 2,45 mil milhões por dia. Três dias de paralisação seriam 7,35 mil milhões. Sete dias, 17,15 mil milhões. É uma estimativa por modelo, não um número oficial.\n\n*A OUTRA VISÃO*\nHá quem diga que o processo é político e quem diga que é só justiça. Só a sentença e os seus fundamentos dirão qual.\n\n*DIRECÇÃO*\nFamílias: comida e dinheiro para uma semana em casa antes da data da sentença. Pequenos negócios: plano para três dias sem entregas. Investidores: esperar a sentença e a reacção nas ruas. Todos: confiar só em fontes oficiais e na imprensa, não em boatos.\n\nPartilhe com quem precisa de se preparar.",
-    "instagram": "A sentença de Mondlane ainda não tem data. Se houver paralisações, o transporte e o mercado pagam primeiro: cerca de 2,45 mil milhões de meticais por dia, segundo a estimativa de 2024. Guarde comida e dinheiro para uma semana. #Moçambique #Governação",
-    "facebook": "O julgamento de Venâncio Mondlane está a chegar à recta final. Desde 17 de Novembro, o Tribunal Supremo ouviu 27 testemunhas. Ele responde por cinco crimes ligados às manifestações de 2024 e nega todos. Faltam as alegações finais e a sentença, sem data marcada.\n\nPorque nos toca a todos: quando há paralisações, o transporte, o mercado e as entregas são os primeiros a sofrer. Em 2024, a CTA falou em mais de 32 mil milhões de meticais de prejuízo, e o CIP estimou 24,5 mil milhões em dez dias de paragens, cerca de 2,45 mil milhões por dia.\n\nO que pode acontecer. Absolvição das acusações de terrorismo, 25%. Condenação parcial, sem terrorismo, com recurso, 45%: foi o que se viu na Tanzânia a 6 de Novembro com Tundu Lissu. Condenação por terrorismo, 30%, o caminho com mais risco de marchas.\n\nSinais a seguir: a data das alegações finais e a pena que a acusação pedir. Se pedir mais de 20 anos, o risco de tensão sobe.\n\nDirecção: guarde comida e dinheiro para uma semana em casa, planeie três dias sem entregas se tem um negócio e confie só em fontes oficiais.\n\n#Moçambique #Governação",
-    "linkedin": "O julgamento de Venâncio Mondlane entra na fase final no Tribunal Supremo, e a sentença é a variável política mais importante dos próximos meses para quem faz negócios em Moçambique.\n\nOs factos. O julgamento começou a 17 de Novembro. Foram ouvidas 27 testemunhas, incluindo Graça Machel por declaração escrita. Ele responde por cinco crimes, entre eles instigação ao terrorismo, e nega todos. Não há data para as alegações finais nem para a sentença.\n\nO precedente. A 6 de Novembro, o Tribunal Superior da Tanzânia absolveu Tundu Lissu de traição e condenou-o a quatro anos por incitamento. O tribunal afastou a acusação mais grave e manteve uma menor. Por isso damos 45% a uma condenação parcial, 30% a uma condenação por terrorismo e 25% a uma absolvição das acusações de terrorismo.\n\nO custo da paragem. Em 2024, o CIP estimou perdas de 24,5 mil milhões de meticais em dez dias de paralisações, cerca de 2,45 mil milhões por dia. Três dias de paragem hoje custariam à volta de 7,35 mil milhões, com o mesmo ritmo de perda. É uma estimativa por modelo.\n\nA outra visão. Parte dos analistas fala em instrumentalização da justiça. Outros lembram que o processo cumpre prazos e que Mondlane mantém a presunção de inocência.\n\nDirecção. Empresas: plano para três dias sem entregas e horários combinados com o pessoal. Investidores: esperar a sentença e a reacção nas ruas antes de comprometer capital novo.\n\nA decisão do tribunal e o pedido de pena da acusação são os dois sinais que vale a pena marcar no calendário.\n\n#Moçambique #Governação #Risco"
+    "whatsapp": "*O PLANO CONTRA O EL NIÑO CHEGA A TEMPO?*\n\nO Governo apresentou a 4 de Novembro um plano de cerca de 27 mil milhões de meticais, perto de 425 milhões de dólares, para aguentar o El Niño de 2026/27. São 76 distritos em risco de seca severa no Sul (Maputo, Gaza, Inhambane) e no Centro (Sofala, Manica, Tete). O Norte deve ter chuva normal.\n\n*O QUE O PLANO PREVÊ*\nInsumos agrícolas para mais de 185 mil famílias, furos e sistemas de água para mais de um milhão de pessoas, e mais vigilância e medicamentos contra a cólera. As Nações Unidas contam 2,2 milhões de moçambicanos ameaçados.\n\n*PRECEDENTE*\nEm 2015 e 2016, o último El Niño forte, o Setsan contou cerca de 1,5 milhões de pessoas em insegurança alimentar. Em Junho de 2016 o milho custava 125% acima da média de cinco anos, segundo a FEWS NET. O preço não subiu na seca: subiu meses depois, quando a colheita falhou.\n\n*TRÊS CENÁRIOS*\nChuva volta em Janeiro (20%): a sementeira tardia salva parte da campanha e o milho fica perto da média.\nSeca parcial e plano a funcionar (40%): as perdas ficam nos distritos mais secos, silos e insumos amortecem, e o milho sobe de forma moderada até Abril.\nSeca forte e plano atrasado (40%): a colheita de Abril falha, o dinheiro chega tarde e o preço dispara, como em 2016. O Banco Mundial avisa que o pior vem na época de escassez de 2027/28.\n\n*A CONTA*\n27 mil milhões a dividir por 2,22 milhões de pessoas dão cerca de 12 mil meticais por pessoa, e parte vai para água e saúde, não para comida.\n\n*DIRECÇÃO*\nAgricultores: semear cedo com sementes de ciclo curto e pedir os insumos na administração do distrito. Famílias: guardar um mês de milho enquanto o preço está estável. Governo e parceiros: publicar o calendário de gastos antes de Abril.\n\n*SINAIS*\nChuva abaixo de 60% do normal em Janeiro aponta para o pior cenário. Milho 10% acima do mês anterior em Fevereiro também.\n\nPartilhe com quem vive do campo.",
+    "instagram": "O Governo tem 27 mil milhões de meticais contra o El Niño, para 76 distritos. Em 2016 o milho subiu 125% acima da média meses depois da seca. Semeie cedo, guarde um mês de milho e peça os insumos no distrito. #Moçambique #Clima",
+    "facebook": "O El Niño de 2026/27 já está a ser pago em promessas. O Governo apresentou a 4 de Novembro um plano de cerca de 27 mil milhões de meticais, perto de 425 milhões de dólares, para 76 distritos do Sul e do Centro em risco de seca severa.\n\nO plano prevê insumos agrícolas para mais de 185 mil famílias, água para mais de um milhão de pessoas e mais vigilância da cólera. As Nações Unidas contam 2,2 milhões de moçambicanos ameaçados.\n\nDa última vez, em 2016, a seca falhou a colheita e o milho chegou a custar 125% acima da média de cinco anos em Junho, segundo a FEWS NET. O preço sobe meses depois da falta de chuva, não no dia em que ela falha.\n\nPor isso o que conta é o calendário. Se a chuva voltar em Janeiro, a sementeira tardia ainda salva parte da campanha. Se ficar abaixo de 60% do normal, a colheita de Abril deve falhar e o pior chega em 2027/28, avisa o Banco Mundial.\n\nDirecção: semeie cedo com sementes de ciclo curto, peça os insumos na administração do distrito e guarde um mês de milho. O Governo deve publicar o calendário de gastos antes de Abril.",
+    "linkedin": "O Governo moçambicano apresentou a 4 de Novembro um plano de cerca de 27 mil milhões de meticais, perto de 425 milhões de dólares, para o El Niño de 2026/27. Cobre 76 distritos em risco de seca severa no Sul e no Centro, com insumos para mais de 185 mil famílias, água para mais de um milhão de pessoas e reforço da vigilância da cólera.\n\nA questão é o tempo. O último El Niño forte, em 2015 e 2016, deixou cerca de 1,5 milhões de pessoas em insegurança alimentar, segundo o Setsan, e o milho chegou a 125% acima da média de cinco anos em Junho de 2016, segundo a FEWS NET. O preço subiu meses depois da falha da chuva, quando a colheita não veio.\n\nVemos três caminhos. A chuva volta em Janeiro (20%) e o milho fica perto da média. A seca é parcial e o plano funciona (40%), com subida moderada de preços até Abril. A seca é forte e o dinheiro chega tarde (40%), a colheita de Abril falha e o preço dispara. O Banco Mundial avisa que o pior vem na época de escassez de 2027/28. As Nações Unidas dizem que a resposta humanitária de 2026 só tem 30% do dinheiro necessário.\n\nA conta é simples: 27 mil milhões a dividir por 2,22 milhões de pessoas são cerca de 12 mil meticais por pessoa, e parte vai para água e saúde.\n\nDirecção: agricultores devem semear cedo e pedir insumos no distrito; PMEs de transporte e alimentos devem contar com milho mais caro a partir de Fevereiro; o Governo e os parceiros devem publicar o calendário de gastos antes de Abril.\n\nO sinal a seguir é a chuva de Janeiro: abaixo de 60% do normal aponta para o pior cenário."
   },
   "fontes": [
     {
-      "fonte": "Rio Times, fase de testemunhas",
-      "url": "https://riotimesonline.com/mozambique-mondlane-trial-nears-end-of-witness-phase",
-      "data": "2026-12-14"
+      "fonte": "Rio Times, plano de 425 milhões de dólares",
+      "url": "https://www.riotimesonline.com/mozambique-plans-us-425-million-el-nino-response/",
+      "data": "2026-11-23"
     },
     {
-      "fonte": "RTP/Lusa, defesa pede anulação",
-      "url": "https://www.rtp.pt/noticias/mundo/venancio-diz-que-acusacao-pelas-manifestacoes-em-mocambique-devia-ter-caido-hoje_n1779776",
-      "data": "2026-11-17"
+      "fonte": "RTP, Banco Mundial e El Niño",
+      "url": "https://rtp.pt/noticias/economia/banco-mundial-diz-que-el-nino-ameaca-colheitas-em-mocambique-e-seguranca-alimentar_n1781714",
+      "data": "2026-12"
     },
     {
-      "fonte": "Al Jazeera, julgamento",
-      "url": "https://www.aljazeera.com/news/2026/11/17/mozambiques-opposition-leader-stands-trial-over-deadly-2024-protests",
-      "data": "2026-11-17"
+      "fonte": "FEWS NET, Moçambique 2016",
+      "url": "https://fews.net/southern-africa/mozambique/food-security-outlook/june-2016",
+      "data": "2016-06"
     },
     {
-      "fonte": "allAfrica, Lissu condenado",
-      "url": "https://allafrica.com/stories/202611060310.html",
-      "data": "2026-11-06"
+      "fonte": "FEWS NET, Moçambique 2016",
+      "url": "https://fews.net/southern-africa/mozambique/food-security-outlook-update/august-2016",
+      "data": "2016-08"
     },
     {
-      "fonte": "RTP, prejuízos das manifestações",
-      "url": "https://www.rtp.pt/noticias/economia/prejuizos-de-456-milhoes-e-50-mil-desempregados-apos-manifestacoes-em-mocambique_n1646738",
-      "data": "2025"
-    },
-    {
-      "fonte": "RTP, PIB 10% abaixo em 2024",
-      "url": "https://www.rtp.pt/noticias/mundo/pib-de-mocambique-ficou-10-abaixo-devido-a-manifestacoes-e-ciclones-em-2024_n1676384",
-      "data": "2025"
+      "fonte": "Observador, assistência em Sofala",
+      "url": "https://observador.pt/2026/08/05/autoridades-mocambicanas-reforcam-assistencia-a-250-mil-pessoas-perante-risco-de-seca/",
+      "data": "2026-08-05"
     }
   ],
-  "data": "2026-12-17",
-  "dia_semana": "quinta",
+  "data": "2026-12-18",
+  "dia_semana": "sexta",
   "semana": "2026-S51",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1797479578097
-  }
+  "falhas": []
 }

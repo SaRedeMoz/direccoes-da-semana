@@ -56,3 +56,4 @@
 - 2026-12-15 (2026-S51): As pesquisas por data trazem pouco de 14 e 15 de Dezembro e vários artigos vêm sem ano, por isso só entram os que têm data clara.
 - 2026-12-16 (2026-S51): O Club of Mozambique continua a devolver erro 403 e as pesquisas não dão preços datados de milho e arroz nas capitais.
 - 2026-12-17 (2026-S51): O Brent de 11 de Dezembro vem de um agregador brasileiro, por isso convém confirmar com Reuters ou Trading Economics quando abrirem.
+- 2026-12-18 (2026-S51): As pesquisas por data exacta devolvem pouco; os relatórios da FEWS NET e da ONU dão mais base do que as notícias do dia.

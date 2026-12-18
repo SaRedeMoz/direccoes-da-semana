@@ -1,0 +1,864 @@
+{
+  "semana": "2026-S51",
+  "dia": "2026-12-18",
+  "versao": 5,
+  "aprovada": false,
+  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",
+  "falhas_conformidade": [
+    "Categorias de fontes não consultadas hoje: imprensa_nacional",
+    "A edição só cobre 1 dimensões do PESTAL (mínimo 4)"
+  ],
+  "itens": [
+    {
+      "titulo": "Banco de Moçambique vai seguir as divisas em tempo real",
+      "resumo": "O banco central vai pôr em funcionamento uma plataforma que acompanha as operações em moeda estrangeira entre os bancos comerciais. Os testes com exportadores arrancam a 15 de Dezembro e os grandes importadores entram no fim do mês.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_nacional",
+      "fonte": "O País",
+      "url": "https://opais.co.mz/banco-de-mocambique-anuncia-novo-mecanismo-de-controlo-de-divisas/",
+      "data": "2026-12-04",
+      "confianca": "alta",
+      "n": 1,
+      "recolhida": "2026-12-14",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Orçamento de 2027 prevê défice de 4,6% do PIB e 61,2% dos custos em pessoal",
+      "resumo": "A receita prevista é de 427.750 milhões de meticais e a despesa de 511.162 milhões, o que deixa um défice de 83.412 milhões, pago com 34.779 milhões de crédito interno e 48.633 milhões de financiamento externo. A educação fica com cerca de 27,5% e a saúde com cerca de 16%.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_nacional",
+      "fonte": "Observador/Lusa",
+      "url": "https://observador.pt/2026/12/10/parlamento-mocambicano-aprova-orcamento-para-2027-apesar-de-chumbo-da-oposicao/",
+      "data": "2026-12-10",
+      "confianca": "alta",
+      "n": 2,
+      "recolhida": "2026-12-14",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Missão do FMI em Maputo termina a 15 de Dezembro sem acordo anunciado",
+      "resumo": "O FMI confirmou uma missão a Maputo de 2 a 15 de Dezembro para negociar um acordo ao nível dos técnicos para uma Facilidade de Crédito Alargada. O Governo esperava uma decisão na primeira quinzena de Dezembro, depois de adiada a de Novembro. Actualização (2026-12-16): A missão terminou a 15 de Dezembro e o FMI ainda não anunciou acordo ao nível dos técnicos.",
+      "ambito": "mundo",
+      "dimensao": "Económica",
+      "categoria": "internacional",
+      "fonte": "RTP/Lusa",
+      "url": "https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822",
+      "data": "2026-12-14",
+      "confianca": "media",
+      "n": 3,
+      "recolhida": "2026-12-15",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Moçambique compromete-se com o co-financiamento do Fundo Global para 2027 a 2029",
+      "resumo": "O Governo prometeu aumentar a sua contribuição para a saúde e cumprir as metas de co-financiamento do ciclo 2027 a 2029 do Fundo Global. Moçambique usou 92% dos fundos atribuídos para VIH, malária e tuberculose, o segundo melhor resultado entre os beneficiários.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-secures-2027-2029-global-fund-co-financing-for-health-programmes/",
+      "data": "2026-12-14",
+      "confianca": "media",
+      "n": 4,
+      "recolhida": "2026-12-15",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Quase 33 mil pessoas fugiram de ataques em Cabo Delgado em 15 dias, e a cólera chegou a Ancuabe",
+      "resumo": "A OCHA refere ataques em Ancuabe, Balama, Montepuez e Namuno, com mortes de civis e raptos, e limites ao acesso humanitário. As autoridades de saúde declararam um surto de cólera em Ancuabe a 26 de Novembro. Actualização (2026-12-17): A OCHA contou cerca de 55 mil deslocados entre 28 de Novembro e 7 de Dezembro em Balama, Namuno e Montepuez, 37.045 só em Balama, e cerca de 147 mil continuam em centros de reassentamento.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP/OCHA",
+      "url": "https://www.rtp.pt/noticias/mundo/quase-33-mil-pessoas-fugiram-de-ataques-em-cabo-delgado-em-15-dias_n1782828",
+      "data": "2026-12-14",
+      "confianca": "media",
+      "n": 5,
+      "recolhida": "2026-12-15",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Julgamento de Venâncio Mondlane chega ao fim da fase de testemunhas, sem data para sentença",
+      "resumo": "O Tribunal Supremo ouviu 27 testemunhas desde 17 de Novembro, incluindo Graça Machel por declaração escrita a 11 de Dezembro, e marcou para 14 de Dezembro o último depoente da defesa e três peritos. Faltam as alegações finais e a sentença, ainda sem data.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "analise_independente",
+      "fonte": "Rio Times",
+      "url": "https://riotimesonline.com/mozambique-mondlane-trial-nears-end-of-witness-phase",
+      "data": "2026-12-14",
+      "confianca": "media",
+      "n": 6,
+      "recolhida": "2026-12-17",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Banco de Moçambique mantém a taxa MIMO em 9,25% e vê riscos de inflação elevados",
+      "resumo": "O Comité de Política Monetária decidiu a 30 de Novembro manter a taxa em 9,25%, citando incerteza nas projecções de inflação. A inflação anual está em 6,3% desde Agosto.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "oficiais",
+      "fonte": "FinancialAfrik",
+      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
+      "data": "2026-12-02",
+      "confianca": "alta",
+      "n": 7,
+      "recolhida": "2026-12-17",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Petróleo cai mais de 5% e Brent fecha perto de 85 dólares, o nível mais baixo desde Agosto",
+      "resumo": "O Brent para Fevereiro fechou a cerca de 84,77 dólares a 11 de Dezembro, com menos risco geopolítico e sinais de procura fraca. Um consultor citado prevê Brent perto de 80 dólares na primeira metade de 2027.",
+      "ambito": "mundo",
+      "dimensao": "Económica",
+      "categoria": "internacional",
+      "fonte": "SpaceMoney",
+      "url": "https://www.spacemoney.com.br/commodities/petroleo-despenca-minima-desde-agosto-guerra-ira/",
+      "data": "2026-12-11",
+      "confianca": "media",
+      "n": 8,
+      "recolhida": "2026-12-17",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Governo prepara 27 mil milhões de meticais para o El Niño, com 76 distritos em risco de seca severa",
+      "resumo": "A primeira-ministra Benvinda Levi apresentou ao Parlamento a 4 de Novembro o plano de mitigação de 2026/27, que prevê insumos para mais de 185 mil famílias, água para mais de um milhão de pessoas e reforço da vigilância da cólera. Os distritos em risco estão no Sul (Maputo, Gaza, Inhambane) e no Centro (Sofala, Manica, Tete).",
+      "ambito": "nacional",
+      "dimensao": "Ambiental",
+      "categoria": "humanitario",
+      "fonte": "Rio Times",
+      "url": "https://www.riotimesonline.com/mozambique-plans-us-425-million-el-nino-response/",
+      "data": "2026-11-23",
+      "confianca": "media",
+      "n": 9,
+      "recolhida": "2026-12-18",
+      "na_edicao": false
+    }
+  ],
+  "lacunas": [
+    "comunicado do FMI depois de 15 de Dezembro",
+    "inflação de Novembro por cidade",
+    "preços de milho e arroz por cidade",
+    "tarifa do chapa na Beira"
+  ],
+  "fontes_consultadas": [
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Observador/Lusa",
+      "url": "https://observador.pt/2026/12/10/parlamento-mocambicano-aprova-orcamento-para-2027-apesar-de-chumbo-da-oposicao/",
+      "data": "2026-12-14"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "O País",
+      "url": "https://opais.co.mz/banco-de-mocambique-anuncia-novo-mecanismo-de-controlo-de-divisas/",
+      "data": "2026-12-14"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "allAfrica",
+      "url": "https://allafrica.com/stories/202612110278.html",
+      "data": "2026-12-14"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil/news/591562",
+      "data": "2026-12-14"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "RTP/Lusa (FMI)",
+      "url": "https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822",
+      "data": "2026-12-15"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FEWS NET Moçambique",
+      "url": "https://fews.net/southern-africa/mozambique",
+      "data": "2026-12-15"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-secures-2027-2029-global-fund-co-financing-for-health-programmes/",
+      "data": "2026-12-15"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP/OCHA",
+      "url": "https://www.rtp.pt/noticias/mundo/quase-33-mil-pessoas-fugiram-de-ataques-em-cabo-delgado-em-15-dias_n1782828",
+      "data": "2026-12-15"
+    },
+    {
+      "categoria": "regional",
+      "fonte": "SADC Agromet",
+      "url": "https://www.sadc.int",
+      "data": "2026-12-15"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "Banco de Moçambique",
+      "url": "https://bancomoc.mz/en/media/highlights/mimo-policy-rate-unchanged-at-9-25-29-07-26/",
+      "data": "2026-12-16"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "INE, via Forbes África Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=178681",
+      "data": "2026-12-16"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Financial Afrik",
+      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
+      "data": "2026-12-16"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "SpaceMoney (Brent)",
+      "url": "https://www.spacemoney.com.br/commodities/petroleo-despenca-minima-desde-agosto-guerra-ira/",
+      "data": "2026-12-17"
+    },
+    {
+      "categoria": "analise_independente",
+      "fonte": "Rio Times (julgamento Mondlane)",
+      "url": "https://riotimesonline.com/mozambique-mondlane-trial-nears-end-of-witness-phase",
+      "data": "2026-12-17"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP/Lusa",
+      "url": "https://www.rtp.pt/noticias/mundo/venancio-diz-que-acusacao-pelas-manifestacoes-em-mocambique-devia-ter-caido-hoje_n1779776",
+      "data": "2026-12-17"
+    },
+    {
+      "categoria": "humanitario",
+      "fonte": "OCHA via AP",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/attacks-by-militants-in-northern-mozambique-displace-more-than-54000-people-un-says",
+      "data": "2026-12-17"
+    },
+    {
+      "categoria": "humanitario",
+      "fonte": "Rio Times",
+      "url": "https://www.riotimesonline.com/mozambique-plans-us-425-million-el-nino-response/",
+      "data": "2026-12-18"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FEWS NET",
+      "url": "https://fews.net/southern-africa/mozambique",
+      "data": "2026-12-18"
+    },
+    {
+      "categoria": "regional",
+      "fonte": "Farming Portal (SADC milho)",
+      "url": "https://farmingportal.co.za/index.php/farming-news/africa-world/12730-full-silos-dry-skies-why-sadc-s-record-maize-buffer-may-not-outlast-the-2026-27-el-nino",
+      "data": "2026-12-18"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "INE",
+      "url": "https://www.ine.gov.mz",
+      "data": "2026-12-18"
+    }
+  ],
+  "memoria": {
+    "em": "2026-12-18",
+    "indicadores": 0,
+    "temas": 1,
+    "direccoes": 2
+  },
+  "analise": {
+    "destaques": {
+      "mundo": [
+        "Petróleo Brent desce para 84,77 dólares a 11 de Dezembro",
+        "FMI: decisão sobre o novo programa ainda por anunciar",
+        "ExxonMobil vai subir a 50% no Rovuma LNG, sem decisão final anunciada",
+        "El Niño ameaça a época chuvosa na África Austral"
+      ],
+      "nacional": [
+        "Plano de 27 mil milhões de meticais contra o El Niño, com 76 distritos em risco",
+        "Julgamento de Mondlane chega ao fim das testemunhas, sem data para a sentença",
+        "Quase 33 mil fogem de ataques em Cabo Delgado em 15 dias, com cólera em Ancuabe",
+        "Banco de Moçambique vai seguir as divisas em tempo real a partir de 15 de Dezembro",
+        "Orçamento de 2027: défice de 4,6% do PIB e 61,2% dos custos em pessoal",
+        "Receitas do gás em 2025: 88,13 milhões de dólares, menos 2,6%",
+        "MozJobs: 238 milhões de dólares para formar 261 mil jovens",
+        "Combustíveis levaram 1,16 mil milhões de dólares em divisas até Novembro",
+        "Só 12% dos 5,9 milhões de pequenos negócios são formais",
+        "Banco de Moçambique mantém a taxa MIMO em 9,25%",
+        "Bónus de fim de ano dos funcionários fixado em 40%",
+        "Fábrica de 20 milhões de dólares prevista em Beluluane",
+        "Moçambique promete cumprir o co-financiamento do Fundo Global em 2027 a 2029"
+      ]
+    },
+    "pestal": [
+      {
+        "dimensao": "Política",
+        "oportunidades": [
+          {
+            "texto": "Orçamento de 2027 aprovado",
+            "origem": "interna"
+          },
+          {
+            "texto": "Regra dos 20% para PMEs",
+            "origem": "interna"
+          },
+          {
+            "texto": "Corte de subsídios a dirigentes",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Sentença de Mondlane ainda sem data",
+            "origem": "interna"
+          },
+          {
+            "texto": "Contratações sobem, salários pesam",
+            "origem": "interna"
+          },
+          {
+            "texto": "Mais Estado em cereais e combustíveis",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "Corte de subsídios a dirigentes",
+        "principal_ameaca": "Tensão em torno do julgamento de Mondlane"
+      },
+      {
+        "dimensao": "Económica",
+        "oportunidades": [
+          {
+            "texto": "Programa do FMI em Dezembro",
+            "origem": "externa"
+          },
+          {
+            "texto": "Petróleo desce para 85 dólares",
+            "origem": "externa"
+          },
+          {
+            "texto": "Orçamento prevê crescimento de 1,6%",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Crédito em queda, juros a 22%",
+            "origem": "interna"
+          },
+          {
+            "texto": "Combustíveis levam 1,16 mil milhões em divisas",
+            "origem": "interna"
+          },
+          {
+            "texto": "Gás só paga impostos em 2035",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "Petróleo perto de 85 dólares e FMI",
+        "principal_ameaca": "Crédito caro e em queda"
+      },
+      {
+        "dimensao": "Social",
+        "oportunidades": [
+          {
+            "texto": "Co-financiamento do Fundo Global",
+            "origem": "externa"
+          },
+          {
+            "texto": "Hepatite B vacinada à nascença",
+            "origem": "interna"
+          },
+          {
+            "texto": "Contingência de 39,8 mil milhões",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "54 mil deslocados em Cabo Delgado",
+            "origem": "interna"
+          },
+          {
+            "texto": "PAM precisa de 80 milhões de dólares",
+            "origem": "externa"
+          },
+          {
+            "texto": "Bónus de fim de ano só a 40%",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "MozJobs: 261 mil jovens formados até 2031",
+        "principal_ameaca": "54 mil deslocados e cólera no Norte"
+      },
+      {
+        "dimensao": "Tecnológica",
+        "oportunidades": [
+          {
+            "texto": "INCM: 35 milhões e mais 5G",
+            "origem": "interna"
+          },
+          {
+            "texto": "Quatro mil computadores a estudantes",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Plataformas de apostas sem licença",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 1,
+        "principal_oportunidade": "35 milhões de dólares para o 5G",
+        "principal_ameaca": "Apostas online sem licença"
+      },
+      {
+        "dimensao": "Ambiental",
+        "oportunidades": [
+          {
+            "texto": "Campanha agrária lançada no Niassa",
+            "origem": "interna"
+          },
+          {
+            "texto": "Gálio: mais recurso mineral",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Chuva abaixo da média até Fevereiro",
+            "origem": "externa"
+          },
+          {
+            "texto": "El Niño forte até 2027",
+            "origem": "externa"
+          },
+          {
+            "texto": "Sobrepesca de camarão em Sofala",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "Campanha agrária em marcha",
+        "principal_ameaca": "Chuva abaixo da média até Fevereiro"
+      },
+      {
+        "dimensao": "Legal",
+        "oportunidades": [
+          {
+            "texto": "Lei 9/2026 do conteúdo local",
+            "origem": "interna"
+          },
+          {
+            "texto": "Lei de Minas: 15% para o Estado",
+            "origem": "interna"
+          },
+          {
+            "texto": "Tribunal mantém regime do ICM",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Regulamento ainda por publicar",
+            "origem": "interna"
+          },
+          {
+            "texto": "Importação de cereais centralizada",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "Preferência de 20% a nacionais",
+        "principal_ameaca": "Julgamento de Mondlane pode arrastar-se"
+      }
+    ],
+    "impacto": [
+      {
+        "grupo": "Governo",
+        "saldo": 1,
+        "porque": "receitas sobem, subsídios cortados",
+        "efeito": "positivo",
+        "explicacao": "O Orçamento de 2027 aprovado reduz o défice para 4,6% do PIB, mas o bónus de fim de ano fica em 40% por falta de folga. A proposta de Orçamento de 2027 reduz o défice para 4,6% do PIB e quer baixar a massa salarial para 10,7% do PIB até 2029, mas prevê 5.541 contratações. Receitas subiram 10,3% até Setembro e a despesa caiu 7%. O decreto de 17 de Novembro suspende subsídios a dirigentes. O gás rendeu 88,13 milhões de dólares em 2025, menos 2,6%, e o imposto sobre o rendimento das empresas do gás só começa em 2035."
+      },
+      {
+        "grupo": "Classe baixa",
+        "saldo": -2,
+        "porque": "comida cara e chuva fraca",
+        "efeito": "negativo",
+        "explicacao": "Os preços subiram 0,48% em Outubro, com hortícolas e peixe à cabeça, e a chuva abaixo da média ameaça a colheita antes do fim da ajuda do PAM. Nos hospitais públicos faltam material e pessoal, segundo o Provedor de Justiça, e o único aparelho de radioterapia está parado. No Norte, os ataques em Balama, Namuno e Montepuez deslocaram 54.880 pessoas entre 28 de Novembro e 7 de Dezembro, segundo a ONU, e o surto de cólera em Ancuabe soma 78 casos."
+      },
+      {
+        "grupo": "Classe média",
+        "saldo": -1,
+        "porque": "crédito caro e preços a subir",
+        "efeito": "negativo",
+        "explicacao": "Os juros médios a um ano estão em 22,26% e a inflação anual em 6,32%, o que aperta prestações e compras. Os funcionários públicos recebem só 40% do bónus de fim de ano."
+      },
+      {
+        "grupo": "Classe alta e investidores",
+        "saldo": 1,
+        "porque": "gás e contratos públicos avançam",
+        "efeito": "positivo",
+        "explicacao": "A ENH entra no Coral Norte e o Estado apoia a central de Temane, o que mantém negócios de energia e fornecimento. O Fundo de Abu Dhabi assinou um acordo de 500 milhões de dólares com Moçambique, mas o julgamento político pode pesar na confiança. A ExxonMobil vai subir a 50% no Rovuma LNG, mas a decisão final de investimento ainda não foi anunciada."
+      },
+      {
+        "grupo": "ONGs e parceiros",
+        "saldo": -1,
+        "porque": "mais procura e menos financiamento",
+        "efeito": "negativo",
+        "explicacao": "O PAM só mantém a ajuda actual até Dezembro, enquanto o El Niño aumenta as necessidades. Os distritos agora atingidos em Cabo Delgado não constam das prioridades dos planos humanitários da ONU para 2026 e 2027, o que obriga a desviar recursos."
+      },
+      {
+        "grupo": "Macroeconomia",
+        "saldo": 1,
+        "porque": "receitas fortes, inflação contida",
+        "efeito": "positivo",
+        "explicacao": "A inflação de 6,32% e a taxa MIMO estável em 9,25% dão estabilidade, apesar do petróleo caro e do crédito em queda. Um programa do FMI traria disciplina e confiança, e o Governo espera a decisão do FMI na primeira quinzena de Dezembro, depois de a data de Novembro ter escorregado."
+      },
+      {
+        "grupo": "PMEs",
+        "saldo": 0,
+        "porque": "contratos novos, crédito escasso",
+        "efeito": "misto",
+        "explicacao": "Só 12% dos 5,9 milhões de pequenos negócios são formais, segundo o inquérito FinScope, e a falta de registo trava o crédito. Os juros médios a um ano estão perto de 22%, mas a regra dos 20% de preferência no conteúdo local abre contratos."
+      },
+      {
+        "grupo": "Ramos de negócio",
+        "saldo": 0,
+        "porque": "energia ganha, agricultura perde",
+        "efeito": "misto",
+        "explicacao": "Energia, gás, obras públicas, caminhos de ferro, telecomunicações e o porto de Quelimane ganham com o novo investimento. A agricultura de sequeiro e o transporte rodoviário perdem com a seca e o combustível. Os importadores de arroz e trigo trabalham agora sob o mecanismo do Instituto de Cereais."
+      }
+    ],
+    "direccao": [
+      {
+        "publico": "Famílias",
+        "accao": "Comprar básicos aos poucos, comparar dois mercados, evitar sal sem rótulo e guardar uma reserva antes do fim da ajuda do PAM."
+      },
+      {
+        "publico": "Pequenos agricultores",
+        "accao": "Semear cedo, escolher sementes de ciclo curto e pedir apoio do Plano de Contingência no distrito."
+      },
+      {
+        "publico": "PMEs",
+        "accao": "Juntar certidões, registar a empresa e calcular os juros antes de aceitar um subcontrato ou um pedido de exportação."
+      },
+      {
+        "publico": "Jovens à procura de emprego",
+        "accao": "Registar-se no Portal Emprego do INEP, juntar formação curta com experiência comprovada e perguntar no distrito como entrar no MozJobs."
+      },
+      {
+        "publico": "Investidores",
+        "accao": "Esperar o regulamento da Lei 9/2026 e a decisão final do Rovuma LNG antes de comprometer capital."
+      },
+      {
+        "publico": "Doentes e famílias",
+        "accao": "Pedir cedo a referência médica, guardar recibos e perguntar no hospital central onde o tratamento está disponível."
+      }
+    ],
+    "sinal": "Comunicado do FMI depois de 15 de Dezembro, arranque da plataforma de divisas, inflação de Novembro, Brent abaixo de 85 dólares, chuva em Janeiro e votação da taxa dos combustíveis.",
+    "sintese": "O Brent desceu para 84,77 dólares a 11 de Dezembro, mas os combustíveis e os cereais já levaram 25% das divisas vendidas pela banca até Novembro. No Norte, os ataques em Cabo Delgado deslocaram quase 55 mil pessoas em dez dias, enquanto a chuva abaixo da média ameaça a campanha agrária no Sul e no Centro. A decisão do FMI sobre o novo programa continua por anunciar.",
+    "o_que_mudou_hoje": "O plano do Governo contra o El Niño, de cerca de 27 mil milhões de meticais, cobre 76 distritos do Sul e do Centro, e o Banco Mundial avisa que o pior da fome chega só em 2027/28. O FMI continua sem anunciar acordo e o Brent está perto de 85 dólares.",
+    "canais": [
+      {
+        "choque": "Chuva abaixo da média",
+        "passos": [
+          "El Niño forte",
+          "Menos chuva até Fevereiro",
+          "Colheita fraca",
+          "Milho e arroz mais caros",
+          "Famílias gastam mais em comida"
+        ],
+        "quem_sente": "Pequenos agricultores e classe baixa",
+        "prazo": "meses"
+      },
+      {
+        "choque": "Crédito em queda",
+        "passos": [
+          "Bancos emprestam menos",
+          "Juros a 22%",
+          "PMEs adiam investimento",
+          "Menos emprego"
+        ],
+        "quem_sente": "PMEs, só 12% formais, e jovens",
+        "prazo": "meses"
+      },
+      {
+        "choque": "Ataques em Cabo Delgado",
+        "passos": [
+          "Aldeias abandonadas",
+          "Campos sem cultivo",
+          "Menos milho no mercado local",
+          "Famílias dependem de ajuda"
+        ],
+        "quem_sente": "Famílias deslocadas e agricultores do Norte",
+        "prazo": "semanas"
+      }
+    ],
+    "cenarios": [
+      {
+        "nome": "Melhora",
+        "probabilidade": 20,
+        "descricao": "A chuva chega perto do normal em Janeiro e a inflação fica abaixo de 6,5%.",
+        "sinal": "Chuva acima de 80% do normal em Janeiro"
+      },
+      {
+        "nome": "Fica igual",
+        "probabilidade": 45,
+        "descricao": "Chuva fraca no Sul e no Centro, preços sobem devagar e a inflação fica entre 6% e 7%.",
+        "sinal": "Inflação mensal abaixo de 0,6% em Novembro"
+      },
+      {
+        "nome": "Piora",
+        "probabilidade": 35,
+        "descricao": "A seca atinge a sementeira e o milho sobe, com a ajuda do PAM a acabar em Dezembro.",
+        "sinal": "Milho mais de 10% acima do mês anterior"
+      }
+    ],
+    "riscos": [
+      {
+        "risco": "Taxa dos combustíveis aprovada",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "Pode juntar 2,92 meticais à gasolina e 6,36 ao gasóleo."
+      },
+      {
+        "risco": "Crédito continua a cair",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "Caiu em Agosto pelo terceiro mês seguido."
+      },
+      {
+        "risco": "Atraso no regulamento do conteúdo local",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "Sem regulamento publicado, as PMEs não se podem registar."
+      },
+      {
+        "risco": "Fim da ajuda do PAM em Dezembro",
+        "probabilidade": 2,
+        "impacto": 3,
+        "nota": "Famílias já dependentes de ajuda ficam sem apoio na época de escassez."
+      },
+      {
+        "risco": "Protestos após decisão do julgamento",
+        "probabilidade": 2,
+        "impacto": 3,
+        "nota": "O Governo estima que os protestos de 2024 tiraram até 10% ao PIB desse ano, junto com os ciclones."
+      },
+      {
+        "risco": "Ataques no Norte alargam-se",
+        "probabilidade": 2,
+        "impacto": 3,
+        "nota": "Namuno, Balama e Montepuez já acolhem ou perderam milhares de pessoas, e as chuvas dificultam o acesso."
+      }
+    ],
+    "horizonte": {
+      "imediato": "Comunicado do FMI, alegações finais no julgamento de Mondlane, inflação de Novembro e votação da taxa dos combustíveis.",
+      "tres_meses": "Chuva abaixo da média e fim da ajuda do PAM pressionam os preços do milho e do arroz até Fevereiro.",
+      "um_ano": "Programa do FMI e colheita de 2027 decidem o custo de vida e o crédito às PMEs."
+    },
+    "vulnerabilidade": [
+      {
+        "grupo": "Classe baixa",
+        "exposicao": 3,
+        "margem": 1,
+        "nota": "Gasta a maior parte do rendimento em comida e tem pouca poupança."
+      },
+      {
+        "grupo": "Classe média",
+        "exposicao": 2,
+        "margem": 2,
+        "nota": "Sente os juros e os preços, mas tem alguma poupança."
+      },
+      {
+        "grupo": "Trabalhadores informais e agricultores",
+        "exposicao": 3,
+        "margem": 1,
+        "nota": "Dependem da chuva e do mercado diário, sem rede de protecção."
+      },
+      {
+        "grupo": "PMEs",
+        "exposicao": 2,
+        "margem": 2,
+        "nota": "Juros altos, mas contratos novos podem compensar."
+      }
+    ],
+    "confianca": {
+      "grau": "media",
+      "base": "Banco de Moçambique de 30 de Novembro, Rio Times e RTP/Lusa de 14 de Dezembro, OCHA e Orçamento de 10 de Dezembro; valor do programa do FMI não divulgado"
+    },
+    "continuidade": "O FMI continua sem anunciar acordo depois do fim da missão a 15 de Dezembro. Ao El Niño junta-se agora o plano do Governo de 27 mil milhões de meticais, que ainda não tem calendário de gastos conhecido."
+  },
+  "design": {
+    "slides": [
+      {
+        "titulo": "Direcções da Semana",
+        "texto": "",
+        "tom": "neutro",
+        "imagem_termos": "Mozambique coast landscape"
+      },
+      {
+        "titulo": "Quase 33 mil fogem em Cabo Delgado",
+        "texto": "A OCHA conta quase 33 mil pessoas em fuga em 15 dias, com ataques em Ancuabe, Balama, Montepuez e Namuno. A cólera foi declarada em Ancuabe a 26 de Novembro.",
+        "tom": "alerta",
+        "imagem_termos": "Cabo Delgado Mozambique village"
+      },
+      {
+        "titulo": "Chuva fraca ameaça a colheita",
+        "texto": "O Governo prepara cerca de 27 mil milhões de meticais para 76 distritos do Sul e do Centro em risco de seca severa. A chuva abaixo da média vai até Fevereiro.",
+        "tom": "alerta",
+        "imagem_termos": "maize field Africa drought"
+      },
+      {
+        "titulo": "Duas leis contra o crime digital",
+        "texto": "O Parlamento aprovou a Lei de Segurança Cibernética e a Lei de Crimes Cibernéticos, que dão base legal para punir fraude e ataques online.",
+        "tom": "oportunidade",
+        "imagem_termos": "server room cables"
+      },
+      {
+        "titulo": "FMI em Maputo até 15 de Dezembro",
+        "texto": "A missão termina hoje, 15 de Dezembro, e o acordo sobre o novo programa ainda não foi anunciado. O Governo esperava a decisão na primeira quinzena.",
+        "tom": "neutro",
+        "imagem_termos": "Maputo city skyline"
+      },
+      {
+        "titulo": "Brent cai para 85 dólares",
+        "texto": "O petróleo fechou a 84,77 dólares a 11 de Dezembro, o nível mais baixo desde Agosto, com menos risco geopolítico e procura fraca.",
+        "tom": "oportunidade",
+        "imagem_termos": "oil tanker"
+      },
+      {
+        "titulo": "Julgamento de Mondlane sem data de sentença",
+        "texto": "A fase das testemunhas devia fechar a 14 de Dezembro, depois de 27 depoimentos. Faltam as alegações finais e a sentença.",
+        "tom": "neutro",
+        "imagem_termos": "Maputo courthouse"
+      }
+    ],
+    "manchete": "FMI sem acordo, petróleo a 85 dólares e Mondlane à espera de sentença",
+    "destaques_capa": [
+      "Petróleo cai para 85 dólares",
+      "Mondlane: falta a sentença",
+      "Quase 55 mil deslocados no Norte"
+    ],
+    "legenda": "O Brent caiu para 85 dólares, o Orçamento de 2027 está aprovado e a ONU contou quase 55 mil deslocados em Cabo Delgado. O julgamento de Mondlane entra na recta final, sem data de sentença. Veja o que fazer já.",
+    "hashtags": [
+      "#Moçambique",
+      "#Economia"
+    ],
+    "fontes_usadas": [
+      1,
+      8,
+      13,
+      15,
+      16,
+      19,
+      23
+    ]
+  },
+  "textos": {
+    "whatsapp": "*MUNDO*\nO petróleo Brent fechou a 84,77 dólares a 11 de Dezembro, o nível mais baixo desde Agosto. A missão do FMI em Maputo acabou a 15 de Dezembro e o Fundo ainda não anunciou acordo sobre o novo programa. A FEWS NET prevê chuva abaixo da média até Fevereiro. O Governo prepara cerca de 27 mil milhões de meticais para 76 distritos em risco de seca.\n\n*MOÇAMBIQUE*\nO Parlamento aprovou o Orçamento de 2027: despesa de 511.162 milhões de meticais, défice de 4,6% do PIB e 61,2% do funcionamento em salários. Em Cabo Delgado, a ONU contou 54.880 deslocados entre 28 de Novembro e 7 de Dezembro, e Ancuabe tem 78 casos de cólera. No julgamento de Venâncio Mondlane, o Tribunal Supremo ainda não marcou as alegações finais nem a sentença. O Banco de Moçambique manteve a taxa em 9,25%.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias de baixa renda e os agricultores de sequeiro, com comida mais cara e chuva fraca, e as famílias deslocadas do Norte. Ganham os funcionários, com salários garantidos, e os bancos. As PMEs que vendem ao Estado arriscam esperar meses por pagamentos.\n\n*DIRECÇÃO*\nSemear cedo com sementes de ciclo curto, guardar um mês de reserva de milho e pôr o custo do atraso no preço de contratos públicos. ONGs devem registar os deslocados e reforçar água e saneamento antes das chuvas.\n\n*PRÓXIMA SEMANA*\nComunicado do FMI, datas do fim do julgamento de Mondlane e inflação de Novembro.\n\nPartilhe com quem precisa de saber o que fazer.",
+    "linkedin": "Orçamento de 2027 fechado, Norte em crise e chuva fraca no Sul\n\nO Parlamento aprovou o Orçamento de 2027 com receita de 427.750 milhões de meticais, despesa de 511.162 milhões e défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento e o Governo projecta crescimento de 1,6%.\n\nNo Norte, a ONU contou 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro, e o surto de cólera em Ancuabe soma 78 casos. No Sul e no Centro, a FEWS NET prevê chuva abaixo da média até Fevereiro, e o PAM e a Setsan projectam 1,84 milhões de pessoas em crise alimentar.\n\nO Banco de Moçambique começa a 15 de Dezembro a testar com exportadores uma plataforma que segue as divisas em tempo real. A missão do FMI terminou nessa data e o acordo sobre o novo programa ainda não foi anunciado.\n\nQuem perde: famílias de baixa renda, agricultores de sequeiro e deslocados. Quem ganha: funcionários públicos, com salários garantidos, e os bancos. As PMEs ficam expostas, porque só 12% estão formalizadas e o crédito custa cerca de 22%.\n\nDirecção: semear cedo, guardar reserva de milho, registar a empresa antes de pedir crédito e pôr o custo do atraso no preço dos contratos com o Estado.\n\nO sinal a seguir é o comunicado do FMI, e o seu resultado decide o crédito de 2027.\n\n#Moçambique #Economia #PMEs",
+    "instagram": "O Orçamento de 2027 prevê défice de 4,6% do PIB. Quase 55 mil deslocados em Cabo Delgado e chuva fraca até Fevereiro pesam nos preços da comida. Semeie cedo, guarde reserva e ponha o custo do atraso no preço dos contratos públicos. #Moçambique #Economia",
+    "facebook": "Esta semana, o Parlamento aprovou o Orçamento de 2027: o Estado vai gastar 511.162 milhões de meticais, com défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento.\n\nNo Norte, a ONU contou 54.880 deslocados em Cabo Delgado em dez dias, e Ancuabe tem 78 casos de cólera. No Sul e no Centro, a chuva deve ficar abaixo da média até Fevereiro, o que ameaça a colheita de milho.\n\nO Banco de Moçambique começa a 15 de Dezembro a testar uma plataforma que segue as divisas em tempo real. O FMI terminou a missão em Maputo nesse dia, sem acordo anunciado.\n\nNa saúde, o Governo prometeu cumprir o co-financiamento do Fundo Global em 2027 a 2029. Quem perde mais são as famílias de baixa renda e os agricultores. As PMEs que vendem ao Estado podem esperar meses por pagamento.\n\nDirecção principal: semear cedo com sementes de ciclo curto, guardar um mês de reserva de milho e pôr o custo do atraso no preço de contratos públicos.\n\n#Moçambique #Economia",
+    "analise_completa": "## Resumo da semana\nO Brent desceu para 84,77 dólares a 11 de Dezembro, mas os combustíveis e os cereais já levaram 25% das divisas vendidas pela banca até Novembro. No Norte, os ataques em Cabo Delgado deslocaram quase 55 mil pessoas em dez dias, enquanto a chuva abaixo da média ameaça a campanha agrária no Sul e no Centro. A decisão do FMI sobre o novo programa continua por anunciar. O Orçamento de 2027 ficou fechado a 10 de Dezembro, e o Banco de Moçambique prepara uma plataforma para seguir as divisas.\n\n## O que mudou face às semanas anteriores\nA missão do FMI acabou a 15 de Dezembro e ainda não há comunicado sobre o programa. O julgamento de Mondlane está na fase final, sem data de sentença. O Orçamento já tem números fechados: despesa com pessoal de 61,2% dos custos e crescimento de 1,6%.\n\n## Mundo\nPetróleo Brent desce para 84,77 dólares a 11 de Dezembro. FMI: decisão sobre o novo programa ainda por anunciar. ExxonMobil vai subir a 50% no Rovuma LNG, sem decisão final anunciada. El Niño ameaça a época chuvosa na África Austral.\n\n## Moçambique\nBanco de Moçambique vai seguir as divisas em tempo real a partir de 15 de Dezembro. Orçamento de 2027: défice de 4,6% do PIB e 61,2% dos custos em pessoal. 54.880 deslocados em Cabo Delgado em dez dias, com surto de cólera em Ancuabe.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Orçamento de 2027 aprovado (int.) | Sentença de Mondlane sem data (int.) |\n| Económica | Programa do FMI (ext.) | Crédito em queda, juros a 22% (int.) |\n| Social | MozJobs forma 261 mil jovens (ext.) | 54 mil deslocados em Cabo Delgado (int.) |\n| Tecnológica | INCM: 35 milhões e mais 5G (int.) | Plataformas de apostas sem licença (int.) |\n| Ambiental | Campanha agrária lançada no Niassa (int.) | Chuva abaixo da média até Fevereiro (ext.) |\n| Legal | Lei 9/2026 do conteúdo local (int.) | Regulamento ainda por publicar (int.) |\n\n## Como chega ao seu bolso\n- Chuva abaixo da média: el niño forte, menos chuva até fevereiro, colheita fraca, milho e arroz mais caros, famílias gastam mais em comida.\n- Crédito em queda: bancos emprestam menos, juros a 22%, pmes adiam investimento, menos emprego.\n- Ataques em Cabo Delgado: aldeias abandonadas, campos sem cultivo, menos milho no mercado local, famílias dependem de ajuda.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | A chuva chega perto do normal em Janeiro e a inflação fica abaixo de 6,5%. | Chuva acima de 80% do normal em Janeiro |\n| Fica igual | 45% | Chuva fraca no Sul e no Centro, preços sobem devagar e a inflação fica entre 6% e 7%. | Inflação mensal abaixo de 0,6% em Novembro |\n| Piora | 35% | A seca atinge a sementeira e o milho sobe, com a ajuda do PAM a acabar em Dezembro. | Milho mais de 10% acima do mês anterior |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Taxa dos combustíveis aprovada | 2 de 3 | 2 de 3 |\n| Crédito continua a cair | 2 de 3 | 2 de 3 |\n| Atraso no regulamento do conteúdo local | 2 de 3 | 2 de 3 |\n\n## Horizonte\nImediato: Comunicado do FMI na primeira quinzena de Dezembro, inflação de Novembro e votação da taxa dos combustíveis. Três meses: Chuva abaixo da média e fim da ajuda do PAM pressionam os preços do milho e do arroz até Fevereiro. Um ano: Programa do FMI e colheita de 2027 decidem o custo de vida e o crédito às PMEs.\n\n## Quem está mais exposto\n- Classe baixa: exposição 3 de 3, margem 1 de 3.\n- Classe média: exposição 2 de 3, margem 2 de 3.\n- Trabalhadores informais e agricultores: exposição 3 de 3, margem 1 de 3.\n- PMEs: exposição 2 de 3, margem 2 de 3.\n\n## Quem ganha, quem perde\n- Governo (positivo): receitas sobem, subsídios cortados.\n- Classe baixa (negativo): comida cara e chuva fraca.\n- Classe média (negativo): crédito caro e preços a subir.\n- Classe alta e investidores (positivo): gás e contratos públicos avançam.\n- ONGs e parceiros (negativo): mais procura e menos financiamento.\n- Macroeconomia (positivo): receitas fortes, inflação contida.\n- PMEs (misto): contratos novos, crédito escasso.\n- Ramos de negócio (misto): energia ganha, agricultura perde.\n\n## Direcção\n- Famílias: Comprar básicos aos poucos, comparar dois mercados, evitar sal sem rótulo e guardar uma reserva antes do fim da ajuda do PAM.\n- Pequenos agricultores: Semear cedo, escolher sementes de ciclo curto e pedir apoio do Plano de Contingência no distrito.\n- PMEs: Juntar certidões, registar a empresa e calcular os juros antes de aceitar um subcontrato ou um pedido de exportação.\n\n## Direcções anteriores: o que se confirmou\nA taxa dos combustíveis continua por votar, por isso as direcções sobre combustível e chapa continuam pendentes.\n\n## Sinal a acompanhar\nComunicado do FMI depois de 15 de Dezembro, arranque da plataforma de divisas, inflação de Novembro, Brent abaixo de 85 dólares, chuva em Janeiro e votação da taxa dos combustíveis.\n\n## Grau de confiança\nMedia: dados do Parlamento e do Banco de Moçambique, e notícias da Lusa, do Observador e do O País de 4 a 10 de Dezembro; o valor do programa do FMI não foi divulgado.\n\n## Fontes\nImprensa nacional: [Observador/Lusa](https://observador.pt/2026/12/10/parlamento-mocambicano-aprova-orcamento-para-2027-apesar-de-chumbo-da-oposicao/), [O País](https://opais.co.mz/banco-de-mocambique-anuncia-novo-mecanismo-de-controlo-de-divisas/).\nImprensa económica: [allAfrica](https://allafrica.com/stories/202612110278.html), [Club of Mozambique](https://clubofmozambique.com).\nOficiais e instituições: [RTP/Lusa sobre o FMI](https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822).\nInternacional: [Trading Economics](https://tradingeconomics.com/commodity/brent-crude-oil/news/591562).\n\nActualização de 15 de Dezembro: o Governo comprometeu-se a cumprir as metas de co-financiamento do Fundo Global para 2027 a 2029. Moçambique usou 92% dos fundos atribuídos para VIH, malária e tuberculose, segundo o Club of Mozambique. Em Cabo Delgado, quase 33 mil pessoas fugiram de ataques em 15 dias, segundo a OCHA, e a cólera foi declarada em Ancuabe a 26 de Novembro.",
+    "verificar": [
+      "Orçamento de 2027: receita de 427.750 milhões, despesa de 511.162 milhões e défice de 4,6% (Observador/Lusa, 10 de Dezembro)",
+      "Despesa com pessoal de 61,2% do funcionamento (Notícias ao Minuto, 10 de Dezembro)",
+      "Plataforma de divisas com testes a 15 de Dezembro (O País, 4 de Dezembro)",
+      "Dados de Cabo Delgado e cólera repetidos da edição anterior (OCHA)",
+      "Brent a 84,77 dólares a 11 de Dezembro (SpaceMoney, agregador brasileiro; confirmar com Reuters)",
+      "Categoria oficiais não consultada directamente hoje",
+      "Co-financiamento do Fundo Global para 2027 a 2029 e uso de 92% dos fundos (Club of Mozambique, 14 de Dezembro)",
+      "Quase 33 mil fugidos em 15 dias e cólera em Ancuabe a 26 de Novembro (RTP/OCHA)",
+      "Julgamento de Mondlane: 27 testemunhas e fecho da prova a 14 de Dezembro (Rio Times, 14 de Dezembro); resultado da sessão de 14 não confirmado",
+      "Taxa MIMO em 9,25% a 30 de Novembro (FinancialAfrik, 2 de Dezembro)",
+      "Categorias de fontes não consultadas hoje: precos",
+      "A edição só cobre 1 dimensões do PESTAL (mínimo 4)",
+      "⚠️ Categorias de fontes não consultadas hoje: imprensa_nacional",
+      "⚠️ A edição só cobre 1 dimensões do PESTAL (mínimo 4)"
+    ],
+    "duvidas": [],
+    "conformidade": [
+      {
+        "criterio": "Notícias do mundo",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Notícias de Moçambique",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "PESTAL completo (6 dimensões, oportunidades e ameaças, externas e internas)",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Canais de transmissão: como os acontecimentos principais chegam ao bolso",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Três cenários (melhora, fica igual, piora) com probabilidade e sinal",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Riscos com probabilidade e impacto",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Horizonte: imediato, 3 meses, 1 ano",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Vulnerabilidade por grupo",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Impacto em cada um dos 8 grupos",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Direcção prática por público",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Sinal a acompanhar",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "Grau de confiança e fontes por categoria",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      },
+      {
+        "criterio": "O que mudou face às semanas anteriores, só quando o assunto volta com facto novo",
+        "ok": true,
+        "nota": "Presente na análise completa."
+      }
+    ]
+  }
+}

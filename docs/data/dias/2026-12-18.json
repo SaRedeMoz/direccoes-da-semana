@@ -1,0 +1,259 @@
+{
+  "tipo": "dia",
+  "area": "Clima e desastres",
+  "tema": "O plano de 27 mil milhões contra o El Niño",
+  "pergunta": "O plano contra o El Niño chega antes da fome?",
+  "facto": {
+    "texto": "A 4 de Novembro, a primeira-ministra Benvinda Levi apresentou ao Parlamento um plano de cerca de 27 mil milhões de meticais para 2026/27. Cobre 76 distritos em risco de seca severa no Sul e no Centro, com insumos para mais de 185 mil famílias e água para mais de um milhão de pessoas.",
+    "numeros": [
+      {
+        "valor": "27 mil M MT",
+        "legenda": "plano contra o El Niño"
+      },
+      {
+        "valor": "76",
+        "legenda": "distritos em risco severo"
+      },
+      {
+        "valor": "2,2 milhões",
+        "legenda": "pessoas ameaçadas"
+      }
+    ],
+    "fonte": "Rio Times, 23 de Novembro de 2026; RTP; Banco Mundial"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "3 Set",
+      "texto": "A OMM declara o alerta de El Niño",
+      "futuro": false
+    },
+    {
+      "data": "4 Nov",
+      "texto": "Governo apresenta o plano ao Parlamento",
+      "futuro": false
+    },
+    {
+      "data": "Jan",
+      "texto": "Mês decisivo para a chuva no Sul e no Centro",
+      "futuro": true
+    },
+    {
+      "data": "Fev 2027",
+      "texto": "Fim previsto do El Niño segundo a OMM",
+      "futuro": true
+    },
+    {
+      "data": "Abr 2027",
+      "texto": "Colheita mostra o tamanho da perda",
+      "futuro": true
+    },
+    {
+      "data": "Nov 2027",
+      "texto": "Pico previsto das necessidades humanitárias",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "2015 e 2016, último El Niño forte",
+    "o_que_aconteceu": "O Setsan contou cerca de 1,5 milhões de pessoas em insegurança alimentar. Em Junho de 2016 o milho estava 125% acima da média de cinco anos, e em Agosto 177%.",
+    "licao": "O preço sobe meses depois da seca, quando a colheita falha.",
+    "fonte": "FEWS NET, 2016; Setsan"
+  },
+  "porque_importa": "A maioria das famílias do Sul e do Centro vive da machamba de sequeiro e compra milho no mercado quando a colheita acaba. Se o plano chegar tarde, o custo recai sobre quem tem menos margem, e a ajuda humanitária só cobriu 30% das necessidades de 2026.",
+  "canal": {
+    "passos": [
+      "Chuva fraca em Janeiro",
+      "Sementeira e colheita falham",
+      "Milho sobe no mercado",
+      "Família gasta mais em comida"
+    ],
+    "quem_sente": "Famílias de sequeiro e classe baixa urbana"
+  },
+  "conta": {
+    "titulo": "O que o plano dá a cada pessoa",
+    "pressupostos": "27 mil milhões de meticais divididos pelas pessoas ameaçadas, sem separar água, saúde e comida.",
+    "barras": [
+      {
+        "rotulo": "Por pessoa ameaçada (2,22 milhões)",
+        "valor": 12162,
+        "texto": "12 162 MT"
+      },
+      {
+        "rotulo": "Por pessoa em crise (1,84 milhões)",
+        "valor": 14674,
+        "texto": "14 674 MT"
+      }
+    ],
+    "unidade": "meticais por pessoa",
+    "conclusao": "Cerca de 12 mil meticais por pessoa, e só ajudam se forem gastos antes da colheita de Abril."
+  },
+  "cenarios": [
+    {
+      "nome": "Chuva volta em Janeiro",
+      "tipo": "melhora",
+      "probabilidade": 20,
+      "porque_probabilidade": "Em 2016 a seca foi severa. Subimos um pouco porque as colheitas regionais de 2026 foram fortes e o Norte tem chuva normal.",
+      "gatilho": "Chuva acima de 80% do normal em Janeiro no Sul e no Centro",
+      "o_que_acontece": "A sementeira tardia recupera parte da campanha e o plano serve de reforço, não de socorro. O milho fica perto da média.",
+      "numeros": "Milho perto da média de cinco anos; perdas abaixo de 15%",
+      "quando": "até Abril de 2027",
+      "ganha": "Agricultores de sequeiro e famílias pobres",
+      "perde": "Quem apostou em revender milho caro",
+      "se_acontecer": "Guardar o excedente e vender só depois da colheita de Abril, quando o preço assenta."
+    },
+    {
+      "nome": "Seca parcial, plano a funcionar",
+      "tipo": "fica_igual",
+      "probabilidade": 40,
+      "porque_probabilidade": "O alerta é forte, mas o stock regional de 2026 e os insumos pré-posicionados amortecem. É um cenário de perdas locais.",
+      "gatilho": "Chuva entre 60% e 80% do normal em Janeiro",
+      "o_que_acontece": "As perdas ficam nos distritos mais secos de Gaza, Inhambane e Sofala. Silos e insumos reduzem o choque e o milho sobe de forma moderada.",
+      "numeros": "Milho 20% a 50% acima da média; perdas de 15% a 40% nos distritos secos",
+      "quando": "Fevereiro a Maio de 2027",
+      "ganha": "Distritos que recebem insumos cedo",
+      "perde": "Distritos fora do plano",
+      "se_acontecer": "Pedir os insumos no distrito já e guardar milho para dois meses, não para um."
+    },
+    {
+      "nome": "Seca forte, plano atrasado",
+      "tipo": "piora",
+      "probabilidade": 40,
+      "porque_probabilidade": "Em 2016 a seca foi severa e o preço disparou. Mantemos 40% porque o plano ainda não tem calendário de gastos conhecido.",
+      "gatilho": "Chuva abaixo de 60% do normal em Janeiro e dinheiro do plano ainda por libertar",
+      "o_que_acontece": "A colheita de Abril falha, o stock regional baixa e o dinheiro chega depois do pico da fome. Como em 2016, o preço do milho dispara meses depois.",
+      "numeros": "Milho 100% a 180% acima da média, como em 2016; perdas acima de 40%",
+      "quando": "Abril a Agosto de 2027",
+      "ganha": "Comerciantes com stock",
+      "perde": "Famílias de sequeiro e classe baixa urbana",
+      "se_acontecer": "Comprar milho antes de Abril, cortar gastos não essenciais e procurar a rede de apoio do distrito."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Chuva acumulada no Sul e no Centro",
+      "limiar": "Abaixo de 60% do normal aponta para o pior",
+      "quando": "até 31 de Janeiro",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Preço do milho nos mercados",
+      "limiar": "Mais de 10% acima do mês anterior",
+      "quando": "Fevereiro de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Calendário de gastos do plano publicado",
+      "limiar": "Primeiros insumos entregues nos distritos",
+      "quando": "até 15 de Janeiro",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Chuva acima de 80% do normal",
+      "limiar": "Duas semanas seguidas em Janeiro",
+      "quando": "até 31 de Janeiro",
+      "aponta_para": "melhora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Agricultores de sequeiro",
+      "saldo": -2,
+      "porque": "colheita falha e comida cara"
+    },
+    {
+      "grupo": "Classe baixa urbana",
+      "saldo": -2,
+      "porque": "milho sobe depois da colheita"
+    },
+    {
+      "grupo": "Classe média",
+      "saldo": -1,
+      "porque": "comida mais cara no orçamento"
+    },
+    {
+      "grupo": "PMEs agrícolas",
+      "saldo": -1,
+      "porque": "menos produto e crédito mais caro"
+    },
+    {
+      "grupo": "Comerciantes de cereais",
+      "saldo": 1,
+      "porque": "preços sobem com stock guardado"
+    },
+    {
+      "grupo": "Governo",
+      "saldo": -1,
+      "porque": "despesa humanitária sobe"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Agricultores de sequeiro",
+      "agora": "Semear cedo com sementes de ciclo curto e pedir os insumos do plano na administração do distrito.",
+      "se_piorar": "Reservar semente para nova sementeira e procurar trabalho de água ou obras."
+    },
+    {
+      "publico": "Famílias",
+      "agora": "Guardar um mês de milho enquanto o preço está estável e evitar dívida nova para comida.",
+      "se_piorar": "Comprar antes de Abril e cortar gastos não essenciais."
+    },
+    {
+      "publico": "PMEs de alimentos e transporte",
+      "agora": "Contar com milho e frete mais caros a partir de Fevereiro e negociar prazos com fornecedores.",
+      "se_piorar": "Rever preços de entrega e reduzir stock de produtos perecíveis."
+    },
+    {
+      "publico": "Governo e parceiros",
+      "agora": "Publicar o calendário de gastos do plano e entregar insumos antes do fim de Janeiro.",
+      "se_piorar": "Antecipar a compra de cereais e a ajuda alimentar para antes de Abril."
+    }
+  ],
+  "visao_contraria": "Os stocks regionais de 2026 são fortes e a África do Sul tem milho para exportar, por isso o preço pode subir menos do que em 2016. Os efeitos mais duros só aparecem em 2027/28.",
+  "nao_sabemos": [
+    "Quando o Governo liberta o dinheiro do plano e para que distritos primeiro.",
+    "Quanta chuva cai em Janeiro no Sul e no Centro.",
+    "Quem paga a parte do plano que o Orçamento do Estado não cobre."
+  ],
+  "sinal": "A chuva de Janeiro no Sul e no Centro: abaixo de 60% do normal aponta para o pior cenário.",
+  "confianca": "media",
+  "base_confianca": "Plano reportado por um órgão e confirmado por previsões da INAM, OMM e Banco Mundial; precedente de 2016 com FEWS NET e Setsan.",
+  "textos": {
+    "whatsapp": "*O PLANO CONTRA O EL NIÑO CHEGA A TEMPO?*\n\nO Governo apresentou a 4 de Novembro um plano de cerca de 27 mil milhões de meticais, perto de 425 milhões de dólares, para aguentar o El Niño de 2026/27. São 76 distritos em risco de seca severa no Sul (Maputo, Gaza, Inhambane) e no Centro (Sofala, Manica, Tete). O Norte deve ter chuva normal.\n\n*O QUE O PLANO PREVÊ*\nInsumos agrícolas para mais de 185 mil famílias, furos e sistemas de água para mais de um milhão de pessoas, e mais vigilância e medicamentos contra a cólera. As Nações Unidas contam 2,2 milhões de moçambicanos ameaçados.\n\n*PRECEDENTE*\nEm 2015 e 2016, o último El Niño forte, o Setsan contou cerca de 1,5 milhões de pessoas em insegurança alimentar. Em Junho de 2016 o milho custava 125% acima da média de cinco anos, segundo a FEWS NET. O preço não subiu na seca: subiu meses depois, quando a colheita falhou.\n\n*TRÊS CENÁRIOS*\nChuva volta em Janeiro (20%): a sementeira tardia salva parte da campanha e o milho fica perto da média.\nSeca parcial e plano a funcionar (40%): as perdas ficam nos distritos mais secos, silos e insumos amortecem, e o milho sobe de forma moderada até Abril.\nSeca forte e plano atrasado (40%): a colheita de Abril falha, o dinheiro chega tarde e o preço dispara, como em 2016. O Banco Mundial avisa que o pior vem na época de escassez de 2027/28.\n\n*A CONTA*\n27 mil milhões a dividir por 2,22 milhões de pessoas dão cerca de 12 mil meticais por pessoa, e parte vai para água e saúde, não para comida.\n\n*DIRECÇÃO*\nAgricultores: semear cedo com sementes de ciclo curto e pedir os insumos na administração do distrito. Famílias: guardar um mês de milho enquanto o preço está estável. Governo e parceiros: publicar o calendário de gastos antes de Abril.\n\n*SINAIS*\nChuva abaixo de 60% do normal em Janeiro aponta para o pior cenário. Milho 10% acima do mês anterior em Fevereiro também.\n\nPartilhe com quem vive do campo.",
+    "instagram": "O Governo tem 27 mil milhões de meticais contra o El Niño, para 76 distritos. Em 2016 o milho subiu 125% acima da média meses depois da seca. Semeie cedo, guarde um mês de milho e peça os insumos no distrito. #Moçambique #Clima",
+    "facebook": "O El Niño de 2026/27 já está a ser pago em promessas. O Governo apresentou a 4 de Novembro um plano de cerca de 27 mil milhões de meticais, perto de 425 milhões de dólares, para 76 distritos do Sul e do Centro em risco de seca severa.\n\nO plano prevê insumos agrícolas para mais de 185 mil famílias, água para mais de um milhão de pessoas e mais vigilância da cólera. As Nações Unidas contam 2,2 milhões de moçambicanos ameaçados.\n\nDa última vez, em 2016, a seca falhou a colheita e o milho chegou a custar 125% acima da média de cinco anos em Junho, segundo a FEWS NET. O preço sobe meses depois da falta de chuva, não no dia em que ela falha.\n\nPor isso o que conta é o calendário. Se a chuva voltar em Janeiro, a sementeira tardia ainda salva parte da campanha. Se ficar abaixo de 60% do normal, a colheita de Abril deve falhar e o pior chega em 2027/28, avisa o Banco Mundial.\n\nDirecção: semeie cedo com sementes de ciclo curto, peça os insumos na administração do distrito e guarde um mês de milho. O Governo deve publicar o calendário de gastos antes de Abril.",
+    "linkedin": "O Governo moçambicano apresentou a 4 de Novembro um plano de cerca de 27 mil milhões de meticais, perto de 425 milhões de dólares, para o El Niño de 2026/27. Cobre 76 distritos em risco de seca severa no Sul e no Centro, com insumos para mais de 185 mil famílias, água para mais de um milhão de pessoas e reforço da vigilância da cólera.\n\nA questão é o tempo. O último El Niño forte, em 2015 e 2016, deixou cerca de 1,5 milhões de pessoas em insegurança alimentar, segundo o Setsan, e o milho chegou a 125% acima da média de cinco anos em Junho de 2016, segundo a FEWS NET. O preço subiu meses depois da falha da chuva, quando a colheita não veio.\n\nVemos três caminhos. A chuva volta em Janeiro (20%) e o milho fica perto da média. A seca é parcial e o plano funciona (40%), com subida moderada de preços até Abril. A seca é forte e o dinheiro chega tarde (40%), a colheita de Abril falha e o preço dispara. O Banco Mundial avisa que o pior vem na época de escassez de 2027/28. As Nações Unidas dizem que a resposta humanitária de 2026 só tem 30% do dinheiro necessário.\n\nA conta é simples: 27 mil milhões a dividir por 2,22 milhões de pessoas são cerca de 12 mil meticais por pessoa, e parte vai para água e saúde.\n\nDirecção: agricultores devem semear cedo e pedir insumos no distrito; PMEs de transporte e alimentos devem contar com milho mais caro a partir de Fevereiro; o Governo e os parceiros devem publicar o calendário de gastos antes de Abril.\n\nO sinal a seguir é a chuva de Janeiro: abaixo de 60% do normal aponta para o pior cenário."
+  },
+  "fontes": [
+    {
+      "fonte": "Rio Times, plano de 425 milhões de dólares",
+      "url": "https://www.riotimesonline.com/mozambique-plans-us-425-million-el-nino-response/",
+      "data": "2026-11-23"
+    },
+    {
+      "fonte": "RTP, Banco Mundial e El Niño",
+      "url": "https://rtp.pt/noticias/economia/banco-mundial-diz-que-el-nino-ameaca-colheitas-em-mocambique-e-seguranca-alimentar_n1781714",
+      "data": "2026-12"
+    },
+    {
+      "fonte": "FEWS NET, Moçambique 2016",
+      "url": "https://fews.net/southern-africa/mozambique/food-security-outlook/june-2016",
+      "data": "2016-06"
+    },
+    {
+      "fonte": "FEWS NET, Moçambique 2016",
+      "url": "https://fews.net/southern-africa/mozambique/food-security-outlook-update/august-2016",
+      "data": "2016-08"
+    },
+    {
+      "fonte": "Observador, assistência em Sofala",
+      "url": "https://observador.pt/2026/08/05/autoridades-mocambicanas-reforcam-assistencia-a-250-mil-pessoas-perante-risco-de-seca/",
+      "data": "2026-08-05"
+    }
+  ],
+  "data": "2026-12-18",
+  "dia_semana": "sexta",
+  "semana": "2026-S51",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

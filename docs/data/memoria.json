@@ -453,12 +453,6 @@
       "desde": "2026-10-16",
       "ultimos": [
         {
-          "data": "2026-11-18",
-          "semana": "2026-S47",
-          "resumo": "A FEWS NET prevê chuva abaixo da média entre Dezembro e Fevereiro, e o PAM só mantém a ajuda actual até Dezembro. O Governo aprovou um plano de contingência de 39,8 mil milhões de meticais.",
-          "direccao": "Comprar sementes e insumos cedo e guardar reservas de básicos."
-        },
-        {
           "data": "2026-12-09",
           "semana": "2026-S50",
           "resumo": "O PAM e a Setsan projectam até 1,84 milhões de pessoas em crise alimentar entre Outubro e Março, com 254 mil em emergência. O PAM precisa de 80 milhões de dólares até Março.",
@@ -469,6 +463,12 @@
           "semana": "2026-S50",
           "resumo": "A FEWS NET prevê chuva abaixo da média no Sul e no Centro até Fevereiro e o Banco Mundial dá 98% de probabilidade de El Niño até 2027. O Governo apresentou um plano de mitigação de 27 mil milhões de meticais.",
           "direccao": "Semear cedo com sementes de ciclo curto e guardar um mês de reserva de milho."
+        },
+        {
+          "data": "2026-12-18",
+          "semana": "2026-S51",
+          "resumo": "O Governo apresentou um plano de cerca de 27 mil milhões de meticais para 2026/27, com 76 distritos do Sul e do Centro em risco de seca severa. O Banco Mundial avisa que o pior da fome chega na época de escassez de 2027/28.",
+          "direccao": "Semear cedo, guardar reserva de milho e acompanhar a chuva de Janeiro."
         }
       ]
     },
@@ -984,8 +984,8 @@
       "horizonte": "trimestre",
       "verificar_em": "2026-12-15",
       "resultado": "pendente",
-      "nota": "Sem notícia de financiamento do PAM para Janeiro até hoje.",
-      "verificada_em": "2026-12-15"
+      "nota": "Sem anúncio de financiamento do PAM para Janeiro até hoje.",
+      "verificada_em": "2026-12-18"
     },
     {
       "id": "D32",
@@ -1136,16 +1136,16 @@
     "confirmada": 1,
     "parcial": 16,
     "nao_confirmada": 1,
-    "pendente": 81
+    "pendente": 83
   },
   "ultimas_licoes": [
-    "- 2026-12-09 (2026-S50): O RTP traz números do PAM e da Setsan sem data exacta, por isso só entram os que têm fonte clara.",
     "- 2026-12-10 (2026-S50): Os parceiros do Rovuma já trocaram a meta de Setembro por antes do fim de 2026, por isso as datas de decisão devem ser lidas como metas.",
     "- 2026-12-11 (2026-S50): As páginas do Club of Mozambique devolvem 403 e muitas notícias da Lusa chegam sem data, por isso a OCHA e o The Defense Post serviram de base datada.",
     "- 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido.",
     "- 2026-12-14 (2026-S51): As pesquisas por data trazem pouco material de 12 e 13 de Dezembro; o Observador e o O País deram a base datada.",
     "- 2026-12-15 (2026-S51): As pesquisas por data trazem pouco de 14 e 15 de Dezembro e vários artigos vêm sem ano, por isso só entram os que têm data clara.",
     "- 2026-12-16 (2026-S51): O Club of Mozambique continua a devolver erro 403 e as pesquisas não dão preços datados de milho e arroz nas capitais.",
-    "- 2026-12-17 (2026-S51): O Brent de 11 de Dezembro vem de um agregador brasileiro, por isso convém confirmar com Reuters ou Trading Economics quando abrirem."
+    "- 2026-12-17 (2026-S51): O Brent de 11 de Dezembro vem de um agregador brasileiro, por isso convém confirmar com Reuters ou Trading Economics quando abrirem.",
+    "- 2026-12-18 (2026-S51): As pesquisas por data exacta devolvem pouco; os relatórios da FEWS NET e da ONU dão mais base do que as notícias do dia."
   ]
 }

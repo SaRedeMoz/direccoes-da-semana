@@ -103,16 +103,29 @@
       "confianca": "media",
       "n": 8,
       "recolhida": "2026-12-17"
+    },
+    {
+      "titulo": "Governo prepara 27 mil milhões de meticais para o El Niño, com 76 distritos em risco de seca severa",
+      "resumo": "A primeira-ministra Benvinda Levi apresentou ao Parlamento a 4 de Novembro o plano de mitigação de 2026/27, que prevê insumos para mais de 185 mil famílias, água para mais de um milhão de pessoas e reforço da vigilância da cólera. Os distritos em risco estão no Sul (Maputo, Gaza, Inhambane) e no Centro (Sofala, Manica, Tete).",
+      "ambito": "nacional",
+      "dimensao": "Ambiental",
+      "categoria": "humanitario",
+      "fonte": "Rio Times",
+      "url": "https://www.riotimesonline.com/mozambique-plans-us-425-million-el-nino-response/",
+      "data": "2026-11-23",
+      "confianca": "media",
+      "n": 9,
+      "recolhida": "2026-12-18"
     }
   ],
   "processados": [],
   "sugestoes_semana": [],
-  "versao": 4,
-  "proximo_n": 9,
+  "versao": 5,
+  "proximo_n": 10,
   "lacunas": [
     "comunicado do FMI depois de 15 de Dezembro",
-    "preços de milho e arroz por cidade",
     "inflação de Novembro por cidade",
+    "preços de milho e arroz por cidade",
     "tarifa do chapa na Beira"
   ],
   "fontes_consultadas": [
@@ -211,6 +224,30 @@
       "fonte": "OCHA via AP",
       "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/10/attacks-by-militants-in-northern-mozambique-displace-more-than-54000-people-un-says",
       "data": "2026-12-17"
+    },
+    {
+      "categoria": "humanitario",
+      "fonte": "Rio Times",
+      "url": "https://www.riotimesonline.com/mozambique-plans-us-425-million-el-nino-response/",
+      "data": "2026-12-18"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FEWS NET",
+      "url": "https://fews.net/southern-africa/mozambique",
+      "data": "2026-12-18"
+    },
+    {
+      "categoria": "regional",
+      "fonte": "Farming Portal (SADC milho)",
+      "url": "https://farmingportal.co.za/index.php/farming-news/africa-world/12730-full-silos-dry-skies-why-sadc-s-record-maize-buffer-may-not-outlast-the-2026-27-el-nino",
+      "data": "2026-12-18"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "INE",
+      "url": "https://www.ine.gov.mz",
+      "data": "2026-12-18"
     }
   ],
   "analise": {
@@ -222,6 +259,7 @@
         "El Niño ameaça a época chuvosa na África Austral"
       ],
       "nacional": [
+        "Plano de 27 mil milhões de meticais contra o El Niño, com 76 distritos em risco",
         "Julgamento de Mondlane chega ao fim das testemunhas, sem data para a sentença",
         "Quase 33 mil fogem de ataques em Cabo Delgado em 15 dias, com cólera em Ancuabe",
         "Banco de Moçambique vai seguir as divisas em tempo real a partir de 15 de Dezembro",
@@ -514,7 +552,7 @@
     ],
     "sinal": "Comunicado do FMI depois de 15 de Dezembro, arranque da plataforma de divisas, inflação de Novembro, Brent abaixo de 85 dólares, chuva em Janeiro e votação da taxa dos combustíveis.",
     "sintese": "O Brent desceu para 84,77 dólares a 11 de Dezembro, mas os combustíveis e os cereais já levaram 25% das divisas vendidas pela banca até Novembro. No Norte, os ataques em Cabo Delgado deslocaram quase 55 mil pessoas em dez dias, enquanto a chuva abaixo da média ameaça a campanha agrária no Sul e no Centro. A decisão do FMI sobre o novo programa continua por anunciar.",
-    "o_que_mudou_hoje": "O petróleo Brent caiu para 84,77 dólares a 11 de Dezembro, o nível mais baixo desde Agosto. No julgamento de Venâncio Mondlane, a fase das testemunhas devia fechar a 14 de Dezembro e faltam as alegações finais e a sentença, sem data. O Banco de Moçambique manteve a taxa MIMO em 9,25% a 30 de Novembro e o FMI ainda não anunciou acordo.",
+    "o_que_mudou_hoje": "O plano do Governo contra o El Niño, de cerca de 27 mil milhões de meticais, cobre 76 distritos do Sul e do Centro, e o Banco Mundial avisa que o pior da fome chega só em 2027/28. O FMI continua sem anunciar acordo e o Brent está perto de 85 dólares.",
     "canais": [
       {
         "choque": "Chuva abaixo da média",
@@ -644,7 +682,7 @@
       "grau": "media",
       "base": "Banco de Moçambique de 30 de Novembro, Rio Times e RTP/Lusa de 14 de Dezembro, OCHA e Orçamento de 10 de Dezembro; valor do programa do FMI não divulgado"
     },
-    "continuidade": "O FMI continua sem anunciar acordo depois do fim da missão a 15 de Dezembro. O petróleo desceu de 93 para perto de 85 dólares desde 3 de Dezembro, e o julgamento de Mondlane entra na fase final."
+    "continuidade": "O FMI continua sem anunciar acordo depois do fim da missão a 15 de Dezembro. Ao El Niño junta-se agora o plano do Governo de 27 mil milhões de meticais, que ainda não tem calendário de gastos conhecido."
   },
   "design": {
     "slides": [
@@ -662,7 +700,7 @@
       },
       {
         "titulo": "Chuva fraca ameaça a colheita",
-        "texto": "A FEWS NET prevê chuva abaixo da média até Fevereiro, e o PAM e a Setsan projectam 1,84 milhões de pessoas em crise alimentar.",
+        "texto": "O Governo prepara cerca de 27 mil milhões de meticais para 76 distritos do Sul e do Centro em risco de seca severa. A chuva abaixo da média vai até Fevereiro.",
         "tom": "alerta",
         "imagem_termos": "maize field Africa drought"
       },
@@ -713,7 +751,7 @@
     ]
   },
   "textos": {
-    "whatsapp": "*MUNDO*\nO petróleo Brent fechou a 84,77 dólares a 11 de Dezembro, o nível mais baixo desde Agosto. A missão do FMI em Maputo acabou a 15 de Dezembro e o Fundo ainda não anunciou acordo sobre o novo programa. A FEWS NET prevê chuva abaixo da média até Fevereiro.\n\n*MOÇAMBIQUE*\nO Parlamento aprovou o Orçamento de 2027: despesa de 511.162 milhões de meticais, défice de 4,6% do PIB e 61,2% do funcionamento em salários. Em Cabo Delgado, a ONU contou 54.880 deslocados entre 28 de Novembro e 7 de Dezembro, e Ancuabe tem 78 casos de cólera. No julgamento de Venâncio Mondlane, o Tribunal Supremo ainda não marcou as alegações finais nem a sentença. O Banco de Moçambique manteve a taxa em 9,25%.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias de baixa renda e os agricultores de sequeiro, com comida mais cara e chuva fraca, e as famílias deslocadas do Norte. Ganham os funcionários, com salários garantidos, e os bancos. As PMEs que vendem ao Estado arriscam esperar meses por pagamentos.\n\n*DIRECÇÃO*\nSemear cedo com sementes de ciclo curto, guardar um mês de reserva de milho e pôr o custo do atraso no preço de contratos públicos. ONGs devem registar os deslocados e reforçar água e saneamento antes das chuvas.\n\n*PRÓXIMA SEMANA*\nComunicado do FMI, datas do fim do julgamento de Mondlane e inflação de Novembro.\n\nPartilhe com quem precisa de saber o que fazer.",
+    "whatsapp": "*MUNDO*\nO petróleo Brent fechou a 84,77 dólares a 11 de Dezembro, o nível mais baixo desde Agosto. A missão do FMI em Maputo acabou a 15 de Dezembro e o Fundo ainda não anunciou acordo sobre o novo programa. A FEWS NET prevê chuva abaixo da média até Fevereiro. O Governo prepara cerca de 27 mil milhões de meticais para 76 distritos em risco de seca.\n\n*MOÇAMBIQUE*\nO Parlamento aprovou o Orçamento de 2027: despesa de 511.162 milhões de meticais, défice de 4,6% do PIB e 61,2% do funcionamento em salários. Em Cabo Delgado, a ONU contou 54.880 deslocados entre 28 de Novembro e 7 de Dezembro, e Ancuabe tem 78 casos de cólera. No julgamento de Venâncio Mondlane, o Tribunal Supremo ainda não marcou as alegações finais nem a sentença. O Banco de Moçambique manteve a taxa em 9,25%.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias de baixa renda e os agricultores de sequeiro, com comida mais cara e chuva fraca, e as famílias deslocadas do Norte. Ganham os funcionários, com salários garantidos, e os bancos. As PMEs que vendem ao Estado arriscam esperar meses por pagamentos.\n\n*DIRECÇÃO*\nSemear cedo com sementes de ciclo curto, guardar um mês de reserva de milho e pôr o custo do atraso no preço de contratos públicos. ONGs devem registar os deslocados e reforçar água e saneamento antes das chuvas.\n\n*PRÓXIMA SEMANA*\nComunicado do FMI, datas do fim do julgamento de Mondlane e inflação de Novembro.\n\nPartilhe com quem precisa de saber o que fazer.",
     "linkedin": "Orçamento de 2027 fechado, Norte em crise e chuva fraca no Sul\n\nO Parlamento aprovou o Orçamento de 2027 com receita de 427.750 milhões de meticais, despesa de 511.162 milhões e défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento e o Governo projecta crescimento de 1,6%.\n\nNo Norte, a ONU contou 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro, e o surto de cólera em Ancuabe soma 78 casos. No Sul e no Centro, a FEWS NET prevê chuva abaixo da média até Fevereiro, e o PAM e a Setsan projectam 1,84 milhões de pessoas em crise alimentar.\n\nO Banco de Moçambique começa a 15 de Dezembro a testar com exportadores uma plataforma que segue as divisas em tempo real. A missão do FMI terminou nessa data e o acordo sobre o novo programa ainda não foi anunciado.\n\nQuem perde: famílias de baixa renda, agricultores de sequeiro e deslocados. Quem ganha: funcionários públicos, com salários garantidos, e os bancos. As PMEs ficam expostas, porque só 12% estão formalizadas e o crédito custa cerca de 22%.\n\nDirecção: semear cedo, guardar reserva de milho, registar a empresa antes de pedir crédito e pôr o custo do atraso no preço dos contratos com o Estado.\n\nO sinal a seguir é o comunicado do FMI, e o seu resultado decide o crédito de 2027.\n\n#Moçambique #Economia #PMEs",
     "instagram": "O Orçamento de 2027 prevê défice de 4,6% do PIB. Quase 55 mil deslocados em Cabo Delgado e chuva fraca até Fevereiro pesam nos preços da comida. Semeie cedo, guarde reserva e ponha o custo do atraso no preço dos contratos públicos. #Moçambique #Economia",
     "facebook": "Esta semana, o Parlamento aprovou o Orçamento de 2027: o Estado vai gastar 511.162 milhões de meticais, com défice de 4,6% do PIB. Os salários levam 61,2% da despesa de funcionamento.\n\nNo Norte, a ONU contou 54.880 deslocados em Cabo Delgado em dez dias, e Ancuabe tem 78 casos de cólera. No Sul e no Centro, a chuva deve ficar abaixo da média até Fevereiro, o que ameaça a colheita de milho.\n\nO Banco de Moçambique começa a 15 de Dezembro a testar uma plataforma que segue as divisas em tempo real. O FMI terminou a missão em Maputo nesse dia, sem acordo anunciado.\n\nNa saúde, o Governo prometeu cumprir o co-financiamento do Fundo Global em 2027 a 2029. Quem perde mais são as famílias de baixa renda e os agricultores. As PMEs que vendem ao Estado podem esperar meses por pagamento.\n\nDirecção principal: semear cedo com sementes de ciclo curto, guardar um mês de reserva de milho e pôr o custo do atraso no preço de contratos públicos.\n\n#Moçambique #Economia",
@@ -729,7 +767,9 @@
       "Quase 33 mil fugidos em 15 dias e cólera em Ancuabe a 26 de Novembro (RTP/OCHA)",
       "Julgamento de Mondlane: 27 testemunhas e fecho da prova a 14 de Dezembro (Rio Times, 14 de Dezembro); resultado da sessão de 14 não confirmado",
       "Taxa MIMO em 9,25% a 30 de Novembro (FinancialAfrik, 2 de Dezembro)",
-      "⚠️ Categorias de fontes não consultadas hoje: precos",
+      "Categorias de fontes não consultadas hoje: precos",
+      "A edição só cobre 1 dimensões do PESTAL (mínimo 4)",
+      "⚠️ Categorias de fontes não consultadas hoje: imprensa_nacional",
       "⚠️ A edição só cobre 1 dimensões do PESTAL (mínimo 4)"
     ],
     "duvidas": [],
@@ -802,13 +842,13 @@
     ]
   },
   "memoria_actualizada": {
-    "em": "2026-12-17",
-    "indicadores": 2,
-    "temas": 2,
-    "direccoes": 3
+    "em": "2026-12-18",
+    "indicadores": 0,
+    "temas": 1,
+    "direccoes": 2
   },
   "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: precos",
+    "Categorias de fontes não consultadas hoje: imprensa_nacional",
     "A edição só cobre 1 dimensões do PESTAL (mínimo 4)"
   ],
   "incluir_itens": []
