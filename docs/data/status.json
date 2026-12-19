@@ -11,9 +11,9 @@
       "em": "2026-12-19T02:59:10.409Z"
     },
     "design": {
-      "estado": "parado",
-      "msg": "À espera da sua vez",
-      "em": "2026-12-19T02:57:40.971Z"
+      "estado": "pronto",
+      "msg": "Ronda de 19 de Dezembro pronta",
+      "em": "2026-12-19T02:59:11.800Z"
     },
     "editor": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-19T02:59:11.800Z",
+      "agente": "design",
+      "msg": "Ronda de 19 de Dezembro pronta"
+    },
     {
       "em": "2026-12-19T02:59:10.409Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-12-15T17:28:37.713Z",
       "agente": "editor",
       "msg": "Direcção do Dia: Cólera: o surto de Ancuabe e a época das chuvas"
-    },
-    {
-      "em": "2026-12-15T17:28:28.932Z",
-      "agente": "editor",
-      "msg": "Textos e post do dia sobre cólera prontos"
     }
   ],
-  "actualizado": "2026-12-19T02:59:10.409Z",
+  "actualizado": "2026-12-19T02:59:11.800Z",
   "semana": "2026-S51",
   "dia": "2026-12-19",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",
