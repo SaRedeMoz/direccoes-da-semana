@@ -17,8 +17,8 @@
     },
     "editor": {
       "estado": "pronto",
-      "msg": "Ronda de 19 de Dezembro pronta",
-      "em": "2026-12-19T02:59:13.185Z"
+      "msg": "Textos finais prontos",
+      "em": "2026-12-19T02:59:20.775Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-19T02:59:20.775Z",
+      "agente": "editor",
+      "msg": "Edição versão 6 montada"
+    },
     {
       "em": "2026-12-19T02:59:13.185Z",
       "agente": "editor",
@@ -221,14 +226,9 @@
       "em": "2026-12-15T17:29:48.744Z",
       "agente": "aprovacao",
       "msg": "Post do dia à espera da sua aprovação"
-    },
-    {
-      "em": "2026-12-15T17:28:37.713Z",
-      "agente": "editor",
-      "msg": "Edição versão 2 montada"
     }
   ],
-  "actualizado": "2026-12-19T02:59:13.185Z",
+  "actualizado": "2026-12-19T02:59:20.775Z",
   "semana": "2026-S51",
   "dia": "2026-12-19",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",

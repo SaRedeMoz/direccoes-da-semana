@@ -236,13 +236,13 @@
       "base": "inflacao",
       "regiao": "",
       "ultimo": {
-        "data": "2026-11-09",
-        "valor": 6.32,
-        "fonte": "INE, via Forbes África Lusófona",
-        "url": "https://forbesafricalusofona.com/?p=178681",
-        "nota": "Outubro de 2026, taxa homóloga; mensal 0,48%"
+        "data": "2026-12-10",
+        "valor": 6.4,
+        "fonte": "INE via O Económico",
+        "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+        "nota": "Inflação homóloga de Novembro, 6,32% em Outubro; mensal 0,36%; acumulada 5,88%. Jornal Económico dá 14 de Dezembro para a divulgação"
       },
-      "variacao_4_semanas_pct": 0.2,
+      "variacao_4_semanas_pct": 1.3,
       "variacao_12_semanas_pct": null,
       "ultimos": [
         [
@@ -252,6 +252,10 @@
         [
           "2026-11-09",
           6.32
+        ],
+        [
+          "2026-12-10",
+          6.4
         ]
       ]
     },
@@ -524,15 +528,9 @@
     },
     {
       "id": "inflacao_precos",
-      "nome": "Inflação e preços dos alimentos",
+      "nome": "Inflação e preços",
       "desde": "2026-10-18",
       "ultimos": [
-        {
-          "data": "2026-11-12",
-          "semana": "2026-S46",
-          "resumo": "Os preços subiram 0,48% em Outubro e a inflação anual ficou em 6,32%, segundo o INE. A alface, a cebola e o peixe fresco foram os que mais subiram.",
-          "direccao": "Comprar em pequenas quantidades e comparar mercados."
-        },
         {
           "data": "2026-11-18",
           "semana": "2026-S47",
@@ -544,6 +542,12 @@
           "semana": "2026-S48",
           "resumo": "A inflação mensal subiu para 0,48% em Outubro e a homóloga ficou em 6,32%. Milho e arroz custavam em Setembro menos que um ano antes, mas o adubo subiu até 41%.",
           "direccao": "Comprar básicos aos poucos e planear o adubo antes da campanha."
+        },
+        {
+          "data": "2026-12-19",
+          "semana": "2026-S51",
+          "resumo": "A inflação homóloga subiu para 6,40% em Novembro, contra 6,32% em Outubro. Transportes e alimentação explicam quase 73% da subida desde Janeiro.",
+          "direccao": "Ver preços de comida e transporte antes de assumir dívida nova."
         }
       ]
     },
@@ -822,15 +826,9 @@
     },
     {
       "id": "fmi",
-      "nome": "Programa do FMI",
+      "nome": "Novo programa do FMI",
       "desde": "2026-11-26",
       "ultimos": [
-        {
-          "data": "2026-12-08",
-          "semana": "2026-S50",
-          "resumo": "A missão do FMI está em Maputo de 2 a 15 de Dezembro. O Governo espera a decisão na primeira quinzena do mês, depois de o prazo de Novembro ter sido adiado.",
-          "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
-        },
         {
           "data": "2026-12-10",
           "semana": "2026-S50",
@@ -842,6 +840,12 @@
           "semana": "2026-S51",
           "resumo": "A missão do FMI em Maputo termina a 15 de Dezembro, e o acordo ao nível dos técnicos ainda não foi anunciado. O Governo esperava uma decisão na primeira quinzena de Dezembro.",
           "direccao": "Contar com crédito caro até haver acordo."
+        },
+        {
+          "data": "2026-12-19",
+          "semana": "2026-S51",
+          "resumo": "A missão terminou a 15 de Dezembro e o FMI diz que as negociações continuam. Ainda não há acordo ao nível dos técnicos.",
+          "direccao": "Não contar com financiamento do FMI nos planos de curto prazo."
         }
       ]
     },
@@ -1139,13 +1143,13 @@
     "pendente": 83
   },
   "ultimas_licoes": [
-    "- 2026-12-10 (2026-S50): Os parceiros do Rovuma já trocaram a meta de Setembro por antes do fim de 2026, por isso as datas de decisão devem ser lidas como metas.",
     "- 2026-12-11 (2026-S50): As páginas do Club of Mozambique devolvem 403 e muitas notícias da Lusa chegam sem data, por isso a OCHA e o The Defense Post serviram de base datada.",
     "- 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido.",
     "- 2026-12-14 (2026-S51): As pesquisas por data trazem pouco material de 12 e 13 de Dezembro; o Observador e o O País deram a base datada.",
     "- 2026-12-15 (2026-S51): As pesquisas por data trazem pouco de 14 e 15 de Dezembro e vários artigos vêm sem ano, por isso só entram os que têm data clara.",
     "- 2026-12-16 (2026-S51): O Club of Mozambique continua a devolver erro 403 e as pesquisas não dão preços datados de milho e arroz nas capitais.",
     "- 2026-12-17 (2026-S51): O Brent de 11 de Dezembro vem de um agregador brasileiro, por isso convém confirmar com Reuters ou Trading Economics quando abrirem.",
-    "- 2026-12-18 (2026-S51): As pesquisas por data exacta devolvem pouco; os relatórios da FEWS NET e da ONU dão mais base do que as notícias do dia."
+    "- 2026-12-18 (2026-S51): As pesquisas por data exacta devolvem pouco; os relatórios da FEWS NET e da ONU dão mais base do que as notícias do dia.",
+    "- 2026-12-19 (2026-S51): 2026-12-19: o Diário Económico e o O Económico deram base datada para o FMI e a inflação; as datas de divulgação do INE divergem entre jornais."
   ]
 }
