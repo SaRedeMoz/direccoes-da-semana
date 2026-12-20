@@ -6,9 +6,9 @@
       "em": "2026-12-20T02:43:32.574Z"
     },
     "analise": {
-      "estado": "a trabalhar",
-      "msg": "A juntar as notícias de 14 a 18 de Dezembro à análise",
-      "em": "2026-12-20T02:44:17.326Z"
+      "estado": "pronto",
+      "msg": "Análise e memória actualizadas",
+      "em": "2026-12-20T02:44:41.334Z"
     },
     "design": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-20T02:44:41.334Z",
+      "agente": "analise",
+      "msg": "Análise e memória actualizadas"
+    },
     {
       "em": "2026-12-20T02:44:17.326Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-12-16T10:31:59.909Z",
       "agente": "editor",
       "msg": "Post O Seu Bolso pronto"
-    },
-    {
-      "em": "2026-12-16T10:31:58.181Z",
-      "agente": "analise",
-      "msg": "Análise actualizada"
     }
   ],
-  "actualizado": "2026-12-20T02:44:17.326Z",
+  "actualizado": "2026-12-20T02:44:41.334Z",
   "semana": "2026-S51",
   "dia": "2026-12-20",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/13",
