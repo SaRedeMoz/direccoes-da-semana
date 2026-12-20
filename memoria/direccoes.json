@@ -361,8 +361,8 @@
     "horizonte": "trimestre",
     "verificar_em": "2026-12-15",
     "resultado": "pendente",
-    "nota": "Sem anúncio de financiamento do PAM para Janeiro até hoje.",
-    "verificada_em": "2026-12-18"
+    "nota": "Sem anúncio de financiamento do PAM para Janeiro até 18 de Dezembro.",
+    "verificada_em": "2026-12-20"
   },
   {
     "id": "D30",
@@ -1233,6 +1233,42 @@
     "tema": "el_nino",
     "horizonte": "trimestre",
     "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D102",
+    "data": "2026-12-20",
+    "semana": "2026-S51",
+    "publico": "Pequenos agricultores",
+    "accao": "Perguntar na administração do distrito como se acede à linha de 40 milhões de dólares para a segurança alimentar.",
+    "tema": "el_nino",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-20",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D103",
+    "data": "2026-12-20",
+    "semana": "2026-S51",
+    "publico": "ONGs e parceiros",
+    "accao": "Reforçar água e saneamento nos centros de deslocados de Namuno e Balama antes das chuvas.",
+    "tema": "conflito_norte",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-20",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D104",
+    "data": "2026-12-20",
+    "semana": "2026-S51",
+    "publico": "Operadores e utilizadores de internet",
+    "accao": "Ler a lei das telecomunicações depois de promulgada e preparar planos de trabalho sem ligação.",
+    "tema": "infra_telecom",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-20",
     "resultado": "pendente",
     "nota": ""
   }

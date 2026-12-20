@@ -381,19 +381,15 @@
       "base": "brent",
       "regiao": "",
       "ultimo": {
-        "data": "2026-12-11",
-        "valor": 84.77,
-        "fonte": "SpaceMoney",
-        "url": "https://www.spacemoney.com.br/commodities/petroleo-despenca-minima-desde-agosto-guerra-ira/",
-        "nota": "Fecho do contrato de Fevereiro de 2027"
+        "data": "2026-12-15",
+        "valor": 83.17,
+        "fonte": "Reuters via Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40074689",
+        "nota": "Fecho de 15 de Dezembro, mínimo de quatro meses"
       },
-      "variacao_4_semanas_pct": -13.8,
+      "variacao_4_semanas_pct": -15.4,
       "variacao_12_semanas_pct": null,
       "ultimos": [
-        [
-          "2026-10-16",
-          109.86
-        ],
         [
           "2026-10-19",
           109.55
@@ -421,6 +417,10 @@
         [
           "2026-12-11",
           84.77
+        ],
+        [
+          "2026-12-15",
+          83.17
         ]
       ]
     }
@@ -432,12 +432,6 @@
       "desde": "2026-10-16",
       "ultimos": [
         {
-          "data": "2026-11-14",
-          "semana": "2026-S46",
-          "resumo": "O Governo propôs uma taxa de 15 cêntimos de dólar por litro, que pode juntar 6,36 meticais ao gasóleo. O chapa de Maputo fica a 15 meticais com compensações por três meses.",
-          "direccao": "Pagar a tarifa afixada e guardar folga para depois de Fevereiro."
-        },
-        {
           "data": "2026-12-07",
           "semana": "2026-S50",
           "resumo": "O Brent desceu para 92,94 dólares a 3 de Dezembro. Combustíveis levaram 1,16 mil milhões de dólares em divisas até Novembro.",
@@ -448,6 +442,12 @@
           "semana": "2026-S51",
           "resumo": "O Brent caiu para 84,77 dólares a 11 de Dezembro, o nível mais baixo desde Agosto. Os preços internos dependem ainda da votação da taxa dos combustíveis.",
           "direccao": "Esperar a votação da taxa antes de rever preços de transporte e entregas."
+        },
+        {
+          "data": "2026-12-20",
+          "semana": "2026-S51",
+          "resumo": "O Brent fechou a 83,17 dólares a 15 de Dezembro, o valor mais baixo em quatro meses. A taxa dos combustíveis continua por votar.",
+          "direccao": "Esperar a votação da taxa antes de rever preços de transporte e entregas."
         }
       ]
     },
@@ -456,12 +456,6 @@
       "nome": "El Niño e segurança alimentar",
       "desde": "2026-10-16",
       "ultimos": [
-        {
-          "data": "2026-12-09",
-          "semana": "2026-S50",
-          "resumo": "O PAM e a Setsan projectam até 1,84 milhões de pessoas em crise alimentar entre Outubro e Março, com 254 mil em emergência. O PAM precisa de 80 milhões de dólares até Março.",
-          "direccao": "Guardar reserva de básicos e semear cedo com sementes de ciclo curto."
-        },
         {
           "data": "2026-12-11",
           "semana": "2026-S50",
@@ -473,6 +467,12 @@
           "semana": "2026-S51",
           "resumo": "O Governo apresentou um plano de cerca de 27 mil milhões de meticais para 2026/27, com 76 distritos do Sul e do Centro em risco de seca severa. O Banco Mundial avisa que o pior da fome chega na época de escassez de 2027/28.",
           "direccao": "Semear cedo, guardar reserva de milho e acompanhar a chuva de Janeiro."
+        },
+        {
+          "data": "2026-12-20",
+          "semana": "2026-S51",
+          "resumo": "O Governo anunciou uma linha de 40 milhões de dólares para a segurança alimentar. Os termos de acesso ainda não foram detalhados.",
+          "direccao": "Semear cedo, guardar reserva de milho e perguntar no distrito como aceder à linha."
         }
       ]
     },
@@ -830,12 +830,6 @@
       "desde": "2026-11-26",
       "ultimos": [
         {
-          "data": "2026-12-10",
-          "semana": "2026-S50",
-          "resumo": "A missão do FMI está em Maputo até 15 de Dezembro e a decisão do conselho ainda não foi anunciada. O valor do programa não foi divulgado.",
-          "direccao": "Esperar o comunicado do FMI antes de decidir investimentos grandes."
-        },
-        {
           "data": "2026-12-15",
           "semana": "2026-S51",
           "resumo": "A missão do FMI em Maputo termina a 15 de Dezembro, e o acordo ao nível dos técnicos ainda não foi anunciado. O Governo esperava uma decisão na primeira quinzena de Dezembro.",
@@ -846,6 +840,12 @@
           "semana": "2026-S51",
           "resumo": "A missão terminou a 15 de Dezembro e o FMI diz que as negociações continuam. Ainda não há acordo ao nível dos técnicos.",
           "direccao": "Não contar com financiamento do FMI nos planos de curto prazo."
+        },
+        {
+          "data": "2026-12-20",
+          "semana": "2026-S51",
+          "resumo": "A missão terminou a 15 de Dezembro e a imprensa confirma que não houve acordo. Continuam as negociações.",
+          "direccao": "Não contar com o programa para 2027 antes de haver comunicado."
         }
       ]
     },
@@ -868,12 +868,6 @@
       "desde": "2026-12-06",
       "ultimos": [
         {
-          "data": "2026-12-06",
-          "semana": "2026-S49",
-          "resumo": "A Companhia Industrial da Matola desistiu da acção judicial e voltou a ter autorização para importar arroz e trigo. O mecanismo do Instituto de Cereais mantém-se.",
-          "direccao": "Comparar preços do arroz e do trigo em dois mercados nas próximas semanas."
-        },
-        {
           "data": "2026-12-07",
           "semana": "2026-S50",
           "resumo": "A Matola voltou a importar arroz e trigo. Os cereais levaram 816,6 milhões de dólares em divisas até Novembro.",
@@ -884,12 +878,18 @@
           "semana": "2026-S50",
           "resumo": "O Tribunal Administrativo rejeitou pela segunda vez, a 12 de Novembro, o pedido da CIM e manteve o ICM a coordenar as importações de arroz e trigo.",
           "direccao": "Comparar preços de arroz e trigo em dois mercados antes de comprar em quantidade."
+        },
+        {
+          "data": "2026-12-20",
+          "semana": "2026-S51",
+          "resumo": "O terminal de cereais do porto de Nacala foi inaugurado a 18 de Dezembro, com investimento privado de cerca de 40 milhões.",
+          "direccao": "Importadores do Norte devem comparar tarifas do novo terminal."
         }
       ]
     },
     {
       "id": "infra_telecom",
-      "nome": "Caminhos de ferro e telecomunicações",
+      "nome": "Telecomunicações e internet",
       "desde": "2026-12-06",
       "ultimos": [
         {
@@ -897,6 +897,12 @@
           "semana": "2026-S49",
           "resumo": "Os CFM investem 42 milhões de dólares em material circulante e o INCM anuncia 35 milhões e mais 5G.",
           "direccao": "Fornecedores locais devem acompanhar os concursos."
+        },
+        {
+          "data": "2026-12-20",
+          "semana": "2026-S51",
+          "resumo": "O Parlamento aprovou alterações que dão ao regulador poder para ordenar a suspensão da internet em emergências. A lei aguarda promulgação.",
+          "direccao": "Ler o texto promulgado e guardar cópias de trabalho offline."
         }
       ]
     },
@@ -923,6 +929,12 @@
           "semana": "2026-S50",
           "resumo": "A ONU contou 54.880 deslocados entre 28 de Novembro e 7 de Dezembro em Balama, Namuno e Montepuez. A Renamo pediu um inquérito às mortes em Namuno e o Presidente pediu uso da força só quando necessário.",
           "direccao": "Registar famílias deslocadas e reforçar água e saneamento antes das chuvas."
+        },
+        {
+          "data": "2026-12-20",
+          "semana": "2026-S51",
+          "resumo": "O exército e a milícia Naparama chocaram em Namuno, com pelo menos 25 mortos, e a Ordem dos Advogados pede inquérito independente.",
+          "direccao": "ONGs devem reforçar a assistência aos deslocados antes das chuvas."
         }
       ]
     },
@@ -964,8 +976,8 @@
       "horizonte": "trimestre",
       "verificar_em": "2026-12-15",
       "resultado": "pendente",
-      "nota": "Sem anúncio de financiamento do PAM para Janeiro até hoje.",
-      "verificada_em": "2026-12-18"
+      "nota": "Sem anúncio de financiamento do PAM para Janeiro até 18 de Dezembro.",
+      "verificada_em": "2026-12-20"
     },
     {
       "id": "D32",
@@ -1140,16 +1152,16 @@
     "confirmada": 1,
     "parcial": 16,
     "nao_confirmada": 1,
-    "pendente": 83
+    "pendente": 86
   },
   "ultimas_licoes": [
-    "- 2026-12-11 (2026-S50): As páginas do Club of Mozambique devolvem 403 e muitas notícias da Lusa chegam sem data, por isso a OCHA e o The Defense Post serviram de base datada.",
     "- 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido.",
     "- 2026-12-14 (2026-S51): As pesquisas por data trazem pouco material de 12 e 13 de Dezembro; o Observador e o O País deram a base datada.",
     "- 2026-12-15 (2026-S51): As pesquisas por data trazem pouco de 14 e 15 de Dezembro e vários artigos vêm sem ano, por isso só entram os que têm data clara.",
     "- 2026-12-16 (2026-S51): O Club of Mozambique continua a devolver erro 403 e as pesquisas não dão preços datados de milho e arroz nas capitais.",
     "- 2026-12-17 (2026-S51): O Brent de 11 de Dezembro vem de um agregador brasileiro, por isso convém confirmar com Reuters ou Trading Economics quando abrirem.",
     "- 2026-12-18 (2026-S51): As pesquisas por data exacta devolvem pouco; os relatórios da FEWS NET e da ONU dão mais base do que as notícias do dia.",
-    "- 2026-12-19 (2026-S51): 2026-12-19: o Diário Económico e o O Económico deram base datada para o FMI e a inflação; as datas de divulgação do INE divergem entre jornais."
+    "- 2026-12-19 (2026-S51): 2026-12-19: o Diário Económico e o O Económico deram base datada para o FMI e a inflação; as datas de divulgação do INE divergem entre jornais.",
+    "- 2026-12-20 (2026-S51): A lista diária da allAfrica deu títulos de 14 a 18 de Dezembro, mas o Club of Mozambique continua a devolver erro 403 e uma contagem de 72 mortos em Namuno não se confirmou, só 25."
   ]
 }

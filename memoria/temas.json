@@ -184,6 +184,12 @@
         "semana": "2026-S51",
         "resumo": "O Brent caiu para 84,77 dólares a 11 de Dezembro, o nível mais baixo desde Agosto. Os preços internos dependem ainda da votação da taxa dos combustíveis.",
         "direccao": "Esperar a votação da taxa antes de rever preços de transporte e entregas."
+      },
+      {
+        "data": "2026-12-20",
+        "semana": "2026-S51",
+        "resumo": "O Brent fechou a 83,17 dólares a 15 de Dezembro, o valor mais baixo em quatro meses. A taxa dos combustíveis continua por votar.",
+        "direccao": "Esperar a votação da taxa antes de rever preços de transporte e entregas."
       }
     ]
   },
@@ -264,6 +270,12 @@
         "semana": "2026-S51",
         "resumo": "O Governo apresentou um plano de cerca de 27 mil milhões de meticais para 2026/27, com 76 distritos do Sul e do Centro em risco de seca severa. O Banco Mundial avisa que o pior da fome chega na época de escassez de 2027/28.",
         "direccao": "Semear cedo, guardar reserva de milho e acompanhar a chuva de Janeiro."
+      },
+      {
+        "data": "2026-12-20",
+        "semana": "2026-S51",
+        "resumo": "O Governo anunciou uma linha de 40 milhões de dólares para a segurança alimentar. Os termos de acesso ainda não foram detalhados.",
+        "direccao": "Semear cedo, guardar reserva de milho e perguntar no distrito como aceder à linha."
       }
     ]
   },
@@ -776,6 +788,12 @@
         "semana": "2026-S51",
         "resumo": "A missão terminou a 15 de Dezembro e o FMI diz que as negociações continuam. Ainda não há acordo ao nível dos técnicos.",
         "direccao": "Não contar com financiamento do FMI nos planos de curto prazo."
+      },
+      {
+        "data": "2026-12-20",
+        "semana": "2026-S51",
+        "resumo": "A missão terminou a 15 de Dezembro e a imprensa confirma que não houve acordo. Continuam as negociações.",
+        "direccao": "Não contar com o programa para 2027 antes de haver comunicado."
       }
     ]
   },
@@ -816,12 +834,18 @@
         "semana": "2026-S50",
         "resumo": "O Tribunal Administrativo rejeitou pela segunda vez, a 12 de Novembro, o pedido da CIM e manteve o ICM a coordenar as importações de arroz e trigo.",
         "direccao": "Comparar preços de arroz e trigo em dois mercados antes de comprar em quantidade."
+      },
+      {
+        "data": "2026-12-20",
+        "semana": "2026-S51",
+        "resumo": "O terminal de cereais do porto de Nacala foi inaugurado a 18 de Dezembro, com investimento privado de cerca de 40 milhões.",
+        "direccao": "Importadores do Norte devem comparar tarifas do novo terminal."
       }
     ]
   },
   {
     "id": "infra_telecom",
-    "nome": "Caminhos de ferro e telecomunicações",
+    "nome": "Telecomunicações e internet",
     "estado": "activo",
     "inicio": "2026-12-06",
     "historial": [
@@ -830,6 +854,12 @@
         "semana": "2026-S49",
         "resumo": "Os CFM investem 42 milhões de dólares em material circulante e o INCM anuncia 35 milhões e mais 5G.",
         "direccao": "Fornecedores locais devem acompanhar os concursos."
+      },
+      {
+        "data": "2026-12-20",
+        "semana": "2026-S51",
+        "resumo": "O Parlamento aprovou alterações que dão ao regulador poder para ordenar a suspensão da internet em emergências. A lei aguarda promulgação.",
+        "direccao": "Ler o texto promulgado e guardar cópias de trabalho offline."
       }
     ]
   },
@@ -858,6 +888,12 @@
         "semana": "2026-S50",
         "resumo": "A ONU contou 54.880 deslocados entre 28 de Novembro e 7 de Dezembro em Balama, Namuno e Montepuez. A Renamo pediu um inquérito às mortes em Namuno e o Presidente pediu uso da força só quando necessário.",
         "direccao": "Registar famílias deslocadas e reforçar água e saneamento antes das chuvas."
+      },
+      {
+        "data": "2026-12-20",
+        "semana": "2026-S51",
+        "resumo": "O exército e a milícia Naparama chocaram em Namuno, com pelo menos 25 mortos, e a Ordem dos Advogados pede inquérito independente.",
+        "direccao": "ONGs devem reforçar a assistência aos deslocados antes das chuvas."
       }
     ]
   },

@@ -349,6 +349,13 @@
         "fonte": "SpaceMoney",
         "url": "https://www.spacemoney.com.br/commodities/petroleo-despenca-minima-desde-agosto-guerra-ira/",
         "nota": "Fecho do contrato de Fevereiro de 2027"
+      },
+      {
+        "data": "2026-12-15",
+        "valor": 83.17,
+        "fonte": "Reuters via Nation Thailand",
+        "url": "https://www.nationthailand.com/news/world/40074689",
+        "nota": "Fecho de 15 de Dezembro, mínimo de quatro meses"
       }
     ]
   }
