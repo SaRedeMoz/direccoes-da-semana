@@ -1271,5 +1271,41 @@
     "verificar_em": "2027-01-20",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D105",
+    "data": "2026-12-21",
+    "semana": "2026-S52",
+    "publico": "PMEs importadoras",
+    "accao": "Fixar preços em meticais com margem para o câmbio e evitar encomendas grandes antes de Janeiro",
+    "tema": "fmi",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-21",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D106",
+    "data": "2026-12-21",
+    "semana": "2026-S52",
+    "publico": "Fornecedores do Estado",
+    "accao": "Registar facturas em atraso e exigir prazo escrito de pagamento",
+    "tema": "dividas_estado",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-21",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D107",
+    "data": "2026-12-21",
+    "semana": "2026-S52",
+    "publico": "Famílias",
+    "accao": "Guardar reserva de milho e adiar compras a prestações até haver data para o FMI",
+    "tema": "fmi",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-21",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

@@ -190,6 +190,12 @@
         "semana": "2026-S51",
         "resumo": "O Brent fechou a 83,17 dólares a 15 de Dezembro, o valor mais baixo em quatro meses. A taxa dos combustíveis continua por votar.",
         "direccao": "Esperar a votação da taxa antes de rever preços de transporte e entregas."
+      },
+      {
+        "data": "2026-12-21",
+        "semana": "2026-S52",
+        "resumo": "O Brent subiu para 88,17 dólares a 17 de Dezembro, depois de 83,17 a 15 de Dezembro. A taxa dos combustíveis continua por votar.",
+        "direccao": "Esperar a votação da taxa antes de rever preços de transporte e entregas."
       }
     ]
   },
@@ -755,7 +761,7 @@
   },
   {
     "id": "fmi",
-    "nome": "Novo programa do FMI",
+    "nome": "FMI e novo programa",
     "estado": "activo",
     "inicio": "2026-11-26",
     "historial": [
@@ -794,6 +800,12 @@
         "semana": "2026-S51",
         "resumo": "A missão terminou a 15 de Dezembro e a imprensa confirma que não houve acordo. Continuam as negociações.",
         "direccao": "Não contar com o programa para 2027 antes de haver comunicado."
+      },
+      {
+        "data": "2026-12-21",
+        "semana": "2026-S52",
+        "resumo": "A missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo. Não há data para nova missão e a meta do fim do ano está em dúvida.",
+        "direccao": "Evitar dívida em dólares sem cobertura enquanto o câmbio estiver em dúvida."
       }
     ]
   },
@@ -922,6 +934,34 @@
         "semana": "2026-S51",
         "resumo": "A cólera foi declarada em Ancuabe a 26 de Novembro, no meio de ataques que fizeram fugir quase 33 mil pessoas em 15 dias. O Governo prometeu cumprir o co-financiamento do Fundo Global em 2027 a 2029.",
         "direccao": "Ferver ou tratar a água e ir cedo à unidade sanitária com diarreia."
+      }
+    ]
+  },
+  {
+    "id": "dividas_estado",
+    "nome": "Dívida do Estado a fornecedores",
+    "estado": "activo",
+    "inicio": "2026-12-21",
+    "historial": [
+      {
+        "data": "2026-12-21",
+        "semana": "2026-S52",
+        "resumo": "O Governo deve cerca de 81,4 mil milhões de meticais a fornecedores e prevê pagar em cinco anos. A CTA voltou a protestar a 18 de Dezembro.",
+        "direccao": "Fornecedores devem registar facturas e contratar com prazos de pagamento escritos."
+      }
+    ]
+  },
+  {
+    "id": "saude_eua",
+    "nome": "Acordo de saúde com os EUA",
+    "estado": "activo",
+    "inicio": "2026-12-21",
+    "historial": [
+      {
+        "data": "2026-12-21",
+        "semana": "2026-S52",
+        "resumo": "A embaixada dos EUA anunciou um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030. Uma só fonte reporta o valor.",
+        "direccao": "ONGs e unidades de saúde devem acompanhar as regras de acesso aos fundos."
       }
     ]
   }

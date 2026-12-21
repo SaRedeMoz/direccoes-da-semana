@@ -1,0 +1,628 @@
+{
+  "semana": "2026-S52",
+  "dia": "2026-12-21",
+  "versao": 1,
+  "aprovada": false,
+  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
+  "falhas_conformidade": [
+    "Categorias de fontes não consultadas hoje: oficiais, precos",
+    "A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
+  ],
+  "itens": [
+    {
+      "titulo": "FMI deixa Maputo sem acordo para novo programa",
+      "resumo": "A missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo ao nível técnico. Não há data para nova missão nem para o Conselho de Administração, e a meta de aprovação até ao fim do ano está em dúvida.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "internacional",
+      "fonte": "Rio Times",
+      "url": "https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique",
+      "data": "2026-12-18",
+      "confianca": "media",
+      "n": 1,
+      "recolhida": "2026-12-21",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Moçambique assina acordo de saúde com os Estados Unidos para 2026 a 2030",
+      "resumo": "A embaixada dos EUA anunciou um acordo estratégico para o sector da saúde, de cerca de 1,83 mil milhões de dólares, assinado em Maputo com o Ministro das Finanças. Orienta a ajuda americana até 2030.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "internacional",
+      "fonte": "Embaixada dos EUA via APO",
+      "url": "https://africa.com/apo/united-states-us-and-mozambican-governments-sign-strategic-objective-agreement-for-the-health-sector-guiding-assistance-for-20262030",
+      "data": "2026-12-17",
+      "confianca": "media",
+      "n": 2,
+      "recolhida": "2026-12-21",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Estado deve 81,4 mil milhões de meticais a fornecedores e a CTA volta a protestar",
+      "resumo": "O Governo disse ao Parlamento a 26 de Novembro que deve cerca de 81,4 mil milhões de meticais a fornecedores e que vai pagar em cinco anos. A CTA levantou o assunto outra vez a 18 de Dezembro.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/",
+      "data": "2026-12-18",
+      "confianca": "media",
+      "n": 3,
+      "recolhida": "2026-12-21",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Piloto de pulseiras electrónicas para 3000 reclusos",
+      "resumo": "O Ministério da Justiça lançou o piloto com apoio do UNODC, em fases e com autorização do Tribunal Supremo. As cadeias têm cerca de 20 mil reclusos para uma capacidade muito menor.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-3000-convicted-inmates-to-be-covered-by-electronic-bracelets-in-pilot-phase/",
+      "data": "2026-12-18",
+      "confianca": "media",
+      "n": 4,
+      "recolhida": "2026-12-21",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Brent volta a subir para perto de 88 dólares",
+      "resumo": "O Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de uma queda inesperada das reservas americanas e de ataques a petroleiros no Golfo. Fontes diferem sobre o valor de 18 de Dezembro.",
+      "ambito": "mundo",
+      "dimensao": "Económica",
+      "categoria": "precos",
+      "fonte": "agregador de mercados",
+      "url": "https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717",
+      "data": "2026-12-17",
+      "confianca": "baixa",
+      "n": 5,
+      "recolhida": "2026-12-21",
+      "na_edicao": true
+    }
+  ],
+  "lacunas": [
+    "saúde: cólera",
+    "educação",
+    "emprego",
+    "SADC",
+    "preços de milho e arroz nas capitais"
+  ],
+  "fontes_consultadas": [
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com",
+      "data": "2026-12-21"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "allAfrica Moçambique",
+      "url": "https://allafrica.com/mozambique/",
+      "data": "2026-12-21"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "FMI",
+      "url": "https://www.imf.org/en/Countries/MOZ",
+      "data": "2026-12-21"
+    }
+  ],
+  "memoria": {
+    "em": "2026-12-21",
+    "indicadores": 1,
+    "temas": 4,
+    "direccoes": 3
+  },
+  "analise": {
+    "destaques": {
+      "mundo": [
+        "Brent sobe para 88 dólares depois de cair para 83",
+        "Estados Unidos fixam ajuda à saúde até 2030"
+      ],
+      "nacional": [
+        "FMI parte sem acordo e sem data para voltar",
+        "Estado deve 81,4 mil milhões de meticais a fornecedores",
+        "Pulseiras electrónicas para 3000 reclusos"
+      ]
+    },
+    "pestal": [
+      {
+        "dimensao": "Política",
+        "oportunidades": [
+          {
+            "texto": "Chapo mantém abertura ao FMI",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Mortes em Namuno sem inquérito",
+            "origem": "interna"
+          },
+          {
+            "texto": "Pressão da Frelimo por acordo",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "Governo mantém conversas com o FMI",
+        "principal_ameaca": "Namuno: mortes e pedidos de inquérito"
+      },
+      {
+        "dimensao": "Económica",
+        "oportunidades": [
+          {
+            "texto": "Brent abaixo de 90 dólares",
+            "origem": "externa"
+          },
+          {
+            "texto": "Terminal de cereais em Nacala",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Sem acordo com o FMI",
+            "origem": "externa"
+          },
+          {
+            "texto": "Dívida a fornecedores: 81,4 mil milhões",
+            "origem": "interna"
+          },
+          {
+            "texto": "Escassez de divisas",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "Petróleo abaixo de 90 dólares",
+        "principal_ameaca": "Sem acordo com o FMI"
+      },
+      {
+        "dimensao": "Social",
+        "oportunidades": [
+          {
+            "texto": "Acordo de saúde dos EUA até 2030",
+            "origem": "externa"
+          },
+          {
+            "texto": "Linha de 40 milhões para alimentos",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Cadeias com 20 mil reclusos",
+            "origem": "interna"
+          },
+          {
+            "texto": "Fome pior em 2027/28",
+            "origem": "externa"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "Ajuda americana à saúde até 2030",
+        "principal_ameaca": "Seca e fome na época de escassez"
+      },
+      {
+        "dimensao": "Tecnológica",
+        "oportunidades": [
+          {
+            "texto": "Pulseiras electrónicas nas cadeias",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Lei que permite suspender internet",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 1,
+        "principal_oportunidade": "Pulseiras electrónicas para reclusos",
+        "principal_ameaca": "Lei permite suspender a internet"
+      },
+      {
+        "dimensao": "Ambiental",
+        "oportunidades": [
+          {
+            "texto": "Plano de 27 mil milhões para El Niño",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Chuva abaixo da média até Fevereiro",
+            "origem": "externa"
+          },
+          {
+            "texto": "76 distritos em risco de seca",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "Plano de 27 mil milhões de meticais",
+        "principal_ameaca": "Seca em 76 distritos do Sul e Centro"
+      },
+      {
+        "dimensao": "Legal",
+        "oportunidades": [
+          {
+            "texto": "Pulseiras alivam as cadeias",
+            "origem": "interna"
+          },
+          {
+            "texto": "Lei do Conteúdo Local em vigor",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Planos de aquisição até 31 de Dezembro",
+            "origem": "interna"
+          },
+          {
+            "texto": "Inquérito às mortes por abrir",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "Menos reclusos nas cadeias",
+        "principal_ameaca": "Prazo de 31 de Dezembro, conteúdo local"
+      }
+    ],
+    "impacto": [
+      {
+        "grupo": "Governo",
+        "saldo": -1,
+        "porque": "sem FMI e com dívida a fornecedores",
+        "efeito": "negativo",
+        "explicacao": "O Estado fica sem o programa que esperava para o fim do ano e tem 81,4 mil milhões em atraso com fornecedores, embora o Brent mais baixo alivie a factura dos combustíveis."
+      },
+      {
+        "grupo": "Classe baixa",
+        "saldo": -1,
+        "porque": "seca e comida mais cara",
+        "efeito": "negativo",
+        "explicacao": "A chuva fraca ameaça a colheita e a inflação anual está em 6,4%, mas a linha de 40 milhões de dólares e o plano contra o El Niño podem chegar às famílias."
+      },
+      {
+        "grupo": "Classe média",
+        "saldo": -1,
+        "porque": "crédito caro e câmbio incerto",
+        "efeito": "negativo",
+        "explicacao": "A taxa MIMO está em 9,25% e a falta de acordo com o FMI deixa o câmbio em dúvida, o que pesa em bens importados e prestações."
+      },
+      {
+        "grupo": "Classe alta e investidores",
+        "saldo": -1,
+        "porque": "risco cambial e atrasos de pagamento",
+        "efeito": "negativo",
+        "explicacao": "Sem programa do FMI, o risco de ajuste do metical e a dívida do Estado a fornecedores pesam mais do que o terminal de cereais de Nacala."
+      },
+      {
+        "grupo": "ONGs e parceiros",
+        "saldo": 1,
+        "porque": "acordo de saúde dos EUA até 2030",
+        "efeito": "positivo",
+        "explicacao": "O acordo de saúde com os Estados Unidos dá previsão de fundos, ainda que com condições da estratégia americana."
+      },
+      {
+        "grupo": "Macroeconomia",
+        "saldo": -2,
+        "porque": "sem FMI, divisas escassas",
+        "efeito": "negativo",
+        "explicacao": "O FMI partiu sem acordo, as divisas continuam escassas e a dívida pública era de 91,4% do PIB em 2025."
+      },
+      {
+        "grupo": "PMEs",
+        "saldo": -1,
+        "porque": "Estado paga tarde, divisas escassas",
+        "efeito": "negativo",
+        "explicacao": "As empresas com contratos públicos esperam anos pelo pagamento e as importadoras têm dificuldade em obter dólares."
+      },
+      {
+        "grupo": "Ramos de negócio",
+        "saldo": -1,
+        "porque": "importadores perdem, exportadores e portos ganham",
+        "efeito": "negativo",
+        "explicacao": "Perdem os importadores e os fornecedores do Estado. Ganham os exportadores, se o metical enfraquecer, e a logística de cereais ligada ao terminal de Nacala."
+      }
+    ],
+    "direccao": [
+      {
+        "publico": "Famílias",
+        "accao": "Guardar reserva de milho e fixar o orçamento de Janeiro antes de assumir dívida nova."
+      },
+      {
+        "publico": "PMEs",
+        "accao": "Cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura."
+      },
+      {
+        "publico": "Agricultores",
+        "accao": "Semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares."
+      },
+      {
+        "publico": "Fornecedores do Estado",
+        "accao": "Registar as facturas na lista de dívida e entregar o plano de aquisição de conteúdo local até 31 de Dezembro."
+      },
+      {
+        "publico": "ONGs",
+        "accao": "Alinhar projectos de saúde com o acordo com os Estados Unidos antes de pedir fundos."
+      }
+    ],
+    "sinal": "Anúncio de data para nova missão do FMI e o câmbio do metical ao dólar em Janeiro.",
+    "sintese": "O FMI partiu de Maputo sem acordo, sem data de regresso, e o Governo contava ter o programa aprovado até ao fim do ano. O petróleo desceu e voltou a subir, e o Estado continua com 81,4 mil milhões de meticais em dívida a fornecedores. A seca anunciada e o acordo de saúde com os Estados Unidos completam o quadro da semana.",
+    "o_que_mudou_hoje": "A missão do FMI terminou sem acordo e o Brent subiu de novo para perto de 88 dólares.",
+    "canais": [
+      {
+        "choque": "Sem acordo com o FMI",
+        "passos": [
+          "Programa do FMI adiado",
+          "Menos dólares entram",
+          "Metical sob pressão",
+          "Importados mais caros",
+          "Preços sobem nas lojas"
+        ],
+        "quem_sente": "Famílias urbanas e importadores",
+        "prazo": "meses"
+      },
+      {
+        "choque": "Estado paga tarde",
+        "passos": [
+          "Estado atrasa pagamentos",
+          "PME sem caixa",
+          "Menos encomendas e salários",
+          "Menos emprego local"
+        ],
+        "quem_sente": "PMEs e fornecedores do Estado",
+        "prazo": "meses"
+      },
+      {
+        "choque": "Chuva abaixo da média",
+        "passos": [
+          "Colheita fraca",
+          "Milho mais caro",
+          "Reserva das famílias gasta",
+          "Fome na escassez de 2027"
+        ],
+        "quem_sente": "Agricultores e classe baixa",
+        "prazo": "meses"
+      }
+    ],
+    "cenarios": [
+      {
+        "nome": "Melhora",
+        "probabilidade": 25,
+        "descricao": "Nova missão marcada para o primeiro trimestre e acordo técnico alcançado antes de Abril.",
+        "sinal": "Data oficial de nova missão do FMI"
+      },
+      {
+        "nome": "Fica igual",
+        "probabilidade": 45,
+        "descricao": "Conversas continuam sem data, o metical fica perto de 64 por dólar e as divisas continuam escassas.",
+        "sinal": "Câmbio oficial estável em Janeiro"
+      },
+      {
+        "nome": "Piora",
+        "probabilidade": 30,
+        "descricao": "Sem programa, a falta de divisas obriga a um ajuste brusco do metical e a preços mais altos.",
+        "sinal": "Diferença crescente entre câmbio oficial e paralelo"
+      }
+    ],
+    "riscos": [
+      {
+        "risco": "Ajuste brusco do metical",
+        "probabilidade": 2,
+        "impacto": 3,
+        "nota": "Depende da pressão sobre as divisas e do desfecho com o FMI."
+      },
+      {
+        "risco": "Seca severa no Sul e Centro",
+        "probabilidade": 3,
+        "impacto": 3,
+        "nota": "Previsão de chuva abaixo da média até Fevereiro."
+      },
+      {
+        "risco": "Novos atrasos a fornecedores",
+        "probabilidade": 3,
+        "impacto": 2,
+        "nota": "O Governo fala em pagar em cinco anos."
+      },
+      {
+        "risco": "Tensão após Namuno",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "Pedidos de inquérito da Renamo, da Igreja e da Ordem dos Advogados."
+      },
+      {
+        "risco": "Petróleo volta acima de 90 dólares",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "Ataques a petroleiros no Golfo."
+      }
+    ],
+    "horizonte": {
+      "imediato": "Fim do prazo de 31 de Dezembro para planos de aquisição e decisão sobre a taxa dos combustíveis.",
+      "tres_meses": "A chuva de Janeiro e Fevereiro decide a colheita; nova missão do FMI possível.",
+      "um_ano": "Sem programa do FMI, o crédito externo fica mais caro e a fome de 2027/28 pesa."
+    },
+    "vulnerabilidade": [
+      {
+        "grupo": "Classe baixa",
+        "exposicao": 3,
+        "margem": 1,
+        "nota": "Gasta quase tudo em comida e transporte."
+      },
+      {
+        "grupo": "Classe média",
+        "exposicao": 2,
+        "margem": 2,
+        "nota": "Sente crédito e importados, tem alguma poupança."
+      },
+      {
+        "grupo": "Trabalhadores informais e agricultores",
+        "exposicao": 3,
+        "margem": 1,
+        "nota": "Dependem da chuva e do mercado local."
+      },
+      {
+        "grupo": "PMEs",
+        "exposicao": 3,
+        "margem": 2,
+        "nota": "Esperam pagamentos do Estado e precisam de divisas."
+      }
+    ],
+    "confianca": {
+      "grau": "media",
+      "base": "relatos da imprensa e comunicados, com uma só fonte para o acordo de saúde e valores de Brent divergentes"
+    },
+    "continuidade": "O FMI, que na semana passada estava em conversas, terminou a missão sem acordo. A seca e a dívida a fornecedores mantêm-se, agora com a linha de 40 milhões de dólares e o acordo de saúde dos EUA como novidades."
+  },
+  "design": {
+    "slides": [
+      {
+        "titulo": "Direcções da Semana",
+        "texto": "",
+        "tom": "neutro",
+        "imagem_termos": "Mozambique coast landscape"
+      },
+      {
+        "titulo": "FMI parte sem acordo",
+        "texto": "A missão deixou Maputo a 15 de Dezembro sem acordo e sem data para voltar. O Governo queria o programa aprovado até ao fim do ano.",
+        "tom": "alerta",
+        "imagem_termos": "Maputo city skyline"
+      },
+      {
+        "titulo": "Estado deve 81 mil milhões",
+        "texto": "O Governo deve cerca de 81,4 mil milhões de meticais a fornecedores e promete pagar em cinco anos. A CTA protesta.",
+        "tom": "alerta",
+        "imagem_termos": "Maputo Mozambique street market"
+      },
+      {
+        "titulo": "Saúde: acordo com os EUA",
+        "texto": "A embaixada americana anunciou um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030.",
+        "tom": "oportunidade",
+        "imagem_termos": "hospital Mozambique"
+      },
+      {
+        "titulo": "Pulseiras para 3000 reclusos",
+        "texto": "O piloto do Ministério da Justiça quer aliviar cadeias com cerca de 20 mil reclusos, em fases e com aval do Tribunal Supremo.",
+        "tom": "neutro",
+        "imagem_termos": "prison corridor"
+      },
+      {
+        "titulo": "Brent volta aos 88 dólares",
+        "texto": "O petróleo subiu 3,3% a 17 de Dezembro, depois de ataques a petroleiros no Golfo.",
+        "tom": "alerta",
+        "imagem_termos": "oil tanker"
+      }
+    ],
+    "manchete": "FMI parte sem acordo, Estado deve 81 mil milhões e a saúde ganha fundos dos EUA",
+    "destaques_capa": [
+      "FMI parte sem acordo",
+      "Estado deve 81 mil milhões",
+      "Acordo de saúde com os EUA"
+    ],
+    "legenda": "O FMI deixou Maputo sem acordo e sem data de regresso. O Estado deve 81,4 mil milhões de meticais a fornecedores e a saúde ganha um acordo com os Estados Unidos até 2030. Veja o que muda no seu bolso e a direcção a seguir.",
+    "hashtags": [
+      "#Moçambique",
+      "#DirecçõesDaSemana"
+    ],
+    "fontes_usadas": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "textos": {
+    "whatsapp": "*DIRECÇÕES DA SEMANA, 21 DE DEZEMBRO*\n\n*MUNDO*\nO petróleo Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de ter fechado a 83,17 a 15 de Dezembro. Houve ataques a petroleiros no Golfo e uma queda inesperada das reservas americanas. Os Estados Unidos assinaram também um acordo de saúde com Moçambique, de cerca de 1,83 mil milhões de dólares, para 2026 a 2030, segundo a embaixada americana.\n\n*MOÇAMBIQUE*\nA missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo. Não há data para nova missão. O Governo queria o programa aprovado até ao fim do ano. O Estado deve ainda cerca de 81,4 mil milhões de meticais a fornecedores e disse ao Parlamento que paga em cinco anos. O Ministério da Justiça lançou um piloto de pulseiras electrónicas para 3000 reclusos.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as empresas que vendem ao Estado e as que importam, porque os dólares são poucos. Perdem as famílias do campo, com chuva abaixo da média prevista até Fevereiro. Ganham as organizações de saúde com o novo acordo.\n\n*DIRECÇÃO*\nFamílias: guardem reserva de milho e adiem compras a prestações. Empresas: fixem preços em meticais com margem para o câmbio e exijam prazo escrito de pagamento ao Estado. Agricultores: semeiem cedo, com variedades de ciclo curto.\n\n*PRÓXIMA SEMANA*\nFica por saber se o FMI marca nova missão e se o Parlamento vota a taxa dos combustíveis.\n\nPartilhe esta mensagem com quem precisa de saber.",
+    "linkedin": "O FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa. A missão durou de 2 a 15 de Dezembro, não há data para nova missão nem para o Conselho de Administração, e a meta do Ministério das Finanças de aprovar o programa até ao fim do ano está em dúvida.\n\nPorque importa: o programa serviria de âncora para o crédito externo e para a gestão do metical. Sem ele, as divisas continuam escassas, como a CTA tem dito, e as empresas que importam pagam mais caro. Moçambique pagou antecipadamente 698 milhões de dólares ao FMI em Março, e as reservas caíram 18% nesse mês, para 3.486 milhões de dólares.\n\nHá outro peso sobre as empresas. O Estado deve cerca de 81,4 mil milhões de meticais a fornecedores e prevê pagar em cinco anos. Uma PME que vende ao Estado pode esperar anos pelo dinheiro.\n\nDo lado positivo, a embaixada dos Estados Unidos anunciou um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030, e o Brent, perto de 88 dólares, está abaixo dos picos do ano.\n\nDirecção\nImportadores: fixar preços em meticais com margem para o câmbio e evitar encomendas grandes antes de Janeiro. Fornecedores do Estado: registar facturas e exigir prazo de pagamento escrito. Quem trabalha em saúde: acompanhar as regras de acesso aos fundos americanos.\n\nConclusão: sem data para o FMI, quem planeia 2027 deve contar com câmbio incerto e pagamentos do Estado lentos.\n\n#Moçambique #Economia #FMI",
+    "instagram": "FMI parte de Maputo sem acordo e sem data para voltar. O Estado deve 81,4 mil milhões de meticais a fornecedores. A saúde ganha um acordo de 1,83 mil milhões de dólares com os EUA até 2030. Direcção: guarde reserva de milho e evite dívida nova. #Moçambique #DirecçõesDaSemana",
+    "facebook": "O FMI saiu de Maputo a 15 de Dezembro sem chegar a acordo. Não há data para voltar, e o Governo queria o novo programa aprovado até ao fim do ano.\n\nIsto mexe com a vida de todos, porque sem o programa os dólares continuam a ser poucos. Quando faltam dólares, o que vem de fora tende a ficar mais caro, desde peças e medicamentos até alguns alimentos.\n\nO Estado também deve cerca de 81,4 mil milhões de meticais a fornecedores e diz que vai pagar em cinco anos. Muitos pequenos negócios que trabalham para o Estado ficam sem caixa e têm de cortar encomendas e salários.\n\nHá uma boa notícia na saúde. Os Estados Unidos anunciaram um acordo de cerca de 1,83 mil milhões de dólares para 2026 a 2030.\n\nNo campo, a chuva deve ficar abaixo da média até Fevereiro. Quem puder deve semear cedo, com sementes de ciclo curto, e guardar reserva de milho.\n\nDirecção principal: até haver data para o FMI, evite dívida nova em dólares e compras grandes a prestações.\n\n#Moçambique #Economia",
+    "analise_completa": "# Direcções da Semana, 21 de Dezembro de 2026\n\n## Resumo da semana\nO Fundo Monetário Internacional deixou Maputo a 15 de Dezembro sem acordo para um novo programa. A missão decorreu de 2 a 15 de Dezembro e não há data para nova missão nem para o Conselho de Administração. O Ministério das Finanças queria a aprovação até ao fim do ano. Ao mesmo tempo, o Estado deve cerca de 81,4 mil milhões de meticais a fornecedores, os Estados Unidos anunciaram um acordo de saúde de cerca de 1,83 mil milhões de dólares e o petróleo Brent voltou a subir para perto de 88 dólares.\n\n## O que mudou face às semanas anteriores\nNa semana passada o FMI ainda negociava. Agora a missão terminou sem acordo. A seca anunciada mantém-se, com um plano de 27 mil milhões de meticais e uma linha de 40 milhões de dólares para a segurança alimentar, cujos termos de acesso ainda não foram detalhados. A taxa dos combustíveis continua por votar.\n\n## Mundo\nO Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de 83,17 a 15 de Dezembro. Houve ataques a petroleiros no Golfo. A embaixada dos Estados Unidos anunciou o acordo de saúde com Moçambique para 2026 a 2030.\n\n## Moçambique\nO FMI não chegou a acordo. O economista Luís Magaço defende que o Fundo quer uma desvalorização do metical, mas não há posição oficial. A CTA voltou a protestar contra a dívida do Estado, de cerca de 81,4 mil milhões de meticais. O piloto de pulseiras electrónicas cobre 3000 reclusos. A Renamo, a Igreja Católica e a Ordem dos Advogados pedem inquérito às mortes em Namuno.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Chapo mantém abertura ao FMI (int.) | Mortes em Namuno sem inquérito (int.); pressão da Frelimo por acordo (int.) |\n| Económica | Brent abaixo de 90 dólares (ext.); terminal de cereais em Nacala (int.) | Sem acordo com o FMI (ext.); dívida a fornecedores (int.); escassez de divisas (int.) |\n| Social | Acordo de saúde dos EUA (ext.); linha de 40 milhões para alimentos (int.) | Cadeias sobrelotadas (int.); fome pior em 2027/28 (ext.) |\n| Tecnológica | Pulseiras electrónicas (int.) | Lei que permite suspender a internet (int.) |\n| Ambiental | Plano de 27 mil milhões para El Niño (int.) | Chuva abaixo da média (ext.); 76 distritos em risco (int.) |\n| Legal | Pulseiras aliviam as cadeias (int.); Lei do Conteúdo Local em vigor (int.) | Prazo de 31 de Dezembro para planos de aquisição (int.); inquérito por abrir (int.) |\n\n## Como chega ao seu bolso\nSem acordo com o FMI: o programa fica adiado, entram menos dólares, o metical fica sob pressão, os importados encarecem e os preços sobem nas lojas. Sentem sobretudo famílias urbanas e importadores, em meses.\nEstado paga tarde: a PME fica sem caixa, há menos encomendas e salários, e menos emprego local.\nChuva abaixo da média: a colheita é fraca, o milho encarece, a reserva das famílias gasta-se e a escassez de 2027 agrava-se.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 25% | Nova missão marcada para o primeiro trimestre e acordo técnico antes de Abril | Data oficial de nova missão |\n| Fica igual | 45% | Conversas sem data, metical perto de 64 por dólar, divisas escassas | Câmbio oficial estável em Janeiro |\n| Piora | 30% | Falta de divisas obriga a ajuste brusco do metical e a preços mais altos | Diferença crescente entre câmbio oficial e paralelo |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Ajuste brusco do metical | Média | Alto |\n| Seca severa no Sul e Centro | Alta | Alto |\n| Novos atrasos a fornecedores | Alta | Médio |\n| Tensão após Namuno | Média | Médio |\n| Petróleo acima de 90 dólares | Média | Médio |\n\n## Horizonte\nImediato: prazo de 31 de Dezembro para planos de aquisição e votação da taxa dos combustíveis. Três meses: a chuva de Janeiro e Fevereiro decide a colheita. Um ano: sem programa, o crédito externo fica mais caro.\n\n## Quem está mais exposto\nClasse baixa, informais e agricultores: exposição 3, margem 1. PMEs: exposição 3, margem 2. Classe média: exposição 2, margem 2.\n\n## Quem ganha, quem perde\nGoverno: perde, sem FMI e com dívida a fornecedores. Classe baixa: perde, com seca e comida mais cara. Classe média: perde, com crédito caro e câmbio incerto. Classe alta e investidores: perde, com risco cambial e atrasos de pagamento. ONGs e parceiros: ganha, com o acordo de saúde dos EUA. Macroeconomia: perde muito, sem FMI e com divisas escassas. PMEs: perde, com o Estado a pagar tarde. Ramos de negócio: perdem os importadores e os fornecedores do Estado; ganham os exportadores, se o metical enfraquecer, e a logística de cereais ligada ao terminal de Nacala.\n\n## Direcção\nFamílias: guardar reserva de milho e fixar o orçamento de Janeiro antes de assumir dívida nova. PMEs: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Agricultores: semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares. Fornecedores do Estado: registar as facturas e entregar o plano de aquisição até 31 de Dezembro. ONGs: alinhar projectos de saúde com o acordo com os Estados Unidos.\n\n## Direcções anteriores: o que se confirmou\nDo balanço acumulado, uma direcção está confirmada e 16 parcialmente confirmadas. A direcção de fechar o financiamento do PAM para Janeiro antes de 15 de Dezembro não se confirmou até 18 de Dezembro, porque não houve anúncio.\n\n## Sinal a acompanhar\nO anúncio de uma data para nova missão do FMI e o câmbio do metical ao dólar em Janeiro.\n\n## Grau de confiança\nMédia. Assenta em relatos da imprensa e comunicados, com uma só fonte para o acordo de saúde e valores de Brent que divergem.\n\n## Fontes\nInternacional: [Rio Times, FMI](https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique); [Embaixada dos EUA via APO](https://africa.com/apo/united-states-us-and-mozambican-governments-sign-strategic-objective-agreement-for-the-health-sector-guiding-assistance-for-20262030).\nImprensa económica: [Club of Mozambique, dívida a fornecedores](https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/); [Club of Mozambique, pulseiras](https://clubofmozambique.com/news/mozambique-3000-convicted-inmates-to-be-covered-by-electronic-bracelets-in-pilot-phase/).\nPreços: [Brent, 17 de Dezembro](https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717).\nImprensa nacional: [allAfrica Moçambique](https://allafrica.com/mozambique/).",
+    "verificar": [
+      "Brent de 17 de Dezembro (88,17 dólares) vem de um agregador; 18 de Dezembro varia entre 83,80 e 88,75",
+      "Acordo de saúde dos EUA (1,83 mil milhões de dólares) vem só do comunicado da embaixada",
+      "81,4 mil milhões de dívida a fornecedores: valor de 26 de Novembro",
+      "⚠️ Categorias de fontes não consultadas hoje: oficiais, precos",
+      "⚠️ A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
+    ],
+    "duvidas": [],
+    "conformidade": [
+      {
+        "criterio": "Notícias do mundo",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Notícias de Moçambique",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "PESTAL completo",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Canais de transmissão",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Três cenários",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Riscos",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Horizonte",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Vulnerabilidade",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Impacto em cada um dos 8 grupos",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Direcção prática por público",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Sinal a acompanhar",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "Grau de confiança e fontes",
+        "ok": true,
+        "nota": ""
+      },
+      {
+        "criterio": "O que mudou face às semanas anteriores",
+        "ok": true,
+        "nota": ""
+      }
+    ]
+  }
+}

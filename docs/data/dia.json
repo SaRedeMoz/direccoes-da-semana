@@ -1,311 +1,255 @@
 {
   "tipo": "dia",
-  "area": "Clima e desastres",
-  "tema": "O plano de 27 mil milhões contra o El Niño",
-  "pergunta": "O plano contra o El Niño chega antes da fome?",
+  "area": "Crédito, banca e câmbio",
+  "tema": "FMI sem acordo: o que pode acontecer ao metical",
+  "pergunta": "O FMI saiu sem acordo: o que acontece ao metical?",
   "facto": {
-    "texto": "A 4 de Novembro, a primeira-ministra Benvinda Levi apresentou ao Parlamento um plano de cerca de 27 mil milhões de meticais para 2026/27. Cobre 76 distritos em risco de seca severa no Sul e no Centro, com insumos para mais de 185 mil famílias e água para mais de um milhão de pessoas.",
+    "texto": "A missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo para um novo programa. Não há data para nova missão nem para o Conselho de Administração. O Ministério das Finanças queria a aprovação até ao fim de 2026.",
     "numeros": [
       {
-        "valor": "27 mil M MT",
-        "legenda": "plano contra o El Niño"
+        "valor": "15 Dez",
+        "legenda": "FMI parte sem acordo"
       },
       {
-        "valor": "76",
-        "legenda": "distritos em risco severo"
+        "valor": "81,4 mil milhões",
+        "legenda": "MT devidos a fornecedores"
       },
       {
-        "valor": "2,2 milhões",
-        "legenda": "pessoas ameaçadas"
+        "valor": "9,25%",
+        "legenda": "taxa MIMO mantida"
       }
     ],
-    "fonte": "Rio Times, 23 de Novembro de 2026; RTP; Banco Mundial"
+    "fonte": "Rio Times (18 Dez 2026); Banco de Moçambique via FinancialAfrik (2 Dez 2026); Club of Mozambique"
   },
   "linha_do_tempo": [
     {
-      "data": "3 Set",
-      "texto": "A OMM declara o alerta de El Niño",
+      "data": "23 Mar",
+      "texto": "Pagamento antecipado de 698 milhões de dólares ao FMI",
       "futuro": false
     },
     {
-      "data": "4 Nov",
-      "texto": "Governo apresenta o plano ao Parlamento",
+      "data": "30 Nov",
+      "texto": "Banco de Moçambique mantém a MIMO em 9,25%",
+      "futuro": false
+    },
+    {
+      "data": "2 Dez",
+      "texto": "Começa a missão do FMI em Maputo",
+      "futuro": false
+    },
+    {
+      "data": "15 Dez",
+      "texto": "Missão parte sem acordo",
       "futuro": false
     },
     {
       "data": "Jan",
-      "texto": "Mês decisivo para a chuva no Sul e no Centro",
+      "texto": "Possível anúncio de nova missão",
       "futuro": true
     },
     {
-      "data": "Fev 2027",
-      "texto": "Fim previsto do El Niño segundo a OMM",
-      "futuro": true
-    },
-    {
-      "data": "Abr 2027",
-      "texto": "Colheita mostra o tamanho da perda",
-      "futuro": true
-    },
-    {
-      "data": "Nov 2027",
-      "texto": "Pico previsto das necessidades humanitárias",
+      "data": "Abr",
+      "texto": "Limite do cenário de acordo técnico",
       "futuro": true
     }
   ],
   "precedente": {
-    "quando": "2015 e 2016, último El Niño forte",
-    "o_que_aconteceu": "O Setsan contou cerca de 1,5 milhões de pessoas em insegurança alimentar. Em Junho de 2016 o milho estava 125% acima da média de cinco anos, e em Agosto 177%.",
-    "licao": "O preço sobe meses depois da seca, quando a colheita falha.",
-    "fonte": "FEWS NET, 2016; Setsan"
+    "quando": "2016",
+    "o_que_aconteceu": "O FMI suspendeu o apoio a Moçambique por causa das dívidas ocultas. Sem programa nem crédito externo, o metical perdeu mais de metade do valor face ao dólar nesse ano.",
+    "licao": "Sem âncora externa, o câmbio pode ceder depressa, mas as reservas de hoje são maiores.",
+    "fonte": "FMI e Banco de Moçambique, a confirmar pelo aprovador"
   },
-  "porque_importa": "A maioria das famílias do Sul e do Centro vive da machamba de sequeiro e compra milho no mercado quando a colheita acaba. Se o plano chegar tarde, o custo recai sobre quem tem menos margem, e a ajuda humanitária só cobriu 30% das necessidades de 2026.",
+  "porque_importa": "Sem programa, o crédito externo fica mais difícil e as divisas continuam escassas. Em Março, o Estado gastou 698 milhões de dólares das reservas no pagamento ao FMI, e as reservas caíram 18%. Isso encarece o que as famílias e as empresas importam.",
   "canal": {
     "passos": [
-      "Chuva fraca em Janeiro",
-      "Sementeira e colheita falham",
-      "Milho sobe no mercado",
-      "Família gasta mais em comida"
+      "Sem acordo com o FMI",
+      "Entram menos dólares",
+      "Metical sob pressão",
+      "Importados mais caros",
+      "Preços sobem nas lojas"
     ],
-    "quem_sente": "Famílias de sequeiro e classe baixa urbana"
+    "quem_sente": "Famílias urbanas e importadores"
   },
   "conta": {
-    "titulo": "O que o plano dá a cada pessoa",
-    "pressupostos": "27 mil milhões de meticais divididos pelas pessoas ameaçadas, sem separar água, saúde e comida.",
+    "titulo": "Importação de peças de 10 000 dólares",
+    "pressupostos": "Compra trimestral de 10 000 dólares; câmbios de exemplo de 64, 70 e 76 meticais por dólar.",
     "barras": [
       {
-        "rotulo": "Por pessoa ameaçada (2,22 milhões)",
-        "valor": 12162,
-        "texto": "12 162 MT"
+        "rotulo": "A 64 por dólar",
+        "valor": 640000,
+        "texto": "640 000 MT"
       },
       {
-        "rotulo": "Por pessoa em crise (1,84 milhões)",
-        "valor": 14674,
-        "texto": "14 674 MT"
+        "rotulo": "A 70 por dólar",
+        "valor": 700000,
+        "texto": "700 000 MT"
+      },
+      {
+        "rotulo": "A 76 por dólar",
+        "valor": 760000,
+        "texto": "760 000 MT"
       }
     ],
-    "unidade": "meticais por pessoa",
-    "conclusao": "Cerca de 12 mil meticais por pessoa, e só ajudam se forem gastos antes da colheita de Abril."
+    "unidade": "MT por trimestre",
+    "conclusao": "Num ajuste para 76 por dólar, a mesma encomenda custa mais 120 000 meticais."
   },
   "cenarios": [
     {
-      "nome": "Chuva volta em Janeiro",
+      "nome": "Acordo no primeiro trimestre",
       "tipo": "melhora",
-      "probabilidade": 20,
-      "porque_probabilidade": "Em 2016 a seca foi severa. Subimos um pouco porque as colheitas regionais de 2026 foram fortes e o Norte tem chuva normal.",
-      "gatilho": "Chuva acima de 80% do normal em Janeiro no Sul e no Centro",
-      "o_que_acontece": "A sementeira tardia recupera parte da campanha e o plano serve de reforço, não de socorro. O milho fica perto da média.",
-      "numeros": "Milho perto da média de cinco anos; perdas abaixo de 15%",
+      "probabilidade": 25,
+      "porque_probabilidade": "As conversas continuam abertas, mas a missão acabou sem acordo e sem data; pesa a distância até Abril.",
+      "gatilho": "Anúncio oficial de nova missão do FMI antes de 31 de Janeiro",
+      "o_que_acontece": "O acordo técnico dá sinal aos credores, entram divisas e o câmbio fica estável.",
+      "numeros": "Metical entre 64 e 66 por dólar",
       "quando": "até Abril de 2027",
-      "ganha": "Agricultores de sequeiro e famílias pobres",
-      "perde": "Quem apostou em revender milho caro",
-      "se_acontecer": "Guardar o excedente e vender só depois da colheita de Abril, quando o preço assenta."
+      "ganha": "Importadores e crédito às PMEs",
+      "perde": "Exportadores, com metical firme",
+      "se_acontecer": "Retomar encomendas e negociar crédito com prazos mais longos."
     },
     {
-      "nome": "Seca parcial, plano a funcionar",
+      "nome": "Conversas sem data",
       "tipo": "fica_igual",
-      "probabilidade": 40,
-      "porque_probabilidade": "O alerta é forte, mas o stock regional de 2026 e os insumos pré-posicionados amortecem. É um cenário de perdas locais.",
-      "gatilho": "Chuva entre 60% e 80% do normal em Janeiro",
-      "o_que_acontece": "As perdas ficam nos distritos mais secos de Gaza, Inhambane e Sofala. Silos e insumos reduzem o choque e o milho sobe de forma moderada.",
-      "numeros": "Milho 20% a 50% acima da média; perdas de 15% a 40% nos distritos secos",
-      "quando": "Fevereiro a Maio de 2027",
-      "ganha": "Distritos que recebem insumos cedo",
-      "perde": "Distritos fora do plano",
-      "se_acontecer": "Pedir os insumos no distrito já e guardar milho para dois meses, não para um."
+      "probabilidade": 45,
+      "porque_probabilidade": "Sem data marcada e com o prazo do fim do ano falhado, o arrastar das conversas é o mais provável.",
+      "gatilho": "Nenhum anúncio de missão até 31 de Janeiro",
+      "o_que_acontece": "O Banco de Moçambique gere as divisas pouco a pouco; o metical cede devagar e as filas por dólares mantêm-se.",
+      "numeros": "Metical entre 64 e 68 por dólar",
+      "quando": "até Março de 2027",
+      "ganha": "Quem tem dólares ou exporta",
+      "perde": "PMEs importadoras",
+      "se_acontecer": "Manter preços com margem cambial e encomendas escalonadas."
     },
     {
-      "nome": "Seca forte, plano atrasado",
+      "nome": "Ajuste brusco do metical",
       "tipo": "piora",
-      "probabilidade": 40,
-      "porque_probabilidade": "Em 2016 a seca foi severa e o preço disparou. Mantemos 40% porque o plano ainda não tem calendário de gastos conhecido.",
-      "gatilho": "Chuva abaixo de 60% do normal em Janeiro e dinheiro do plano ainda por libertar",
-      "o_que_acontece": "A colheita de Abril falha, o stock regional baixa e o dinheiro chega depois do pico da fome. Como em 2016, o preço do milho dispara meses depois.",
-      "numeros": "Milho 100% a 180% acima da média, como em 2016; perdas acima de 40%",
-      "quando": "Abril a Agosto de 2027",
-      "ganha": "Comerciantes com stock",
-      "perde": "Famílias de sequeiro e classe baixa urbana",
-      "se_acontecer": "Comprar milho antes de Abril, cortar gastos não essenciais e procurar a rede de apoio do distrito."
+      "probabilidade": 30,
+      "porque_probabilidade": "O precedente de 2016 mostra a rapidez da queda; hoje as reservas, de 3.486 milhões de dólares, amortecem.",
+      "gatilho": "Câmbio paralelo mais de 10% acima do oficial",
+      "o_que_acontece": "A falta de dólares força desvalorização; importados, transporte e comida encarecem em cadeia.",
+      "numeros": "Metical entre 70 e 76 por dólar",
+      "quando": "até Junho de 2027",
+      "ganha": "Exportadores e quem recebe em dólares",
+      "perde": "Famílias e importadores",
+      "se_acontecer": "Cortar compras a prestações, comprar básicos cedo e rever preços a clientes."
     }
   ],
   "sinais": [
     {
-      "o_que": "Chuva acumulada no Sul e no Centro",
-      "limiar": "Abaixo de 60% do normal aponta para o pior",
-      "quando": "até 31 de Janeiro",
-      "aponta_para": "piora"
-    },
-    {
-      "o_que": "Preço do milho nos mercados",
-      "limiar": "Mais de 10% acima do mês anterior",
-      "quando": "Fevereiro de 2027",
-      "aponta_para": "piora"
-    },
-    {
-      "o_que": "Calendário de gastos do plano publicado",
-      "limiar": "Primeiros insumos entregues nos distritos",
-      "quando": "até 15 de Janeiro",
-      "aponta_para": "fica_igual"
-    },
-    {
-      "o_que": "Chuva acima de 80% do normal",
-      "limiar": "Duas semanas seguidas em Janeiro",
-      "quando": "até 31 de Janeiro",
+      "o_que": "Data de nova missão do FMI",
+      "limiar": "Anúncio antes de 31 de Janeiro",
+      "quando": "Janeiro de 2027",
       "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Câmbio oficial do Banco de Moçambique",
+      "limiar": "Acima de 68 meticais por dólar",
+      "quando": "até Março de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Reservas internacionais",
+      "limiar": "Abaixo de 3.000 milhões de dólares",
+      "quando": "até Março de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Câmbio oficial estável",
+      "limiar": "Entre 64 e 66 meticais por dólar",
+      "quando": "Janeiro de 2027",
+      "aponta_para": "fica_igual"
     }
   ],
   "afectados": [
     {
-      "grupo": "Agricultores de sequeiro",
-      "saldo": -2,
-      "porque": "colheita falha e comida cara"
-    },
-    {
-      "grupo": "Classe baixa urbana",
-      "saldo": -2,
-      "porque": "milho sobe depois da colheita"
+      "grupo": "Famílias de classe baixa",
+      "saldo": -1,
+      "porque": "importados e comida mais caros"
     },
     {
       "grupo": "Classe média",
       "saldo": -1,
-      "porque": "comida mais cara no orçamento"
+      "porque": "prestações e bens importados"
     },
     {
-      "grupo": "PMEs agrícolas",
-      "saldo": -1,
-      "porque": "menos produto e crédito mais caro"
+      "grupo": "PMEs importadoras",
+      "saldo": -2,
+      "porque": "dólares escassos e caros"
     },
     {
-      "grupo": "Comerciantes de cereais",
+      "grupo": "Fornecedores do Estado",
+      "saldo": -2,
+      "porque": "dívida de 81,4 mil milhões"
+    },
+    {
+      "grupo": "Exportadores",
       "saldo": 1,
-      "porque": "preços sobem com stock guardado"
-    },
-    {
-      "grupo": "Governo",
-      "saldo": -1,
-      "porque": "despesa humanitária sobe"
+      "porque": "metical mais fraco paga mais"
     }
   ],
   "direccao": [
     {
-      "publico": "Agricultores de sequeiro",
-      "agora": "Semear cedo com sementes de ciclo curto e pedir os insumos do plano na administração do distrito.",
-      "se_piorar": "Reservar semente para nova sementeira e procurar trabalho de água ou obras."
+      "publico": "Importadores e PMEs",
+      "agora": "Fixar preços em meticais com margem cambial e escalonar encomendas.",
+      "se_piorar": "Rever preços e comprar só o essencial."
     },
     {
       "publico": "Famílias",
-      "agora": "Guardar um mês de milho enquanto o preço está estável e evitar dívida nova para comida.",
-      "se_piorar": "Comprar antes de Abril e cortar gastos não essenciais."
+      "agora": "Evitar prestações novas e guardar reserva de milho.",
+      "se_piorar": "Comprar básicos cedo, antes da subida."
     },
     {
-      "publico": "PMEs de alimentos e transporte",
-      "agora": "Contar com milho e frete mais caros a partir de Fevereiro e negociar prazos com fornecedores.",
-      "se_piorar": "Rever preços de entrega e reduzir stock de produtos perecíveis."
+      "publico": "Fornecedores do Estado",
+      "agora": "Registar facturas e exigir prazo de pagamento escrito.",
+      "se_piorar": "Limitar entregas a crédito ao Estado."
     },
     {
-      "publico": "Governo e parceiros",
-      "agora": "Publicar o calendário de gastos do plano e entregar insumos antes do fim de Janeiro.",
-      "se_piorar": "Antecipar a compra de cereais e a ajuda alimentar para antes de Abril."
+      "publico": "Agricultores",
+      "agora": "Comprar insumos já, em meticais.",
+      "se_piorar": "Priorizar sementes e adubo essenciais."
     }
   ],
-  "visao_contraria": "Os stocks regionais de 2026 são fortes e a África do Sul tem milho para exportar, por isso o preço pode subir menos do que em 2016. Os efeitos mais duros só aparecem em 2027/28.",
+  "visao_contraria": "O Governo pode segurar o câmbio sem o FMI, com as reservas de 3.486 milhões de dólares, e o Brent mais baixo alivia a factura de combustíveis. Esta leitura pesa, mas as reservas já caíram 18% em Março.",
   "nao_sabemos": [
-    "Quando o Governo liberta o dinheiro do plano e para que distritos primeiro.",
-    "Quanta chuva cai em Janeiro no Sul e no Centro.",
-    "Quem paga a parte do plano que o Orçamento do Estado não cobre."
+    "Se o FMI exige uma desvalorização do metical, algo que o Fundo não confirmou.",
+    "Quando haverá nova missão e reunião do Conselho de Administração.",
+    "O valor actual das reservas internacionais de Dezembro."
   ],
-  "sinal": "A chuva de Janeiro no Sul e no Centro: abaixo de 60% do normal aponta para o pior cenário.",
+  "sinal": "Anúncio da data de nova missão do FMI antes de 31 de Janeiro.",
   "confianca": "media",
-  "base_confianca": "Plano reportado por um órgão e confirmado por previsões da INAM, OMM e Banco Mundial; precedente de 2016 com FEWS NET e Setsan.",
+  "base_confianca": "Missão e dívida confirmadas por imprensa, mas o relato do FMI vem de fonte secundária e o precedente de 2016 não foi verificado em fonte primária.",
   "textos": {
-    "whatsapp": "*O PLANO CONTRA O EL NIÑO CHEGA A TEMPO?*\n\nO Governo apresentou a 4 de Novembro um plano de cerca de 27 mil milhões de meticais, perto de 425 milhões de dólares, para aguentar o El Niño de 2026/27. São 76 distritos em risco de seca severa no Sul (Maputo, Gaza, Inhambane) e no Centro (Sofala, Manica, Tete). O Norte deve ter chuva normal.\n\n*O QUE O PLANO PREVÊ*\nInsumos agrícolas para mais de 185 mil famílias, furos e sistemas de água para mais de um milhão de pessoas, e mais vigilância e medicamentos contra a cólera. As Nações Unidas contam 2,2 milhões de moçambicanos ameaçados.\n\n*PRECEDENTE*\nEm 2015 e 2016, o último El Niño forte, o Setsan contou cerca de 1,5 milhões de pessoas em insegurança alimentar. Em Junho de 2016 o milho custava 125% acima da média de cinco anos, segundo a FEWS NET. O preço não subiu na seca: subiu meses depois, quando a colheita falhou.\n\n*TRÊS CENÁRIOS*\nChuva volta em Janeiro (20%): a sementeira tardia salva parte da campanha e o milho fica perto da média.\nSeca parcial e plano a funcionar (40%): as perdas ficam nos distritos mais secos, silos e insumos amortecem, e o milho sobe de forma moderada até Abril.\nSeca forte e plano atrasado (40%): a colheita de Abril falha, o dinheiro chega tarde e o preço dispara, como em 2016. O Banco Mundial avisa que o pior vem na época de escassez de 2027/28.\n\n*A CONTA*\n27 mil milhões a dividir por 2,22 milhões de pessoas dão cerca de 12 mil meticais por pessoa, e parte vai para água e saúde, não para comida.\n\n*DIRECÇÃO*\nAgricultores: semear cedo com sementes de ciclo curto e pedir os insumos na administração do distrito. Famílias: guardar um mês de milho enquanto o preço está estável. Governo e parceiros: publicar o calendário de gastos antes de Abril.\n\n*SINAIS*\nChuva abaixo de 60% do normal em Janeiro aponta para o pior cenário. Milho 10% acima do mês anterior em Fevereiro também.\n\nPartilhe com quem vive do campo.",
-    "instagram": "O Governo tem 27 mil milhões de meticais contra o El Niño, para 76 distritos. Em 2016 o milho subiu 125% acima da média meses depois da seca. Semeie cedo, guarde um mês de milho e peça os insumos no distrito. #Moçambique #Clima",
-    "facebook": "O El Niño de 2026/27 já está a ser pago em promessas. O Governo apresentou a 4 de Novembro um plano de cerca de 27 mil milhões de meticais, perto de 425 milhões de dólares, para 76 distritos do Sul e do Centro em risco de seca severa.\n\nO plano prevê insumos agrícolas para mais de 185 mil famílias, água para mais de um milhão de pessoas e mais vigilância da cólera. As Nações Unidas contam 2,2 milhões de moçambicanos ameaçados.\n\nDa última vez, em 2016, a seca falhou a colheita e o milho chegou a custar 125% acima da média de cinco anos em Junho, segundo a FEWS NET. O preço sobe meses depois da falta de chuva, não no dia em que ela falha.\n\nPor isso o que conta é o calendário. Se a chuva voltar em Janeiro, a sementeira tardia ainda salva parte da campanha. Se ficar abaixo de 60% do normal, a colheita de Abril deve falhar e o pior chega em 2027/28, avisa o Banco Mundial.\n\nDirecção: semeie cedo com sementes de ciclo curto, peça os insumos na administração do distrito e guarde um mês de milho. O Governo deve publicar o calendário de gastos antes de Abril.",
-    "linkedin": "O Governo moçambicano apresentou a 4 de Novembro um plano de cerca de 27 mil milhões de meticais, perto de 425 milhões de dólares, para o El Niño de 2026/27. Cobre 76 distritos em risco de seca severa no Sul e no Centro, com insumos para mais de 185 mil famílias, água para mais de um milhão de pessoas e reforço da vigilância da cólera.\n\nA questão é o tempo. O último El Niño forte, em 2015 e 2016, deixou cerca de 1,5 milhões de pessoas em insegurança alimentar, segundo o Setsan, e o milho chegou a 125% acima da média de cinco anos em Junho de 2016, segundo a FEWS NET. O preço subiu meses depois da falha da chuva, quando a colheita não veio.\n\nVemos três caminhos. A chuva volta em Janeiro (20%) e o milho fica perto da média. A seca é parcial e o plano funciona (40%), com subida moderada de preços até Abril. A seca é forte e o dinheiro chega tarde (40%), a colheita de Abril falha e o preço dispara. O Banco Mundial avisa que o pior vem na época de escassez de 2027/28. As Nações Unidas dizem que a resposta humanitária de 2026 só tem 30% do dinheiro necessário.\n\nA conta é simples: 27 mil milhões a dividir por 2,22 milhões de pessoas são cerca de 12 mil meticais por pessoa, e parte vai para água e saúde.\n\nDirecção: agricultores devem semear cedo e pedir insumos no distrito; PMEs de transporte e alimentos devem contar com milho mais caro a partir de Fevereiro; o Governo e os parceiros devem publicar o calendário de gastos antes de Abril.\n\nO sinal a seguir é a chuva de Janeiro: abaixo de 60% do normal aponta para o pior cenário."
+    "whatsapp": "*DIRECÇÃO DO DIA: O FMI SAIU SEM ACORDO. E O METICAL?*\n\nO FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa, depois de duas semanas de missão. Não há data para voltar. O Governo queria o programa aprovado até ao fim do ano.\n\n*PORQUE IMPORTA*\nSem programa, o crédito externo fica mais difícil e as divisas continuam escassas. Em Março, Moçambique pagou antecipadamente 698 milhões de dólares ao FMI e as reservas caíram 18%, para 3.486 milhões de dólares. A inflação anual está em 6,4% e a taxa MIMO em 9,25%.\n\n*TRÊS CENÁRIOS*\n*Acordo no primeiro trimestre, 25%.* Nova missão marcada e acordo técnico antes de Abril. O metical fica entre 64 e 66 por dólar.\n*Conversa sem data, 45%.* O metical anda entre 64 e 68 por dólar até Março e as divisas continuam escassas.\n*Ajuste brusco, 30%.* A falta de dólares força uma desvalorização para 70 a 76 por dólar até Junho de 2027.\n\n*A CONTA*\nUma loja importa peças de 10 000 dólares por trimestre. A 64 meticais por dólar paga 640 000 meticais. A 70, paga 700 000. A 76, paga 760 000, mais 120 000 do que hoje. São valores de exemplo, para mostrar a ordem de grandeza.\n\n*A OUTRA VISÃO*\nHá quem diga que o Governo pode aguentar o câmbio sem o FMI. Mas as reservas já caíram e o Estado deve 81,4 mil milhões de meticais a fornecedores.\n\n*DIRECÇÃO*\nImportadores: fixem preços em meticais com margem para o câmbio. Famílias: adiem compras a prestações e guardem reserva de milho. Fornecedores do Estado: exijam prazo escrito de pagamento.\n\nSinal a seguir: a data de uma nova missão do FMI. Partilhe com quem importa ou vende ao Estado.",
+    "instagram": "FMI sai sem acordo e sem data para voltar. Se faltarem dólares, o metical pode passar de 64 para 70 a 76 por dólar até Junho. Uma importação de 10 000 dólares custaria mais 120 000 meticais. Direcção: preços com margem cambial e menos prestações. #Moçambique #FMI",
+    "facebook": "O FMI saiu de Maputo a 15 de Dezembro sem acordo, e ninguém sabe quando volta. O que isso quer dizer para si?\n\nO programa serviria para dar confiança a quem empresta dinheiro a Moçambique. Sem ele, os dólares continuam poucos. Quando faltam dólares, o que vem de fora pode ficar mais caro: peças, medicamentos, alguns alimentos.\n\nVemos três caminhos. Com 25% de probabilidade, o acordo chega até Abril e o metical fica perto de 64 a 66 por dólar. Com 45%, as conversas arrastam-se e o metical anda entre 64 e 68. Com 30%, falta de dólares obriga a um ajuste forte, para 70 a 76 por dólar, até Junho.\n\nUm exemplo: uma loja que importa peças de 10 000 dólares por trimestre paga hoje cerca de 640 000 meticais. A 76 por dólar pagaria 760 000. É um valor de exemplo.\n\nHá quem ache que o Governo aguenta o câmbio sozinho. As reservas, porém, já caíram 18% em Março.\n\nDirecção: fixe preços com margem para o câmbio, adie compras a prestações e guarde reserva de milho. O sinal a seguir é a data de uma nova missão do FMI.\n\n#Moçambique #FMI",
+    "linkedin": "O FMI saiu de Maputo a 15 de Dezembro sem acordo para um novo programa. A missão durou de 2 a 15 de Dezembro, não há data para nova missão e a meta de aprovação até ao fim do ano está em dúvida.\n\nPorque importa: sem programa, o crédito externo fica mais difícil e as divisas continuam escassas. Em Março, o Estado pagou antecipadamente 698 milhões de dólares ao FMI e as reservas caíram 18%, para 3.486 milhões de dólares. O Estado deve ainda cerca de 81,4 mil milhões de meticais a fornecedores.\n\nCenários. Acordo técnico antes de Abril, 25%: o metical fica entre 64 e 66 por dólar. Conversas sem data, 45%: o metical anda entre 64 e 68 até Março. Ajuste brusco, 30%: a falta de dólares força 70 a 76 por dólar até Junho de 2027. Em 2016, depois de o FMI suspender o apoio por causa das dívidas ocultas, o metical perdeu mais de metade do valor face ao dólar. É o precedente que pesa na probabilidade do cenário mau, embora hoje as reservas sejam maiores e a causa seja outra.\n\nA conta. Uma importadora que paga 10 000 dólares por trimestre gasta 640 000 meticais a 64. A 76, gasta 760 000, mais 120 000. São valores de exemplo.\n\nA outra visão: o Governo pode segurar o câmbio sem o FMI, com as reservas que tem.\n\nDirecção\nImportadores: preços em meticais com margem cambial e encomendas escalonadas. Fornecedores do Estado: prazo escrito de pagamento. Famílias: evitar prestações novas até haver data para o FMI.\n\nConclusão: o sinal decisivo é a marcação de uma nova missão. Sem ela, planeie 2027 com câmbio incerto.\n\n#Moçambique #FMI #Economia"
   },
   "fontes": [
     {
-      "fonte": "Rio Times, plano de 425 milhões de dólares",
-      "url": "https://www.riotimesonline.com/mozambique-plans-us-425-million-el-nino-response/",
-      "data": "2026-11-23"
+      "fonte": "Rio Times, FMI parte de Maputo sem acordo",
+      "url": "https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique",
+      "data": "2026-12-18"
     },
     {
-      "fonte": "RTP, Banco Mundial e El Niño",
-      "url": "https://rtp.pt/noticias/economia/banco-mundial-diz-que-el-nino-ameaca-colheitas-em-mocambique-e-seguranca-alimentar_n1781714",
-      "data": "2026-12"
+      "fonte": "RTP, reservas caíram 18% após pagamento ao FMI",
+      "url": "https://www.rtp.pt/noticias/economia/reservas-internacionais-de-mocambique-cairam-18-num-mes-apos-pagamento-ao-fmi_n1740729",
+      "data": "2026-04-09"
     },
     {
-      "fonte": "FEWS NET, Moçambique 2016",
-      "url": "https://fews.net/southern-africa/mozambique/food-security-outlook/june-2016",
-      "data": "2016-06"
+      "fonte": "Banco de Moçambique via FinancialAfrik, MIMO a 9,25%",
+      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
+      "data": "2026-12-02"
     },
     {
-      "fonte": "FEWS NET, Moçambique 2016",
-      "url": "https://fews.net/southern-africa/mozambique/food-security-outlook-update/august-2016",
-      "data": "2016-08"
-    },
-    {
-      "fonte": "Observador, assistência em Sofala",
-      "url": "https://observador.pt/2026/08/05/autoridades-mocambicanas-reforcam-assistencia-a-250-mil-pessoas-perante-risco-de-seca/",
-      "data": "2026-08-05"
+      "fonte": "Club of Mozambique, dívida a fornecedores",
+      "url": "https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/",
+      "data": "2026-11-26"
     }
   ],
-  "data": "2026-12-18",
-  "dia_semana": "sexta",
-  "semana": "2026-S51",
+  "data": "2026-12-21",
+  "dia_semana": "segunda",
+  "semana": "2026-S52",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1797563096229
-  }
+  "falhas": []
 }

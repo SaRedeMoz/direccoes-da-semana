@@ -1,0 +1,255 @@
+{
+  "tipo": "dia",
+  "area": "Crédito, banca e câmbio",
+  "tema": "FMI sem acordo: o que pode acontecer ao metical",
+  "pergunta": "O FMI saiu sem acordo: o que acontece ao metical?",
+  "facto": {
+    "texto": "A missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo para um novo programa. Não há data para nova missão nem para o Conselho de Administração. O Ministério das Finanças queria a aprovação até ao fim de 2026.",
+    "numeros": [
+      {
+        "valor": "15 Dez",
+        "legenda": "FMI parte sem acordo"
+      },
+      {
+        "valor": "81,4 mil milhões",
+        "legenda": "MT devidos a fornecedores"
+      },
+      {
+        "valor": "9,25%",
+        "legenda": "taxa MIMO mantida"
+      }
+    ],
+    "fonte": "Rio Times (18 Dez 2026); Banco de Moçambique via FinancialAfrik (2 Dez 2026); Club of Mozambique"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "23 Mar",
+      "texto": "Pagamento antecipado de 698 milhões de dólares ao FMI",
+      "futuro": false
+    },
+    {
+      "data": "30 Nov",
+      "texto": "Banco de Moçambique mantém a MIMO em 9,25%",
+      "futuro": false
+    },
+    {
+      "data": "2 Dez",
+      "texto": "Começa a missão do FMI em Maputo",
+      "futuro": false
+    },
+    {
+      "data": "15 Dez",
+      "texto": "Missão parte sem acordo",
+      "futuro": false
+    },
+    {
+      "data": "Jan",
+      "texto": "Possível anúncio de nova missão",
+      "futuro": true
+    },
+    {
+      "data": "Abr",
+      "texto": "Limite do cenário de acordo técnico",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "2016",
+    "o_que_aconteceu": "O FMI suspendeu o apoio a Moçambique por causa das dívidas ocultas. Sem programa nem crédito externo, o metical perdeu mais de metade do valor face ao dólar nesse ano.",
+    "licao": "Sem âncora externa, o câmbio pode ceder depressa, mas as reservas de hoje são maiores.",
+    "fonte": "FMI e Banco de Moçambique, a confirmar pelo aprovador"
+  },
+  "porque_importa": "Sem programa, o crédito externo fica mais difícil e as divisas continuam escassas. Em Março, o Estado gastou 698 milhões de dólares das reservas no pagamento ao FMI, e as reservas caíram 18%. Isso encarece o que as famílias e as empresas importam.",
+  "canal": {
+    "passos": [
+      "Sem acordo com o FMI",
+      "Entram menos dólares",
+      "Metical sob pressão",
+      "Importados mais caros",
+      "Preços sobem nas lojas"
+    ],
+    "quem_sente": "Famílias urbanas e importadores"
+  },
+  "conta": {
+    "titulo": "Importação de peças de 10 000 dólares",
+    "pressupostos": "Compra trimestral de 10 000 dólares; câmbios de exemplo de 64, 70 e 76 meticais por dólar.",
+    "barras": [
+      {
+        "rotulo": "A 64 por dólar",
+        "valor": 640000,
+        "texto": "640 000 MT"
+      },
+      {
+        "rotulo": "A 70 por dólar",
+        "valor": 700000,
+        "texto": "700 000 MT"
+      },
+      {
+        "rotulo": "A 76 por dólar",
+        "valor": 760000,
+        "texto": "760 000 MT"
+      }
+    ],
+    "unidade": "MT por trimestre",
+    "conclusao": "Num ajuste para 76 por dólar, a mesma encomenda custa mais 120 000 meticais."
+  },
+  "cenarios": [
+    {
+      "nome": "Acordo no primeiro trimestre",
+      "tipo": "melhora",
+      "probabilidade": 25,
+      "porque_probabilidade": "As conversas continuam abertas, mas a missão acabou sem acordo e sem data; pesa a distância até Abril.",
+      "gatilho": "Anúncio oficial de nova missão do FMI antes de 31 de Janeiro",
+      "o_que_acontece": "O acordo técnico dá sinal aos credores, entram divisas e o câmbio fica estável.",
+      "numeros": "Metical entre 64 e 66 por dólar",
+      "quando": "até Abril de 2027",
+      "ganha": "Importadores e crédito às PMEs",
+      "perde": "Exportadores, com metical firme",
+      "se_acontecer": "Retomar encomendas e negociar crédito com prazos mais longos."
+    },
+    {
+      "nome": "Conversas sem data",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "Sem data marcada e com o prazo do fim do ano falhado, o arrastar das conversas é o mais provável.",
+      "gatilho": "Nenhum anúncio de missão até 31 de Janeiro",
+      "o_que_acontece": "O Banco de Moçambique gere as divisas pouco a pouco; o metical cede devagar e as filas por dólares mantêm-se.",
+      "numeros": "Metical entre 64 e 68 por dólar",
+      "quando": "até Março de 2027",
+      "ganha": "Quem tem dólares ou exporta",
+      "perde": "PMEs importadoras",
+      "se_acontecer": "Manter preços com margem cambial e encomendas escalonadas."
+    },
+    {
+      "nome": "Ajuste brusco do metical",
+      "tipo": "piora",
+      "probabilidade": 30,
+      "porque_probabilidade": "O precedente de 2016 mostra a rapidez da queda; hoje as reservas, de 3.486 milhões de dólares, amortecem.",
+      "gatilho": "Câmbio paralelo mais de 10% acima do oficial",
+      "o_que_acontece": "A falta de dólares força desvalorização; importados, transporte e comida encarecem em cadeia.",
+      "numeros": "Metical entre 70 e 76 por dólar",
+      "quando": "até Junho de 2027",
+      "ganha": "Exportadores e quem recebe em dólares",
+      "perde": "Famílias e importadores",
+      "se_acontecer": "Cortar compras a prestações, comprar básicos cedo e rever preços a clientes."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Data de nova missão do FMI",
+      "limiar": "Anúncio antes de 31 de Janeiro",
+      "quando": "Janeiro de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Câmbio oficial do Banco de Moçambique",
+      "limiar": "Acima de 68 meticais por dólar",
+      "quando": "até Março de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Reservas internacionais",
+      "limiar": "Abaixo de 3.000 milhões de dólares",
+      "quando": "até Março de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Câmbio oficial estável",
+      "limiar": "Entre 64 e 66 meticais por dólar",
+      "quando": "Janeiro de 2027",
+      "aponta_para": "fica_igual"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Famílias de classe baixa",
+      "saldo": -1,
+      "porque": "importados e comida mais caros"
+    },
+    {
+      "grupo": "Classe média",
+      "saldo": -1,
+      "porque": "prestações e bens importados"
+    },
+    {
+      "grupo": "PMEs importadoras",
+      "saldo": -2,
+      "porque": "dólares escassos e caros"
+    },
+    {
+      "grupo": "Fornecedores do Estado",
+      "saldo": -2,
+      "porque": "dívida de 81,4 mil milhões"
+    },
+    {
+      "grupo": "Exportadores",
+      "saldo": 1,
+      "porque": "metical mais fraco paga mais"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Importadores e PMEs",
+      "agora": "Fixar preços em meticais com margem cambial e escalonar encomendas.",
+      "se_piorar": "Rever preços e comprar só o essencial."
+    },
+    {
+      "publico": "Famílias",
+      "agora": "Evitar prestações novas e guardar reserva de milho.",
+      "se_piorar": "Comprar básicos cedo, antes da subida."
+    },
+    {
+      "publico": "Fornecedores do Estado",
+      "agora": "Registar facturas e exigir prazo de pagamento escrito.",
+      "se_piorar": "Limitar entregas a crédito ao Estado."
+    },
+    {
+      "publico": "Agricultores",
+      "agora": "Comprar insumos já, em meticais.",
+      "se_piorar": "Priorizar sementes e adubo essenciais."
+    }
+  ],
+  "visao_contraria": "O Governo pode segurar o câmbio sem o FMI, com as reservas de 3.486 milhões de dólares, e o Brent mais baixo alivia a factura de combustíveis. Esta leitura pesa, mas as reservas já caíram 18% em Março.",
+  "nao_sabemos": [
+    "Se o FMI exige uma desvalorização do metical, algo que o Fundo não confirmou.",
+    "Quando haverá nova missão e reunião do Conselho de Administração.",
+    "O valor actual das reservas internacionais de Dezembro."
+  ],
+  "sinal": "Anúncio da data de nova missão do FMI antes de 31 de Janeiro.",
+  "confianca": "media",
+  "base_confianca": "Missão e dívida confirmadas por imprensa, mas o relato do FMI vem de fonte secundária e o precedente de 2016 não foi verificado em fonte primária.",
+  "textos": {
+    "whatsapp": "*DIRECÇÃO DO DIA: O FMI SAIU SEM ACORDO. E O METICAL?*\n\nO FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa, depois de duas semanas de missão. Não há data para voltar. O Governo queria o programa aprovado até ao fim do ano.\n\n*PORQUE IMPORTA*\nSem programa, o crédito externo fica mais difícil e as divisas continuam escassas. Em Março, Moçambique pagou antecipadamente 698 milhões de dólares ao FMI e as reservas caíram 18%, para 3.486 milhões de dólares. A inflação anual está em 6,4% e a taxa MIMO em 9,25%.\n\n*TRÊS CENÁRIOS*\n*Acordo no primeiro trimestre, 25%.* Nova missão marcada e acordo técnico antes de Abril. O metical fica entre 64 e 66 por dólar.\n*Conversa sem data, 45%.* O metical anda entre 64 e 68 por dólar até Março e as divisas continuam escassas.\n*Ajuste brusco, 30%.* A falta de dólares força uma desvalorização para 70 a 76 por dólar até Junho de 2027.\n\n*A CONTA*\nUma loja importa peças de 10 000 dólares por trimestre. A 64 meticais por dólar paga 640 000 meticais. A 70, paga 700 000. A 76, paga 760 000, mais 120 000 do que hoje. São valores de exemplo, para mostrar a ordem de grandeza.\n\n*A OUTRA VISÃO*\nHá quem diga que o Governo pode aguentar o câmbio sem o FMI. Mas as reservas já caíram e o Estado deve 81,4 mil milhões de meticais a fornecedores.\n\n*DIRECÇÃO*\nImportadores: fixem preços em meticais com margem para o câmbio. Famílias: adiem compras a prestações e guardem reserva de milho. Fornecedores do Estado: exijam prazo escrito de pagamento.\n\nSinal a seguir: a data de uma nova missão do FMI. Partilhe com quem importa ou vende ao Estado.",
+    "instagram": "FMI sai sem acordo e sem data para voltar. Se faltarem dólares, o metical pode passar de 64 para 70 a 76 por dólar até Junho. Uma importação de 10 000 dólares custaria mais 120 000 meticais. Direcção: preços com margem cambial e menos prestações. #Moçambique #FMI",
+    "facebook": "O FMI saiu de Maputo a 15 de Dezembro sem acordo, e ninguém sabe quando volta. O que isso quer dizer para si?\n\nO programa serviria para dar confiança a quem empresta dinheiro a Moçambique. Sem ele, os dólares continuam poucos. Quando faltam dólares, o que vem de fora pode ficar mais caro: peças, medicamentos, alguns alimentos.\n\nVemos três caminhos. Com 25% de probabilidade, o acordo chega até Abril e o metical fica perto de 64 a 66 por dólar. Com 45%, as conversas arrastam-se e o metical anda entre 64 e 68. Com 30%, falta de dólares obriga a um ajuste forte, para 70 a 76 por dólar, até Junho.\n\nUm exemplo: uma loja que importa peças de 10 000 dólares por trimestre paga hoje cerca de 640 000 meticais. A 76 por dólar pagaria 760 000. É um valor de exemplo.\n\nHá quem ache que o Governo aguenta o câmbio sozinho. As reservas, porém, já caíram 18% em Março.\n\nDirecção: fixe preços com margem para o câmbio, adie compras a prestações e guarde reserva de milho. O sinal a seguir é a data de uma nova missão do FMI.\n\n#Moçambique #FMI",
+    "linkedin": "O FMI saiu de Maputo a 15 de Dezembro sem acordo para um novo programa. A missão durou de 2 a 15 de Dezembro, não há data para nova missão e a meta de aprovação até ao fim do ano está em dúvida.\n\nPorque importa: sem programa, o crédito externo fica mais difícil e as divisas continuam escassas. Em Março, o Estado pagou antecipadamente 698 milhões de dólares ao FMI e as reservas caíram 18%, para 3.486 milhões de dólares. O Estado deve ainda cerca de 81,4 mil milhões de meticais a fornecedores.\n\nCenários. Acordo técnico antes de Abril, 25%: o metical fica entre 64 e 66 por dólar. Conversas sem data, 45%: o metical anda entre 64 e 68 até Março. Ajuste brusco, 30%: a falta de dólares força 70 a 76 por dólar até Junho de 2027. Em 2016, depois de o FMI suspender o apoio por causa das dívidas ocultas, o metical perdeu mais de metade do valor face ao dólar. É o precedente que pesa na probabilidade do cenário mau, embora hoje as reservas sejam maiores e a causa seja outra.\n\nA conta. Uma importadora que paga 10 000 dólares por trimestre gasta 640 000 meticais a 64. A 76, gasta 760 000, mais 120 000. São valores de exemplo.\n\nA outra visão: o Governo pode segurar o câmbio sem o FMI, com as reservas que tem.\n\nDirecção\nImportadores: preços em meticais com margem cambial e encomendas escalonadas. Fornecedores do Estado: prazo escrito de pagamento. Famílias: evitar prestações novas até haver data para o FMI.\n\nConclusão: o sinal decisivo é a marcação de uma nova missão. Sem ela, planeie 2027 com câmbio incerto.\n\n#Moçambique #FMI #Economia"
+  },
+  "fontes": [
+    {
+      "fonte": "Rio Times, FMI parte de Maputo sem acordo",
+      "url": "https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique",
+      "data": "2026-12-18"
+    },
+    {
+      "fonte": "RTP, reservas caíram 18% após pagamento ao FMI",
+      "url": "https://www.rtp.pt/noticias/economia/reservas-internacionais-de-mocambique-cairam-18-num-mes-apos-pagamento-ao-fmi_n1740729",
+      "data": "2026-04-09"
+    },
+    {
+      "fonte": "Banco de Moçambique via FinancialAfrik, MIMO a 9,25%",
+      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
+      "data": "2026-12-02"
+    },
+    {
+      "fonte": "Club of Mozambique, dívida a fornecedores",
+      "url": "https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/",
+      "data": "2026-11-26"
+    }
+  ],
+  "data": "2026-12-21",
+  "dia_semana": "segunda",
+  "semana": "2026-S52",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

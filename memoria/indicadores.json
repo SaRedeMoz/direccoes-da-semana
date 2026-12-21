@@ -356,6 +356,13 @@
         "fonte": "Reuters via Nation Thailand",
         "url": "https://www.nationthailand.com/news/world/40074689",
         "nota": "Fecho de 15 de Dezembro, mínimo de quatro meses"
+      },
+      {
+        "data": "2026-12-17",
+        "valor": 88.17,
+        "fonte": "agregador de mercados",
+        "url": "https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717",
+        "nota": "Fontes divergem para 18 de Dezembro"
       }
     ]
   }

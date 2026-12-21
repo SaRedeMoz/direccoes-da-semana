@@ -59,3 +59,4 @@
 - 2026-12-18 (2026-S51): As pesquisas por data exacta devolvem pouco; os relatórios da FEWS NET e da ONU dão mais base do que as notícias do dia.
 - 2026-12-19 (2026-S51): 2026-12-19: o Diário Económico e o O Económico deram base datada para o FMI e a inflação; as datas de divulgação do INE divergem entre jornais.
 - 2026-12-20 (2026-S51): A lista diária da allAfrica deu títulos de 14 a 18 de Dezembro, mas o Club of Mozambique continua a devolver erro 403 e uma contagem de 72 mortos em Namuno não se confirmou, só 25.
+- 2026-12-21 (2026-S52): O Club of Mozambique continua a devolver erro 403; a lista da allAfrica deu os títulos de 17 e 18 de Dezembro.

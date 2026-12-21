@@ -381,19 +381,15 @@
       "base": "brent",
       "regiao": "",
       "ultimo": {
-        "data": "2026-12-15",
-        "valor": 83.17,
-        "fonte": "Reuters via Nation Thailand",
-        "url": "https://www.nationthailand.com/news/world/40074689",
-        "nota": "Fecho de 15 de Dezembro, mínimo de quatro meses"
+        "data": "2026-12-17",
+        "valor": 88.17,
+        "fonte": "agregador de mercados",
+        "url": "https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717",
+        "nota": "Fontes divergem para 18 de Dezembro"
       },
-      "variacao_4_semanas_pct": -15.4,
+      "variacao_4_semanas_pct": -10.3,
       "variacao_12_semanas_pct": null,
       "ultimos": [
-        [
-          "2026-10-19",
-          109.55
-        ],
         [
           "2026-10-21",
           108.31
@@ -421,6 +417,10 @@
         [
           "2026-12-15",
           83.17
+        ],
+        [
+          "2026-12-17",
+          88.17
         ]
       ]
     }
@@ -432,12 +432,6 @@
       "desde": "2026-10-16",
       "ultimos": [
         {
-          "data": "2026-12-07",
-          "semana": "2026-S50",
-          "resumo": "O Brent desceu para 92,94 dólares a 3 de Dezembro. Combustíveis levaram 1,16 mil milhões de dólares em divisas até Novembro.",
-          "direccao": "Manter margem para a taxa dos combustíveis ainda por votar."
-        },
-        {
           "data": "2026-12-17",
           "semana": "2026-S51",
           "resumo": "O Brent caiu para 84,77 dólares a 11 de Dezembro, o nível mais baixo desde Agosto. Os preços internos dependem ainda da votação da taxa dos combustíveis.",
@@ -447,6 +441,12 @@
           "data": "2026-12-20",
           "semana": "2026-S51",
           "resumo": "O Brent fechou a 83,17 dólares a 15 de Dezembro, o valor mais baixo em quatro meses. A taxa dos combustíveis continua por votar.",
+          "direccao": "Esperar a votação da taxa antes de rever preços de transporte e entregas."
+        },
+        {
+          "data": "2026-12-21",
+          "semana": "2026-S52",
+          "resumo": "O Brent subiu para 88,17 dólares a 17 de Dezembro, depois de 83,17 a 15 de Dezembro. A taxa dos combustíveis continua por votar.",
           "direccao": "Esperar a votação da taxa antes de rever preços de transporte e entregas."
         }
       ]
@@ -826,15 +826,9 @@
     },
     {
       "id": "fmi",
-      "nome": "Novo programa do FMI",
+      "nome": "FMI e novo programa",
       "desde": "2026-11-26",
       "ultimos": [
-        {
-          "data": "2026-12-15",
-          "semana": "2026-S51",
-          "resumo": "A missão do FMI em Maputo termina a 15 de Dezembro, e o acordo ao nível dos técnicos ainda não foi anunciado. O Governo esperava uma decisão na primeira quinzena de Dezembro.",
-          "direccao": "Contar com crédito caro até haver acordo."
-        },
         {
           "data": "2026-12-19",
           "semana": "2026-S51",
@@ -846,6 +840,12 @@
           "semana": "2026-S51",
           "resumo": "A missão terminou a 15 de Dezembro e a imprensa confirma que não houve acordo. Continuam as negociações.",
           "direccao": "Não contar com o programa para 2027 antes de haver comunicado."
+        },
+        {
+          "data": "2026-12-21",
+          "semana": "2026-S52",
+          "resumo": "A missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo. Não há data para nova missão e a meta do fim do ano está em dúvida.",
+          "direccao": "Evitar dívida em dólares sem cobertura enquanto o câmbio estiver em dúvida."
         }
       ]
     },
@@ -961,6 +961,32 @@
           "semana": "2026-S51",
           "resumo": "A cólera foi declarada em Ancuabe a 26 de Novembro, no meio de ataques que fizeram fugir quase 33 mil pessoas em 15 dias. O Governo prometeu cumprir o co-financiamento do Fundo Global em 2027 a 2029.",
           "direccao": "Ferver ou tratar a água e ir cedo à unidade sanitária com diarreia."
+        }
+      ]
+    },
+    {
+      "id": "dividas_estado",
+      "nome": "Dívida do Estado a fornecedores",
+      "desde": "2026-12-21",
+      "ultimos": [
+        {
+          "data": "2026-12-21",
+          "semana": "2026-S52",
+          "resumo": "O Governo deve cerca de 81,4 mil milhões de meticais a fornecedores e prevê pagar em cinco anos. A CTA voltou a protestar a 18 de Dezembro.",
+          "direccao": "Fornecedores devem registar facturas e contratar com prazos de pagamento escritos."
+        }
+      ]
+    },
+    {
+      "id": "saude_eua",
+      "nome": "Acordo de saúde com os EUA",
+      "desde": "2026-12-21",
+      "ultimos": [
+        {
+          "data": "2026-12-21",
+          "semana": "2026-S52",
+          "resumo": "A embaixada dos EUA anunciou um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030. Uma só fonte reporta o valor.",
+          "direccao": "ONGs e unidades de saúde devem acompanhar as regras de acesso aos fundos."
         }
       ]
     }
@@ -1152,16 +1178,16 @@
     "confirmada": 1,
     "parcial": 16,
     "nao_confirmada": 1,
-    "pendente": 86
+    "pendente": 89
   },
   "ultimas_licoes": [
-    "- 2026-12-12 (2026-S50): As pesquisas por data de notícias de Moçambique devolvem muito material antigo, e as listas diárias do allAfrica e do Club of Mozambique são o caminho mais rápido.",
     "- 2026-12-14 (2026-S51): As pesquisas por data trazem pouco material de 12 e 13 de Dezembro; o Observador e o O País deram a base datada.",
     "- 2026-12-15 (2026-S51): As pesquisas por data trazem pouco de 14 e 15 de Dezembro e vários artigos vêm sem ano, por isso só entram os que têm data clara.",
     "- 2026-12-16 (2026-S51): O Club of Mozambique continua a devolver erro 403 e as pesquisas não dão preços datados de milho e arroz nas capitais.",
     "- 2026-12-17 (2026-S51): O Brent de 11 de Dezembro vem de um agregador brasileiro, por isso convém confirmar com Reuters ou Trading Economics quando abrirem.",
     "- 2026-12-18 (2026-S51): As pesquisas por data exacta devolvem pouco; os relatórios da FEWS NET e da ONU dão mais base do que as notícias do dia.",
     "- 2026-12-19 (2026-S51): 2026-12-19: o Diário Económico e o O Económico deram base datada para o FMI e a inflação; as datas de divulgação do INE divergem entre jornais.",
-    "- 2026-12-20 (2026-S51): A lista diária da allAfrica deu títulos de 14 a 18 de Dezembro, mas o Club of Mozambique continua a devolver erro 403 e uma contagem de 72 mortos em Namuno não se confirmou, só 25."
+    "- 2026-12-20 (2026-S51): A lista diária da allAfrica deu títulos de 14 a 18 de Dezembro, mas o Club of Mozambique continua a devolver erro 403 e uma contagem de 72 mortos em Namuno não se confirmou, só 25.",
+    "- 2026-12-21 (2026-S52): O Club of Mozambique continua a devolver erro 403; a lista da allAfrica deu os títulos de 17 e 18 de Dezembro."
   ]
 }
