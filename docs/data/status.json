@@ -6,9 +6,9 @@
       "em": "2026-12-22T04:44:45.041Z"
     },
     "analise": {
-      "estado": "a trabalhar",
-      "msg": "A rever a análise e a memória",
-      "em": "2026-12-22T04:44:46.465Z"
+      "estado": "pronto",
+      "msg": "Análise e memória gravadas",
+      "em": "2026-12-22T04:44:47.952Z"
     },
     "design": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-22T04:44:47.952Z",
+      "agente": "analise",
+      "msg": "Análise e memória gravadas"
+    },
     {
       "em": "2026-12-22T04:44:46.465Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-12-18T03:03:50.535Z",
       "agente": "editor",
       "msg": "Direcção do Dia: O plano de 27 mil milhões contra o El Niño"
-    },
-    {
-      "em": "2026-12-18T03:03:41.809Z",
-      "agente": "editor",
-      "msg": "Textos e post do dia gravados"
     }
   ],
-  "actualizado": "2026-12-22T04:44:46.465Z",
+  "actualizado": "2026-12-22T04:44:47.952Z",
   "semana": "2026-S52",
   "dia": "2026-12-22",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
