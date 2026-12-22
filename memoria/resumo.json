@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-22",
   "indicadores": [
     {
       "id": "gasolina",
@@ -993,19 +993,6 @@
   ],
   "direccoes_a_verificar": [
     {
-      "id": "D29",
-      "data": "2026-11-02",
-      "semana": "2026-S45",
-      "publico": "Governo e parceiros",
-      "accao": "Fechar o financiamento do PAM para Janeiro antes de 15 de Dezembro",
-      "tema": "el_nino",
-      "horizonte": "trimestre",
-      "verificar_em": "2026-12-15",
-      "resultado": "pendente",
-      "nota": "Sem anúncio de financiamento do PAM para Janeiro até 18 de Dezembro.",
-      "verificada_em": "2026-12-20"
-    },
-    {
       "id": "D32",
       "data": "2026-11-03",
       "semana": "2026-S45",
@@ -1170,6 +1157,18 @@
       "tema": "julgamento_mondlane",
       "horizonte": "mes",
       "verificar_em": "2026-12-19",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D93",
+      "data": "2026-12-15",
+      "semana": "2026-S51",
+      "publico": "Famílias em zonas com cólera",
+      "accao": "Ferver ou tratar a água e ir cedo à unidade sanitária se houver diarreia",
+      "tema": "saude",
+      "horizonte": "semana",
+      "verificar_em": "2026-12-22",
       "resultado": "pendente",
       "nota": ""
     }
