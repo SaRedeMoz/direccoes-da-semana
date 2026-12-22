@@ -1,0 +1,248 @@
+{
+  "tipo": "dia",
+  "area": "Educação",
+  "tema": "Professores sem horas extra pagas: as aulas de 2027 estão em risco?",
+  "pergunta": "As aulas de 2027 arrancam sem greve de professores?",
+  "facto": {
+    "texto": "A 27 de Outubro, os ministérios da Educação e das Finanças comprometeram-se a pagar por fases as horas extraordinárias dos professores, em disputa desde 2023, e a reunir-se todos os meses. Não anunciaram o valor em dívida nem prazos. A 11 de Novembro, o ministro Edson Macuácua disse que em 2027 serão inspeccionadas 5250 escolas.",
+    "numeros": [
+      {
+        "valor": "5250",
+        "legenda": "escolas a inspeccionar em 2027"
+      },
+      {
+        "valor": "234",
+        "legenda": "inspectores activos"
+      },
+      {
+        "valor": "2023",
+        "legenda": "início da disputa das horas extra"
+      }
+    ],
+    "fonte": "AIM via AllAfrica (27 Out e 11 Nov 2026)"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "Dez 2024",
+      "texto": "Boicote a exames afecta cerca de 35 mil alunos",
+      "futuro": false
+    },
+    {
+      "data": "27 Out",
+      "texto": "Educação e Finanças prometem pagamento por fases",
+      "futuro": false
+    },
+    {
+      "data": "11 Nov",
+      "texto": "Ministro anuncia 5250 inspecções em 2027",
+      "futuro": false
+    },
+    {
+      "data": "26 Nov",
+      "texto": "Governo diz dever 81,4 mil milhões a fornecedores",
+      "futuro": false
+    },
+    {
+      "data": "31 Jan",
+      "texto": "Prazo para calendário de pagamento aparecer",
+      "futuro": true
+    },
+    {
+      "data": "Fev",
+      "texto": "Primeiras semanas de aulas de 2027",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "Dezembro de 2024",
+    "o_que_aconteceu": "Professores bloquearam exames por causa das horas extraordinárias em atraso e cerca de 35 mil alunos foram afectados.",
+    "licao": "Sem calendário de pagamento, a disputa chega às aulas e aos exames.",
+    "fonte": "AllAfrica, 24 Dez 2024"
+  },
+  "porque_importa": "Quando os professores param, quem perde são os alunos de escolas públicas, sobretudo no meio rural, onde não há alternativa privada. Cada semana sem aulas custa matéria que depois é difícil recuperar.",
+  "canal": {
+    "passos": [
+      "Horas extra por pagar",
+      "Professores protestam ou param",
+      "Aulas e exames perdidos",
+      "Alunos atrasam-se"
+    ],
+    "quem_sente": "Alunos de escolas públicas e as suas famílias"
+  },
+  "conta": {
+    "titulo": "Quantas escolas por inspector em 2027",
+    "pressupostos": "234 inspectores mantêm-se e as metas de 4880 escolas em 2026 e 5250 em 2027 são cumpridas.",
+    "barras": [
+      {
+        "rotulo": "Meta de 2026",
+        "valor": 20.9,
+        "texto": "21 escolas por inspector"
+      },
+      {
+        "rotulo": "Meta de 2027",
+        "valor": 22.4,
+        "texto": "22 escolas por inspector"
+      }
+    ],
+    "unidade": "escolas por inspector",
+    "conclusao": "Cada escola é inspeccionada uma vez em cerca de três anos; a inspecção sozinha não paga horas extra."
+  },
+  "cenarios": [
+    {
+      "nome": "Pagamento por fases arranca",
+      "tipo": "melhora",
+      "probabilidade": 25,
+      "porque_probabilidade": "Há compromisso formal e reuniões mensais, mas sem valores nem datas e com 81,4 mil milhões em atraso a fornecedores.",
+      "gatilho": "Finanças publica calendário e primeira tranche até 31 de Janeiro.",
+      "o_que_acontece": "O Estado paga primeiro as dívidas mais antigas, a associação aceita esperar e as aulas arrancam sem paragens.",
+      "numeros": "Valor em dívida ainda não anunciado",
+      "quando": "até Fevereiro de 2027",
+      "ganha": "Professores, alunos e escolas",
+      "perde": "Orçamento de outras despesas",
+      "se_acontecer": "Famílias matriculam sem receio e as escolas planeiam o ano completo."
+    },
+    {
+      "nome": "Tensão sem paralisação",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "A disputa dura desde 2023 sem rotura total; em 2024 houve boicote, mas não todos os anos.",
+      "gatilho": "Reuniões mensais continuam sem data de pagamento.",
+      "o_que_acontece": "Professores protestam em algumas escolas e o ministério negoceia caso a caso, sem parar o país.",
+      "numeros": "Paragens de poucos dias em escolas isoladas",
+      "quando": "Fevereiro a Abril de 2027",
+      "ganha": "Ninguém de forma clara",
+      "perde": "Alunos de escolas com protestos",
+      "se_acontecer": "Pais pedem às direcções plano de recuperação de aulas."
+    },
+    {
+      "nome": "Boicote e greves",
+      "tipo": "piora",
+      "probabilidade": 30,
+      "porque_probabilidade": "Em 2024 o boicote afectou cerca de 35 mil alunos e hoje não há calendário de pagamento.",
+      "gatilho": "A ANAPRO anuncia greve ou boicote a exames.",
+      "o_que_acontece": "Os professores param nas primeiras semanas de aulas e o ministério marca recuperações, como em casos anteriores.",
+      "numeros": "Referência de 2024: cerca de 35 mil alunos afectados",
+      "quando": "Fevereiro a Março de 2027",
+      "ganha": "Escolas privadas",
+      "perde": "Alunos do ensino público rural",
+      "se_acontecer": "Famílias que podem reforçam aulas em casa e pedem recuperação à escola."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Calendário de pagamento das horas extra publicado",
+      "limiar": "Datas e valores por fase até 31 de Janeiro",
+      "quando": "até 31 de Janeiro de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Reuniões mensais Educação e Finanças sem anúncio",
+      "limiar": "Duas reuniões seguidas sem datas",
+      "quando": "Janeiro de 2027",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Aviso de greve ou boicote da ANAPRO",
+      "limiar": "Qualquer data marcada para paragem",
+      "quando": "até 15 de Fevereiro de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Manuais escolares nas escolas",
+      "limiar": "Falta nas escolas após a segunda semana de aulas",
+      "quando": "Fevereiro de 2027",
+      "aponta_para": "piora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Professores",
+      "saldo": -1,
+      "porque": "horas extra por pagar desde 2023"
+    },
+    {
+      "grupo": "Classe baixa",
+      "saldo": -1,
+      "porque": "escola pública é a única opção"
+    },
+    {
+      "grupo": "Classe média",
+      "saldo": 0,
+      "porque": "pode pagar reforço ou colégio"
+    },
+    {
+      "grupo": "Governo",
+      "saldo": -1,
+      "porque": "dívida a professores e a fornecedores"
+    },
+    {
+      "grupo": "ONGs e parceiros",
+      "saldo": 1,
+      "porque": "espaço para apoiar manuais e recuperação"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Pais e encarregados",
+      "agora": "Perguntar na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais.",
+      "se_piorar": "Pedir à direcção plano de recuperação das aulas perdidas."
+    },
+    {
+      "publico": "Professores e associações",
+      "agora": "Pedir por escrito o calendário e o valor das horas extra em dívida.",
+      "se_piorar": "Avisar escolas e pais com antecedência antes de qualquer paragem."
+    },
+    {
+      "publico": "Direcções de escolas",
+      "agora": "Preparar um plano de aulas de recuperação e divulgar o calendário aos pais.",
+      "se_piorar": "Reorganizar horários e dar prioridade às classes de exame."
+    },
+    {
+      "publico": "Ministério e Finanças",
+      "agora": "Publicar valor em dívida e datas de pagamento por fase.",
+      "se_piorar": "Marcar provas especiais e recuperação de aulas sem esperar."
+    }
+  ],
+  "visao_contraria": "O compromisso conjunto de Educação e Finanças, com reuniões mensais, é mais forte do que promessas anteriores e pode evitar a rotura. O Governo também está a investir em manuais para 2027.",
+  "nao_sabemos": [
+    "O valor total em dívida aos professores e o calendário de pagamento não foram anunciados.",
+    "Não foi anunciada a quantidade de manuais a imprimir para 2027."
+  ],
+  "sinal": "Calendário de pagamento publicado até 31 de Janeiro de 2027.",
+  "confianca": "media",
+  "base_confianca": "Duas notícias da AIM via AllAfrica e um titular da AllAfrica de 2024; sem acesso ao texto de 2024 nem ao valor da dívida.",
+  "textos": {
+    "whatsapp": "*DIRECÇÃO DO DIA: EDUCAÇÃO*\nAs aulas de 2027 arrancam sem greve de professores?\n\n*O FACTO*\nA 27 de Outubro, os ministérios da Educação e das Finanças comprometeram-se a pagar por fases as horas extraordinárias que os professores reclamam desde 2023. Não anunciaram o valor em dívida nem datas de pagamento. A 11 de Novembro, o ministro Edson Macuácua disse que em 2027 serão inspeccionadas 5250 escolas, cerca de 35% do total.\n\n*O PRECEDENTE*\nEm Dezembro de 2024, professores bloquearam exames por causa das horas extra e cerca de 35 mil alunos foram afectados, segundo a AllAfrica.\n\n*A CONTA*\nO país tem 234 inspectores activos. Para chegar a 5250 escolas, cada um tem de visitar cerca de 22 num ano, contra 21 na meta de 2026, que é de 4880 escolas. Ao ritmo de 35% por ano, uma escola é inspeccionada uma vez em cerca de três anos. Pressuposto: os 234 inspectores mantêm-se e a meta é cumprida. A inspecção sozinha não paga salários nem horas extra.\n\n*TRÊS CENÁRIOS*\nPagamento por fases arranca, 25%. O Ministério das Finanças publica o calendário e a primeira tranche até ao fim de Janeiro. Ganham professores e alunos. Se acontecer, as aulas correm sem paragens.\nTensão sem paralisação, 45%. As reuniões mensais continuam, sem datas firmes, e há protestos locais. As aulas correm, com paragens pontuais.\nBoicote e greves, 30%. Sem calendário, a associação de professores avança com paragens nas primeiras semanas de aulas. Perdem alunos, sobretudo os de escolas públicas rurais.\n\n*O QUE FAZER*\nPais: perguntem na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais. Professores: peçam o calendário de pagamento por escrito. Direcções: preparem um plano para recuperar aulas.\n\n*O QUE VIGIAR*\nUm calendário de pagamento publicado até 31 de Janeiro aponta para melhora. Um aviso de greve da ANAPRO aponta para o pior cenário.\n\nPartilhem com quem tem filhos na escola.",
+    "instagram": "As aulas de 2027 arrancam sem greve? Os professores esperam desde 2023 pelas horas extra. Em 2024, um boicote afectou 35 mil alunos. Três cenários: pagamento por fases 25%, tensão 45%, greves 30%. Sinal: calendário de pagamento até 31 de Janeiro. #Educação #Moçambique",
+    "facebook": "Os professores esperam desde 2023 pelas horas extraordinárias. A 27 de Outubro, os ministérios da Educação e das Finanças prometeram pagar por fases e reunir todos os meses, mas não disseram quanto se deve nem quando se paga.\n\nIsto importa a quem tem filhos na escola. Em Dezembro de 2024, professores bloquearam exames e cerca de 35 mil alunos foram afectados, segundo a AllAfrica.\n\nO Governo anunciou também que quer inspeccionar 5250 escolas em 2027, cerca de 35% do total. Com 234 inspectores, cada um tem de visitar cerca de 22 escolas num ano. Uma escola é inspeccionada uma vez em cerca de três anos.\n\nTrês caminhos para o arranque das aulas. Em 25% dos casos, o pagamento por fases começa e as aulas correm sem paragens. Em 45%, há tensão e protestos locais, mas as aulas continuam. Em 30%, repete-se o boicote e há paragens nas primeiras semanas.\n\nO que fazer: perguntem na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais. Se houver paragem, peçam à direcção um plano para recuperar as aulas.\n\nA direcção principal: acompanhem se o Governo publica um calendário de pagamento até 31 de Janeiro. #Educação #Moçambique",
+    "linkedin": "Os professores moçambicanos reclamam desde 2023 o pagamento de horas extraordinárias. A 27 de Outubro, os ministérios da Educação e das Finanças comprometeram-se a pagar por fases e a reunir-se todos os meses, mas sem anunciar o valor em dívida nem prazos, segundo a AIM.\n\nO precedente pesa. Em Dezembro de 2024, um boicote de professores aos exames afectou cerca de 35 mil alunos, segundo a AllAfrica. Desde então, o Estado reconheceu perante o Parlamento que deve 81,4 mil milhões de meticais a fornecedores e propõe pagar em cinco anos, o que não augura rapidez nos pagamentos aos professores.\n\nO Governo apostou entretanto na fiscalização. A 11 de Novembro, o ministro Edson Macuácua anunciou 5250 escolas inspeccionadas em 2027, cerca de 35% do total, com 234 inspectores. A conta é simples: 22 escolas por inspector num ano, e cada escola vista uma vez em cerca de três anos.\n\nTrês cenários para o arranque das aulas. Pagamento faseado com calendário publicado até ao fim de Janeiro, 25%. Tensão sem paralisação, 45%. Boicote e greves nas primeiras semanas, 30%. A base da estimativa é o boicote de 2024 e a ausência de datas de pagamento.\n\nDirecção\nPais e escolas devem perguntar agora se há risco de paragem e quando chegam os manuais. Professores devem exigir o calendário por escrito. Se a ANAPRO anunciar greve, as direcções devem ter plano para recuperar aulas.\n\nA inspecção melhora a qualidade só se os professores estiverem na sala de aula. O sinal decisivo é o calendário de pagamento até 31 de Janeiro.\n\n#Educação #Moçambique"
+  },
+  "fontes": [
+    {
+      "fonte": "AIM via AllAfrica (inspecções 2027)",
+      "url": "https://allafrica.com/stories/202611120033.html",
+      "data": "2026-11-12"
+    },
+    {
+      "fonte": "AIM via AllAfrica (dívidas aos professores)",
+      "url": "https://allafrica.com/stories/202610270309.html",
+      "data": "2026-10-27"
+    },
+    {
+      "fonte": "AllAfrica (boicote a exames)",
+      "url": "https://allafrica.com/stories/202412240109.html",
+      "data": "2024-12-24"
+    },
+    {
+      "fonte": "Club of Mozambique (dívida a fornecedores)",
+      "url": "https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/",
+      "data": "2026-12-18"
+    }
+  ],
+  "data": "2026-12-22",
+  "dia_semana": "terca",
+  "semana": "2026-S52",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

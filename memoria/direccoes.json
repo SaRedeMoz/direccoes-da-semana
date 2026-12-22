@@ -1307,5 +1307,41 @@
     "verificar_em": "2027-01-21",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D108",
+    "data": "2026-12-22",
+    "semana": "2026-S52",
+    "publico": "Pais e encarregados de educação",
+    "accao": "Perguntar na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais.",
+    "tema": "educacao",
+    "horizonte": "mes",
+    "verificar_em": "2027-02-15",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D109",
+    "data": "2026-12-22",
+    "semana": "2026-S52",
+    "publico": "Professores e associações",
+    "accao": "Exigir por escrito o calendário de pagamento das horas extraordinárias.",
+    "tema": "educacao",
+    "horizonte": "mes",
+    "verificar_em": "2027-02-15",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D110",
+    "data": "2026-12-22",
+    "semana": "2026-S52",
+    "publico": "Direcções de escolas",
+    "accao": "Preparar plano para recuperar aulas se houver paragens nas primeiras semanas.",
+    "tema": "educacao",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

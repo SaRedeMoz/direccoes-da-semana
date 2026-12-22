@@ -68,14 +68,14 @@
   ],
   "processados": [],
   "sugestoes_semana": [],
-  "versao": 1,
+  "versao": 2,
   "proximo_n": 6,
   "lacunas": [
     "saúde: cólera",
-    "educação",
     "emprego",
     "SADC",
-    "preços de milho e arroz nas capitais"
+    "preços de milho e arroz nas capitais",
+    "calendário escolar de 2027"
   ],
   "fontes_consultadas": [
     {
@@ -95,6 +95,18 @@
       "fonte": "FMI",
       "url": "https://www.imf.org/en/Countries/MOZ",
       "data": "2026-12-21"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "AIM via AllAfrica",
+      "url": "https://allafrica.com/stories/202611120033.html",
+      "data": "2026-12-22"
+    },
+    {
+      "categoria": "regional",
+      "fonte": "SADC",
+      "url": "https://www.sadc.int",
+      "data": "2026-12-22"
     }
   ],
   "analise": {
@@ -343,7 +355,7 @@
     ],
     "sinal": "Anúncio de data para nova missão do FMI e o câmbio do metical ao dólar em Janeiro.",
     "sintese": "O FMI partiu de Maputo sem acordo, sem data de regresso, e o Governo contava ter o programa aprovado até ao fim do ano. O petróleo desceu e voltou a subir, e o Estado continua com 81,4 mil milhões de meticais em dívida a fornecedores. A seca anunciada e o acordo de saúde com os Estados Unidos completam o quadro da semana.",
-    "o_que_mudou_hoje": "A missão do FMI terminou sem acordo e o Brent subiu de novo para perto de 88 dólares.",
+    "o_que_mudou_hoje": "A taxa MIMO e o Brent mantêm-se como na véspera. Na educação, os ministérios da Educação e das Finanças ainda não anunciaram valores nem datas para pagar as horas extraordinárias dos professores, antes do arranque das aulas de 2027.",
     "canais": [
       {
         "choque": "Sem acordo com o FMI",
@@ -537,7 +549,9 @@
       "Brent de 17 de Dezembro (88,17 dólares) vem de um agregador; 18 de Dezembro varia entre 83,80 e 88,75",
       "Acordo de saúde dos EUA (1,83 mil milhões de dólares) vem só do comunicado da embaixada",
       "81,4 mil milhões de dívida a fornecedores: valor de 26 de Novembro",
-      "⚠️ Categorias de fontes não consultadas hoje: oficiais, precos",
+      "Categorias de fontes não consultadas hoje: oficiais, precos",
+      "A edição só cobre 3 dimensões do PESTAL (mínimo 4)",
+      "⚠️ Categorias de fontes não consultadas hoje: oficiais, precos, analise_independente",
       "⚠️ A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
     ],
     "duvidas": [],
@@ -610,13 +624,13 @@
     ]
   },
   "memoria_actualizada": {
-    "em": "2026-12-21",
-    "indicadores": 1,
-    "temas": 4,
+    "em": "2026-12-22",
+    "indicadores": 0,
+    "temas": 2,
     "direccoes": 3
   },
   "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: oficiais, precos",
+    "Categorias de fontes não consultadas hoje: oficiais, precos, analise_independente",
     "A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
   ],
   "incluir_itens": []

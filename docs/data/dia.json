@@ -1,307 +1,248 @@
 {
   "tipo": "dia",
-  "area": "Crédito, banca e câmbio",
-  "tema": "FMI sem acordo: o que pode acontecer ao metical",
-  "pergunta": "O FMI saiu sem acordo: o que acontece ao metical?",
+  "area": "Educação",
+  "tema": "Professores sem horas extra pagas: as aulas de 2027 estão em risco?",
+  "pergunta": "As aulas de 2027 arrancam sem greve de professores?",
   "facto": {
-    "texto": "A missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo para um novo programa. Não há data para nova missão nem para o Conselho de Administração. O Ministério das Finanças queria a aprovação até ao fim de 2026.",
+    "texto": "A 27 de Outubro, os ministérios da Educação e das Finanças comprometeram-se a pagar por fases as horas extraordinárias dos professores, em disputa desde 2023, e a reunir-se todos os meses. Não anunciaram o valor em dívida nem prazos. A 11 de Novembro, o ministro Edson Macuácua disse que em 2027 serão inspeccionadas 5250 escolas.",
     "numeros": [
       {
-        "valor": "15 Dez",
-        "legenda": "FMI parte sem acordo"
+        "valor": "5250",
+        "legenda": "escolas a inspeccionar em 2027"
       },
       {
-        "valor": "81,4 mil milhões",
-        "legenda": "MT devidos a fornecedores"
+        "valor": "234",
+        "legenda": "inspectores activos"
       },
       {
-        "valor": "9,25%",
-        "legenda": "taxa MIMO mantida"
+        "valor": "2023",
+        "legenda": "início da disputa das horas extra"
       }
     ],
-    "fonte": "Rio Times (18 Dez 2026); Banco de Moçambique via FinancialAfrik (2 Dez 2026); Club of Mozambique"
+    "fonte": "AIM via AllAfrica (27 Out e 11 Nov 2026)"
   },
   "linha_do_tempo": [
     {
-      "data": "23 Mar",
-      "texto": "Pagamento antecipado de 698 milhões de dólares ao FMI",
+      "data": "Dez 2024",
+      "texto": "Boicote a exames afecta cerca de 35 mil alunos",
       "futuro": false
     },
     {
-      "data": "30 Nov",
-      "texto": "Banco de Moçambique mantém a MIMO em 9,25%",
+      "data": "27 Out",
+      "texto": "Educação e Finanças prometem pagamento por fases",
       "futuro": false
     },
     {
-      "data": "2 Dez",
-      "texto": "Começa a missão do FMI em Maputo",
+      "data": "11 Nov",
+      "texto": "Ministro anuncia 5250 inspecções em 2027",
       "futuro": false
     },
     {
-      "data": "15 Dez",
-      "texto": "Missão parte sem acordo",
+      "data": "26 Nov",
+      "texto": "Governo diz dever 81,4 mil milhões a fornecedores",
       "futuro": false
     },
     {
-      "data": "Jan",
-      "texto": "Possível anúncio de nova missão",
+      "data": "31 Jan",
+      "texto": "Prazo para calendário de pagamento aparecer",
       "futuro": true
     },
     {
-      "data": "Abr",
-      "texto": "Limite do cenário de acordo técnico",
+      "data": "Fev",
+      "texto": "Primeiras semanas de aulas de 2027",
       "futuro": true
     }
   ],
   "precedente": {
-    "quando": "2016",
-    "o_que_aconteceu": "O FMI suspendeu o apoio a Moçambique por causa das dívidas ocultas. Sem programa nem crédito externo, o metical perdeu mais de metade do valor face ao dólar nesse ano.",
-    "licao": "Sem âncora externa, o câmbio pode ceder depressa, mas as reservas de hoje são maiores.",
-    "fonte": "FMI e Banco de Moçambique, a confirmar pelo aprovador"
+    "quando": "Dezembro de 2024",
+    "o_que_aconteceu": "Professores bloquearam exames por causa das horas extraordinárias em atraso e cerca de 35 mil alunos foram afectados.",
+    "licao": "Sem calendário de pagamento, a disputa chega às aulas e aos exames.",
+    "fonte": "AllAfrica, 24 Dez 2024"
   },
-  "porque_importa": "Sem programa, o crédito externo fica mais difícil e as divisas continuam escassas. Em Março, o Estado gastou 698 milhões de dólares das reservas no pagamento ao FMI, e as reservas caíram 18%. Isso encarece o que as famílias e as empresas importam.",
+  "porque_importa": "Quando os professores param, quem perde são os alunos de escolas públicas, sobretudo no meio rural, onde não há alternativa privada. Cada semana sem aulas custa matéria que depois é difícil recuperar.",
   "canal": {
     "passos": [
-      "Sem acordo com o FMI",
-      "Entram menos dólares",
-      "Metical sob pressão",
-      "Importados mais caros",
-      "Preços sobem nas lojas"
+      "Horas extra por pagar",
+      "Professores protestam ou param",
+      "Aulas e exames perdidos",
+      "Alunos atrasam-se"
     ],
-    "quem_sente": "Famílias urbanas e importadores"
+    "quem_sente": "Alunos de escolas públicas e as suas famílias"
   },
   "conta": {
-    "titulo": "Importação de peças de 10 000 dólares",
-    "pressupostos": "Compra trimestral de 10 000 dólares; câmbios de exemplo de 64, 70 e 76 meticais por dólar.",
+    "titulo": "Quantas escolas por inspector em 2027",
+    "pressupostos": "234 inspectores mantêm-se e as metas de 4880 escolas em 2026 e 5250 em 2027 são cumpridas.",
     "barras": [
       {
-        "rotulo": "A 64 por dólar",
-        "valor": 640000,
-        "texto": "640 000 MT"
+        "rotulo": "Meta de 2026",
+        "valor": 20.9,
+        "texto": "21 escolas por inspector"
       },
       {
-        "rotulo": "A 70 por dólar",
-        "valor": 700000,
-        "texto": "700 000 MT"
-      },
-      {
-        "rotulo": "A 76 por dólar",
-        "valor": 760000,
-        "texto": "760 000 MT"
+        "rotulo": "Meta de 2027",
+        "valor": 22.4,
+        "texto": "22 escolas por inspector"
       }
     ],
-    "unidade": "MT por trimestre",
-    "conclusao": "Num ajuste para 76 por dólar, a mesma encomenda custa mais 120 000 meticais."
+    "unidade": "escolas por inspector",
+    "conclusao": "Cada escola é inspeccionada uma vez em cerca de três anos; a inspecção sozinha não paga horas extra."
   },
   "cenarios": [
     {
-      "nome": "Acordo no primeiro trimestre",
+      "nome": "Pagamento por fases arranca",
       "tipo": "melhora",
       "probabilidade": 25,
-      "porque_probabilidade": "As conversas continuam abertas, mas a missão acabou sem acordo e sem data; pesa a distância até Abril.",
-      "gatilho": "Anúncio oficial de nova missão do FMI antes de 31 de Janeiro",
-      "o_que_acontece": "O acordo técnico dá sinal aos credores, entram divisas e o câmbio fica estável.",
-      "numeros": "Metical entre 64 e 66 por dólar",
-      "quando": "até Abril de 2027",
-      "ganha": "Importadores e crédito às PMEs",
-      "perde": "Exportadores, com metical firme",
-      "se_acontecer": "Retomar encomendas e negociar crédito com prazos mais longos."
+      "porque_probabilidade": "Há compromisso formal e reuniões mensais, mas sem valores nem datas e com 81,4 mil milhões em atraso a fornecedores.",
+      "gatilho": "Finanças publica calendário e primeira tranche até 31 de Janeiro.",
+      "o_que_acontece": "O Estado paga primeiro as dívidas mais antigas, a associação aceita esperar e as aulas arrancam sem paragens.",
+      "numeros": "Valor em dívida ainda não anunciado",
+      "quando": "até Fevereiro de 2027",
+      "ganha": "Professores, alunos e escolas",
+      "perde": "Orçamento de outras despesas",
+      "se_acontecer": "Famílias matriculam sem receio e as escolas planeiam o ano completo."
     },
     {
-      "nome": "Conversas sem data",
+      "nome": "Tensão sem paralisação",
       "tipo": "fica_igual",
       "probabilidade": 45,
-      "porque_probabilidade": "Sem data marcada e com o prazo do fim do ano falhado, o arrastar das conversas é o mais provável.",
-      "gatilho": "Nenhum anúncio de missão até 31 de Janeiro",
-      "o_que_acontece": "O Banco de Moçambique gere as divisas pouco a pouco; o metical cede devagar e as filas por dólares mantêm-se.",
-      "numeros": "Metical entre 64 e 68 por dólar",
-      "quando": "até Março de 2027",
-      "ganha": "Quem tem dólares ou exporta",
-      "perde": "PMEs importadoras",
-      "se_acontecer": "Manter preços com margem cambial e encomendas escalonadas."
+      "porque_probabilidade": "A disputa dura desde 2023 sem rotura total; em 2024 houve boicote, mas não todos os anos.",
+      "gatilho": "Reuniões mensais continuam sem data de pagamento.",
+      "o_que_acontece": "Professores protestam em algumas escolas e o ministério negoceia caso a caso, sem parar o país.",
+      "numeros": "Paragens de poucos dias em escolas isoladas",
+      "quando": "Fevereiro a Abril de 2027",
+      "ganha": "Ninguém de forma clara",
+      "perde": "Alunos de escolas com protestos",
+      "se_acontecer": "Pais pedem às direcções plano de recuperação de aulas."
     },
     {
-      "nome": "Ajuste brusco do metical",
+      "nome": "Boicote e greves",
       "tipo": "piora",
       "probabilidade": 30,
-      "porque_probabilidade": "O precedente de 2016 mostra a rapidez da queda; hoje as reservas, de 3.486 milhões de dólares, amortecem.",
-      "gatilho": "Câmbio paralelo mais de 10% acima do oficial",
-      "o_que_acontece": "A falta de dólares força desvalorização; importados, transporte e comida encarecem em cadeia.",
-      "numeros": "Metical entre 70 e 76 por dólar",
-      "quando": "até Junho de 2027",
-      "ganha": "Exportadores e quem recebe em dólares",
-      "perde": "Famílias e importadores",
-      "se_acontecer": "Cortar compras a prestações, comprar básicos cedo e rever preços a clientes."
+      "porque_probabilidade": "Em 2024 o boicote afectou cerca de 35 mil alunos e hoje não há calendário de pagamento.",
+      "gatilho": "A ANAPRO anuncia greve ou boicote a exames.",
+      "o_que_acontece": "Os professores param nas primeiras semanas de aulas e o ministério marca recuperações, como em casos anteriores.",
+      "numeros": "Referência de 2024: cerca de 35 mil alunos afectados",
+      "quando": "Fevereiro a Março de 2027",
+      "ganha": "Escolas privadas",
+      "perde": "Alunos do ensino público rural",
+      "se_acontecer": "Famílias que podem reforçam aulas em casa e pedem recuperação à escola."
     }
   ],
   "sinais": [
     {
-      "o_que": "Data de nova missão do FMI",
-      "limiar": "Anúncio antes de 31 de Janeiro",
-      "quando": "Janeiro de 2027",
+      "o_que": "Calendário de pagamento das horas extra publicado",
+      "limiar": "Datas e valores por fase até 31 de Janeiro",
+      "quando": "até 31 de Janeiro de 2027",
       "aponta_para": "melhora"
     },
     {
-      "o_que": "Câmbio oficial do Banco de Moçambique",
-      "limiar": "Acima de 68 meticais por dólar",
-      "quando": "até Março de 2027",
-      "aponta_para": "piora"
-    },
-    {
-      "o_que": "Reservas internacionais",
-      "limiar": "Abaixo de 3.000 milhões de dólares",
-      "quando": "até Março de 2027",
-      "aponta_para": "piora"
-    },
-    {
-      "o_que": "Câmbio oficial estável",
-      "limiar": "Entre 64 e 66 meticais por dólar",
+      "o_que": "Reuniões mensais Educação e Finanças sem anúncio",
+      "limiar": "Duas reuniões seguidas sem datas",
       "quando": "Janeiro de 2027",
       "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Aviso de greve ou boicote da ANAPRO",
+      "limiar": "Qualquer data marcada para paragem",
+      "quando": "até 15 de Fevereiro de 2027",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Manuais escolares nas escolas",
+      "limiar": "Falta nas escolas após a segunda semana de aulas",
+      "quando": "Fevereiro de 2027",
+      "aponta_para": "piora"
     }
   ],
   "afectados": [
     {
-      "grupo": "Famílias de classe baixa",
+      "grupo": "Professores",
       "saldo": -1,
-      "porque": "importados e comida mais caros"
+      "porque": "horas extra por pagar desde 2023"
+    },
+    {
+      "grupo": "Classe baixa",
+      "saldo": -1,
+      "porque": "escola pública é a única opção"
     },
     {
       "grupo": "Classe média",
+      "saldo": 0,
+      "porque": "pode pagar reforço ou colégio"
+    },
+    {
+      "grupo": "Governo",
       "saldo": -1,
-      "porque": "prestações e bens importados"
+      "porque": "dívida a professores e a fornecedores"
     },
     {
-      "grupo": "PMEs importadoras",
-      "saldo": -2,
-      "porque": "dólares escassos e caros"
-    },
-    {
-      "grupo": "Fornecedores do Estado",
-      "saldo": -2,
-      "porque": "dívida de 81,4 mil milhões"
-    },
-    {
-      "grupo": "Exportadores",
+      "grupo": "ONGs e parceiros",
       "saldo": 1,
-      "porque": "metical mais fraco paga mais"
+      "porque": "espaço para apoiar manuais e recuperação"
     }
   ],
   "direccao": [
     {
-      "publico": "Importadores e PMEs",
-      "agora": "Fixar preços em meticais com margem cambial e escalonar encomendas.",
-      "se_piorar": "Rever preços e comprar só o essencial."
+      "publico": "Pais e encarregados",
+      "agora": "Perguntar na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais.",
+      "se_piorar": "Pedir à direcção plano de recuperação das aulas perdidas."
     },
     {
-      "publico": "Famílias",
-      "agora": "Evitar prestações novas e guardar reserva de milho.",
-      "se_piorar": "Comprar básicos cedo, antes da subida."
+      "publico": "Professores e associações",
+      "agora": "Pedir por escrito o calendário e o valor das horas extra em dívida.",
+      "se_piorar": "Avisar escolas e pais com antecedência antes de qualquer paragem."
     },
     {
-      "publico": "Fornecedores do Estado",
-      "agora": "Registar facturas e exigir prazo de pagamento escrito.",
-      "se_piorar": "Limitar entregas a crédito ao Estado."
+      "publico": "Direcções de escolas",
+      "agora": "Preparar um plano de aulas de recuperação e divulgar o calendário aos pais.",
+      "se_piorar": "Reorganizar horários e dar prioridade às classes de exame."
     },
     {
-      "publico": "Agricultores",
-      "agora": "Comprar insumos já, em meticais.",
-      "se_piorar": "Priorizar sementes e adubo essenciais."
+      "publico": "Ministério e Finanças",
+      "agora": "Publicar valor em dívida e datas de pagamento por fase.",
+      "se_piorar": "Marcar provas especiais e recuperação de aulas sem esperar."
     }
   ],
-  "visao_contraria": "O Governo pode segurar o câmbio sem o FMI, com as reservas de 3.486 milhões de dólares, e o Brent mais baixo alivia a factura de combustíveis. Esta leitura pesa, mas as reservas já caíram 18% em Março.",
+  "visao_contraria": "O compromisso conjunto de Educação e Finanças, com reuniões mensais, é mais forte do que promessas anteriores e pode evitar a rotura. O Governo também está a investir em manuais para 2027.",
   "nao_sabemos": [
-    "Se o FMI exige uma desvalorização do metical, algo que o Fundo não confirmou.",
-    "Quando haverá nova missão e reunião do Conselho de Administração.",
-    "O valor actual das reservas internacionais de Dezembro."
+    "O valor total em dívida aos professores e o calendário de pagamento não foram anunciados.",
+    "Não foi anunciada a quantidade de manuais a imprimir para 2027."
   ],
-  "sinal": "Anúncio da data de nova missão do FMI antes de 31 de Janeiro.",
+  "sinal": "Calendário de pagamento publicado até 31 de Janeiro de 2027.",
   "confianca": "media",
-  "base_confianca": "Missão e dívida confirmadas por imprensa, mas o relato do FMI vem de fonte secundária e o precedente de 2016 não foi verificado em fonte primária.",
+  "base_confianca": "Duas notícias da AIM via AllAfrica e um titular da AllAfrica de 2024; sem acesso ao texto de 2024 nem ao valor da dívida.",
   "textos": {
-    "whatsapp": "*DIRECÇÃO DO DIA: O FMI SAIU SEM ACORDO. E O METICAL?*\n\nO FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa, depois de duas semanas de missão. Não há data para voltar. O Governo queria o programa aprovado até ao fim do ano.\n\n*PORQUE IMPORTA*\nSem programa, o crédito externo fica mais difícil e as divisas continuam escassas. Em Março, Moçambique pagou antecipadamente 698 milhões de dólares ao FMI e as reservas caíram 18%, para 3.486 milhões de dólares. A inflação anual está em 6,4% e a taxa MIMO em 9,25%.\n\n*TRÊS CENÁRIOS*\n*Acordo no primeiro trimestre, 25%.* Nova missão marcada e acordo técnico antes de Abril. O metical fica entre 64 e 66 por dólar.\n*Conversa sem data, 45%.* O metical anda entre 64 e 68 por dólar até Março e as divisas continuam escassas.\n*Ajuste brusco, 30%.* A falta de dólares força uma desvalorização para 70 a 76 por dólar até Junho de 2027.\n\n*A CONTA*\nUma loja importa peças de 10 000 dólares por trimestre. A 64 meticais por dólar paga 640 000 meticais. A 70, paga 700 000. A 76, paga 760 000, mais 120 000 do que hoje. São valores de exemplo, para mostrar a ordem de grandeza.\n\n*A OUTRA VISÃO*\nHá quem diga que o Governo pode aguentar o câmbio sem o FMI. Mas as reservas já caíram e o Estado deve 81,4 mil milhões de meticais a fornecedores.\n\n*DIRECÇÃO*\nImportadores: fixem preços em meticais com margem para o câmbio. Famílias: adiem compras a prestações e guardem reserva de milho. Fornecedores do Estado: exijam prazo escrito de pagamento.\n\nSinal a seguir: a data de uma nova missão do FMI. Partilhe com quem importa ou vende ao Estado.",
-    "instagram": "FMI sai sem acordo e sem data para voltar. Se faltarem dólares, o metical pode passar de 64 para 70 a 76 por dólar até Junho. Uma importação de 10 000 dólares custaria mais 120 000 meticais. Direcção: preços com margem cambial e menos prestações. #Moçambique #FMI",
-    "facebook": "O FMI saiu de Maputo a 15 de Dezembro sem acordo, e ninguém sabe quando volta. O que isso quer dizer para si?\n\nO programa serviria para dar confiança a quem empresta dinheiro a Moçambique. Sem ele, os dólares continuam poucos. Quando faltam dólares, o que vem de fora pode ficar mais caro: peças, medicamentos, alguns alimentos.\n\nVemos três caminhos. Com 25% de probabilidade, o acordo chega até Abril e o metical fica perto de 64 a 66 por dólar. Com 45%, as conversas arrastam-se e o metical anda entre 64 e 68. Com 30%, falta de dólares obriga a um ajuste forte, para 70 a 76 por dólar, até Junho.\n\nUm exemplo: uma loja que importa peças de 10 000 dólares por trimestre paga hoje cerca de 640 000 meticais. A 76 por dólar pagaria 760 000. É um valor de exemplo.\n\nHá quem ache que o Governo aguenta o câmbio sozinho. As reservas, porém, já caíram 18% em Março.\n\nDirecção: fixe preços com margem para o câmbio, adie compras a prestações e guarde reserva de milho. O sinal a seguir é a data de uma nova missão do FMI.\n\n#Moçambique #FMI",
-    "linkedin": "O FMI saiu de Maputo a 15 de Dezembro sem acordo para um novo programa. A missão durou de 2 a 15 de Dezembro, não há data para nova missão e a meta de aprovação até ao fim do ano está em dúvida.\n\nPorque importa: sem programa, o crédito externo fica mais difícil e as divisas continuam escassas. Em Março, o Estado pagou antecipadamente 698 milhões de dólares ao FMI e as reservas caíram 18%, para 3.486 milhões de dólares. O Estado deve ainda cerca de 81,4 mil milhões de meticais a fornecedores.\n\nCenários. Acordo técnico antes de Abril, 25%: o metical fica entre 64 e 66 por dólar. Conversas sem data, 45%: o metical anda entre 64 e 68 até Março. Ajuste brusco, 30%: a falta de dólares força 70 a 76 por dólar até Junho de 2027. Em 2016, depois de o FMI suspender o apoio por causa das dívidas ocultas, o metical perdeu mais de metade do valor face ao dólar. É o precedente que pesa na probabilidade do cenário mau, embora hoje as reservas sejam maiores e a causa seja outra.\n\nA conta. Uma importadora que paga 10 000 dólares por trimestre gasta 640 000 meticais a 64. A 76, gasta 760 000, mais 120 000. São valores de exemplo.\n\nA outra visão: o Governo pode segurar o câmbio sem o FMI, com as reservas que tem.\n\nDirecção\nImportadores: preços em meticais com margem cambial e encomendas escalonadas. Fornecedores do Estado: prazo escrito de pagamento. Famílias: evitar prestações novas até haver data para o FMI.\n\nConclusão: o sinal decisivo é a marcação de uma nova missão. Sem ela, planeie 2027 com câmbio incerto.\n\n#Moçambique #FMI #Economia"
+    "whatsapp": "*DIRECÇÃO DO DIA: EDUCAÇÃO*\nAs aulas de 2027 arrancam sem greve de professores?\n\n*O FACTO*\nA 27 de Outubro, os ministérios da Educação e das Finanças comprometeram-se a pagar por fases as horas extraordinárias que os professores reclamam desde 2023. Não anunciaram o valor em dívida nem datas de pagamento. A 11 de Novembro, o ministro Edson Macuácua disse que em 2027 serão inspeccionadas 5250 escolas, cerca de 35% do total.\n\n*O PRECEDENTE*\nEm Dezembro de 2024, professores bloquearam exames por causa das horas extra e cerca de 35 mil alunos foram afectados, segundo a AllAfrica.\n\n*A CONTA*\nO país tem 234 inspectores activos. Para chegar a 5250 escolas, cada um tem de visitar cerca de 22 num ano, contra 21 na meta de 2026, que é de 4880 escolas. Ao ritmo de 35% por ano, uma escola é inspeccionada uma vez em cerca de três anos. Pressuposto: os 234 inspectores mantêm-se e a meta é cumprida. A inspecção sozinha não paga salários nem horas extra.\n\n*TRÊS CENÁRIOS*\nPagamento por fases arranca, 25%. O Ministério das Finanças publica o calendário e a primeira tranche até ao fim de Janeiro. Ganham professores e alunos. Se acontecer, as aulas correm sem paragens.\nTensão sem paralisação, 45%. As reuniões mensais continuam, sem datas firmes, e há protestos locais. As aulas correm, com paragens pontuais.\nBoicote e greves, 30%. Sem calendário, a associação de professores avança com paragens nas primeiras semanas de aulas. Perdem alunos, sobretudo os de escolas públicas rurais.\n\n*O QUE FAZER*\nPais: perguntem na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais. Professores: peçam o calendário de pagamento por escrito. Direcções: preparem um plano para recuperar aulas.\n\n*O QUE VIGIAR*\nUm calendário de pagamento publicado até 31 de Janeiro aponta para melhora. Um aviso de greve da ANAPRO aponta para o pior cenário.\n\nPartilhem com quem tem filhos na escola.",
+    "instagram": "As aulas de 2027 arrancam sem greve? Os professores esperam desde 2023 pelas horas extra. Em 2024, um boicote afectou 35 mil alunos. Três cenários: pagamento por fases 25%, tensão 45%, greves 30%. Sinal: calendário de pagamento até 31 de Janeiro. #Educação #Moçambique",
+    "facebook": "Os professores esperam desde 2023 pelas horas extraordinárias. A 27 de Outubro, os ministérios da Educação e das Finanças prometeram pagar por fases e reunir todos os meses, mas não disseram quanto se deve nem quando se paga.\n\nIsto importa a quem tem filhos na escola. Em Dezembro de 2024, professores bloquearam exames e cerca de 35 mil alunos foram afectados, segundo a AllAfrica.\n\nO Governo anunciou também que quer inspeccionar 5250 escolas em 2027, cerca de 35% do total. Com 234 inspectores, cada um tem de visitar cerca de 22 escolas num ano. Uma escola é inspeccionada uma vez em cerca de três anos.\n\nTrês caminhos para o arranque das aulas. Em 25% dos casos, o pagamento por fases começa e as aulas correm sem paragens. Em 45%, há tensão e protestos locais, mas as aulas continuam. Em 30%, repete-se o boicote e há paragens nas primeiras semanas.\n\nO que fazer: perguntem na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais. Se houver paragem, peçam à direcção um plano para recuperar as aulas.\n\nA direcção principal: acompanhem se o Governo publica um calendário de pagamento até 31 de Janeiro. #Educação #Moçambique",
+    "linkedin": "Os professores moçambicanos reclamam desde 2023 o pagamento de horas extraordinárias. A 27 de Outubro, os ministérios da Educação e das Finanças comprometeram-se a pagar por fases e a reunir-se todos os meses, mas sem anunciar o valor em dívida nem prazos, segundo a AIM.\n\nO precedente pesa. Em Dezembro de 2024, um boicote de professores aos exames afectou cerca de 35 mil alunos, segundo a AllAfrica. Desde então, o Estado reconheceu perante o Parlamento que deve 81,4 mil milhões de meticais a fornecedores e propõe pagar em cinco anos, o que não augura rapidez nos pagamentos aos professores.\n\nO Governo apostou entretanto na fiscalização. A 11 de Novembro, o ministro Edson Macuácua anunciou 5250 escolas inspeccionadas em 2027, cerca de 35% do total, com 234 inspectores. A conta é simples: 22 escolas por inspector num ano, e cada escola vista uma vez em cerca de três anos.\n\nTrês cenários para o arranque das aulas. Pagamento faseado com calendário publicado até ao fim de Janeiro, 25%. Tensão sem paralisação, 45%. Boicote e greves nas primeiras semanas, 30%. A base da estimativa é o boicote de 2024 e a ausência de datas de pagamento.\n\nDirecção\nPais e escolas devem perguntar agora se há risco de paragem e quando chegam os manuais. Professores devem exigir o calendário por escrito. Se a ANAPRO anunciar greve, as direcções devem ter plano para recuperar aulas.\n\nA inspecção melhora a qualidade só se os professores estiverem na sala de aula. O sinal decisivo é o calendário de pagamento até 31 de Janeiro.\n\n#Educação #Moçambique"
   },
   "fontes": [
     {
-      "fonte": "Rio Times, FMI parte de Maputo sem acordo",
-      "url": "https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique",
-      "data": "2026-12-18"
+      "fonte": "AIM via AllAfrica (inspecções 2027)",
+      "url": "https://allafrica.com/stories/202611120033.html",
+      "data": "2026-11-12"
     },
     {
-      "fonte": "RTP, reservas caíram 18% após pagamento ao FMI",
-      "url": "https://www.rtp.pt/noticias/economia/reservas-internacionais-de-mocambique-cairam-18-num-mes-apos-pagamento-ao-fmi_n1740729",
-      "data": "2026-04-09"
+      "fonte": "AIM via AllAfrica (dívidas aos professores)",
+      "url": "https://allafrica.com/stories/202610270309.html",
+      "data": "2026-10-27"
     },
     {
-      "fonte": "Banco de Moçambique via FinancialAfrik, MIMO a 9,25%",
-      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
-      "data": "2026-12-02"
+      "fonte": "AllAfrica (boicote a exames)",
+      "url": "https://allafrica.com/stories/202412240109.html",
+      "data": "2024-12-24"
     },
     {
-      "fonte": "Club of Mozambique, dívida a fornecedores",
+      "fonte": "Club of Mozambique (dívida a fornecedores)",
       "url": "https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/",
-      "data": "2026-11-26"
+      "data": "2026-12-18"
     }
   ],
-  "data": "2026-12-21",
-  "dia_semana": "segunda",
+  "data": "2026-12-22",
+  "dia_semana": "terca",
   "semana": "2026-S52",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1797822178264
-  }
+  "falhas": []
 }

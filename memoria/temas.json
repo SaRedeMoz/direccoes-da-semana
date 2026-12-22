@@ -964,5 +964,33 @@
         "direccao": "ONGs e unidades de saúde devem acompanhar as regras de acesso aos fundos."
       }
     ]
+  },
+  {
+    "id": "educacao",
+    "nome": "Educação e professores",
+    "estado": "activo",
+    "inicio": "2026-12-22",
+    "historial": [
+      {
+        "data": "2026-12-22",
+        "semana": "2026-S52",
+        "resumo": "Os ministérios da Educação e das Finanças prometeram a 27 de Outubro pagar por fases as horas extraordinárias dos professores, sem valores nem datas. O ministério prevê inspeccionar 5250 escolas em 2027.",
+        "direccao": "Pais e escolas devem acompanhar o calendário de pagamento e a chegada dos manuais antes do arranque das aulas."
+      }
+    ]
+  },
+  {
+    "id": "fmi_cambio",
+    "nome": "FMI e metical",
+    "estado": "activo",
+    "inicio": "2026-12-22",
+    "historial": [
+      {
+        "data": "2026-12-22",
+        "semana": "2026-S52",
+        "resumo": "A missão do FMI partiu a 15 de Dezembro sem acordo e sem data para voltar. A taxa MIMO está em 9,25%.",
+        "direccao": "Fixar o orçamento de Janeiro antes de assumir dívida nova."
+      }
+    ]
   }
 ]
