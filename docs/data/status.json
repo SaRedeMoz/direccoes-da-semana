@@ -16,9 +16,9 @@
       "em": "2026-12-22T04:44:49.307Z"
     },
     "editor": {
-      "estado": "a trabalhar",
-      "msg": "A preparar o post do dia",
-      "em": "2026-12-22T04:45:26.142Z"
+      "estado": "pronto",
+      "msg": "Edição e post do dia prontos",
+      "em": "2026-12-22T04:45:30.638Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-22T04:45:30.638Z",
+      "agente": "editor",
+      "msg": "Edição e post do dia prontos"
+    },
     {
       "em": "2026-12-22T04:45:26.142Z",
       "agente": "editor",
@@ -221,14 +226,9 @@
       "em": "2026-12-19T02:57:40.971Z",
       "agente": "fontes",
       "msg": "A começar a pesquisa do dia…"
-    },
-    {
-      "em": "2026-12-18T03:04:59.767Z",
-      "agente": "aprovacao",
-      "msg": "Post do dia à espera da sua aprovação"
     }
   ],
-  "actualizado": "2026-12-22T04:45:26.142Z",
+  "actualizado": "2026-12-22T04:45:30.638Z",
   "semana": "2026-S52",
   "dia": "2026-12-22",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
