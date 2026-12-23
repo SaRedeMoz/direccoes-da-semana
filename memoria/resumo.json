@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-22",
+  "actualizado": "2026-12-23",
   "indicadores": [
     {
       "id": "gasolina",
@@ -1019,42 +1019,6 @@
   ],
   "direccoes_a_verificar": [
     {
-      "id": "D32",
-      "data": "2026-11-03",
-      "semana": "2026-S45",
-      "publico": "PMEs",
-      "accao": "Perguntar na administração do distrito como se pede o FDEL e preparar os documentos antes da aprovação.",
-      "tema": "orcamento_2027",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-15",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
-      "id": "D35",
-      "data": "2026-11-04",
-      "semana": "2026-S45",
-      "publico": "Famílias de classe média e baixa",
-      "accao": "Adiar dívida nova com prime rate de 15,50% e separar o aumento provável do transporte",
-      "tema": "inflacao_precos",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-04",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
-      "id": "D38",
-      "data": "2026-11-05",
-      "semana": "2026-S45",
-      "publico": "Famílias de baixa renda",
-      "accao": "Reservar cerca de 220 meticais por mês por pessoa que viaja duas vezes por dia no chapa e cortar noutro gasto fixo.",
-      "tema": "combustivel",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-05",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
       "id": "D39",
       "data": "2026-11-06",
       "semana": "2026-S45",
@@ -1183,6 +1147,42 @@
       "tema": "julgamento_mondlane",
       "horizonte": "mes",
       "verificar_em": "2026-12-19",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D69",
+      "data": "2026-11-23",
+      "semana": "2026-S48",
+      "publico": "PMEs",
+      "accao": "Preparar propostas para contratos públicos de 2027 antes da aprovação do Orçamento.",
+      "tema": "orcamento_2027",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-23",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D73",
+      "data": "2026-11-25",
+      "semana": "2026-S48",
+      "publico": "Famílias",
+      "accao": "Comprar milho e arroz aos poucos e comparar mercados antes das compras de fim de ano.",
+      "tema": "inflacao_precos",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-23",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D74",
+      "data": "2026-11-25",
+      "semana": "2026-S48",
+      "publico": "Pequenos agricultores",
+      "accao": "Comprar adubo e sementes cedo e juntar-se a vizinhos para baixar o custo.",
+      "tema": "inflacao_precos",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-23",
       "resultado": "pendente",
       "nota": ""
     },
