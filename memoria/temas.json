@@ -444,6 +444,12 @@
         "semana": "2026-S51",
         "resumo": "A inflação homóloga subiu para 6,40% em Novembro, contra 6,32% em Outubro. Transportes e alimentação explicam quase 73% da subida desde Janeiro.",
         "direccao": "Ver preços de comida e transporte antes de assumir dívida nova."
+      },
+      {
+        "data": "2026-12-23",
+        "semana": "2026-S52",
+        "resumo": "A inflação homóloga de Novembro foi de 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula, contra 6,4% no país. Couve, alface, tomate e coco lideraram as subidas do mês.",
+        "direccao": "Comparar preços de hortícolas em dois mercados antes das compras de fim de ano."
       }
     ]
   },
@@ -934,6 +940,12 @@
         "semana": "2026-S51",
         "resumo": "A cólera foi declarada em Ancuabe a 26 de Novembro, no meio de ataques que fizeram fugir quase 33 mil pessoas em 15 dias. O Governo prometeu cumprir o co-financiamento do Fundo Global em 2027 a 2029.",
         "direccao": "Ferver ou tratar a água e ir cedo à unidade sanitária com diarreia."
+      },
+      {
+        "data": "2026-12-23",
+        "semana": "2026-S52",
+        "resumo": "O distrito de Monapo, em Nampula, regista 224 casos de cólera e um óbito desde 20 de Novembro, com 10 casos novos em 24 horas. O UNICEF e o Governo reforçam a água, o cloro e o saneamento.",
+        "direccao": "Ferver ou tratar a água e ir cedo à unidade sanitária se houver diarreia."
       }
     ]
   },

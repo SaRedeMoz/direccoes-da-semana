@@ -192,21 +192,45 @@
     "unidade": "%",
     "base": "inflacao",
     "regiao": "maputo",
-    "serie": []
+    "serie": [
+      {
+        "data": "2026-12-10",
+        "valor": 4.7,
+        "fonte": "INE via O Económico",
+        "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+        "nota": "Homóloga de Novembro; mensal 0,13%"
+      }
+    ]
   },
   "inflacao_beira": {
     "nome": "Inflação anual (Beira)",
     "unidade": "%",
     "base": "inflacao",
     "regiao": "beira",
-    "serie": []
+    "serie": [
+      {
+        "data": "2026-12-10",
+        "valor": 6.23,
+        "fonte": "INE via O Económico",
+        "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+        "nota": "Homóloga de Novembro; mensal 0,25%"
+      }
+    ]
   },
   "inflacao_nampula": {
     "nome": "Inflação anual (Nampula)",
     "unidade": "%",
     "base": "inflacao",
     "regiao": "nampula",
-    "serie": []
+    "serie": [
+      {
+        "data": "2026-12-10",
+        "valor": 6.61,
+        "fonte": "INE via O Económico",
+        "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+        "nota": "Homóloga de Novembro; mensal 0,35%"
+      }
+    ]
   },
   "usd_mzn": {
     "nome": "Câmbio dólar/metical",

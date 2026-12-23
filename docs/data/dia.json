@@ -1,300 +1,329 @@
 {
-  "tipo": "dia",
-  "area": "Educação",
-  "tema": "Professores sem horas extra pagas: as aulas de 2027 estão em risco?",
-  "pergunta": "As aulas de 2027 arrancam sem greve de professores?",
-  "facto": {
-    "texto": "A 27 de Outubro, os ministérios da Educação e das Finanças comprometeram-se a pagar por fases as horas extraordinárias dos professores, em disputa desde 2023, e a reunir-se todos os meses. Não anunciaram o valor em dívida nem prazos. A 11 de Novembro, o ministro Edson Macuácua disse que em 2027 serão inspeccionadas 5250 escolas.",
-    "numeros": [
-      {
-        "valor": "5250",
-        "legenda": "escolas a inspeccionar em 2027"
-      },
-      {
-        "valor": "234",
-        "legenda": "inspectores activos"
-      },
-      {
-        "valor": "2023",
-        "legenda": "início da disputa das horas extra"
-      }
-    ],
-    "fonte": "AIM via AllAfrica (27 Out e 11 Nov 2026)"
-  },
-  "linha_do_tempo": [
+  "tipo": "bolso",
+  "titulo": "O Seu Bolso",
+  "manchete": "Cólera em Monapo e inflação de 6,61% em Nampula: o Norte paga mais",
+  "resumo": "O surto de cólera em Monapo soma 224 casos, e a inflação de Novembro foi de 6,61% em Nampula, contra 4,70% em Maputo, segundo o INE. A água tratada e as compras aos poucos protegem o orçamento das famílias até ao fim das festas.",
+  "indicadores": [
+    "inflacao",
+    "mimo",
+    "brent",
+    "gasoleo"
+  ],
+  "comparar": [
+    "inflacao",
+    "chapa"
+  ],
+  "regioes": [
     {
-      "data": "Dez 2024",
-      "texto": "Boicote a exames afecta cerca de 35 mil alunos",
-      "futuro": false
+      "regiao": "maputo",
+      "destaque": "A inflação de Novembro foi de 4,70%, a mais baixa das três capitais, e o chapa mantém-se a 15 meticais.",
+      "direccao": "Compare preços de hortícolas e guarde folga para o transporte e as matrículas de Janeiro."
     },
     {
-      "data": "27 Out",
-      "texto": "Educação e Finanças prometem pagamento por fases",
-      "futuro": false
+      "regiao": "beira",
+      "destaque": "A inflação anual foi de 6,23% em Novembro, com subida mensal de 0,25%.",
+      "direccao": "Compare preços em dois mercados e compre básicos aos poucos antes das festas."
     },
     {
-      "data": "11 Nov",
-      "texto": "Ministro anuncia 5250 inspecções em 2027",
-      "futuro": false
-    },
-    {
-      "data": "26 Nov",
-      "texto": "Governo diz dever 81,4 mil milhões a fornecedores",
-      "futuro": false
-    },
-    {
-      "data": "31 Jan",
-      "texto": "Prazo para calendário de pagamento aparecer",
-      "futuro": true
-    },
-    {
-      "data": "Fev",
-      "texto": "Primeiras semanas de aulas de 2027",
-      "futuro": true
+      "regiao": "nampula",
+      "destaque": "A inflação de 6,61% é a mais alta das três capitais e a cólera em Monapo soma 224 casos.",
+      "direccao": "Ferva ou trate a água de beber, vá cedo à unidade sanitária e compre hortícolas aos poucos."
     }
   ],
-  "precedente": {
-    "quando": "Dezembro de 2024",
-    "o_que_aconteceu": "Professores bloquearam exames por causa das horas extraordinárias em atraso e cerca de 35 mil alunos foram afectados.",
-    "licao": "Sem calendário de pagamento, a disputa chega às aulas e aos exames.",
-    "fonte": "AllAfrica, 24 Dez 2024"
-  },
-  "porque_importa": "Quando os professores param, quem perde são os alunos de escolas públicas, sobretudo no meio rural, onde não há alternativa privada. Cada semana sem aulas custa matéria que depois é difícil recuperar.",
-  "canal": {
-    "passos": [
-      "Horas extra por pagar",
-      "Professores protestam ou param",
-      "Aulas e exames perdidos",
-      "Alunos atrasam-se"
-    ],
-    "quem_sente": "Alunos de escolas públicas e as suas famílias"
-  },
-  "conta": {
-    "titulo": "Quantas escolas por inspector em 2027",
-    "pressupostos": "234 inspectores mantêm-se e as metas de 4880 escolas em 2026 e 5250 em 2027 são cumpridas.",
-    "barras": [
-      {
-        "rotulo": "Meta de 2026",
-        "valor": 20.9,
-        "texto": "21 escolas por inspector"
-      },
-      {
-        "rotulo": "Meta de 2027",
-        "valor": 22.4,
-        "texto": "22 escolas por inspector"
-      }
-    ],
-    "unidade": "escolas por inspector",
-    "conclusao": "Cada escola é inspeccionada uma vez em cerca de três anos; a inspecção sozinha não paga horas extra."
-  },
-  "cenarios": [
+  "o_que_mudou": [
     {
-      "nome": "Pagamento por fases arranca",
-      "tipo": "melhora",
-      "probabilidade": 25,
-      "porque_probabilidade": "Há compromisso formal e reuniões mensais, mas sem valores nem datas e com 81,4 mil milhões em atraso a fornecedores.",
-      "gatilho": "Finanças publica calendário e primeira tranche até 31 de Janeiro.",
-      "o_que_acontece": "O Estado paga primeiro as dívidas mais antigas, a associação aceita esperar e as aulas arrancam sem paragens.",
-      "numeros": "Valor em dívida ainda não anunciado",
-      "quando": "até Fevereiro de 2027",
-      "ganha": "Professores, alunos e escolas",
-      "perde": "Orçamento de outras despesas",
-      "se_acontecer": "Famílias matriculam sem receio e as escolas planeiam o ano completo."
+      "titulo": "Cólera em Monapo: 224 casos",
+      "explicacao": "O surto, declarado a 20 de Novembro, tem um óbito e 10 casos novos em 24 horas, segundo o UNICEF.",
+      "canal": "Água insegura, diarreia, dias sem trabalho e despesa com saúde"
     },
     {
-      "nome": "Tensão sem paralisação",
-      "tipo": "fica_igual",
-      "probabilidade": 45,
-      "porque_probabilidade": "A disputa dura desde 2023 sem rotura total; em 2024 houve boicote, mas não todos os anos.",
-      "gatilho": "Reuniões mensais continuam sem data de pagamento.",
-      "o_que_acontece": "Professores protestam em algumas escolas e o ministério negoceia caso a caso, sem parar o país.",
-      "numeros": "Paragens de poucos dias em escolas isoladas",
-      "quando": "Fevereiro a Abril de 2027",
-      "ganha": "Ninguém de forma clara",
-      "perde": "Alunos de escolas com protestos",
-      "se_acontecer": "Pais pedem às direcções plano de recuperação de aulas."
+      "titulo": "Inflação por cidade em Novembro",
+      "explicacao": "Maputo teve 4,70%, a Beira 6,23% e Nampula 6,61%. Couve, alface, tomate e coco subiram mais.",
+      "canal": "Hortícolas mais caras, a mesma compra custa mais e sobra menos no fim do mês"
     },
     {
-      "nome": "Boicote e greves",
-      "tipo": "piora",
-      "probabilidade": 30,
-      "porque_probabilidade": "Em 2024 o boicote afectou cerca de 35 mil alunos e hoje não há calendário de pagamento.",
-      "gatilho": "A ANAPRO anuncia greve ou boicote a exames.",
-      "o_que_acontece": "Os professores param nas primeiras semanas de aulas e o ministério marca recuperações, como em casos anteriores.",
-      "numeros": "Referência de 2024: cerca de 35 mil alunos afectados",
-      "quando": "Fevereiro a Março de 2027",
-      "ganha": "Escolas privadas",
-      "perde": "Alunos do ensino público rural",
-      "se_acontecer": "Famílias que podem reforçam aulas em casa e pedem recuperação à escola."
+      "titulo": "Petróleo abaixo dos 115 dólares",
+      "explicacao": "O Brent fechou a 88,17 dólares a 17 de Dezembro, contra 115,32 a 28 de Outubro.",
+      "canal": "Combustível mais barato alivia transporte e carga, mas o gasóleo ainda custava 116,25 meticais em Maio"
     }
   ],
-  "sinais": [
+  "direccoes": [
     {
-      "o_que": "Calendário de pagamento das horas extra publicado",
-      "limiar": "Datas e valores por fase até 31 de Janeiro",
-      "quando": "até 31 de Janeiro de 2027",
-      "aponta_para": "melhora"
+      "area": "Compras",
+      "classe": "ambas",
+      "accao": "Compare hortícolas em dois mercados e compre aos poucos antes das festas, porque couve, alface e tomate lideraram as subidas."
     },
     {
-      "o_que": "Reuniões mensais Educação e Finanças sem anúncio",
-      "limiar": "Duas reuniões seguidas sem datas",
-      "quando": "Janeiro de 2027",
-      "aponta_para": "fica_igual"
+      "area": "Escola e saúde",
+      "classe": "ambas",
+      "accao": "Ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia, sobretudo no Norte."
     },
     {
-      "o_que": "Aviso de greve ou boicote da ANAPRO",
-      "limiar": "Qualquer data marcada para paragem",
-      "quando": "até 15 de Fevereiro de 2027",
-      "aponta_para": "piora"
+      "area": "Transporte",
+      "classe": "ambas",
+      "accao": "Pague a tarifa afixada e guarde folga para Janeiro, quando o chapa e a escola pesam juntos."
     },
     {
-      "o_que": "Manuais escolares nas escolas",
-      "limiar": "Falta nas escolas após a segunda semana de aulas",
-      "quando": "Fevereiro de 2027",
-      "aponta_para": "piora"
+      "area": "Negócio informal",
+      "classe": "baixa",
+      "accao": "Compre hortícolas em pequenas quantidades enquanto os preços sobem e trate sempre a água usada no negócio."
+    },
+    {
+      "area": "Poupança",
+      "classe": "media",
+      "accao": "Separe já o dinheiro das matrículas de Janeiro, antes das compras das festas."
     }
   ],
-  "afectados": [
+  "revisao": [
     {
-      "grupo": "Professores",
-      "saldo": -1,
-      "porque": "horas extra por pagar desde 2023"
-    },
-    {
-      "grupo": "Classe baixa",
-      "saldo": -1,
-      "porque": "escola pública é a única opção"
-    },
-    {
-      "grupo": "Classe média",
-      "saldo": 0,
-      "porque": "pode pagar reforço ou colégio"
-    },
-    {
-      "grupo": "Governo",
-      "saldo": -1,
-      "porque": "dívida a professores e a fornecedores"
-    },
-    {
-      "grupo": "ONGs e parceiros",
-      "saldo": 1,
-      "porque": "espaço para apoiar manuais e recuperação"
+      "direccao": "Ferver ou tratar a água e ir cedo à unidade sanitária se houver diarreia",
+      "resultado": "parcial",
+      "nota": "O surto continua em Monapo, com 224 casos; a orientação mantém-se."
     }
   ],
-  "direccao": [
-    {
-      "publico": "Pais e encarregados",
-      "agora": "Perguntar na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais.",
-      "se_piorar": "Pedir à direcção plano de recuperação das aulas perdidas."
-    },
-    {
-      "publico": "Professores e associações",
-      "agora": "Pedir por escrito o calendário e o valor das horas extra em dívida.",
-      "se_piorar": "Avisar escolas e pais com antecedência antes de qualquer paragem."
-    },
-    {
-      "publico": "Direcções de escolas",
-      "agora": "Preparar um plano de aulas de recuperação e divulgar o calendário aos pais.",
-      "se_piorar": "Reorganizar horários e dar prioridade às classes de exame."
-    },
-    {
-      "publico": "Ministério e Finanças",
-      "agora": "Publicar valor em dívida e datas de pagamento por fase.",
-      "se_piorar": "Marcar provas especiais e recuperação de aulas sem esperar."
-    }
-  ],
-  "visao_contraria": "O compromisso conjunto de Educação e Finanças, com reuniões mensais, é mais forte do que promessas anteriores e pode evitar a rotura. O Governo também está a investir em manuais para 2027.",
-  "nao_sabemos": [
-    "O valor total em dívida aos professores e o calendário de pagamento não foram anunciados.",
-    "Não foi anunciada a quantidade de manuais a imprimir para 2027."
-  ],
-  "sinal": "Calendário de pagamento publicado até 31 de Janeiro de 2027.",
-  "confianca": "media",
-  "base_confianca": "Duas notícias da AIM via AllAfrica e um titular da AllAfrica de 2024; sem acesso ao texto de 2024 nem ao valor da dívida.",
   "textos": {
-    "whatsapp": "*DIRECÇÃO DO DIA: EDUCAÇÃO*\nAs aulas de 2027 arrancam sem greve de professores?\n\n*O FACTO*\nA 27 de Outubro, os ministérios da Educação e das Finanças comprometeram-se a pagar por fases as horas extraordinárias que os professores reclamam desde 2023. Não anunciaram o valor em dívida nem datas de pagamento. A 11 de Novembro, o ministro Edson Macuácua disse que em 2027 serão inspeccionadas 5250 escolas, cerca de 35% do total.\n\n*O PRECEDENTE*\nEm Dezembro de 2024, professores bloquearam exames por causa das horas extra e cerca de 35 mil alunos foram afectados, segundo a AllAfrica.\n\n*A CONTA*\nO país tem 234 inspectores activos. Para chegar a 5250 escolas, cada um tem de visitar cerca de 22 num ano, contra 21 na meta de 2026, que é de 4880 escolas. Ao ritmo de 35% por ano, uma escola é inspeccionada uma vez em cerca de três anos. Pressuposto: os 234 inspectores mantêm-se e a meta é cumprida. A inspecção sozinha não paga salários nem horas extra.\n\n*TRÊS CENÁRIOS*\nPagamento por fases arranca, 25%. O Ministério das Finanças publica o calendário e a primeira tranche até ao fim de Janeiro. Ganham professores e alunos. Se acontecer, as aulas correm sem paragens.\nTensão sem paralisação, 45%. As reuniões mensais continuam, sem datas firmes, e há protestos locais. As aulas correm, com paragens pontuais.\nBoicote e greves, 30%. Sem calendário, a associação de professores avança com paragens nas primeiras semanas de aulas. Perdem alunos, sobretudo os de escolas públicas rurais.\n\n*O QUE FAZER*\nPais: perguntem na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais. Professores: peçam o calendário de pagamento por escrito. Direcções: preparem um plano para recuperar aulas.\n\n*O QUE VIGIAR*\nUm calendário de pagamento publicado até 31 de Janeiro aponta para melhora. Um aviso de greve da ANAPRO aponta para o pior cenário.\n\nPartilhem com quem tem filhos na escola.",
-    "instagram": "As aulas de 2027 arrancam sem greve? Os professores esperam desde 2023 pelas horas extra. Em 2024, um boicote afectou 35 mil alunos. Três cenários: pagamento por fases 25%, tensão 45%, greves 30%. Sinal: calendário de pagamento até 31 de Janeiro. #Educação #Moçambique",
-    "facebook": "Os professores esperam desde 2023 pelas horas extraordinárias. A 27 de Outubro, os ministérios da Educação e das Finanças prometeram pagar por fases e reunir todos os meses, mas não disseram quanto se deve nem quando se paga.\n\nIsto importa a quem tem filhos na escola. Em Dezembro de 2024, professores bloquearam exames e cerca de 35 mil alunos foram afectados, segundo a AllAfrica.\n\nO Governo anunciou também que quer inspeccionar 5250 escolas em 2027, cerca de 35% do total. Com 234 inspectores, cada um tem de visitar cerca de 22 escolas num ano. Uma escola é inspeccionada uma vez em cerca de três anos.\n\nTrês caminhos para o arranque das aulas. Em 25% dos casos, o pagamento por fases começa e as aulas correm sem paragens. Em 45%, há tensão e protestos locais, mas as aulas continuam. Em 30%, repete-se o boicote e há paragens nas primeiras semanas.\n\nO que fazer: perguntem na escola, antes da matrícula, se há risco de paragem e quando chegam os manuais. Se houver paragem, peçam à direcção um plano para recuperar as aulas.\n\nA direcção principal: acompanhem se o Governo publica um calendário de pagamento até 31 de Janeiro. #Educação #Moçambique",
-    "linkedin": "Os professores moçambicanos reclamam desde 2023 o pagamento de horas extraordinárias. A 27 de Outubro, os ministérios da Educação e das Finanças comprometeram-se a pagar por fases e a reunir-se todos os meses, mas sem anunciar o valor em dívida nem prazos, segundo a AIM.\n\nO precedente pesa. Em Dezembro de 2024, um boicote de professores aos exames afectou cerca de 35 mil alunos, segundo a AllAfrica. Desde então, o Estado reconheceu perante o Parlamento que deve 81,4 mil milhões de meticais a fornecedores e propõe pagar em cinco anos, o que não augura rapidez nos pagamentos aos professores.\n\nO Governo apostou entretanto na fiscalização. A 11 de Novembro, o ministro Edson Macuácua anunciou 5250 escolas inspeccionadas em 2027, cerca de 35% do total, com 234 inspectores. A conta é simples: 22 escolas por inspector num ano, e cada escola vista uma vez em cerca de três anos.\n\nTrês cenários para o arranque das aulas. Pagamento faseado com calendário publicado até ao fim de Janeiro, 25%. Tensão sem paralisação, 45%. Boicote e greves nas primeiras semanas, 30%. A base da estimativa é o boicote de 2024 e a ausência de datas de pagamento.\n\nDirecção\nPais e escolas devem perguntar agora se há risco de paragem e quando chegam os manuais. Professores devem exigir o calendário por escrito. Se a ANAPRO anunciar greve, as direcções devem ter plano para recuperar aulas.\n\nA inspecção melhora a qualidade só se os professores estiverem na sala de aula. O sinal decisivo é o calendário de pagamento até 31 de Janeiro.\n\n#Educação #Moçambique"
+    "whatsapp": "*O SEU BOLSO*\n\n*Cólera em Monapo e preços mais altos no Norte: o que fazer antes do Ano Novo*\n\nO surto de cólera em Monapo, em Nampula, soma 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF, com 10 casos novos em 24 horas. É o início das chuvas, quando a água dos poços e das valas se mistura.\n\nNo bolso, o Norte paga mais. A inflação anual de Novembro foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE. No país inteiro, foi de 6,4%. Couve, alface, tomate e coco lideraram as subidas do mês.\n\n*A CONTA*\nUma família que gasta 15 000 meticais por mês paga hoje, pelas mesmas compras de há um ano, cerca de 991 meticais a mais em Nampula, 935 na Beira e 705 em Maputo. É um exemplo com o gasto indicado, não um preço medido.\n\n*O QUE MUDOU*\nO Brent está perto de 88 dólares, abaixo dos 115 de fins de Outubro. A taxa MIMO mantém-se em 9,25%. O gasóleo custava 116,25 meticais por litro na última tabela da ARENE, de Maio.\n\n*DIRECÇÃO*\nCompras: compare hortícolas em dois mercados e compre aos poucos antes das festas.\nSaúde: ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia.\nTransporte: em Maputo o chapa está nos 15 meticais; guarde folga para Janeiro.\nNegócio informal: compre hortícolas em pequenas quantidades enquanto os preços sobem.\nEscola: separe já o dinheiro das matrículas de Janeiro.\n\nPartilhe com quem vive em zonas de cólera.",
+    "instagram": "Cólera em Monapo: 224 casos. Inflação de Novembro: Nampula 6,61%, Beira 6,23%, Maputo 4,70%. Ferva a água e compare hortícolas em dois mercados. #Moçambique #OSeuBolso",
+    "facebook": "O surto de cólera em Monapo, em Nampula, já tem 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF. Dez casos foram registados nas últimas 24 horas, no início das chuvas.\n\nAo mesmo tempo, o Norte paga mais pelas compras. A inflação anual de Novembro foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE. Couve, alface, tomate e coco foram o que mais subiu no mês.\n\nUm exemplo: uma família que gasta 15 000 meticais por mês precisa de cerca de 991 a mais em Nampula, 935 na Beira e 705 em Maputo, para comprar o mesmo que há um ano.\n\nO que fazer: ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia. Compare hortícolas em dois mercados e compre aos poucos antes das festas. Separe já o dinheiro das matrículas de Janeiro.\n\nSe for ao mercado esta semana, leve uma lista curta e compare a couve, o tomate e a alface em duas bancas antes de comprar. Em Nampula, onde o preço e a doença pesam ao mesmo tempo, a água tratada em casa poupa tempo, dinheiro e dias de trabalho. Se for pagar a escola em Janeiro, guarde desde já uma parte do que sobrar das festas.\n\nDirecção principal: água tratada e compras aos poucos até ao fim das festas.\n\n#Moçambique #OSeuBolso",
+    "linkedin": "A inflação anual de Novembro foi de 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula, segundo o INE. No país, foi de 6,4%. A diferença entre o Sul e o Norte é de quase dois pontos percentuais.\n\nNo mesmo Norte, o surto de cólera em Monapo soma 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF, com 10 casos novos em 24 horas. A água insegura nas chuvas traz doença, faltas ao trabalho e despesa com saúde, o que agrava a pressão dos preços para as famílias.\n\nPara uma família que gasta 15 000 meticais por mês, a inflação anual representa cerca de 991 meticais a mais em Nampula, 935 na Beira e 705 em Maputo. É um exemplo com o gasto indicado e não uma medição de preços.\n\nDo lado do crédito e do petróleo, a taxa MIMO mantém-se em 9,25% e o Brent, perto de 88 dólares, está abaixo dos 115 de fins de Outubro.\n\nPara os pequenos negócios, a lição é de gestão de stock. Quem vende hortícolas e comida preparada compra mais caro em Nampula do que em Maputo e tem menos margem para guardar produto estragado. Comprar em pequenas quantidades e tratar a água usada no negócio reduz perdas e evita fechar por doença. Para as famílias de classe média, a conta de Janeiro junta matrículas, transporte e as prestações habituais, por isso convém separar o dinheiro antes das festas.\n\nDirecção\nFamílias: comparar hortícolas em dois mercados e comprar aos poucos. Pequenos negócios: comprar hortícolas em pequenas quantidades. Em zonas com cólera: ferver ou tratar a água.\n\nConclusão: no Norte, a água tratada e as compras aos poucos protegem mais o orçamento do que esperar que os preços desçam.\n\n#Moçambique #Inflação #OSeuBolso"
   },
   "fontes": [
     {
-      "fonte": "AIM via AllAfrica (inspecções 2027)",
-      "url": "https://allafrica.com/stories/202611120033.html",
-      "data": "2026-11-12"
+      "fonte": "UNICEF Moçambique, cólera em Monapo",
+      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo"
     },
     {
-      "fonte": "AIM via AllAfrica (dívidas aos professores)",
-      "url": "https://allafrica.com/stories/202610270309.html",
-      "data": "2026-10-27"
+      "fonte": "O Económico, com dados do INE",
+      "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/"
     },
     {
-      "fonte": "AllAfrica (boicote a exames)",
-      "url": "https://allafrica.com/stories/202412240109.html",
-      "data": "2024-12-24"
-    },
-    {
-      "fonte": "Club of Mozambique (dívida a fornecedores)",
-      "url": "https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/",
-      "data": "2026-12-18"
+      "fonte": "Banco de Moçambique via FinancialAfrik, taxa MIMO",
+      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/"
     }
   ],
-  "data": "2026-12-22",
-  "dia_semana": "terca",
+  "data": "2026-12-23",
+  "dia_semana": "quarta",
   "semana": "2026-S52",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
+  "series": [
+    {
+      "id": "inflacao",
+      "nome": "Inflação anual",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-12-10",
+        "valor": 6.4,
+        "fonte": "INE via O Económico",
+        "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+        "nota": "Inflação homóloga de Novembro, 6,32% em Outubro; mensal 0,36%; acumulada 5,88%. Jornal Económico dá 14 de Dezembro para a divulgação"
+      },
+      "var4": 1.3,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          6.31
+        ],
+        [
+          "2026-11-09",
+          6.32
+        ],
+        [
+          "2026-12-10",
+          6.4
+        ]
+      ]
+    },
+    {
+      "id": "mimo",
+      "nome": "Taxa MIMO",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-30",
+        "valor": 9.25,
+        "fonte": "Banco de Moçambique via FinancialAfrik",
+        "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
+        "nota": "Mantida; inflação de Outubro 6,3%"
+      },
+      "var4": 0,
+      "var12": 0,
+      "pontos": [
+        [
+          "2026-05-25",
+          9.25
+        ],
+        [
+          "2026-09-30",
+          9.25
+        ],
+        [
+          "2026-11-04",
+          9.25
+        ],
+        [
+          "2026-11-30",
+          9.25
+        ]
+      ]
+    },
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "unidade": "USD/barril",
+      "ultimo": {
+        "data": "2026-12-17",
+        "valor": 88.17,
+        "fonte": "agregador de mercados",
+        "url": "https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717",
+        "nota": "Fontes divergem para 18 de Dezembro"
+      },
+      "var4": -10.3,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          104.43
+        ],
+        [
+          "2026-10-16",
+          109.86
+        ],
+        [
+          "2026-10-19",
+          109.55
+        ],
+        [
+          "2026-10-21",
+          108.31
+        ],
+        [
+          "2026-10-22",
+          111.24
+        ],
+        [
+          "2026-10-28",
+          115.32
+        ],
+        [
+          "2026-11-05",
+          98.29
+        ],
+        [
+          "2026-12-03",
+          92.94
+        ],
+        [
+          "2026-12-11",
+          84.77
+        ],
+        [
+          "2026-12-15",
+          83.17
+        ],
+        [
+          "2026-12-17",
+          88.17
+        ]
+      ]
+    },
+    {
+      "id": "gasoleo",
+      "nome": "Gasóleo",
+      "unidade": "MT/litro",
+      "ultimo": {
+        "data": "2026-05-07",
+        "valor": 116.25,
+        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
+        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
+        "nota": "Era 79,88; sem revisão confirmada até 16 de Outubro"
+      },
+      "var4": null,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-05-07",
+          116.25
+        ]
+      ]
+    }
+  ],
+  "regional": {
+    "regioes": [
+      {
+        "id": "maputo",
+        "nome": "Maputo",
+        "zona": "Sul"
+      },
+      {
+        "id": "beira",
+        "nome": "Beira",
+        "zona": "Centro"
+      },
+      {
+        "id": "nampula",
+        "nome": "Nampula",
+        "zona": "Norte"
+      }
     ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1797914794536
-  }
+    "linhas": [
+      {
+        "base": "inflacao",
+        "nome": "Inflação anual",
+        "unidade": "%",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": 4.7,
+            "data": "2026-12-10",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": 6.23,
+            "data": "2026-12-10",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": 6.61,
+            "data": "2026-12-10",
+            "var4": null
+          }
+        ]
+      },
+      {
+        "base": "chapa",
+        "nome": "Chapa urbano",
+        "unidade": "MT/viagem",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": 15,
+            "data": "2026-11-06",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": 20,
+            "data": "2026-05-13",
+            "var4": null
+          }
+        ]
+      }
+    ]
+  },
+  "falhas": []
 }

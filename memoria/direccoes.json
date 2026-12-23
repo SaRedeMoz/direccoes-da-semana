@@ -850,7 +850,8 @@
     "horizonte": "mes",
     "verificar_em": "2026-12-23",
     "resultado": "pendente",
-    "nota": ""
+    "nota": "O Orçamento de 2027 foi aprovado a 10 de Dezembro; falta ver os concursos públicos.",
+    "verificada_em": "2026-12-23"
   },
   {
     "id": "D70",
@@ -898,7 +899,8 @@
     "horizonte": "mes",
     "verificar_em": "2026-12-23",
     "resultado": "pendente",
-    "nota": ""
+    "nota": "Sem preços datados de milho e arroz nas capitais para confirmar.",
+    "verificada_em": "2026-12-23"
   },
   {
     "id": "D74",
@@ -910,7 +912,8 @@
     "horizonte": "mes",
     "verificar_em": "2026-12-23",
     "resultado": "pendente",
-    "nota": ""
+    "nota": "Sem informação sobre o preço do adubo e das sementes.",
+    "verificada_em": "2026-12-23"
   },
   {
     "id": "D75",
@@ -1137,8 +1140,9 @@
     "tema": "saude",
     "horizonte": "semana",
     "verificar_em": "2026-12-22",
-    "resultado": "pendente",
-    "nota": ""
+    "resultado": "parcial",
+    "nota": "O surto continua em Monapo, com 224 casos; a orientação mantém-se válida.",
+    "verificada_em": "2026-12-23"
   },
   {
     "id": "D94",
@@ -1341,6 +1345,42 @@
     "tema": "educacao",
     "horizonte": "trimestre",
     "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D111",
+    "data": "2026-12-23",
+    "semana": "2026-S52",
+    "publico": "Famílias em Nampula",
+    "accao": "Tratar a água de beber e comparar hortícolas em dois mercados",
+    "tema": "saude",
+    "horizonte": "semana",
+    "verificar_em": "2026-12-30",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D112",
+    "data": "2026-12-23",
+    "semana": "2026-S52",
+    "publico": "Famílias",
+    "accao": "Reservar uma folga para transporte e escola de Janeiro antes das compras de festas",
+    "tema": "inflacao_precos",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-23",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D113",
+    "data": "2026-12-23",
+    "semana": "2026-S52",
+    "publico": "Pequenos vendedores",
+    "accao": "Comprar hortícolas em pequenas quantidades enquanto os preços sobem",
+    "tema": "inflacao_precos",
+    "horizonte": "semana",
+    "verificar_em": "2026-12-30",
     "resultado": "pendente",
     "nota": ""
   }

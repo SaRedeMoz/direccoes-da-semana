@@ -1,0 +1,329 @@
+{
+  "tipo": "bolso",
+  "titulo": "O Seu Bolso",
+  "manchete": "Cólera em Monapo e inflação de 6,61% em Nampula: o Norte paga mais",
+  "resumo": "O surto de cólera em Monapo soma 224 casos, e a inflação de Novembro foi de 6,61% em Nampula, contra 4,70% em Maputo, segundo o INE. A água tratada e as compras aos poucos protegem o orçamento das famílias até ao fim das festas.",
+  "indicadores": [
+    "inflacao",
+    "mimo",
+    "brent",
+    "gasoleo"
+  ],
+  "comparar": [
+    "inflacao",
+    "chapa"
+  ],
+  "regioes": [
+    {
+      "regiao": "maputo",
+      "destaque": "A inflação de Novembro foi de 4,70%, a mais baixa das três capitais, e o chapa mantém-se a 15 meticais.",
+      "direccao": "Compare preços de hortícolas e guarde folga para o transporte e as matrículas de Janeiro."
+    },
+    {
+      "regiao": "beira",
+      "destaque": "A inflação anual foi de 6,23% em Novembro, com subida mensal de 0,25%.",
+      "direccao": "Compare preços em dois mercados e compre básicos aos poucos antes das festas."
+    },
+    {
+      "regiao": "nampula",
+      "destaque": "A inflação de 6,61% é a mais alta das três capitais e a cólera em Monapo soma 224 casos.",
+      "direccao": "Ferva ou trate a água de beber, vá cedo à unidade sanitária e compre hortícolas aos poucos."
+    }
+  ],
+  "o_que_mudou": [
+    {
+      "titulo": "Cólera em Monapo: 224 casos",
+      "explicacao": "O surto, declarado a 20 de Novembro, tem um óbito e 10 casos novos em 24 horas, segundo o UNICEF.",
+      "canal": "Água insegura, diarreia, dias sem trabalho e despesa com saúde"
+    },
+    {
+      "titulo": "Inflação por cidade em Novembro",
+      "explicacao": "Maputo teve 4,70%, a Beira 6,23% e Nampula 6,61%. Couve, alface, tomate e coco subiram mais.",
+      "canal": "Hortícolas mais caras, a mesma compra custa mais e sobra menos no fim do mês"
+    },
+    {
+      "titulo": "Petróleo abaixo dos 115 dólares",
+      "explicacao": "O Brent fechou a 88,17 dólares a 17 de Dezembro, contra 115,32 a 28 de Outubro.",
+      "canal": "Combustível mais barato alivia transporte e carga, mas o gasóleo ainda custava 116,25 meticais em Maio"
+    }
+  ],
+  "direccoes": [
+    {
+      "area": "Compras",
+      "classe": "ambas",
+      "accao": "Compare hortícolas em dois mercados e compre aos poucos antes das festas, porque couve, alface e tomate lideraram as subidas."
+    },
+    {
+      "area": "Escola e saúde",
+      "classe": "ambas",
+      "accao": "Ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia, sobretudo no Norte."
+    },
+    {
+      "area": "Transporte",
+      "classe": "ambas",
+      "accao": "Pague a tarifa afixada e guarde folga para Janeiro, quando o chapa e a escola pesam juntos."
+    },
+    {
+      "area": "Negócio informal",
+      "classe": "baixa",
+      "accao": "Compre hortícolas em pequenas quantidades enquanto os preços sobem e trate sempre a água usada no negócio."
+    },
+    {
+      "area": "Poupança",
+      "classe": "media",
+      "accao": "Separe já o dinheiro das matrículas de Janeiro, antes das compras das festas."
+    }
+  ],
+  "revisao": [
+    {
+      "direccao": "Ferver ou tratar a água e ir cedo à unidade sanitária se houver diarreia",
+      "resultado": "parcial",
+      "nota": "O surto continua em Monapo, com 224 casos; a orientação mantém-se."
+    }
+  ],
+  "textos": {
+    "whatsapp": "*O SEU BOLSO*\n\n*Cólera em Monapo e preços mais altos no Norte: o que fazer antes do Ano Novo*\n\nO surto de cólera em Monapo, em Nampula, soma 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF, com 10 casos novos em 24 horas. É o início das chuvas, quando a água dos poços e das valas se mistura.\n\nNo bolso, o Norte paga mais. A inflação anual de Novembro foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE. No país inteiro, foi de 6,4%. Couve, alface, tomate e coco lideraram as subidas do mês.\n\n*A CONTA*\nUma família que gasta 15 000 meticais por mês paga hoje, pelas mesmas compras de há um ano, cerca de 991 meticais a mais em Nampula, 935 na Beira e 705 em Maputo. É um exemplo com o gasto indicado, não um preço medido.\n\n*O QUE MUDOU*\nO Brent está perto de 88 dólares, abaixo dos 115 de fins de Outubro. A taxa MIMO mantém-se em 9,25%. O gasóleo custava 116,25 meticais por litro na última tabela da ARENE, de Maio.\n\n*DIRECÇÃO*\nCompras: compare hortícolas em dois mercados e compre aos poucos antes das festas.\nSaúde: ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia.\nTransporte: em Maputo o chapa está nos 15 meticais; guarde folga para Janeiro.\nNegócio informal: compre hortícolas em pequenas quantidades enquanto os preços sobem.\nEscola: separe já o dinheiro das matrículas de Janeiro.\n\nPartilhe com quem vive em zonas de cólera.",
+    "instagram": "Cólera em Monapo: 224 casos. Inflação de Novembro: Nampula 6,61%, Beira 6,23%, Maputo 4,70%. Ferva a água e compare hortícolas em dois mercados. #Moçambique #OSeuBolso",
+    "facebook": "O surto de cólera em Monapo, em Nampula, já tem 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF. Dez casos foram registados nas últimas 24 horas, no início das chuvas.\n\nAo mesmo tempo, o Norte paga mais pelas compras. A inflação anual de Novembro foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE. Couve, alface, tomate e coco foram o que mais subiu no mês.\n\nUm exemplo: uma família que gasta 15 000 meticais por mês precisa de cerca de 991 a mais em Nampula, 935 na Beira e 705 em Maputo, para comprar o mesmo que há um ano.\n\nO que fazer: ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia. Compare hortícolas em dois mercados e compre aos poucos antes das festas. Separe já o dinheiro das matrículas de Janeiro.\n\nSe for ao mercado esta semana, leve uma lista curta e compare a couve, o tomate e a alface em duas bancas antes de comprar. Em Nampula, onde o preço e a doença pesam ao mesmo tempo, a água tratada em casa poupa tempo, dinheiro e dias de trabalho. Se for pagar a escola em Janeiro, guarde desde já uma parte do que sobrar das festas.\n\nDirecção principal: água tratada e compras aos poucos até ao fim das festas.\n\n#Moçambique #OSeuBolso",
+    "linkedin": "A inflação anual de Novembro foi de 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula, segundo o INE. No país, foi de 6,4%. A diferença entre o Sul e o Norte é de quase dois pontos percentuais.\n\nNo mesmo Norte, o surto de cólera em Monapo soma 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF, com 10 casos novos em 24 horas. A água insegura nas chuvas traz doença, faltas ao trabalho e despesa com saúde, o que agrava a pressão dos preços para as famílias.\n\nPara uma família que gasta 15 000 meticais por mês, a inflação anual representa cerca de 991 meticais a mais em Nampula, 935 na Beira e 705 em Maputo. É um exemplo com o gasto indicado e não uma medição de preços.\n\nDo lado do crédito e do petróleo, a taxa MIMO mantém-se em 9,25% e o Brent, perto de 88 dólares, está abaixo dos 115 de fins de Outubro.\n\nPara os pequenos negócios, a lição é de gestão de stock. Quem vende hortícolas e comida preparada compra mais caro em Nampula do que em Maputo e tem menos margem para guardar produto estragado. Comprar em pequenas quantidades e tratar a água usada no negócio reduz perdas e evita fechar por doença. Para as famílias de classe média, a conta de Janeiro junta matrículas, transporte e as prestações habituais, por isso convém separar o dinheiro antes das festas.\n\nDirecção\nFamílias: comparar hortícolas em dois mercados e comprar aos poucos. Pequenos negócios: comprar hortícolas em pequenas quantidades. Em zonas com cólera: ferver ou tratar a água.\n\nConclusão: no Norte, a água tratada e as compras aos poucos protegem mais o orçamento do que esperar que os preços desçam.\n\n#Moçambique #Inflação #OSeuBolso"
+  },
+  "fontes": [
+    {
+      "fonte": "UNICEF Moçambique, cólera em Monapo",
+      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo"
+    },
+    {
+      "fonte": "O Económico, com dados do INE",
+      "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/"
+    },
+    {
+      "fonte": "Banco de Moçambique via FinancialAfrik, taxa MIMO",
+      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/"
+    }
+  ],
+  "data": "2026-12-23",
+  "dia_semana": "quarta",
+  "semana": "2026-S52",
+  "versao": 1,
+  "aprovada": false,
+  "series": [
+    {
+      "id": "inflacao",
+      "nome": "Inflação anual",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-12-10",
+        "valor": 6.4,
+        "fonte": "INE via O Económico",
+        "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+        "nota": "Inflação homóloga de Novembro, 6,32% em Outubro; mensal 0,36%; acumulada 5,88%. Jornal Económico dá 14 de Dezembro para a divulgação"
+      },
+      "var4": 1.3,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          6.31
+        ],
+        [
+          "2026-11-09",
+          6.32
+        ],
+        [
+          "2026-12-10",
+          6.4
+        ]
+      ]
+    },
+    {
+      "id": "mimo",
+      "nome": "Taxa MIMO",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-30",
+        "valor": 9.25,
+        "fonte": "Banco de Moçambique via FinancialAfrik",
+        "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
+        "nota": "Mantida; inflação de Outubro 6,3%"
+      },
+      "var4": 0,
+      "var12": 0,
+      "pontos": [
+        [
+          "2026-05-25",
+          9.25
+        ],
+        [
+          "2026-09-30",
+          9.25
+        ],
+        [
+          "2026-11-04",
+          9.25
+        ],
+        [
+          "2026-11-30",
+          9.25
+        ]
+      ]
+    },
+    {
+      "id": "brent",
+      "nome": "Petróleo Brent",
+      "unidade": "USD/barril",
+      "ultimo": {
+        "data": "2026-12-17",
+        "valor": 88.17,
+        "fonte": "agregador de mercados",
+        "url": "https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717",
+        "nota": "Fontes divergem para 18 de Dezembro"
+      },
+      "var4": -10.3,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          104.43
+        ],
+        [
+          "2026-10-16",
+          109.86
+        ],
+        [
+          "2026-10-19",
+          109.55
+        ],
+        [
+          "2026-10-21",
+          108.31
+        ],
+        [
+          "2026-10-22",
+          111.24
+        ],
+        [
+          "2026-10-28",
+          115.32
+        ],
+        [
+          "2026-11-05",
+          98.29
+        ],
+        [
+          "2026-12-03",
+          92.94
+        ],
+        [
+          "2026-12-11",
+          84.77
+        ],
+        [
+          "2026-12-15",
+          83.17
+        ],
+        [
+          "2026-12-17",
+          88.17
+        ]
+      ]
+    },
+    {
+      "id": "gasoleo",
+      "nome": "Gasóleo",
+      "unidade": "MT/litro",
+      "ultimo": {
+        "data": "2026-05-07",
+        "valor": 116.25,
+        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
+        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
+        "nota": "Era 79,88; sem revisão confirmada até 16 de Outubro"
+      },
+      "var4": null,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-05-07",
+          116.25
+        ]
+      ]
+    }
+  ],
+  "regional": {
+    "regioes": [
+      {
+        "id": "maputo",
+        "nome": "Maputo",
+        "zona": "Sul"
+      },
+      {
+        "id": "beira",
+        "nome": "Beira",
+        "zona": "Centro"
+      },
+      {
+        "id": "nampula",
+        "nome": "Nampula",
+        "zona": "Norte"
+      }
+    ],
+    "linhas": [
+      {
+        "base": "inflacao",
+        "nome": "Inflação anual",
+        "unidade": "%",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": 4.7,
+            "data": "2026-12-10",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": 6.23,
+            "data": "2026-12-10",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": 6.61,
+            "data": "2026-12-10",
+            "var4": null
+          }
+        ]
+      },
+      {
+        "base": "chapa",
+        "nome": "Chapa urbano",
+        "unidade": "MT/viagem",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": 15,
+            "data": "2026-11-06",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": 20,
+            "data": "2026-05-13",
+            "var4": null
+          }
+        ]
+      }
+    ]
+  },
+  "falhas": []
+}

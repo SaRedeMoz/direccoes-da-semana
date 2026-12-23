@@ -1,12 +1,11 @@
 {
   "semana": "2026-S52",
-  "dia": "2026-12-22",
-  "versao": 2,
+  "dia": "2026-12-23",
+  "versao": 3,
   "aprovada": false,
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
   "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: oficiais, precos, analise_independente",
-    "A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
+    "A edição só cobre 2 dimensões do PESTAL (mínimo 4)"
   ],
   "itens": [
     {
@@ -63,7 +62,7 @@
       "confianca": "media",
       "n": 4,
       "recolhida": "2026-12-21",
-      "na_edicao": true
+      "na_edicao": false
     },
     {
       "titulo": "Brent volta a subir para perto de 88 dólares",
@@ -78,14 +77,40 @@
       "n": 5,
       "recolhida": "2026-12-21",
       "na_edicao": true
+    },
+    {
+      "titulo": "Cólera em Monapo, Nampula: 224 casos desde 20 de Novembro",
+      "resumo": "O distrito de Monapo regista 224 casos e um óbito desde que o surto foi declarado a 20 de Novembro, com 10 casos novos em 24 horas. O UNICEF e o Governo reforçam a resposta com cloro, latrinas e água no centro de tratamento.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "humanitario",
+      "fonte": "UNICEF Moçambique",
+      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo",
+      "data": "2026-12-18",
+      "confianca": "alta",
+      "n": 6,
+      "recolhida": "2026-12-23",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Inflação de Novembro: Nampula 6,61%, Beira 6,23%, Maputo 4,70%",
+      "resumo": "Segundo o INE, a inflação homóloga de Novembro foi de 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula. Couve, alface, tomate e coco lideraram as subidas do mês.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "O Económico, com dados do INE",
+      "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+      "data": "2026-12-10",
+      "confianca": "alta",
+      "n": 7,
+      "recolhida": "2026-12-23",
+      "na_edicao": true
     }
   ],
   "lacunas": [
-    "saúde: cólera",
-    "emprego",
-    "SADC",
-    "preços de milho e arroz nas capitais",
-    "calendário escolar de 2027"
+    "Preços datados de milho e arroz nas capitais",
+    "Preço do chapa na Beira",
+    "Decisão sobre o 13.º salário de 2026"
   ],
   "fontes_consultadas": [
     {
@@ -117,11 +142,41 @@
       "fonte": "SADC",
       "url": "https://www.sadc.int",
       "data": "2026-12-22"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "ARENE / Ministério das Finanças (via RTP)",
+      "url": "https://www.rtp.pt/noticias/economia/governo-mocambicano-flexibiliza-importacao-de-combustiveis-ate-final-do-ano_n1771539",
+      "data": "2026-12-23"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FAO GIEWS",
+      "url": "https://www.fao.org/giews/countrybrief/country/MOZ/pdf/MOZ.pdf",
+      "data": "2026-12-23"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "O Económico",
+      "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+      "data": "2026-12-23"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP / Lusa",
+      "url": "https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822",
+      "data": "2026-12-23"
+    },
+    {
+      "categoria": "humanitario",
+      "fonte": "UNICEF Moçambique",
+      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo",
+      "data": "2026-12-23"
     }
   ],
   "memoria": {
-    "em": "2026-12-22",
-    "indicadores": 0,
+    "em": "2026-12-23",
+    "indicadores": 3,
     "temas": 2,
     "direccoes": 3
   },
@@ -132,9 +187,11 @@
         "Estados Unidos fixam ajuda à saúde até 2030"
       ],
       "nacional": [
+        "Cólera em Monapo: 224 casos",
         "FMI parte sem acordo e sem data para voltar",
         "Estado deve 81,4 mil milhões de meticais a fornecedores",
-        "Pulseiras electrónicas para 3000 reclusos"
+        "Pulseiras electrónicas para 3000 reclusos",
+        "Inflação em Nampula 6,61%, em Maputo 4,70%"
       ]
     },
     "pestal": [
@@ -206,6 +263,10 @@
         ],
         "ameacas": [
           {
+            "texto": "Cólera em Monapo, 224 casos",
+            "origem": "interna"
+          },
+          {
             "texto": "Cadeias com 20 mil reclusos",
             "origem": "interna"
           },
@@ -215,9 +276,9 @@
           }
         ],
         "peso_oportunidade": 2,
-        "peso_ameaca": 2,
+        "peso_ameaca": 3,
         "principal_oportunidade": "Ajuda americana à saúde até 2030",
-        "principal_ameaca": "Seca e fome na época de escassez"
+        "principal_ameaca": "Cólera em Monapo, Nampula"
       },
       {
         "dimensao": "Tecnológica",
@@ -300,9 +361,9 @@
       {
         "grupo": "Classe baixa",
         "saldo": -1,
-        "porque": "seca e comida mais cara",
+        "porque": "cólera, seca e comida mais cara",
         "efeito": "negativo",
-        "explicacao": "A chuva fraca ameaça a colheita e a inflação anual está em 6,4%, mas a linha de 40 milhões de dólares e o plano contra o El Niño podem chegar às famílias."
+        "explicacao": "A chuva fraca ameaça a colheita, a inflação anual está em 6,4% e chega a 6,61% em Nampula, onde o surto de cólera em Monapo soma despesa de saúde. A linha de 40 milhões de dólares e o plano contra o El Niño podem chegar às famílias."
       },
       {
         "grupo": "Classe média",
@@ -370,21 +431,9 @@
       }
     ],
     "sinal": "Anúncio de data para nova missão do FMI e o câmbio do metical ao dólar em Janeiro.",
-    "sintese": "O FMI partiu de Maputo sem acordo, sem data de regresso, e o Governo contava ter o programa aprovado até ao fim do ano. O petróleo desceu e voltou a subir, e o Estado continua com 81,4 mil milhões de meticais em dívida a fornecedores. A seca anunciada e o acordo de saúde com os Estados Unidos completam o quadro da semana.",
-    "o_que_mudou_hoje": "A taxa MIMO e o Brent mantêm-se como na véspera. Na educação, os ministérios da Educação e das Finanças ainda não anunciaram valores nem datas para pagar as horas extraordinárias dos professores, antes do arranque das aulas de 2027.",
+    "sintese": "O FMI partiu de Maputo sem acordo e sem data de regresso, e o Estado continua a dever 81,4 mil milhões de meticais a fornecedores. No Norte, a cólera em Monapo já soma 224 casos e a inflação de Nampula, de 6,61%, é a mais alta das três capitais. A seca anunciada e o acordo de saúde com os Estados Unidos completam o quadro da semana.",
+    "o_que_mudou_hoje": "O UNICEF e o Governo reforçaram a resposta à cólera em Monapo, com 224 casos desde 20 de Novembro. O INE mostra que a inflação de Novembro foi de 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula.",
     "canais": [
-      {
-        "choque": "Sem acordo com o FMI",
-        "passos": [
-          "Programa do FMI adiado",
-          "Menos dólares entram",
-          "Metical sob pressão",
-          "Importados mais caros",
-          "Preços sobem nas lojas"
-        ],
-        "quem_sente": "Famílias urbanas e importadores",
-        "prazo": "meses"
-      },
       {
         "choque": "Estado paga tarde",
         "passos": [
@@ -406,6 +455,17 @@
         ],
         "quem_sente": "Agricultores e classe baixa",
         "prazo": "meses"
+      },
+      {
+        "choque": "Cólera em Monapo",
+        "passos": [
+          "Água insegura nas chuvas",
+          "Diarreia e internamentos",
+          "Dias sem trabalho",
+          "Despesa com saúde"
+        ],
+        "quem_sente": "Famílias de Nampula sem água tratada",
+        "prazo": "semanas"
       }
     ],
     "cenarios": [
@@ -495,7 +555,7 @@
       "grau": "media",
       "base": "relatos da imprensa e comunicados, com uma só fonte para o acordo de saúde e valores de Brent divergentes"
     },
-    "continuidade": "O FMI, que na semana passada estava em conversas, terminou a missão sem acordo. A seca e a dívida a fornecedores mantêm-se, agora com a linha de 40 milhões de dólares e o acordo de saúde dos EUA como novidades."
+    "continuidade": "O FMI continua sem acordo e sem data, como na segunda-feira. A cólera volta ao Norte, agora com 224 casos em Monapo, e a inflação por cidade mostra o Norte a pagar mais do que o Sul."
   },
   "design": {
     "slides": [
@@ -518,31 +578,37 @@
         "imagem_termos": "Maputo Mozambique street market"
       },
       {
-        "titulo": "Saúde: acordo com os EUA",
-        "texto": "A embaixada americana anunciou um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030.",
-        "tom": "oportunidade",
-        "imagem_termos": "hospital Mozambique"
+        "titulo": "Cólera em Monapo: 224 casos",
+        "texto": "O surto, declarado a 20 de Novembro, soma 224 casos e um óbito. O UNICEF e o Governo reforçam cloro, água e saneamento.",
+        "tom": "alerta",
+        "imagem_termos": "water well Africa"
       },
       {
-        "titulo": "Pulseiras para 3000 reclusos",
-        "texto": "O piloto do Ministério da Justiça quer aliviar cadeias com cerca de 20 mil reclusos, em fases e com aval do Tribunal Supremo.",
-        "tom": "neutro",
-        "imagem_termos": "prison corridor"
+        "titulo": "Nampula tem a inflação mais alta",
+        "texto": "Em Novembro, a inflação anual foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE.",
+        "tom": "alerta",
+        "imagem_termos": "Nampula Mozambique market"
       },
       {
         "titulo": "Brent volta aos 88 dólares",
         "texto": "O petróleo subiu 3,3% a 17 de Dezembro, depois de ataques a petroleiros no Golfo.",
         "tom": "alerta",
         "imagem_termos": "oil tanker"
+      },
+      {
+        "titulo": "Saúde: acordo com os EUA",
+        "texto": "A embaixada americana anunciou um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030.",
+        "tom": "oportunidade",
+        "imagem_termos": "hospital Mozambique"
       }
     ],
-    "manchete": "FMI parte sem acordo, Estado deve 81 mil milhões e a saúde ganha fundos dos EUA",
+    "manchete": "Cólera em Monapo, inflação mais alta no Norte e FMI sem acordo",
     "destaques_capa": [
-      "FMI parte sem acordo",
-      "Estado deve 81 mil milhões",
-      "Acordo de saúde com os EUA"
+      "Cólera em Monapo: 224 casos",
+      "Inflação: Nampula 6,61%, Maputo 4,70%",
+      "FMI parte sem acordo"
     ],
-    "legenda": "O FMI deixou Maputo sem acordo e sem data de regresso. O Estado deve 81,4 mil milhões de meticais a fornecedores e a saúde ganha um acordo com os Estados Unidos até 2030. Veja o que muda no seu bolso e a direcção a seguir.",
+    "legenda": "A cólera já soma 224 casos em Monapo e a inflação de Novembro foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo. O FMI partiu sem acordo. Veja o que muda no seu bolso e a direcção a seguir.",
     "hashtags": [
       "#Moçambique",
       "#DirecçõesDaSemana"
@@ -551,24 +617,24 @@
       1,
       2,
       3,
-      4,
-      5
+      5,
+      6,
+      7
     ]
   },
   "textos": {
-    "whatsapp": "*DIRECÇÕES DA SEMANA, 21 DE DEZEMBRO*\n\n*MUNDO*\nO petróleo Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de ter fechado a 83,17 a 15 de Dezembro. Houve ataques a petroleiros no Golfo e uma queda inesperada das reservas americanas. Os Estados Unidos assinaram também um acordo de saúde com Moçambique, de cerca de 1,83 mil milhões de dólares, para 2026 a 2030, segundo a embaixada americana.\n\n*MOÇAMBIQUE*\nA missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo. Não há data para nova missão. O Governo queria o programa aprovado até ao fim do ano. O Estado deve ainda cerca de 81,4 mil milhões de meticais a fornecedores e disse ao Parlamento que paga em cinco anos. O Ministério da Justiça lançou um piloto de pulseiras electrónicas para 3000 reclusos.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as empresas que vendem ao Estado e as que importam, porque os dólares são poucos. Perdem as famílias do campo, com chuva abaixo da média prevista até Fevereiro. Ganham as organizações de saúde com o novo acordo.\n\n*DIRECÇÃO*\nFamílias: guardem reserva de milho e adiem compras a prestações. Empresas: fixem preços em meticais com margem para o câmbio e exijam prazo escrito de pagamento ao Estado. Agricultores: semeiem cedo, com variedades de ciclo curto.\n\n*PRÓXIMA SEMANA*\nFica por saber se o FMI marca nova missão e se o Parlamento vota a taxa dos combustíveis.\n\nPartilhe esta mensagem com quem precisa de saber.",
-    "linkedin": "O FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa. A missão durou de 2 a 15 de Dezembro, não há data para nova missão nem para o Conselho de Administração, e a meta do Ministério das Finanças de aprovar o programa até ao fim do ano está em dúvida.\n\nPorque importa: o programa serviria de âncora para o crédito externo e para a gestão do metical. Sem ele, as divisas continuam escassas, como a CTA tem dito, e as empresas que importam pagam mais caro. Moçambique pagou antecipadamente 698 milhões de dólares ao FMI em Março, e as reservas caíram 18% nesse mês, para 3.486 milhões de dólares.\n\nHá outro peso sobre as empresas. O Estado deve cerca de 81,4 mil milhões de meticais a fornecedores e prevê pagar em cinco anos. Uma PME que vende ao Estado pode esperar anos pelo dinheiro.\n\nDo lado positivo, a embaixada dos Estados Unidos anunciou um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030, e o Brent, perto de 88 dólares, está abaixo dos picos do ano.\n\nDirecção\nImportadores: fixar preços em meticais com margem para o câmbio e evitar encomendas grandes antes de Janeiro. Fornecedores do Estado: registar facturas e exigir prazo de pagamento escrito. Quem trabalha em saúde: acompanhar as regras de acesso aos fundos americanos.\n\nConclusão: sem data para o FMI, quem planeia 2027 deve contar com câmbio incerto e pagamentos do Estado lentos.\n\n#Moçambique #Economia #FMI",
-    "instagram": "FMI parte de Maputo sem acordo e sem data para voltar. O Estado deve 81,4 mil milhões de meticais a fornecedores. A saúde ganha um acordo de 1,83 mil milhões de dólares com os EUA até 2030. Direcção: guarde reserva de milho e evite dívida nova. #Moçambique #DirecçõesDaSemana",
-    "facebook": "O FMI saiu de Maputo a 15 de Dezembro sem chegar a acordo. Não há data para voltar, e o Governo queria o novo programa aprovado até ao fim do ano.\n\nIsto mexe com a vida de todos, porque sem o programa os dólares continuam a ser poucos. Quando faltam dólares, o que vem de fora tende a ficar mais caro, desde peças e medicamentos até alguns alimentos.\n\nO Estado também deve cerca de 81,4 mil milhões de meticais a fornecedores e diz que vai pagar em cinco anos. Muitos pequenos negócios que trabalham para o Estado ficam sem caixa e têm de cortar encomendas e salários.\n\nHá uma boa notícia na saúde. Os Estados Unidos anunciaram um acordo de cerca de 1,83 mil milhões de dólares para 2026 a 2030.\n\nNo campo, a chuva deve ficar abaixo da média até Fevereiro. Quem puder deve semear cedo, com sementes de ciclo curto, e guardar reserva de milho.\n\nDirecção principal: até haver data para o FMI, evite dívida nova em dólares e compras grandes a prestações.\n\n#Moçambique #Economia",
-    "analise_completa": "# Direcções da Semana, 21 de Dezembro de 2026\n\n## Resumo da semana\nO Fundo Monetário Internacional deixou Maputo a 15 de Dezembro sem acordo para um novo programa. A missão decorreu de 2 a 15 de Dezembro e não há data para nova missão nem para o Conselho de Administração. O Ministério das Finanças queria a aprovação até ao fim do ano. Ao mesmo tempo, o Estado deve cerca de 81,4 mil milhões de meticais a fornecedores, os Estados Unidos anunciaram um acordo de saúde de cerca de 1,83 mil milhões de dólares e o petróleo Brent voltou a subir para perto de 88 dólares.\n\n## O que mudou face às semanas anteriores\nNa semana passada o FMI ainda negociava. Agora a missão terminou sem acordo. A seca anunciada mantém-se, com um plano de 27 mil milhões de meticais e uma linha de 40 milhões de dólares para a segurança alimentar, cujos termos de acesso ainda não foram detalhados. A taxa dos combustíveis continua por votar.\n\n## Mundo\nO Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de 83,17 a 15 de Dezembro. Houve ataques a petroleiros no Golfo. A embaixada dos Estados Unidos anunciou o acordo de saúde com Moçambique para 2026 a 2030.\n\n## Moçambique\nO FMI não chegou a acordo. O economista Luís Magaço defende que o Fundo quer uma desvalorização do metical, mas não há posição oficial. A CTA voltou a protestar contra a dívida do Estado, de cerca de 81,4 mil milhões de meticais. O piloto de pulseiras electrónicas cobre 3000 reclusos. A Renamo, a Igreja Católica e a Ordem dos Advogados pedem inquérito às mortes em Namuno.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Chapo mantém abertura ao FMI (int.) | Mortes em Namuno sem inquérito (int.); pressão da Frelimo por acordo (int.) |\n| Económica | Brent abaixo de 90 dólares (ext.); terminal de cereais em Nacala (int.) | Sem acordo com o FMI (ext.); dívida a fornecedores (int.); escassez de divisas (int.) |\n| Social | Acordo de saúde dos EUA (ext.); linha de 40 milhões para alimentos (int.) | Cadeias sobrelotadas (int.); fome pior em 2027/28 (ext.) |\n| Tecnológica | Pulseiras electrónicas (int.) | Lei que permite suspender a internet (int.) |\n| Ambiental | Plano de 27 mil milhões para El Niño (int.) | Chuva abaixo da média (ext.); 76 distritos em risco (int.) |\n| Legal | Pulseiras aliviam as cadeias (int.); Lei do Conteúdo Local em vigor (int.) | Prazo de 31 de Dezembro para planos de aquisição (int.); inquérito por abrir (int.) |\n\n## Como chega ao seu bolso\nSem acordo com o FMI: o programa fica adiado, entram menos dólares, o metical fica sob pressão, os importados encarecem e os preços sobem nas lojas. Sentem sobretudo famílias urbanas e importadores, em meses.\nEstado paga tarde: a PME fica sem caixa, há menos encomendas e salários, e menos emprego local.\nChuva abaixo da média: a colheita é fraca, o milho encarece, a reserva das famílias gasta-se e a escassez de 2027 agrava-se.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 25% | Nova missão marcada para o primeiro trimestre e acordo técnico antes de Abril | Data oficial de nova missão |\n| Fica igual | 45% | Conversas sem data, metical perto de 64 por dólar, divisas escassas | Câmbio oficial estável em Janeiro |\n| Piora | 30% | Falta de divisas obriga a ajuste brusco do metical e a preços mais altos | Diferença crescente entre câmbio oficial e paralelo |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Ajuste brusco do metical | Média | Alto |\n| Seca severa no Sul e Centro | Alta | Alto |\n| Novos atrasos a fornecedores | Alta | Médio |\n| Tensão após Namuno | Média | Médio |\n| Petróleo acima de 90 dólares | Média | Médio |\n\n## Horizonte\nImediato: prazo de 31 de Dezembro para planos de aquisição e votação da taxa dos combustíveis. Três meses: a chuva de Janeiro e Fevereiro decide a colheita. Um ano: sem programa, o crédito externo fica mais caro.\n\n## Quem está mais exposto\nClasse baixa, informais e agricultores: exposição 3, margem 1. PMEs: exposição 3, margem 2. Classe média: exposição 2, margem 2.\n\n## Quem ganha, quem perde\nGoverno: perde, sem FMI e com dívida a fornecedores. Classe baixa: perde, com seca e comida mais cara. Classe média: perde, com crédito caro e câmbio incerto. Classe alta e investidores: perde, com risco cambial e atrasos de pagamento. ONGs e parceiros: ganha, com o acordo de saúde dos EUA. Macroeconomia: perde muito, sem FMI e com divisas escassas. PMEs: perde, com o Estado a pagar tarde. Ramos de negócio: perdem os importadores e os fornecedores do Estado; ganham os exportadores, se o metical enfraquecer, e a logística de cereais ligada ao terminal de Nacala.\n\n## Direcção\nFamílias: guardar reserva de milho e fixar o orçamento de Janeiro antes de assumir dívida nova. PMEs: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Agricultores: semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares. Fornecedores do Estado: registar as facturas e entregar o plano de aquisição até 31 de Dezembro. ONGs: alinhar projectos de saúde com o acordo com os Estados Unidos.\n\n## Direcções anteriores: o que se confirmou\nDo balanço acumulado, uma direcção está confirmada e 16 parcialmente confirmadas. A direcção de fechar o financiamento do PAM para Janeiro antes de 15 de Dezembro não se confirmou até 18 de Dezembro, porque não houve anúncio.\n\n## Sinal a acompanhar\nO anúncio de uma data para nova missão do FMI e o câmbio do metical ao dólar em Janeiro.\n\n## Grau de confiança\nMédia. Assenta em relatos da imprensa e comunicados, com uma só fonte para o acordo de saúde e valores de Brent que divergem.\n\n## Fontes\nInternacional: [Rio Times, FMI](https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique); [Embaixada dos EUA via APO](https://africa.com/apo/united-states-us-and-mozambican-governments-sign-strategic-objective-agreement-for-the-health-sector-guiding-assistance-for-20262030).\nImprensa económica: [Club of Mozambique, dívida a fornecedores](https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/); [Club of Mozambique, pulseiras](https://clubofmozambique.com/news/mozambique-3000-convicted-inmates-to-be-covered-by-electronic-bracelets-in-pilot-phase/).\nPreços: [Brent, 17 de Dezembro](https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717).\nImprensa nacional: [allAfrica Moçambique](https://allafrica.com/mozambique/).",
+    "whatsapp": "*DIRECÇÕES DA SEMANA, 23 DE DEZEMBRO*\n\n*MUNDO*\nO petróleo Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de ter fechado a 83,17 a 15 de Dezembro. Os Estados Unidos assinaram também um acordo de saúde com Moçambique, de cerca de 1,83 mil milhões de dólares, para 2026 a 2030.\n\n*MOÇAMBIQUE*\nA missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo. Não há data para nova missão. O Estado deve ainda cerca de 81,4 mil milhões de meticais a fornecedores. No Norte, a cólera já soma 224 casos em Monapo, Nampula, desde 20 de Novembro, segundo o UNICEF. A inflação de Novembro foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as empresas que vendem ao Estado e as que importam, porque os dólares são poucos. Perdem as famílias do campo, com chuva abaixo da média prevista até Fevereiro, e as de Nampula. \n\n*DIRECÇÃO*\nFamílias: guardem reserva de milho e adiem compras a prestações. Empresas: exijam prazo escrito de pagamento ao Estado. Em zonas com cólera, fervam ou tratem a água. Agricultores: semeiem cedo, com variedades de ciclo curto.\n\n*PRÓXIMA SEMANA*\nFica por saber se o FMI marca nova missão e se o Parlamento vota a taxa dos combustíveis.\n\nPartilhe esta mensagem com quem precisa de saber.",
+    "linkedin": "O FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa. A missão durou de 2 a 15 de Dezembro, não há data para nova missão nem para o Conselho de Administração, e a meta do Ministério das Finanças de aprovar o programa até ao fim do ano está em dúvida.\n\nPorque importa: o programa serviria de âncora para o crédito externo e para a gestão do metical. Sem ele, as divisas continuam escassas, como a CTA tem dito, e as empresas que importam pagam mais caro. Moçambique pagou antecipadamente 698 milhões de dólares ao FMI em Março, e as reservas caíram 18% nesse mês, para 3.486 milhões de dólares.\n\nHá outro peso sobre as empresas. O Estado deve cerca de 81,4 mil milhões de meticais a fornecedores e prevê pagar em cinco anos. Uma PME que vende ao Estado pode esperar anos pelo dinheiro.\n\nNa inflação, o INE mostra o Norte a pagar mais: 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo em Novembro. Em Monapo, a cólera soma 224 casos desde 20 de Novembro, segundo o UNICEF.\n\nDo lado positivo, a embaixada dos Estados Unidos anunciou um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030, e o Brent, perto de 88 dólares, está abaixo dos picos do ano.\n\nDirecção\nImportadores: fixar preços em meticais com margem para o câmbio e evitar encomendas grandes antes de Janeiro. Fornecedores do Estado: registar facturas e exigir prazo de pagamento escrito. Quem trabalha em saúde: acompanhar as regras de acesso aos fundos americanos.\n\nConclusão: sem data para o FMI, quem planeia 2027 deve contar com câmbio incerto e pagamentos do Estado lentos.\n\n#Moçambique #Economia #FMI",
+    "instagram": "Cólera em Monapo já soma 224 casos. A inflação de Novembro foi de 6,61% em Nampula e 4,70% em Maputo. O FMI partiu sem acordo. Direcção: ferva a água e compare preços em dois mercados. #Moçambique #DirecçõesDaSemana",
+    "facebook": "O FMI saiu de Maputo a 15 de Dezembro sem chegar a acordo. Não há data para voltar, e o Governo queria o novo programa aprovado até ao fim do ano.\n\nSem o programa, os dólares continuam a ser poucos e o que vem de fora tende a ficar mais caro.\n\nO Estado também deve cerca de 81,4 mil milhões de meticais a fornecedores e diz que vai pagar em cinco anos. Muitos pequenos negócios que trabalham para o Estado ficam sem caixa e têm de cortar encomendas e salários.\n\nNo Norte, o surto de cólera em Monapo, Nampula, já tem 224 casos. Ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia. A inflação de Novembro foi mais alta em Nampula, com 6,61%, do que em Maputo, com 4,70%.\n\nHá uma boa notícia na saúde. Os Estados Unidos anunciaram um acordo de cerca de 1,83 mil milhões de dólares para 2026 a 2030.\n\nDirecção principal: até haver data para o FMI, evite dívida nova em dólares e compras grandes a prestações.\n\n#Moçambique #Economia",
+    "analise_completa": "# Direcções da Semana, 23 de Dezembro de 2026\n\n## Resumo da semana\nO Fundo Monetário Internacional deixou Maputo a 15 de Dezembro sem acordo para um novo programa. A missão decorreu de 2 a 15 de Dezembro e não há data para nova missão nem para o Conselho de Administração. O Ministério das Finanças queria a aprovação até ao fim do ano. Ao mesmo tempo, o Estado deve cerca de 81,4 mil milhões de meticais a fornecedores, os Estados Unidos anunciaram um acordo de saúde de cerca de 1,83 mil milhões de dólares e o petróleo Brent voltou a subir para perto de 88 dólares. No Norte, a cólera soma 224 casos em Monapo e a inflação de Novembro foi de 6,61% em Nampula, contra 4,70% em Maputo.\n\n## O que mudou face às semanas anteriores\nO FMI continua sem acordo e sem data. A cólera chegou a Monapo, com 224 casos, e o INE mostrou a inflação por cidade. A taxa dos combustíveis continua por votar.\n\n## Mundo\nO Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de 83,17 a 15 de Dezembro. Houve ataques a petroleiros no Golfo. A embaixada dos Estados Unidos anunciou o acordo de saúde com Moçambique para 2026 a 2030.\n\n## Moçambique\nO FMI não chegou a acordo. A CTA voltou a protestar contra a dívida do Estado, de cerca de 81,4 mil milhões de meticais. O piloto de pulseiras electrónicas cobre 3000 reclusos. Em Nampula, o surto de cólera em Monapo, declarado a 20 de Novembro, regista 224 casos e um óbito, com 10 casos novos em 24 horas, segundo o UNICEF. A inflação homóloga de Novembro foi de 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula, segundo o INE.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Chapo mantém abertura ao FMI (int.) | Mortes em Namuno sem inquérito (int.); pressão da Frelimo por acordo (int.) |\n| Económica | Brent abaixo de 90 dólares (ext.); terminal de cereais em Nacala (int.) | Sem acordo com o FMI (ext.); dívida a fornecedores (int.); escassez de divisas (int.) |\n| Social | Acordo de saúde dos EUA (ext.); linha de 40 milhões para alimentos (int.) | Cólera em Monapo (int.); cadeias sobrelotadas (int.); fome pior em 2027/28 (ext.) |\n| Tecnológica | Pulseiras electrónicas (int.) | Lei que permite suspender a internet (int.) |\n| Ambiental | Plano de 27 mil milhões para El Niño (int.) | Chuva abaixo da média (ext.); 76 distritos em risco (int.) |\n| Legal | Pulseiras aliviam as cadeias (int.); Lei do Conteúdo Local em vigor (int.) | Prazo de 31 de Dezembro para planos de aquisição (int.); inquérito por abrir (int.) |\n\n## Como chega ao seu bolso\nSem acordo com o FMI: o programa fica adiado, entram menos dólares, o metical fica sob pressão, os importados encarecem e os preços sobem nas lojas. Sentem sobretudo famílias urbanas e importadores, em meses.\nEstado paga tarde: a PME fica sem caixa, há menos encomendas e salários, e menos emprego local.\nCólera em Monapo: a água insegura nas chuvas causa diarreia e internamentos, as pessoas faltam ao trabalho e gastam em saúde. Sentem sobretudo as famílias de Nampula, em semanas.\nChuva abaixo da média: a colheita é fraca, o milho encarece, a reserva das famílias gasta-se e a escassez de 2027 agrava-se.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 25% | Nova missão marcada para o primeiro trimestre e acordo técnico antes de Abril | Data oficial de nova missão |\n| Fica igual | 45% | Conversas sem data, metical perto de 64 por dólar, divisas escassas | Câmbio oficial estável em Janeiro |\n| Piora | 30% | Falta de divisas obriga a ajuste brusco do metical e a preços mais altos | Diferença crescente entre câmbio oficial e paralelo |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Ajuste brusco do metical | Média | Alto |\n| Seca severa no Sul e Centro | Alta | Alto |\n| Novos atrasos a fornecedores | Alta | Médio |\n| Tensão após Namuno | Média | Médio |\n| Petróleo acima de 90 dólares | Média | Médio |\n\n## Horizonte\nImediato: prazo de 31 de Dezembro para planos de aquisição. Três meses: a chuva de Janeiro e Fevereiro decide a colheita. Um ano: sem programa, o crédito externo fica mais caro.\n\n## Quem está mais exposto\nClasse baixa, informais e agricultores: exposição 3, margem 1. PMEs: exposição 3, margem 2. Classe média: exposição 2, margem 2.\n\n## Quem ganha, quem perde\nGoverno: perde, sem FMI e com dívida a fornecedores. Classe baixa: perde, com cólera, seca e comida mais cara. Classe média: perde, com crédito caro e câmbio incerto. Classe alta e investidores: perde, com risco cambial e atrasos de pagamento. ONGs e parceiros: ganha, com o acordo de saúde dos EUA. Macroeconomia: perde muito, sem FMI e com divisas escassas. PMEs: perde, com o Estado a pagar tarde. Ramos de negócio: perdem os importadores e os fornecedores do Estado; ganham os exportadores, se o metical enfraquecer, e a logística de cereais ligada ao terminal de Nacala.\n\n## Direcção\nFamílias: guardar reserva de milho e fixar o orçamento de Janeiro antes de assumir dívida nova. PMEs: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Agricultores: semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares. Fornecedores do Estado: registar as facturas e entregar o plano de aquisição até 31 de Dezembro. ONGs: alinhar projectos de saúde com o acordo com os Estados Unidos. Em zonas com cólera: ferver ou tratar a água e ir cedo à unidade sanitária se houver diarreia.\n\n## Direcções anteriores: o que se confirmou\nDas direcções dadas, uma está confirmada e 16 parcialmente confirmadas. A orientação de tratar a água em zonas com cólera mantém-se válida, porque o surto continua.\n\n## Sinal a acompanhar\nO anúncio de uma data para nova missão do FMI e o câmbio do metical ao dólar em Janeiro.\n\n## Grau de confiança\nMédia. Assenta em dados do INE, do UNICEF, relatos da imprensa e comunicados, com uma só fonte para o acordo de saúde e valores de Brent que divergem.\n\n## Fontes\nInternacional: [Rio Times, FMI](https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique); [Embaixada dos EUA via APO](https://africa.com/apo/united-states-us-and-mozambican-governments-sign-strategic-objective-agreement-for-the-health-sector-guiding-assistance-for-20262030).\nImprensa económica: [Club of Mozambique, dívida a fornecedores](https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/); [Club of Mozambique, pulseiras](https://clubofmozambique.com/news/mozambique-3000-convicted-inmates-to-be-covered-by-electronic-bracelets-in-pilot-phase/).\nDados oficiais: [INE por cidade, via O Económico](https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/).\nHumanitário: [UNICEF, cólera em Monapo](https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo).\nPreços: [Brent, 17 de Dezembro](https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717).\nImprensa nacional: [allAfrica Moçambique](https://allafrica.com/mozambique/).",
     "verificar": [
-      "Brent de 17 de Dezembro (88,17 dólares) vem de um agregador; 18 de Dezembro varia entre 83,80 e 88,75",
+      "Cólera em Monapo: 224 casos e um óbito a 18 de Dezembro, segundo o UNICEF",
+      "Inflação de Novembro por cidade (INE via O Económico): Maputo 4,70%, Beira 6,23%, Nampula 6,61%",
+      "Brent de 17 de Dezembro (88,17 dólares) vem de um agregador",
       "Acordo de saúde dos EUA (1,83 mil milhões de dólares) vem só do comunicado da embaixada",
       "81,4 mil milhões de dívida a fornecedores: valor de 26 de Novembro",
-      "Categorias de fontes não consultadas hoje: oficiais, precos",
-      "A edição só cobre 3 dimensões do PESTAL (mínimo 4)",
-      "⚠️ Categorias de fontes não consultadas hoje: oficiais, precos, analise_independente",
-      "⚠️ A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
+      "⚠️ A edição só cobre 2 dimensões do PESTAL (mínimo 4)"
     ],
     "duvidas": [],
     "conformidade": [
@@ -638,55 +704,5 @@
         "nota": ""
       }
     ]
-  },
-  "imagens": {
-    "slides": [
-      "data/imagens/feed/slide-01.png",
-      "data/imagens/feed/slide-02.png",
-      "data/imagens/feed/slide-03.png",
-      "data/imagens/feed/slide-04.png",
-      "data/imagens/feed/slide-05.png",
-      "data/imagens/feed/slide-06.png",
-      "data/imagens/feed/slide-07.png",
-      "data/imagens/feed/slide-08.png",
-      "data/imagens/feed/slide-09.png",
-      "data/imagens/feed/slide-10.png",
-      "data/imagens/feed/slide-11.png",
-      "data/imagens/feed/slide-12.png"
-    ],
-    "stories": [
-      "data/imagens/story/slide-01.png",
-      "data/imagens/story/slide-02.png",
-      "data/imagens/story/slide-03.png",
-      "data/imagens/story/slide-04.png",
-      "data/imagens/story/slide-05.png",
-      "data/imagens/story/slide-06.png",
-      "data/imagens/story/slide-07.png",
-      "data/imagens/story/slide-08.png",
-      "data/imagens/story/slide-09.png",
-      "data/imagens/story/slide-10.png",
-      "data/imagens/story/slide-11.png",
-      "data/imagens/story/slide-12.png"
-    ],
-    "tipos": [
-      "capa",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "oportunidades",
-      "oportunidades",
-      "oportunidades",
-      "quem-ganha",
-      "direccao",
-      "sinal"
-    ],
-    "capa": "data/imagens/capa-linkedin.png",
-    "pdf": "data/imagens/linkedin-carrossel.pdf",
-    "creditos": [
-      "Foto: Rosino / Wikimedia Commons, CC BY-SA 2.0"
-    ],
-    "v": 1797914773466
   }
 }
