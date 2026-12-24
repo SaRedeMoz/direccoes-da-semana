@@ -1,9 +1,9 @@
 {
   "estagios": {
     "fontes": {
-      "estado": "a trabalhar",
-      "msg": "A pesquisar notícias de 23 e 24 de Dezembro",
-      "em": "2026-12-24T03:58:34.566Z"
+      "estado": "pronto",
+      "msg": "7 notícias novas, de Fitch a Ressano Garcia",
+      "em": "2026-12-24T03:59:57.456Z"
     },
     "analise": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-24T03:59:57.456Z",
+      "agente": "fontes",
+      "msg": "7 notícias novas, de Fitch a Ressano Garcia"
+    },
     {
       "em": "2026-12-24T03:58:34.566Z",
       "agente": "fontes",
@@ -221,14 +226,9 @@
       "em": "2026-12-21T02:58:20.929Z",
       "agente": "fontes",
       "msg": "Pesquisar notícias do dia"
-    },
-    {
-      "em": "2026-12-21T02:57:55.667Z",
-      "agente": "fontes",
-      "msg": "A começar a pesquisa do dia…"
     }
   ],
-  "actualizado": "2026-12-24T03:58:34.566Z",
+  "actualizado": "2026-12-24T03:59:57.456Z",
   "semana": "2026-S52",
   "dia": "2026-12-24",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
