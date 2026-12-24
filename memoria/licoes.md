@@ -62,3 +62,4 @@
 - 2026-12-21 (2026-S52): O Club of Mozambique continua a devolver erro 403; a lista da allAfrica deu os títulos de 17 e 18 de Dezembro.
 - 2026-12-22 (2026-S52): As pesquisas por data de 21 e 22 de Dezembro devolveram pouco; os artigos da AIM via AllAfrica deram a base datada para a educação.
 - 2026-12-23 (2026-S52): O INE por cidade e o UNICEF deram base datada; as pesquisas por preços de milho e arroz nas capitais continuam sem resultado.
+- 2026-12-24 (2026-S52): Os agregadores de pesquisa datam mal as notícias: confirmar sempre a data na fonte original.

@@ -1383,5 +1383,29 @@
     "verificar_em": "2026-12-30",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D114",
+    "data": "2026-12-24",
+    "semana": "2026-S52",
+    "publico": "Importadores e transportadores",
+    "accao": "Contar com até cinco dias de espera em Ressano Garcia e ter os documentos de carga prontos.",
+    "tema": "fronteira_ressano",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-24",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D115",
+    "data": "2026-12-24",
+    "semana": "2026-S52",
+    "publico": "Viajantes e famílias",
+    "accao": "Evitar viagens nocturnas e respeitar os limites de velocidade durante o plano Tsakane.",
+    "tema": "festas",
+    "horizonte": "semana",
+    "verificar_em": "2027-01-15",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

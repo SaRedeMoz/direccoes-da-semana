@@ -1,360 +1,254 @@
 {
-  "tipo": "bolso",
-  "titulo": "O Seu Bolso",
-  "manchete": "Cólera em Monapo e inflação de 6,61% em Nampula: o Norte paga mais",
-  "resumo": "O surto de cólera em Monapo soma 224 casos, e a inflação de Novembro foi de 6,61% em Nampula, contra 4,70% em Maputo, segundo o INE. A água tratada e as compras aos poucos protegem o orçamento das famílias até ao fim das festas.",
-  "indicadores": [
-    "inflacao",
-    "mimo",
-    "brent",
-    "gasoleo"
-  ],
-  "comparar": [
-    "inflacao",
-    "chapa"
-  ],
-  "regioes": [
+  "tipo": "dia",
+  "area": "Região e mundo (SADC, comércio, doadores)",
+  "tema": "Fila de camiões em Ressano Garcia",
+  "pergunta": "Camiões cinco dias parados em Ressano Garcia: quando acaba a fila?",
+  "facto": {
+    "texto": "A 14 de Dezembro, a ministra sul-africana dos Transportes, Barbara Creecy, e o secretário de Estado moçambicano, Chinguane Mabote, acordaram no posto de Ressano Garcia mais pessoal de imigração e alfândega e filas separadas para minerais, carga geral e ligeiros. A fronteira recebe entre 1.800 e 2.000 veículos por dia e os camiões esperam até cinco dias. A África do Sul promete mais de 40 funcionários.",
+    "numeros": [
+      {
+        "valor": "5 dias",
+        "legenda": "espera máxima dos camiões"
+      },
+      {
+        "valor": "1.800 a 2.000",
+        "legenda": "veículos por dia"
+      },
+      {
+        "valor": "15 M USD",
+        "legenda": "balcão único moçambicano"
+      }
+    ],
+    "fonte": "AllAfrica, 15 de Dezembro de 2026; TimesLIVE, 8 de Dezembro de 2026"
+  },
+  "linha_do_tempo": [
     {
-      "regiao": "maputo",
-      "destaque": "A inflação de Novembro foi de 4,70%, a mais baixa das três capitais, e o chapa mantém-se a 15 meticais.",
-      "direccao": "Compare preços de hortícolas e guarde folga para o transporte e as matrículas de Janeiro."
+      "data": "17 Ago",
+      "texto": "Arranque da obra do posto, orçada em 980 milhões de meticais",
+      "futuro": false
     },
     {
-      "regiao": "beira",
-      "destaque": "A inflação anual foi de 6,23% em Novembro, com subida mensal de 0,25%.",
-      "direccao": "Compare preços em dois mercados e compre básicos aos poucos antes das festas."
+      "data": "8 Dez",
+      "texto": "Filas de vários quilómetros; Transnet declara força maior",
+      "futuro": false
     },
     {
-      "regiao": "nampula",
-      "destaque": "A inflação de 6,61% é a mais alta das três capitais e a cólera em Monapo soma 224 casos.",
-      "direccao": "Ferva ou trate a água de beber, vá cedo à unidade sanitária e compre hortícolas aos poucos."
+      "data": "14 Dez",
+      "texto": "Acordo em Ressano Garcia: mais pessoal e filas separadas",
+      "futuro": false
+    },
+    {
+      "data": "22 Dez",
+      "texto": "Governo lança o plano Tsakane para as festas",
+      "futuro": false
+    },
+    {
+      "data": "15 Jan",
+      "texto": "Fim do plano Tsakane e do pico de viagens",
+      "futuro": true
+    },
+    {
+      "data": "1.º trim. 2027",
+      "texto": "Início da obra do lado sul-africano",
+      "futuro": true
     }
   ],
-  "o_que_mudou": [
+  "precedente": {
+    "quando": "Agosto a Dezembro de 2021",
+    "o_que_aconteceu": "Os transportadores falaram dos piores tempos de travessia em 15 anos, com mais de três dias de espera, e estimaram perdas de mais de 1,3 mil milhões de rands.",
+    "licao": "Uma fila de fronteira dura meses quando o sistema não muda, não semanas.",
+    "fonte": "Engineering News, 2 de Dezembro de 2021"
+  },
+  "porque_importa": "Por Ressano Garcia passa grande parte das importações do Sul e dos minérios que saem pelo porto de Maputo. Cada dia de espera encarece o frete e a armazenagem, e esse custo chega ao preço de comida, material de construção e peças. Com as festas, a fila soma-se ao pico de viagens de famílias.",
+  "canal": {
+    "passos": [
+      "Camiões esperam até cinco dias",
+      "Frete e armazenagem sobem",
+      "Importados chegam tarde",
+      "Preço sobe nas lojas do Sul"
+    ],
+    "quem_sente": "Importadores, comerciantes e famílias do Sul"
+  },
+  "conta": {
+    "titulo": "Quanto custa a espera a um camião",
+    "pressupostos": "Hipótese ilustrativa: 5 000 meticais por dia de camião parado e carga de 30 toneladas.",
+    "barras": [
+      {
+        "rotulo": "1 dia de espera",
+        "valor": 5000,
+        "texto": "5 000 MT"
+      },
+      {
+        "rotulo": "3 dias de espera",
+        "valor": 15000,
+        "texto": "15 000 MT"
+      },
+      {
+        "rotulo": "5 dias de espera",
+        "valor": 25000,
+        "texto": "25 000 MT"
+      }
+    ],
+    "unidade": "MT por camião",
+    "conclusao": "Cinco dias somam cerca de 0,83 MT por quilo de carga, custo que o importador tende a repassar ao preço."
+  },
+  "cenarios": [
     {
-      "titulo": "Cólera em Monapo: 224 casos",
-      "explicacao": "O surto, declarado a 20 de Novembro, tem um óbito e 10 casos novos em 24 horas, segundo o UNICEF.",
-      "canal": "Água insegura, diarreia, dias sem trabalho e despesa com saúde"
+      "nome": "Pessoal extra desfaz a fila",
+      "tipo": "melhora",
+      "probabilidade": 30,
+      "porque_probabilidade": "Em 2021 a crise durou meses, mas agora há pessoal reforçado e reuniões semanais durante as festas.",
+      "gatilho": "Os 40 funcionários sul-africanos entram em serviço e o pré-desalfandegamento funciona no porto seco.",
+      "o_que_acontece": "As filas separadas por tipo de carga aceleram os minerais e a carga geral, e a espera média cai para dois a três dias.",
+      "numeros": "Espera de 2 a 3 dias, abaixo dos 5 actuais",
+      "quando": "até 31 de Janeiro de 2027",
+      "ganha": "Importadores e transportadores",
+      "perde": "Quem lucra com o atraso",
+      "se_acontecer": "Encomendas do Sul chegam a tempo e o frete deixa de subir."
     },
     {
-      "titulo": "Inflação por cidade em Novembro",
-      "explicacao": "Maputo teve 4,70%, a Beira 6,23% e Nampula 6,61%. Couve, alface, tomate e coco subiram mais.",
-      "canal": "Hortícolas mais caras, a mesma compra custa mais e sobra menos no fim do mês"
+      "nome": "Fila que vai e vem",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "A obra do lado sul-africano só começa no primeiro trimestre de 2027 e o balcão moçambicano fica pronto em 2027.",
+      "gatilho": "O volume mantém-se em 1.800 a 2.000 veículos por dia sem sistema novo.",
+      "o_que_acontece": "A fila encolhe e cresce com o tráfego e as avarias, sem solução até à obra. As festas dão um pico e Janeiro alivia um pouco.",
+      "numeros": "Espera entre 2 e 5 dias, conforme a semana",
+      "quando": "até Março de 2027",
+      "ganha": "Quem tem armazém no Sul",
+      "perde": "PMEs importadoras",
+      "se_acontecer": "Encomendas chegam com atraso e o custo do frete fica mais alto que o normal."
     },
     {
-      "titulo": "Petróleo abaixo dos 115 dólares",
-      "explicacao": "O Brent fechou a 88,17 dólares a 17 de Dezembro, contra 115,32 a 28 de Outubro.",
-      "canal": "Combustível mais barato alivia transporte e carga, mas o gasóleo ainda custava 116,25 meticais em Maio"
+      "nome": "Nova paragem desvia mais camiões",
+      "tipo": "piora",
+      "probabilidade": 25,
+      "porque_probabilidade": "Em Dezembro a avaria da Transnet já desviou camiões para o porto de Maputo, e a obra do posto pode piorar o acesso.",
+      "gatilho": "Nova paralisação nos terminais sul-africanos ou obra que estreita o acesso.",
+      "o_que_acontece": "Mais camiões são desviados para o porto de Maputo e a fila ultrapassa os cinco dias, com carga perecível a estragar-se.",
+      "numeros": "Espera acima de 5 dias",
+      "quando": "entre Janeiro e Fevereiro de 2027",
+      "ganha": "Armazéns e parques de camiões",
+      "perde": "Importadores de perecíveis",
+      "se_acontecer": "Hortícolas e produtos frescos encarecem nas cidades do Sul."
     }
   ],
-  "direccoes": [
+  "sinais": [
     {
-      "area": "Compras",
-      "classe": "ambas",
-      "accao": "Compare hortícolas em dois mercados e compre aos poucos antes das festas, porque couve, alface e tomate lideraram as subidas."
+      "o_que": "Dias de espera dos camiões no posto",
+      "limiar": "abaixo de 3 dias durante uma semana",
+      "quando": "até 15 de Janeiro",
+      "aponta_para": "melhora"
     },
     {
-      "area": "Escola e saúde",
-      "classe": "ambas",
-      "accao": "Ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia, sobretudo no Norte."
+      "o_que": "Reuniões técnicas semanais dos dois países",
+      "limiar": "relatório com tempo médio de travessia publicado",
+      "quando": "Janeiro de 2027",
+      "aponta_para": "melhora"
     },
     {
-      "area": "Transporte",
-      "classe": "ambas",
-      "accao": "Pague a tarifa afixada e guarde folga para Janeiro, quando o chapa e a escola pesam juntos."
+      "o_que": "Fila em quilómetros no lado moçambicano",
+      "limiar": "mais de 5 dias de espera",
+      "quando": "qualquer semana de Janeiro",
+      "aponta_para": "piora"
     },
     {
-      "area": "Negócio informal",
-      "classe": "baixa",
-      "accao": "Compre hortícolas em pequenas quantidades enquanto os preços sobem e trate sempre a água usada no negócio."
-    },
-    {
-      "area": "Poupança",
-      "classe": "media",
-      "accao": "Separe já o dinheiro das matrículas de Janeiro, antes das compras das festas."
+      "o_que": "Início da obra do posto sul-africano",
+      "limiar": "concurso lançado até Março",
+      "quando": "Março de 2027",
+      "aponta_para": "fica_igual"
     }
   ],
-  "revisao": [
+  "afectados": [
     {
-      "direccao": "Ferver ou tratar a água e ir cedo à unidade sanitária se houver diarreia",
-      "resultado": "parcial",
-      "nota": "O surto continua em Monapo, com 224 casos; a orientação mantém-se."
+      "grupo": "Importadores e transportadores",
+      "saldo": -2,
+      "porque": "esperas de cinco dias e frete mais caro"
+    },
+    {
+      "grupo": "Famílias do Sul",
+      "saldo": -1,
+      "porque": "importados chegam tarde e custam mais"
+    },
+    {
+      "grupo": "PMEs que compram na África do Sul",
+      "saldo": -2,
+      "porque": "stock atrasado e caixa parada"
+    },
+    {
+      "grupo": "Porto de Maputo e logística",
+      "saldo": 1,
+      "porque": "mais carga desviada para Maputo"
+    },
+    {
+      "grupo": "Governo",
+      "saldo": -1,
+      "porque": "perde receita aduaneira com atrasos"
     }
   ],
+  "direccao": [
+    {
+      "publico": "Importadores",
+      "agora": "Encomendar com antecedência, ter os documentos de carga prontos e contar com até cinco dias de espera.",
+      "se_piorar": "Desviar carga urgente para o porto de Maputo."
+    },
+    {
+      "publico": "PMEs do Sul",
+      "agora": "Manter stock de segurança de produtos essenciais para duas semanas antes de Janeiro.",
+      "se_piorar": "Combinar entregas por fases com o fornecedor."
+    },
+    {
+      "publico": "Famílias",
+      "agora": "Comprar o essencial aos poucos e comparar preços em dois mercados.",
+      "se_piorar": "Adiar compras de perecíveis importados."
+    },
+    {
+      "publico": "Viajantes das festas",
+      "agora": "Seguir o plano Tsakane e evitar viajar em horas de maior fila.",
+      "se_piorar": "Adiar a travessia para dias de menor tráfego."
+    }
+  ],
+  "visao_contraria": "A espera de cinco dias é o máximo e não a média, e as filas já eram piores noutras alturas. O reforço de pessoal pode resolver o pico das festas, e a obra do posto não é urgente.",
+  "nao_sabemos": [
+    "Quando começa a obra do lado sul-africano, e quem a financia, ainda não foi decidido.",
+    "O tempo médio de travessia, e não só o máximo, ainda não foi publicado.",
+    "Se os 40 funcionários extra já estão no posto ainda não foi anunciado."
+  ],
+  "sinal": "Dias de espera dos camiões em Ressano Garcia durante Janeiro",
+  "confianca": "media",
+  "base_confianca": "AllAfrica, TimesLIVE e Club of Mozambique concordam nos volumes; o custo diário do camião é hipótese.",
   "textos": {
-    "whatsapp": "*O SEU BOLSO*\n\n*Cólera em Monapo e preços mais altos no Norte: o que fazer antes do Ano Novo*\n\nO surto de cólera em Monapo, em Nampula, soma 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF, com 10 casos novos em 24 horas. É o início das chuvas, quando a água dos poços e das valas se mistura.\n\nNo bolso, o Norte paga mais. A inflação anual de Novembro foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE. No país inteiro, foi de 6,4%. Couve, alface, tomate e coco lideraram as subidas do mês.\n\n*A CONTA*\nUma família que gasta 15 000 meticais por mês paga hoje, pelas mesmas compras de há um ano, cerca de 991 meticais a mais em Nampula, 935 na Beira e 705 em Maputo. É um exemplo com o gasto indicado, não um preço medido.\n\n*O QUE MUDOU*\nO Brent está perto de 88 dólares, abaixo dos 115 de fins de Outubro. A taxa MIMO mantém-se em 9,25%. O gasóleo custava 116,25 meticais por litro na última tabela da ARENE, de Maio.\n\n*DIRECÇÃO*\nCompras: compare hortícolas em dois mercados e compre aos poucos antes das festas.\nSaúde: ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia.\nTransporte: em Maputo o chapa está nos 15 meticais; guarde folga para Janeiro.\nNegócio informal: compre hortícolas em pequenas quantidades enquanto os preços sobem.\nEscola: separe já o dinheiro das matrículas de Janeiro.\n\nPartilhe com quem vive em zonas de cólera.",
-    "instagram": "Cólera em Monapo: 224 casos. Inflação de Novembro: Nampula 6,61%, Beira 6,23%, Maputo 4,70%. Ferva a água e compare hortícolas em dois mercados. #Moçambique #OSeuBolso",
-    "facebook": "O surto de cólera em Monapo, em Nampula, já tem 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF. Dez casos foram registados nas últimas 24 horas, no início das chuvas.\n\nAo mesmo tempo, o Norte paga mais pelas compras. A inflação anual de Novembro foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE. Couve, alface, tomate e coco foram o que mais subiu no mês.\n\nUm exemplo: uma família que gasta 15 000 meticais por mês precisa de cerca de 991 a mais em Nampula, 935 na Beira e 705 em Maputo, para comprar o mesmo que há um ano.\n\nO que fazer: ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia. Compare hortícolas em dois mercados e compre aos poucos antes das festas. Separe já o dinheiro das matrículas de Janeiro.\n\nSe for ao mercado esta semana, leve uma lista curta e compare a couve, o tomate e a alface em duas bancas antes de comprar. Em Nampula, onde o preço e a doença pesam ao mesmo tempo, a água tratada em casa poupa tempo, dinheiro e dias de trabalho. Se for pagar a escola em Janeiro, guarde desde já uma parte do que sobrar das festas.\n\nDirecção principal: água tratada e compras aos poucos até ao fim das festas.\n\n#Moçambique #OSeuBolso",
-    "linkedin": "A inflação anual de Novembro foi de 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula, segundo o INE. No país, foi de 6,4%. A diferença entre o Sul e o Norte é de quase dois pontos percentuais.\n\nNo mesmo Norte, o surto de cólera em Monapo soma 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF, com 10 casos novos em 24 horas. A água insegura nas chuvas traz doença, faltas ao trabalho e despesa com saúde, o que agrava a pressão dos preços para as famílias.\n\nPara uma família que gasta 15 000 meticais por mês, a inflação anual representa cerca de 991 meticais a mais em Nampula, 935 na Beira e 705 em Maputo. É um exemplo com o gasto indicado e não uma medição de preços.\n\nDo lado do crédito e do petróleo, a taxa MIMO mantém-se em 9,25% e o Brent, perto de 88 dólares, está abaixo dos 115 de fins de Outubro.\n\nPara os pequenos negócios, a lição é de gestão de stock. Quem vende hortícolas e comida preparada compra mais caro em Nampula do que em Maputo e tem menos margem para guardar produto estragado. Comprar em pequenas quantidades e tratar a água usada no negócio reduz perdas e evita fechar por doença. Para as famílias de classe média, a conta de Janeiro junta matrículas, transporte e as prestações habituais, por isso convém separar o dinheiro antes das festas.\n\nDirecção\nFamílias: comparar hortícolas em dois mercados e comprar aos poucos. Pequenos negócios: comprar hortícolas em pequenas quantidades. Em zonas com cólera: ferver ou tratar a água.\n\nConclusão: no Norte, a água tratada e as compras aos poucos protegem mais o orçamento do que esperar que os preços desçam.\n\n#Moçambique #Inflação #OSeuBolso"
+    "whatsapp": "*DIRECÇÃO DO DIA: A FILA EM RESSANO GARCIA*\n\nOs camiões esperam até cinco dias para entrar em Moçambique por Ressano Garcia. A fronteira recebe entre 1.800 e 2.000 veículos por dia. A 14 de Dezembro, a ministra sul-africana dos Transportes, Barbara Creecy, e o secretário de Estado moçambicano, Chinguane Mabote, acordaram mais pessoal e filas separadas para minerais, carga geral e ligeiros. A África do Sul promete mais de 40 funcionários.\n\n*PORQUE IMPORTA*\nPor ali passa grande parte do que o Sul importa. Cada dia de espera encarece o frete e a armazenagem, e esse custo chega ao preço nas lojas.\n\n*A CONTA*\nComo hipótese, um camião parado custa 5 000 meticais por dia. Com 30 toneladas, cinco dias somam 25 000 meticais, cerca de 0,83 meticais por quilo.\n\n*TRÊS CENÁRIOS*\nMelhora, 30%: o pessoal extra entra em serviço e a espera cai para dois a três dias até 31 de Janeiro.\nFica igual, 45%: a fila vai e vem, entre dois e cinco dias, até Março de 2027, porque a obra do posto sul-africano só começa no primeiro trimestre.\nPiora, 25%: nova paragem nos terminais sul-africanos desvia mais camiões e a espera passa os cinco dias, com perecíveis a estragar-se.\nEm 2021 uma crise parecida durou de Agosto a Dezembro, e é esse precedente que pesa no cenário em que a fila persiste.\n\n*DIRECÇÃO*\nImportadores: encomendem cedo e tenham os documentos prontos. PMEs do Sul: guardem stock para duas semanas. Famílias: comprem o essencial aos poucos e comparem preços em dois mercados. Quem viaja nas festas: sigam o plano Tsakane, até 15 de Janeiro.\n\n*SINAL*\nSe a espera ficar abaixo de três dias numa semana de Janeiro, o cenário bom ganha força. Se passar os cinco dias, o mau.\n\nPartilhe esta mensagem com quem importa ou viaja pela fronteira.",
+    "instagram": "Camiões esperam até cinco dias em Ressano Garcia. Cada dia parado encarece o frete e o preço nas lojas do Sul. O acordo de 14 de Dezembro traz mais pessoal, mas a obra do posto só chega em 2027. Direcção: encomende cedo e guarde stock. #Moçambique #DirecçõesDaSemana",
+    "facebook": "Os camiões esperam até cinco dias para entrar em Moçambique por Ressano Garcia. A fronteira recebe entre 1.800 e 2.000 veículos por dia.\n\nA 14 de Dezembro, Moçambique e a África do Sul acordaram mais pessoal de imigração e alfândega, e filas separadas para minerais, carga geral e ligeiros. A África do Sul promete mais de 40 funcionários.\n\nPorque isto toca no bolso: cada dia de espera encarece o frete e a armazenagem. Como hipótese, um camião parado custa 5 000 meticais por dia. Em cinco dias são 25 000 meticais, cerca de 0,83 meticais por quilo de carga, e esse custo tende a chegar ao preço nas lojas do Sul.\n\nO mais provável, com 45%, é que a fila vá e volte até Março, porque a obra do posto sul-africano só começa no primeiro trimestre de 2027. Há 30% de hipótese de melhorar já em Janeiro e 25% de piorar.\n\nEm 2021, uma crise parecida durou de Agosto a Dezembro, com mais de três dias de espera. Por isso a solução depende de pessoal e sistemas novos, e não só da boa vontade nas festas.\n\nDirecção principal: quem importa deve encomendar cedo, ter os documentos prontos e guardar stock para duas semanas.\n\n#Moçambique #Economia",
+    "linkedin": "Os camiões esperam até cinco dias em Ressano Garcia, a principal fronteira de carga do Sul de Moçambique. O posto recebe entre 1.800 e 2.000 veículos por dia. A 14 de Dezembro, a ministra sul-africana Barbara Creecy e o secretário de Estado moçambicano Chinguane Mabote acordaram mais pessoal de imigração e alfândega, filas separadas por tipo de carga e reuniões técnicas semanais durante as festas. A África do Sul promete mais de 40 funcionários.\n\nPrecedente: entre Agosto e Dezembro de 2021, os transportadores falaram dos piores tempos de travessia em 15 anos, com mais de três dias de espera e perdas estimadas em mais de 1,3 mil milhões de rands. A lição é que a fila dura meses quando o sistema não muda.\n\nA conta, em hipótese: um camião parado custa 5 000 meticais por dia. Com 30 toneladas, cinco dias somam 25 000 meticais, cerca de 0,83 meticais por quilo.\n\nTrês cenários. Melhora, 30%: o pessoal extra e o pré-desalfandegamento reduzem a espera para dois a três dias até 31 de Janeiro. Fica igual, 45%: a fila oscila entre dois e cinco dias até Março, porque o balcão único moçambicano, de 15 milhões de dólares, fica pronto em 2027 e a obra sul-africana só começa no primeiro trimestre. Piora, 25%: nova paragem nos terminais sul-africanos desvia carga para Maputo e a espera passa os cinco dias.\n\nDirecção\nImportadores: encomendar cedo e ter os documentos de carga prontos. PMEs: stock de segurança para duas semanas. Transportadores: planear rotas com margem de cinco dias.\n\nConclusão: até haver tempos médios de travessia publicados, quem depende de Ressano Garcia deve orçamentar a espera máxima.\n\n#Moçambique #Logística #SADC"
   },
   "fontes": [
     {
-      "fonte": "UNICEF Moçambique, cólera em Monapo",
-      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo"
+      "fonte": "AllAfrica, acordo de Ressano Garcia",
+      "url": "https://allafrica.com/stories/202612160107.html",
+      "data": "2026-12-15"
     },
     {
-      "fonte": "O Económico, com dados do INE",
-      "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/"
+      "fonte": "TimesLIVE, Lebombo",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-08-lebombo-queues-aim-is-to-clear-truck-in-under-a-minute-eventually/",
+      "data": "2026-12-08"
     },
     {
-      "fonte": "Banco de Moçambique via FinancialAfrik, taxa MIMO",
-      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/"
+      "fonte": "Engineering News, crise de 2021",
+      "url": "https://www.engineeringnews.co.za/article/minerals-council-saaff-outline-requirements-to-get-lebomboressano-garcia-border-congestion-resolved-2021-12-02",
+      "data": "2021-12-02"
+    },
+    {
+      "fonte": "Diário Económico, plano Tsakane",
+      "url": "https://www.diarioeconomico.co.mz/2026/12/23/desenvolvimento-2/quadra-festiva-governo-lanca-plano-para-reforcar-seguranca-e-prevenir-acidentes/",
+      "data": "2026-12-23"
     }
   ],
-  "data": "2026-12-23",
-  "dia_semana": "quarta",
+  "data": "2026-12-24",
+  "dia_semana": "quinta",
   "semana": "2026-S52",
   "versao": 1,
   "aprovada": false,
-  "series": [
-    {
-      "id": "inflacao",
-      "nome": "Inflação anual",
-      "unidade": "%",
-      "ultimo": {
-        "data": "2026-12-10",
-        "valor": 6.4,
-        "fonte": "INE via O Económico",
-        "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
-        "nota": "Inflação homóloga de Novembro, 6,32% em Outubro; mensal 0,36%; acumulada 5,88%. Jornal Económico dá 14 de Dezembro para a divulgação"
-      },
-      "var4": 1.3,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-10-09",
-          6.31
-        ],
-        [
-          "2026-11-09",
-          6.32
-        ],
-        [
-          "2026-12-10",
-          6.4
-        ]
-      ]
-    },
-    {
-      "id": "mimo",
-      "nome": "Taxa MIMO",
-      "unidade": "%",
-      "ultimo": {
-        "data": "2026-11-30",
-        "valor": 9.25,
-        "fonte": "Banco de Moçambique via FinancialAfrik",
-        "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
-        "nota": "Mantida; inflação de Outubro 6,3%"
-      },
-      "var4": 0,
-      "var12": 0,
-      "pontos": [
-        [
-          "2026-05-25",
-          9.25
-        ],
-        [
-          "2026-09-30",
-          9.25
-        ],
-        [
-          "2026-11-04",
-          9.25
-        ],
-        [
-          "2026-11-30",
-          9.25
-        ]
-      ]
-    },
-    {
-      "id": "brent",
-      "nome": "Petróleo Brent",
-      "unidade": "USD/barril",
-      "ultimo": {
-        "data": "2026-12-17",
-        "valor": 88.17,
-        "fonte": "agregador de mercados",
-        "url": "https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717",
-        "nota": "Fontes divergem para 18 de Dezembro"
-      },
-      "var4": -10.3,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-10-09",
-          104.43
-        ],
-        [
-          "2026-10-16",
-          109.86
-        ],
-        [
-          "2026-10-19",
-          109.55
-        ],
-        [
-          "2026-10-21",
-          108.31
-        ],
-        [
-          "2026-10-22",
-          111.24
-        ],
-        [
-          "2026-10-28",
-          115.32
-        ],
-        [
-          "2026-11-05",
-          98.29
-        ],
-        [
-          "2026-12-03",
-          92.94
-        ],
-        [
-          "2026-12-11",
-          84.77
-        ],
-        [
-          "2026-12-15",
-          83.17
-        ],
-        [
-          "2026-12-17",
-          88.17
-        ]
-      ]
-    },
-    {
-      "id": "gasoleo",
-      "nome": "Gasóleo",
-      "unidade": "MT/litro",
-      "ultimo": {
-        "data": "2026-05-07",
-        "valor": 116.25,
-        "fonte": "ARENE via Lusa (Notícias ao Minuto)",
-        "url": "https://www.noticiasaominuto.com/mundo/2985431/litro-de-gasoleo-vai-subir-em-mocambique-em-45-5-e-gasolina-em-12-1",
-        "nota": "Era 79,88; sem revisão confirmada até 16 de Outubro"
-      },
-      "var4": null,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-05-07",
-          116.25
-        ]
-      ]
-    }
-  ],
-  "regional": {
-    "regioes": [
-      {
-        "id": "maputo",
-        "nome": "Maputo",
-        "zona": "Sul"
-      },
-      {
-        "id": "beira",
-        "nome": "Beira",
-        "zona": "Centro"
-      },
-      {
-        "id": "nampula",
-        "nome": "Nampula",
-        "zona": "Norte"
-      }
-    ],
-    "linhas": [
-      {
-        "base": "inflacao",
-        "nome": "Inflação anual",
-        "unidade": "%",
-        "cidades": [
-          {
-            "regiao": "maputo",
-            "nome": "Maputo",
-            "valor": 4.7,
-            "data": "2026-12-10",
-            "var4": null
-          },
-          {
-            "regiao": "beira",
-            "nome": "Beira",
-            "valor": 6.23,
-            "data": "2026-12-10",
-            "var4": null
-          },
-          {
-            "regiao": "nampula",
-            "nome": "Nampula",
-            "valor": 6.61,
-            "data": "2026-12-10",
-            "var4": null
-          }
-        ]
-      },
-      {
-        "base": "chapa",
-        "nome": "Chapa urbano",
-        "unidade": "MT/viagem",
-        "cidades": [
-          {
-            "regiao": "maputo",
-            "nome": "Maputo",
-            "valor": 15,
-            "data": "2026-11-06",
-            "var4": null
-          },
-          {
-            "regiao": "beira",
-            "nome": "Beira",
-            "valor": null,
-            "data": "",
-            "var4": null
-          },
-          {
-            "regiao": "nampula",
-            "nome": "Nampula",
-            "valor": 20,
-            "data": "2026-05-13",
-            "var4": null
-          }
-        ]
-      }
-    ]
-  },
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png"
-    ],
-    "tipos": [
-      "capa-bolso",
-      "indicadores",
-      "regioes-precos",
-      "regioes-direccao",
-      "o-que-mudou",
-      "direccoes",
-      "revisao"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1797998298609
-  }
+  "falhas": []
 }

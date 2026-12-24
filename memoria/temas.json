@@ -1004,5 +1004,33 @@
         "direccao": "Fixar o orçamento de Janeiro antes de assumir dívida nova."
       }
     ]
+  },
+  {
+    "id": "fmi_dividas",
+    "nome": "FMI, dívida e rating",
+    "estado": "activo",
+    "inicio": "2026-12-24",
+    "historial": [
+      {
+        "data": "2026-12-24",
+        "semana": "2026-S52",
+        "resumo": "A Fitch mantém Moçambique em CC e prevê acordo com o FMI no início de 2027. O Estado deve 81,4 mil milhões de meticais a fornecedores.",
+        "direccao": "Fornecedores do Estado devem planear a tesouraria para pagamentos lentos até ao acordo."
+      }
+    ]
+  },
+  {
+    "id": "fronteira_ressano",
+    "nome": "Fronteira de Ressano Garcia",
+    "estado": "activo",
+    "inicio": "2026-12-24",
+    "historial": [
+      {
+        "data": "2026-12-24",
+        "semana": "2026-S52",
+        "resumo": "Os camiões esperam até cinco dias e o posto recebe entre 1.800 e 2.000 veículos por dia. O balcão único moçambicano deve ficar pronto em 2027.",
+        "direccao": "Importadores devem contar com atrasos e confirmar documentos antes de enviar carga."
+      }
+    ]
   }
 ]
