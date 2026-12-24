@@ -1,31 +1,31 @@
 {
   "modo": "diario",
-  "hoje": "2026-12-23",
+  "hoje": "2026-12-24",
   "semana": "2026-S52",
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
-  "dia_semana": "quarta",
-  "post_do_dia": "bolso",
+  "dia_semana": "quinta",
+  "post_do_dia": "dia",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "imprensa_economica",
-    "humanitario"
+    "internacional",
+    "analise_independente"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
+    "2026-12-23 (bolso): Cólera em Monapo e inflação de 6,61% em Nampula: o Norte paga mais",
     "2026-12-22 (dia): Professores sem horas extra pagas: as aulas de 2027 estão em risco?",
     "2026-12-21 (dia): FMI sem acordo: o que pode acontecer ao metical",
     "2026-12-18 (dia): O plano de 27 mil milhões contra o El Niño",
-    "2026-12-17 (dia): Julgamento de Mondlane: a sentença e o seu bolso",
-    "2026-12-16 (bolso): O Orçamento de 2027 conta com preços a subir 7%: o que isso custa à família"
+    "2026-12-17 (dia): Julgamento de Mondlane: a sentença e o seu bolso"
   ],
   "ultimas_areas_dia": [
     "Educação",
     "Crédito, banca e câmbio",
     "Clima e desastres"
   ],
-  "area_sugerida": "",
+  "area_sugerida": "Região e mundo (SADC, comércio, doadores)",
   "edicao_anterior": [
     "Confronto em Namuno, 25 mortos",
     "Chuva fraca ameaça a colheita",

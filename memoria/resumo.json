@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23",
+  "actualizado": "2026-12-24",
   "indicadores": [
     {
       "id": "gasolina",
@@ -1058,30 +1058,6 @@
   ],
   "direccoes_a_verificar": [
     {
-      "id": "D38",
-      "data": "2026-11-05",
-      "semana": "2026-S45",
-      "publico": "Famílias de baixa renda",
-      "accao": "Reservar cerca de 220 meticais por mês por pessoa que viaja duas vezes por dia no chapa e cortar noutro gasto fixo.",
-      "tema": "combustivel",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-05",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
-      "id": "D39",
-      "data": "2026-11-06",
-      "semana": "2026-S45",
-      "publico": "Fornecedores nacionais do petróleo e gás",
-      "accao": "Preparar certidões e esperar o regulamento publicado antes de pagar a intermediários pelo registo",
-      "tema": "conteudo_local",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-04",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
       "id": "D43",
       "data": "2026-11-09",
       "semana": "2026-S46",
@@ -1213,6 +1189,30 @@
       "resultado": "pendente",
       "nota": "O Orçamento de 2027 foi aprovado a 10 de Dezembro; falta ver os concursos públicos.",
       "verificada_em": "2026-12-23"
+    },
+    {
+      "id": "D71",
+      "data": "2026-11-24",
+      "semana": "2026-S48",
+      "publico": "Doentes e famílias",
+      "accao": "Pedir cedo a referência médica e guardar recibos de tratamento.",
+      "tema": "saude_hospitais",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-24",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D72",
+      "data": "2026-11-24",
+      "semana": "2026-S48",
+      "publico": "Pequenos agricultores",
+      "accao": "Semear cedo e pedir apoio do Plano de Contingência no distrito.",
+      "tema": "el_nino",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-24",
+      "resultado": "pendente",
+      "nota": ""
     },
     {
       "id": "D73",
