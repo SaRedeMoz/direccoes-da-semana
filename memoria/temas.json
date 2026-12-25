@@ -1032,5 +1032,33 @@
         "direccao": "Importadores devem contar com atrasos e confirmar documentos antes de enviar carga."
       }
     ]
+  },
+  {
+    "id": "agua_chuva_colera",
+    "nome": "Chuva forte e cólera",
+    "estado": "activo",
+    "inicio": "2026-12-25",
+    "historial": [
+      {
+        "data": "2026-12-25",
+        "semana": "2026-S52",
+        "resumo": "O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane a 23 e 24 de Dezembro. O surto de cólera em Monapo soma 224 casos, segundo o UNICEF.",
+        "direccao": "Tratar a água de beber e manter latrinas e poços longe da água parada."
+      }
+    ]
+  },
+  {
+    "id": "mondlane",
+    "nome": "Julgamento de Mondlane",
+    "estado": "activo",
+    "inicio": "2026-12-25",
+    "historial": [
+      {
+        "data": "2026-12-25",
+        "semana": "2026-S52",
+        "resumo": "O Ministério Público pediu a condenação em todas as acusações, incluindo terrorismo. O acórdão está marcado para 25 de Fevereiro de 2027.",
+        "direccao": "Acompanhar a data de 25 de Fevereiro e evitar boatos sobre protestos."
+      }
+    ]
   }
 ]

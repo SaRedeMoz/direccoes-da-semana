@@ -1,306 +1,253 @@
 {
   "tipo": "dia",
-  "area": "Região e mundo (SADC, comércio, doadores)",
-  "tema": "Fila de camiões em Ressano Garcia",
-  "pergunta": "Camiões cinco dias parados em Ressano Garcia: quando acaba a fila?",
+  "area": "Água, energia e saneamento",
+  "tema": "Chuva forte no Sul e cólera no Norte: água segura nas festas",
+  "pergunta": "A chuva do Natal e a cólera podem encontrar-se nos bairros?",
   "facto": {
-    "texto": "A 14 de Dezembro, a ministra sul-africana dos Transportes, Barbara Creecy, e o secretário de Estado moçambicano, Chinguane Mabote, acordaram no posto de Ressano Garcia mais pessoal de imigração e alfândega e filas separadas para minerais, carga geral e ligeiros. A fronteira recebe entre 1.800 e 2.000 veículos por dia e os camiões esperam até cinco dias. A África do Sul promete mais de 40 funcionários.",
+    "texto": "O INAM pôs Maputo, Gaza e Inhambane em alerta vermelho de chuva e vento até às 24:00 de 24 de Dezembro. Em Monapo, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. O Presidente Daniel Chapo disse a 21 de Dezembro que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.",
     "numeros": [
       {
-        "valor": "5 dias",
-        "legenda": "espera máxima dos camiões"
+        "valor": "70 a 90 km/h",
+        "legenda": "rajadas previstas no Sul"
       },
       {
-        "valor": "1.800 a 2.000",
-        "legenda": "veículos por dia"
+        "valor": "224",
+        "legenda": "casos de cólera em Monapo"
       },
       {
-        "valor": "15 M USD",
-        "legenda": "balcão único moçambicano"
+        "valor": "314",
+        "legenda": "mortos nas cheias de 2026"
       }
     ],
-    "fonte": "AllAfrica, 15 de Dezembro de 2026; TimesLIVE, 8 de Dezembro de 2026"
+    "fonte": "INAM e Presidência via Lusa; UNICEF Moçambique"
   },
   "linha_do_tempo": [
     {
-      "data": "17 Ago",
-      "texto": "Arranque da obra do posto, orçada em 980 milhões de meticais",
+      "data": "20 Nov",
+      "texto": "Declarado o surto de cólera em Monapo",
       "futuro": false
     },
     {
-      "data": "8 Dez",
-      "texto": "Filas de vários quilómetros; Transnet declara força maior",
+      "data": "21 Dez",
+      "texto": "Chapo fala em 314 mortos nas cheias de 2026",
       "futuro": false
     },
     {
-      "data": "14 Dez",
-      "texto": "Acordo em Ressano Garcia: mais pessoal e filas separadas",
+      "data": "23 Dez",
+      "texto": "Começa o alerta vermelho no Sul",
       "futuro": false
     },
     {
-      "data": "22 Dez",
-      "texto": "Governo lança o plano Tsakane para as festas",
+      "data": "24 Dez",
+      "texto": "O alerta termina às 24:00",
       "futuro": false
     },
     {
       "data": "15 Jan",
-      "texto": "Fim do plano Tsakane e do pico de viagens",
+      "texto": "Termina o plano Tsakane das festas",
       "futuro": true
     },
     {
-      "data": "1.º trim. 2027",
-      "texto": "Início da obra do lado sul-africano",
+      "data": "Mar",
+      "texto": "Fim habitual da época das chuvas",
       "futuro": true
     }
   ],
   "precedente": {
-    "quando": "Agosto a Dezembro de 2021",
-    "o_que_aconteceu": "Os transportadores falaram dos piores tempos de travessia em 15 anos, com mais de três dias de espera, e estimaram perdas de mais de 1,3 mil milhões de rands.",
-    "licao": "Uma fila de fronteira dura meses quando o sistema não muda, não semanas.",
-    "fonte": "Engineering News, 2 de Dezembro de 2021"
+    "quando": "Época das chuvas de 2025/26",
+    "o_que_aconteceu": "Entre 3 de Setembro de 2025 e 29 de Agosto de 2026, Moçambique registou 9 708 casos de cólera, 3 986 deles em Nampula, com letalidade de 0,9%.",
+    "licao": "A cólera acompanha a época das chuvas e Nampula foi a província mais atingida.",
+    "fonte": "Direcção Nacional de Saúde Pública via RTP"
   },
-  "porque_importa": "Por Ressano Garcia passa grande parte das importações do Sul e dos minérios que saem pelo porto de Maputo. Cada dia de espera encarece o frete e a armazenagem, e esse custo chega ao preço de comida, material de construção e peças. Com as festas, a fila soma-se ao pico de viagens de famílias.",
+  "porque_importa": "A água segura decide se uma noite de chuva acaba em susto ou em internamento. Nos bairros do Sul sem drenagem, a água alagada mistura-se com poços e latrinas. Nas festas, muita gente viaja, o que ajuda a doença a passar de um distrito para outro.",
   "canal": {
     "passos": [
-      "Camiões esperam até cinco dias",
-      "Frete e armazenagem sobem",
-      "Importados chegam tarde",
-      "Preço sobe nas lojas do Sul"
+      "Chuva alaga bairros sem drenagem",
+      "Poços e latrinas ficam contaminados",
+      "Diarreia e cólera sobem",
+      "Famílias perdem dias de trabalho"
     ],
-    "quem_sente": "Importadores, comerciantes e famílias do Sul"
+    "quem_sente": "Famílias de bairros alagados do Sul e de Nampula"
   },
   "conta": {
-    "titulo": "Quanto custa a espera a um camião",
-    "pressupostos": "Hipótese ilustrativa: 5 000 meticais por dia de camião parado e carga de 30 toneladas.",
+    "titulo": "Água segura ou três dias de doença",
+    "pressupostos": "Família de 5, 20 litros por pessoa por dia, bidão de 20 litros a 10 MT, adulto com 300 MT por dia (valores supostos).",
     "barras": [
       {
-        "rotulo": "1 dia de espera",
-        "valor": 5000,
-        "texto": "5 000 MT"
+        "rotulo": "Água comprada, 7 dias",
+        "valor": 350,
+        "texto": "350 MT"
       },
       {
-        "rotulo": "3 dias de espera",
-        "valor": 15000,
-        "texto": "15 000 MT"
-      },
-      {
-        "rotulo": "5 dias de espera",
-        "valor": 25000,
-        "texto": "25 000 MT"
+        "rotulo": "Adulto doente, 3 dias",
+        "valor": 900,
+        "texto": "900 MT"
       }
     ],
-    "unidade": "MT por camião",
-    "conclusao": "Cinco dias somam cerca de 0,83 MT por quilo de carga, custo que o importador tende a repassar ao preço."
+    "unidade": "MT",
+    "conclusao": "Uma semana de água comprada custa menos de metade de três dias de trabalho perdidos por doença."
   },
   "cenarios": [
     {
-      "nome": "Pessoal extra desfaz a fila",
+      "nome": "Surto contido em Monapo",
       "tipo": "melhora",
-      "probabilidade": 30,
-      "porque_probabilidade": "Em 2021 a crise durou meses, mas agora há pessoal reforçado e reuniões semanais durante as festas.",
-      "gatilho": "Os 40 funcionários sul-africanos entram em serviço e o pré-desalfandegamento funciona no porto seco.",
-      "o_que_acontece": "As filas separadas por tipo de carga aceleram os minerais e a carga geral, e a espera média cai para dois a três dias.",
-      "numeros": "Espera de 2 a 3 dias, abaixo dos 5 actuais",
+      "probabilidade": 25,
+      "porque_probabilidade": "Em 2025/26 a letalidade ficou em 0,9%, sinal de resposta rápida, mas a época das chuvas vai até Março e o surto ainda soma casos.",
+      "gatilho": "Casos novos em Monapo abaixo de 5 por dia durante duas semanas seguidas",
+      "o_que_acontece": "Cloro, kits de higiene e latrinas travam a transmissão em Monapo. O Sul passa a chuva sem contaminação grave dos poços.",
+      "numeros": "250 a 300 casos acumulados em Monapo até 31 de Janeiro",
       "quando": "até 31 de Janeiro de 2027",
-      "ganha": "Importadores e transportadores",
-      "perde": "Quem lucra com o atraso",
-      "se_acontecer": "Encomendas do Sul chegam a tempo e o frete deixa de subir."
+      "ganha": "Famílias de Monapo e serviços de saúde",
+      "perde": "Vendedores de água tratada, com menos procura",
+      "se_acontecer": "Manter a fervura ou o cloro até Março, porque a época das chuvas ainda não acabou."
     },
     {
-      "nome": "Fila que vai e vem",
+      "nome": "Cólera lenta nos bairros",
       "tipo": "fica_igual",
       "probabilidade": 45,
-      "porque_probabilidade": "A obra do lado sul-africano só começa no primeiro trimestre de 2027 e o balcão moçambicano fica pronto em 2027.",
-      "gatilho": "O volume mantém-se em 1.800 a 2.000 veículos por dia sem sistema novo.",
-      "o_que_acontece": "A fila encolhe e cresce com o tráfego e as avarias, sem solução até à obra. As festas dão um pico e Janeiro alivia um pouco.",
-      "numeros": "Espera entre 2 e 5 dias, conforme a semana",
+      "porque_probabilidade": "Foi o padrão de 2025/26: casos ao longo do ano, sem explosão, com 3 986 casos em Nampula em doze meses.",
+      "gatilho": "Entre 5 e 15 casos novos por dia em Nampula, sem novos distritos",
+      "o_que_acontece": "A cólera continua em bairros sem água tratada. Cada chuva forte traz um pico curto e as equipas respondem depois.",
+      "numeros": "300 a 600 casos acumulados em Monapo até Março",
       "quando": "até Março de 2027",
-      "ganha": "Quem tem armazém no Sul",
-      "perde": "PMEs importadoras",
-      "se_acontecer": "Encomendas chegam com atraso e o custo do frete fica mais alto que o normal."
+      "ganha": "Quem trata e vende água",
+      "perde": "Famílias sem água canalizada",
+      "se_acontecer": "Tratar a água em casa todos os dias, sem esperar por avisos."
     },
     {
-      "nome": "Nova paragem desvia mais camiões",
+      "nome": "Cheias contaminam o Sul",
       "tipo": "piora",
-      "probabilidade": 25,
-      "porque_probabilidade": "Em Dezembro a avaria da Transnet já desviou camiões para o porto de Maputo, e a obra do posto pode piorar o acesso.",
-      "gatilho": "Nova paralisação nos terminais sul-africanos ou obra que estreita o acesso.",
-      "o_que_acontece": "Mais camiões são desviados para o porto de Maputo e a fila ultrapassa os cinco dias, com carga perecível a estragar-se.",
-      "numeros": "Espera acima de 5 dias",
-      "quando": "entre Janeiro e Fevereiro de 2027",
-      "ganha": "Armazéns e parques de camiões",
-      "perde": "Importadores de perecíveis",
-      "se_acontecer": "Hortícolas e produtos frescos encarecem nas cidades do Sul."
+      "probabilidade": 30,
+      "porque_probabilidade": "As cheias de 2026 afectaram mais de um milhão de pessoas e a cólera já circula no Norte, mas falta o balanço do alerta.",
+      "gatilho": "Cheias em bairros de Maputo ou Gaza e primeiro caso de cólera nesses distritos",
+      "o_que_acontece": "A água alagada contamina poços e latrinas, os centros de abrigo enchem-se e a cólera chega a distritos do Sul.",
+      "numeros": "500 a 1 500 casos novos em distritos do Sul até Março",
+      "quando": "de Janeiro a Março de 2027",
+      "ganha": "Quem vende cloro, água e medicamentos",
+      "perde": "Famílias em bairros alagados",
+      "se_acontecer": "Procurar tratamento ao primeiro sinal de diarreia e beber só água tratada."
     }
   ],
   "sinais": [
     {
-      "o_que": "Dias de espera dos camiões no posto",
-      "limiar": "abaixo de 3 dias durante uma semana",
+      "o_que": "Casos novos de cólera por dia em Monapo",
+      "limiar": "Abaixo de 5 durante duas semanas seguidas",
       "quando": "até 15 de Janeiro",
       "aponta_para": "melhora"
     },
     {
-      "o_que": "Reuniões técnicas semanais dos dois países",
-      "limiar": "relatório com tempo médio de travessia publicado",
-      "quando": "Janeiro de 2027",
-      "aponta_para": "melhora"
+      "o_que": "Casos acumulados de cólera em Monapo",
+      "limiar": "Entre 300 e 600",
+      "quando": "até 28 de Fevereiro",
+      "aponta_para": "fica_igual"
     },
     {
-      "o_que": "Fila em quilómetros no lado moçambicano",
-      "limiar": "mais de 5 dias de espera",
-      "quando": "qualquer semana de Janeiro",
+      "o_que": "Primeiro caso de cólera em Maputo ou Gaza",
+      "limiar": "Um caso confirmado pelo Ministério da Saúde",
+      "quando": "até 31 de Janeiro",
       "aponta_para": "piora"
     },
     {
-      "o_que": "Início da obra do posto sul-africano",
-      "limiar": "concurso lançado até Março",
-      "quando": "Março de 2027",
-      "aponta_para": "fica_igual"
+      "o_que": "Balanço do INGD sobre o alerta vermelho",
+      "limiar": "Mais de 10 000 pessoas afectadas",
+      "quando": "na primeira semana de Janeiro",
+      "aponta_para": "piora"
     }
   ],
   "afectados": [
     {
-      "grupo": "Importadores e transportadores",
+      "grupo": "Famílias de bairros alagados",
       "saldo": -2,
-      "porque": "esperas de cinco dias e frete mais caro"
+      "porque": "sem drenagem e com poços expostos"
     },
     {
-      "grupo": "Famílias do Sul",
+      "grupo": "Famílias de Monapo e Nampula",
+      "saldo": -2,
+      "porque": "surto activo e pouca água tratada"
+    },
+    {
+      "grupo": "Pescadores e comunidades da costa",
       "saldo": -1,
-      "porque": "importados chegam tarde e custam mais"
+      "porque": "mar agitado com ondas até 8 metros"
     },
     {
-      "grupo": "PMEs que compram na África do Sul",
-      "saldo": -2,
-      "porque": "stock atrasado e caixa parada"
+      "grupo": "Serviços de saúde",
+      "saldo": -1,
+      "porque": "mais casos com meios curtos"
     },
     {
-      "grupo": "Porto de Maputo e logística",
+      "grupo": "PMEs do Sul",
+      "saldo": -1,
+      "porque": "estradas e armazéns alagados"
+    },
+    {
+      "grupo": "Vendedores de cloro e água tratada",
       "saldo": 1,
-      "porque": "mais carga desviada para Maputo"
-    },
-    {
-      "grupo": "Governo",
-      "saldo": -1,
-      "porque": "perde receita aduaneira com atrasos"
+      "porque": "procura maior"
     }
   ],
   "direccao": [
     {
-      "publico": "Importadores",
-      "agora": "Encomendar com antecedência, ter os documentos de carga prontos e contar com até cinco dias de espera.",
-      "se_piorar": "Desviar carga urgente para o porto de Maputo."
-    },
-    {
-      "publico": "PMEs do Sul",
-      "agora": "Manter stock de segurança de produtos essenciais para duas semanas antes de Janeiro.",
-      "se_piorar": "Combinar entregas por fases com o fornecedor."
-    },
-    {
       "publico": "Famílias",
-      "agora": "Comprar o essencial aos poucos e comparar preços em dois mercados.",
-      "se_piorar": "Adiar compras de perecíveis importados."
+      "agora": "Ferver a água de beber ou usar cloro e guardá-la em recipiente tapado.",
+      "se_piorar": "Ir ao centro de saúde ao primeiro sinal de diarreia."
     },
     {
-      "publico": "Viajantes das festas",
-      "agora": "Seguir o plano Tsakane e evitar viajar em horas de maior fila.",
-      "se_piorar": "Adiar a travessia para dias de menor tráfego."
+      "publico": "Municípios e líderes de bairro",
+      "agora": "Limpar valas de drenagem e verificar poços e latrinas antes da próxima chuva.",
+      "se_piorar": "Abrir pontos de cloro e avisos nos bairros alagados."
+    },
+    {
+      "publico": "PMEs e armazéns do Sul",
+      "agora": "Subir a mercadoria do chão e guardar documentos em sacos fechados.",
+      "se_piorar": "Parar entregas em estradas alagadas e avisar clientes."
+    },
+    {
+      "publico": "Quem viaja nas festas",
+      "agora": "Levar água tratada e seguir o plano Tsakane, que vai até 15 de Janeiro.",
+      "se_piorar": "Adiar a viagem se o INAM emitir novo alerta."
     }
   ],
-  "visao_contraria": "A espera de cinco dias é o máximo e não a média, e as filas já eram piores noutras alturas. O reforço de pessoal pode resolver o pico das festas, e a obra do posto não é urgente.",
+  "visao_contraria": "A previsão sazonal aponta chuva abaixo da média por causa do El Niño, e um alerta de dois dias não faz uma época de cheias. Em 2025/26 a letalidade ficou em 0,9%, o que sugere uma resposta que funciona.",
   "nao_sabemos": [
-    "Quando começa a obra do lado sul-africano, e quem a financia, ainda não foi decidido.",
-    "O tempo médio de travessia, e não só o máximo, ainda não foi publicado.",
-    "Se os 40 funcionários extra já estão no posto ainda não foi anunciado."
+    "Quantas casas e estradas o alerta vermelho danificou no Sul.",
+    "Se o surto de Monapo já chegou a novos distritos."
   ],
-  "sinal": "Dias de espera dos camiões em Ressano Garcia durante Janeiro",
+  "sinal": "Casos novos de cólera por dia em Monapo e o balanço do INGD sobre o alerta vermelho",
   "confianca": "media",
-  "base_confianca": "AllAfrica, TimesLIVE e Club of Mozambique concordam nos volumes; o custo diário do camião é hipótese.",
+  "base_confianca": "Alerta do INAM via Lusa, dados do UNICEF e da Direcção Nacional de Saúde Pública via RTP; sem balanço oficial dos danos.",
   "textos": {
-    "whatsapp": "*DIRECÇÃO DO DIA: A FILA EM RESSANO GARCIA*\n\nOs camiões esperam até cinco dias para entrar em Moçambique por Ressano Garcia. A fronteira recebe entre 1.800 e 2.000 veículos por dia. A 14 de Dezembro, a ministra sul-africana dos Transportes, Barbara Creecy, e o secretário de Estado moçambicano, Chinguane Mabote, acordaram mais pessoal e filas separadas para minerais, carga geral e ligeiros. A África do Sul promete mais de 40 funcionários.\n\n*PORQUE IMPORTA*\nPor ali passa grande parte do que o Sul importa. Cada dia de espera encarece o frete e a armazenagem, e esse custo chega ao preço nas lojas.\n\n*A CONTA*\nComo hipótese, um camião parado custa 5 000 meticais por dia. Com 30 toneladas, cinco dias somam 25 000 meticais, cerca de 0,83 meticais por quilo.\n\n*TRÊS CENÁRIOS*\nMelhora, 30%: o pessoal extra entra em serviço e a espera cai para dois a três dias até 31 de Janeiro.\nFica igual, 45%: a fila vai e vem, entre dois e cinco dias, até Março de 2027, porque a obra do posto sul-africano só começa no primeiro trimestre.\nPiora, 25%: nova paragem nos terminais sul-africanos desvia mais camiões e a espera passa os cinco dias, com perecíveis a estragar-se.\nEm 2021 uma crise parecida durou de Agosto a Dezembro, e é esse precedente que pesa no cenário em que a fila persiste.\n\n*DIRECÇÃO*\nImportadores: encomendem cedo e tenham os documentos prontos. PMEs do Sul: guardem stock para duas semanas. Famílias: comprem o essencial aos poucos e comparem preços em dois mercados. Quem viaja nas festas: sigam o plano Tsakane, até 15 de Janeiro.\n\n*SINAL*\nSe a espera ficar abaixo de três dias numa semana de Janeiro, o cenário bom ganha força. Se passar os cinco dias, o mau.\n\nPartilhe esta mensagem com quem importa ou viaja pela fronteira.",
-    "instagram": "Camiões esperam até cinco dias em Ressano Garcia. Cada dia parado encarece o frete e o preço nas lojas do Sul. O acordo de 14 de Dezembro traz mais pessoal, mas a obra do posto só chega em 2027. Direcção: encomende cedo e guarde stock. #Moçambique #DirecçõesDaSemana",
-    "facebook": "Os camiões esperam até cinco dias para entrar em Moçambique por Ressano Garcia. A fronteira recebe entre 1.800 e 2.000 veículos por dia.\n\nA 14 de Dezembro, Moçambique e a África do Sul acordaram mais pessoal de imigração e alfândega, e filas separadas para minerais, carga geral e ligeiros. A África do Sul promete mais de 40 funcionários.\n\nPorque isto toca no bolso: cada dia de espera encarece o frete e a armazenagem. Como hipótese, um camião parado custa 5 000 meticais por dia. Em cinco dias são 25 000 meticais, cerca de 0,83 meticais por quilo de carga, e esse custo tende a chegar ao preço nas lojas do Sul.\n\nO mais provável, com 45%, é que a fila vá e volte até Março, porque a obra do posto sul-africano só começa no primeiro trimestre de 2027. Há 30% de hipótese de melhorar já em Janeiro e 25% de piorar.\n\nEm 2021, uma crise parecida durou de Agosto a Dezembro, com mais de três dias de espera. Por isso a solução depende de pessoal e sistemas novos, e não só da boa vontade nas festas.\n\nDirecção principal: quem importa deve encomendar cedo, ter os documentos prontos e guardar stock para duas semanas.\n\n#Moçambique #Economia",
-    "linkedin": "Os camiões esperam até cinco dias em Ressano Garcia, a principal fronteira de carga do Sul de Moçambique. O posto recebe entre 1.800 e 2.000 veículos por dia. A 14 de Dezembro, a ministra sul-africana Barbara Creecy e o secretário de Estado moçambicano Chinguane Mabote acordaram mais pessoal de imigração e alfândega, filas separadas por tipo de carga e reuniões técnicas semanais durante as festas. A África do Sul promete mais de 40 funcionários.\n\nPrecedente: entre Agosto e Dezembro de 2021, os transportadores falaram dos piores tempos de travessia em 15 anos, com mais de três dias de espera e perdas estimadas em mais de 1,3 mil milhões de rands. A lição é que a fila dura meses quando o sistema não muda.\n\nA conta, em hipótese: um camião parado custa 5 000 meticais por dia. Com 30 toneladas, cinco dias somam 25 000 meticais, cerca de 0,83 meticais por quilo.\n\nTrês cenários. Melhora, 30%: o pessoal extra e o pré-desalfandegamento reduzem a espera para dois a três dias até 31 de Janeiro. Fica igual, 45%: a fila oscila entre dois e cinco dias até Março, porque o balcão único moçambicano, de 15 milhões de dólares, fica pronto em 2027 e a obra sul-africana só começa no primeiro trimestre. Piora, 25%: nova paragem nos terminais sul-africanos desvia carga para Maputo e a espera passa os cinco dias.\n\nDirecção\nImportadores: encomendar cedo e ter os documentos de carga prontos. PMEs: stock de segurança para duas semanas. Transportadores: planear rotas com margem de cinco dias.\n\nConclusão: até haver tempos médios de travessia publicados, quem depende de Ressano Garcia deve orçamentar a espera máxima.\n\n#Moçambique #Logística #SADC"
+    "whatsapp": "*DIRECÇÃO DO DIA, 25 DE DEZEMBRO*\n*A chuva do Natal e a cólera podem encontrar-se nos bairros?*\n\nO INAM pôs Maputo, Gaza e Inhambane em alerta vermelho de chuva e vento até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. Em Monapo, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. O Presidente Daniel Chapo disse a 21 de Dezembro que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.\n\n*COMO CHEGA A SI*\nA chuva alaga bairros sem drenagem, contamina poços e latrinas, sobem a diarreia e os internamentos, e a família perde dias de trabalho.\n\n*A CONTA*\nSuponha uma família de 5 pessoas, com 20 litros por pessoa por dia e bidão de 20 litros a 10 meticais. Sete dias de água comprada custam 350 meticais. Três dias de trabalho perdidos por um adulto doente, a 300 meticais por dia, custam 900.\n\n*TRÊS CENÁRIOS*\nMelhora, 25%: o surto de Monapo fica contido, com 250 a 300 casos até 31 de Janeiro. Sinal: menos de 5 casos novos por dia durante duas semanas.\nFica igual, 45%: a cólera continua em bairros sem água tratada, com 300 a 600 casos em Monapo até Março. É o padrão de 2025/26, quando Nampula somou 3 986 casos num ano.\nPiora, 30%: a água alagada contamina poços no Sul e a cólera chega a Maputo ou Gaza. Sinal: o primeiro caso confirmado nesses distritos.\n\n*DIRECÇÃO*\nFerva a água de beber ou use cloro e guarde-a em recipiente tapado. Limpe a água parada à volta de casa. Nas viagens das festas, leve água tratada e evite estradas alagadas. Se piorar, vá ao centro de saúde ao primeiro sinal de diarreia.\n\nAinda não se sabe quantas casas e estradas o alerta vermelho danificou.\n\nPartilhe com quem vive em bairros alagados.",
+    "instagram": "Alerta vermelho de chuva no Sul e 224 casos de cólera em Monapo. Uma semana de água comprada custa 350 meticais; três dias de trabalho perdidos por doença custam 900. Ferva a água ou use cloro e limpe a água parada à volta de casa.\n\n#Moçambique #Cólera",
+    "facebook": "A chuva do Natal e a cólera podem encontrar-se nos bairros? O INAM pôs Maputo, Gaza e Inhambane em alerta vermelho até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. Em Monapo, a cólera soma 224 casos desde 20 de Novembro, segundo o UNICEF.\n\nQuando a chuva alaga um bairro sem drenagem, a água mistura-se com poços e latrinas. Sobe a diarreia, enchem-se os centros de saúde e as famílias perdem dias de trabalho.\n\nA conta é simples. Uma família de 5 pessoas, com 20 litros por pessoa por dia e bidão de 20 litros a 10 meticais, gasta 350 meticais numa semana de água comprada. Três dias de trabalho perdidos por um adulto doente, a 300 meticais por dia, custam 900.\n\nO cenário mais provável, com 45%, é a cólera continuar em bairros sem água tratada até Março. Com 25%, o surto fica contido em Monapo. Com 30%, a água alagada contamina poços no Sul e a doença chega a Maputo ou Gaza.\n\nO que fazer: ferver a água de beber ou usar cloro, guardá-la tapada e limpar a água parada à volta de casa. Se aparecer diarreia, procure o centro de saúde logo.\n\n#Moçambique #Cólera",
+    "linkedin": "O alerta vermelho de chuva no Sul de Moçambique terminou às 24:00 de 24 de Dezembro, mas a época das chuvas só acaba por volta de Março. O INAM avisou Maputo, Gaza e Inhambane de rajadas de 70 a 90 km/h. No Norte, o surto de cólera em Monapo soma 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF.\n\nO precedente pesa. Entre Setembro de 2025 e Agosto de 2026, o país registou 9 708 casos de cólera, 3 986 deles em Nampula, segundo a Direcção Nacional de Saúde Pública. As cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos, disse o Presidente Daniel Chapo a 21 de Dezembro.\n\nCenários até Março de 2027. Fica igual, 45%: a cólera persiste em bairros sem água tratada, com 300 a 600 casos em Monapo. Piora, 30%: cheias contaminam poços no Sul e a doença chega a Maputo ou Gaza, com 500 a 1 500 casos novos. Melhora, 25%: o surto fica contido, com 250 a 300 casos até 31 de Janeiro.\n\nA conta para uma empresa com 20 trabalhadores é parecida com a de uma família. Se um em cada dez adoece três dias, a 300 meticais por dia de trabalho, a perda é de 1 800 meticais, sem contar com a produção parada.\n\nDirecção\nEmpresas e armazéns no Sul: subir a mercadoria do chão, guardar documentos em sacos fechados e avisar clientes de atrasos. Municípios e bairros: limpar valas de drenagem e verificar poços e latrinas antes da próxima chuva forte. Famílias: ferver a água ou usar cloro.\n\nO sinal a seguir é o primeiro caso confirmado em Maputo ou Gaza.\n\n#Moçambique #Cólera #Clima"
   },
   "fontes": [
     {
-      "fonte": "AllAfrica, acordo de Ressano Garcia",
-      "url": "https://allafrica.com/stories/202612160107.html",
-      "data": "2026-12-15"
+      "fonte": "INAM via Lusa (CM Jornal)",
+      "url": "https://www.cmjornal.pt/mundo/detalhe/sul-de-mocambique-com-alerta-vermelho-devido-a-chuvas-e-ventos-fortes-no-natal",
+      "data": "2026-12-22"
     },
     {
-      "fonte": "TimesLIVE, Lebombo",
-      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-08-lebombo-queues-aim-is-to-clear-truck-in-under-a-minute-eventually/",
-      "data": "2026-12-08"
+      "fonte": "Presidência via Lusa (Observador)",
+      "url": "https://observador.pt/2026/12/21/presidente-mocambicano-fala-em-resposta-magistral-as-cheias-num-pais-sempre-a-reconstruir/",
+      "data": "2026-12-21"
     },
     {
-      "fonte": "Engineering News, crise de 2021",
-      "url": "https://www.engineeringnews.co.za/article/minerals-council-saaff-outline-requirements-to-get-lebomboressano-garcia-border-congestion-resolved-2021-12-02",
-      "data": "2021-12-02"
+      "fonte": "UNICEF Moçambique",
+      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo",
+      "data": "2026-12-18"
     },
     {
-      "fonte": "Diário Económico, plano Tsakane",
-      "url": "https://www.diarioeconomico.co.mz/2026/12/23/desenvolvimento-2/quadra-festiva-governo-lanca-plano-para-reforcar-seguranca-e-prevenir-acidentes/",
-      "data": "2026-12-23"
+      "fonte": "Direcção Nacional de Saúde Pública via RTP",
+      "url": "https://www.rtp.pt/noticias/mundo/epidemia-de-colera-em-mocambique-com-mais-de-9700-infetados-e-91-mortos-num-ano_n1762897",
+      "data": "2026-08-29"
     }
   ],
-  "data": "2026-12-24",
-  "dia_semana": "quinta",
+  "data": "2026-12-25",
+  "dia_semana": "sexta",
   "semana": "2026-S52",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1798084979495
-  }
+  "falhas": []
 }

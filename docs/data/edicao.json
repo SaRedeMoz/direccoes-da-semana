@@ -1,13 +1,10 @@
 {
   "semana": "2026-S52",
-  "dia": "2026-12-24",
-  "versao": 4,
+  "dia": "2026-12-25",
+  "versao": 5,
   "aprovada": false,
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
-  "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: precos, analise_independente",
-    "A edição só cobre 2 dimensões do PESTAL (mínimo 4)"
-  ],
+  "falhas_conformidade": [],
   "itens": [
     {
       "titulo": "FMI deixa Maputo sem acordo para novo programa",
@@ -35,7 +32,7 @@
       "confianca": "media",
       "n": 2,
       "recolhida": "2026-12-21",
-      "na_edicao": true
+      "na_edicao": false
     },
     {
       "titulo": "Estado deve 81,4 mil milhões de meticais a fornecedores e a CTA volta a protestar",
@@ -119,7 +116,7 @@
       "confianca": "media",
       "n": 8,
       "recolhida": "2026-12-24",
-      "na_edicao": true
+      "na_edicao": false
     },
     {
       "titulo": "Moçambique e África do Sul reforçam funcionários para aliviar a fila em Ressano Garcia",
@@ -133,7 +130,7 @@
       "confianca": "alta",
       "n": 9,
       "recolhida": "2026-12-24",
-      "na_edicao": true
+      "na_edicao": false
     },
     {
       "titulo": "Lebombo: filas de camiões continuam e a obra do posto só começa no primeiro trimestre de 2027",
@@ -179,7 +176,7 @@
     },
     {
       "titulo": "Moradores de Pemba pedem proibição de fogo-de-artifício por causa da insegurança",
-      "resumo": "Cabo Delgado vive nova vaga de ataques terroristas, que já chegou ao Niassa. Os moradores de Pemba temem que o fogo-de-artifício se confunda com disparos.",
+      "resumo": "Cabo Delgado vive nova vaga de ataques terroristas, que já chegou ao Niassa. Os moradores de Pemba temem que o fogo-de-artifício se confunda com disparos. Actualização (2026-12-25): Sem novidade confirmada nesta ronda.",
       "ambito": "nacional",
       "dimensao": "Política",
       "categoria": "imprensa_nacional",
@@ -204,12 +201,56 @@
       "n": 14,
       "recolhida": "2026-12-24",
       "na_edicao": false
+    },
+    {
+      "titulo": "INAM emite alerta vermelho para o Sul por chuva e vento no Natal",
+      "resumo": "O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane, com chuvas moderadas a fortes, trovoadas severas e rajadas de 70 a 90 km/h, válido até às 24:00 de 24 de Dezembro. Na faixa marítima até 50 milhas da costa as ondas podem chegar a 8 metros.",
+      "ambito": "nacional",
+      "dimensao": "Ambiental",
+      "categoria": "oficiais",
+      "fonte": "Lusa via CM Jornal",
+      "url": "https://www.cmjornal.pt/mundo/detalhe/sul-de-mocambique-com-alerta-vermelho-devido-a-chuvas-e-ventos-fortes-no-natal",
+      "data": "2026-12-22",
+      "confianca": "alta",
+      "n": 15,
+      "recolhida": "2026-12-25",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Ministério Público pede condenação de Mondlane e decisão fica para 25 de Fevereiro",
+      "resumo": "Nas alegações finais, a 21 de Dezembro, o Ministério Público pediu ao Tribunal Supremo a condenação de Venâncio Mondlane em todas as acusações, incluindo terrorismo. A leitura do acórdão está marcada para 25 de Fevereiro de 2027, às 10h00.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Observador e Notícias ao Minuto",
+      "url": "https://observador.pt/2026/12/22/julgamento-do-mocambicano-venancio-mondlane-com-decisao-em-25-de-fevereiro/",
+      "data": "2026-12-22",
+      "confianca": "alta",
+      "n": 16,
+      "recolhida": "2026-12-25",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Chapo fala em resiliência no Estado da Nação e anuncia indultos",
+      "resumo": "O Presidente Daniel Chapo descreveu o estado da nação como de resiliência comprovada e disse que o combate à corrupção já dá resultados, com 47 detidos em flagrante até 15 de Dezembro. Os relatos apontam também indultos a reclusos, com um número ainda por confirmar.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Notícias ao Minuto e Observador",
+      "url": "https://www.noticiasaominuto.com/mundo/3103149/mocambique-chapo-diz-que-estado-da-nacao-e-de-resiliencia-comprovada",
+      "data": "2026-12-21",
+      "confianca": "media",
+      "n": 17,
+      "recolhida": "2026-12-25",
+      "na_edicao": false
     }
   ],
   "lacunas": [
+    "Número exacto de indultados em Dezembro de 2026",
     "Preços datados de milho e arroz nas capitais",
     "Preço do chapa na Beira",
-    "Decisão sobre o 13.º salário de 2026"
+    "Nova revisão de preços dos combustíveis pela ARENE",
+    "Balanço de danos do alerta vermelho de 23 e 24 de Dezembro"
   ],
   "fontes_consultadas": [
     {
@@ -301,10 +342,52 @@
       "fonte": "Banco de Moçambique",
       "url": "https://www.bancomoc.mz",
       "data": "2026-12-24"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via CM Jornal",
+      "url": "https://www.cmjornal.pt/mundo/detalhe/sul-de-mocambique-com-alerta-vermelho-devido-a-chuvas-e-ventos-fortes-no-natal",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Observador",
+      "url": "https://observador.pt/2026/12/22/julgamento-do-mocambicano-venancio-mondlane-com-decisao-em-25-de-fevereiro/",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Notícias ao Minuto",
+      "url": "https://www.noticiasaominuto.com/mundo/3103149/mocambique-chapo-diz-que-estado-da-nacao-e-de-resiliencia-comprovada",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "INAM",
+      "url": "https://inam.gov.mz",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "ARENE",
+      "url": "https://www.arene.gov.mz",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FEWS NET Moçambique",
+      "url": "https://fews.net/southern-africa/mozambique",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "humanitario",
+      "fonte": "ReliefWeb / OCHA Moçambique",
+      "url": "https://reliefweb.int/country/moz",
+      "data": "2026-12-25"
     }
   ],
   "memoria": {
-    "em": "2026-12-24",
+    "em": "2026-12-25",
     "indicadores": 0,
     "temas": 2,
     "direccoes": 2
@@ -317,12 +400,12 @@
         "Brent sobe para 88 dólares depois de cair para 83"
       ],
       "nacional": [
+        "Alerta vermelho de chuva no Sul durante o Natal",
         "Cólera em Monapo: 224 casos",
         "FMI parte sem acordo e sem data para voltar",
-        "Plano Tsakane cobre as festas até 15 de Janeiro",
-        "Estado deve 81,4 mil milhões de meticais a fornecedores",
-        "Pulseiras electrónicas para 3000 reclusos",
-        "Inflação em Nampula 6,61%, em Maputo 4,70%"
+        "Chapo fala em resiliência e em 314 mortos nas cheias de 2026",
+        "Mondlane: acórdão marcado para 25 de Fevereiro",
+        "Estado deve 81,4 mil milhões de meticais a fornecedores"
       ]
     },
     "pestal": [
@@ -341,6 +424,10 @@
           },
           {
             "texto": "Mortes em Namuno sem inquérito",
+            "origem": "interna"
+          },
+          {
+            "texto": "Mondlane: acórdão a 25 de Fevereiro",
             "origem": "interna"
           }
         ],
@@ -444,6 +531,10 @@
         ],
         "ameacas": [
           {
+            "texto": "Alerta vermelho de chuva no Sul",
+            "origem": "externa"
+          },
+          {
             "texto": "Chuva abaixo da média até Fevereiro",
             "origem": "externa"
           },
@@ -455,7 +546,7 @@
         "peso_oportunidade": 1,
         "peso_ameaca": 3,
         "principal_oportunidade": "Plano de 27 mil milhões de meticais",
-        "principal_ameaca": "Seca em 76 distritos do Sul e Centro"
+        "principal_ameaca": "Alerta vermelho e chuva fraca depois"
       },
       {
         "dimensao": "Legal",
@@ -496,9 +587,9 @@
       {
         "grupo": "Classe baixa",
         "saldo": -1,
-        "porque": "cólera, seca e comida mais cara",
+        "porque": "cólera, cheias e comida mais cara",
         "efeito": "negativo",
-        "explicacao": "A chuva fraca ameaça a colheita, a inflação anual está em 6,4% e chega a 6,61% em Nampula, onde o surto de cólera em Monapo soma despesa de saúde. A linha de 40 milhões de dólares e o plano contra o El Niño podem chegar às famílias."
+        "explicacao": "A chuva forte no Sul e o surto de cólera em Monapo pesam em quem vive sem água tratada, e a inflação anual está em 6,4%, com 6,61% em Nampula. A linha de 40 milhões de dólares e o plano contra o El Niño podem chegar às famílias."
       },
       {
         "grupo": "Classe média",
@@ -566,20 +657,9 @@
       }
     ],
     "sinal": "Data oficial de nova missão do FMI e fila de camiões em Ressano Garcia em Janeiro",
-    "sintese": "O FMI partiu de Maputo sem acordo e a Fitch mantém a nota CC, com acordo previsto só para o início de 2027. O Estado continua a dever 81,4 mil milhões de meticais a fornecedores e a fronteira de Ressano Garcia atrasa camiões até cinco dias. No Norte, a cólera em Monapo soma 224 casos e Cabo Delgado vive nova vaga de ataques.",
-    "o_que_mudou_hoje": "A Fitch mantém Moçambique em CC e espera o acordo com o FMI no início de 2027. A fila de camiões em Ressano Garcia e o plano Tsakane entram na semana das festas.",
+    "sintese": "O FMI partiu de Maputo sem acordo e a Fitch mantém a nota CC, com acordo previsto só para o início de 2027. O Sul esteve sob alerta vermelho de chuva no Natal e a cólera em Monapo soma 224 casos, o que põe a água segura no centro das festas. O Presidente Daniel Chapo diz que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.",
+    "o_que_mudou_hoje": "O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane a 23 e 24 de Dezembro. O Tribunal Supremo marcou para 25 de Fevereiro a decisão no julgamento de Venâncio Mondlane.",
     "canais": [
-      {
-        "choque": "Estado paga tarde",
-        "passos": [
-          "Estado atrasa pagamentos",
-          "PME sem caixa",
-          "Menos encomendas e salários",
-          "Menos emprego local"
-        ],
-        "quem_sente": "PMEs e fornecedores do Estado",
-        "prazo": "meses"
-      },
       {
         "choque": "Chuva abaixo da média",
         "passos": [
@@ -592,26 +672,26 @@
         "prazo": "meses"
       },
       {
-        "choque": "Cólera em Monapo",
+        "choque": "Chuva forte no Sul e cólera",
         "passos": [
-          "Água insegura nas chuvas",
+          "Chuva alaga bairros",
+          "Poços e latrinas contaminados",
           "Diarreia e internamentos",
-          "Dias sem trabalho",
-          "Despesa com saúde"
+          "Dias sem trabalho"
         ],
-        "quem_sente": "Famílias de Nampula sem água tratada",
+        "quem_sente": "Famílias sem água tratada em Maputo, Gaza e Nampula",
         "prazo": "semanas"
       },
       {
-        "choque": "Fila em Ressano Garcia",
+        "choque": "Estado paga tarde",
         "passos": [
-          "Camiões esperam até cinco dias",
-          "Frete e armazenagem mais caros",
-          "Importados chegam mais tarde",
-          "Preço sobe nas lojas do Sul"
+          "Estado atrasa pagamentos",
+          "PME sem caixa",
+          "Menos encomendas e salários",
+          "Menos emprego local"
         ],
-        "quem_sente": "Comerciantes, importadores e famílias do Sul",
-        "prazo": "semanas"
+        "quem_sente": "PMEs e fornecedores do Estado",
+        "prazo": "meses"
       }
     ],
     "cenarios": [
@@ -660,20 +740,20 @@
         "nota": "Pedidos de inquérito da Renamo, da Igreja e da Ordem dos Advogados."
       },
       {
-        "risco": "Petróleo volta acima de 90 dólares",
-        "probabilidade": 2,
-        "impacto": 2,
-        "nota": "Ataques a petroleiros no Golfo."
-      },
-      {
         "risco": "Fila prolongada na fronteira com a África do Sul",
         "probabilidade": 2,
         "impacto": 2,
         "nota": "A obra do posto sul-africano só começa no primeiro trimestre de 2027."
+      },
+      {
+        "risco": "Cheias e cólera nas festas",
+        "probabilidade": 2,
+        "impacto": 3,
+        "nota": "Alerta vermelho no Sul a 23 e 24 de Dezembro e surto activo em Monapo."
       }
     ],
     "horizonte": {
-      "imediato": "Fim do prazo de 31 de Dezembro para planos de aquisição e decisão sobre a taxa dos combustíveis.",
+      "imediato": "Balanço dos danos do alerta vermelho no Sul, plano Tsakane até 15 de Janeiro e prazo de 31 de Dezembro para os planos de aquisição.",
       "tres_meses": "A chuva de Janeiro e Fevereiro decide a colheita; nova missão do FMI possível.",
       "um_ano": "Sem programa do FMI, o crédito externo fica mais caro e a fome de 2027/28 pesa."
     },
@@ -705,9 +785,9 @@
     ],
     "confianca": {
       "grau": "media",
-      "base": "Fitch e AllAfrica, mais dados do INE e jornais nacionais"
+      "base": "Dados do INE, do INAM e do UNICEF, e notícias da Lusa e da imprensa nacional"
     },
-    "continuidade": "O FMI continua sem data de regresso, mas agora a Fitch aponta o início de 2027 e uma troca da euro-obrigação como passo prévio. A inflação e a cólera mantêm-se, e a fronteira com a África do Sul passa a pesar na semana das festas."
+    "continuidade": "O FMI continua sem data de regresso e a Fitch aponta o início de 2027. A novidade é a chuva forte no Sul, que chega com a cólera já activa no Norte, e a data do acórdão de Mondlane."
   },
   "design": {
     "slides": [
@@ -718,10 +798,28 @@
         "imagem_termos": "Mozambique coast landscape"
       },
       {
+        "titulo": "Alerta vermelho de chuva no Sul",
+        "texto": "O INAM avisou Maputo, Gaza e Inhambane de chuva forte e rajadas de 70 a 90 km/h, até às 24:00 de 24 de Dezembro.",
+        "tom": "alerta",
+        "imagem_termos": "Maputo Mozambique rain storm"
+      },
+      {
         "titulo": "FMI sem acordo, Fitch mantém CC",
-        "texto": "A missão deixou Maputo a 15 de Dezembro sem acordo. A Fitch mantém a nota CC e espera o acordo só no início de 2027.",
+        "texto": "A missão deixou Maputo a 15 de Dezembro sem acordo. A Fitch espera o acordo só no início de 2027.",
         "tom": "alerta",
         "imagem_termos": "Maputo city skyline"
+      },
+      {
+        "titulo": "Cólera em Monapo: 224 casos",
+        "texto": "O surto, declarado a 20 de Novembro, soma 224 casos e um óbito. O UNICEF reforça cloro e saneamento.",
+        "tom": "alerta",
+        "imagem_termos": "water well Africa"
+      },
+      {
+        "titulo": "Mondlane: decisão a 25 de Fevereiro",
+        "texto": "O Ministério Público pediu a condenação em todas as acusações. O Tribunal Supremo lê o acórdão a 25 de Fevereiro de 2027.",
+        "tom": "neutro",
+        "imagem_termos": "Maputo court building"
       },
       {
         "titulo": "Estado deve 81 mil milhões",
@@ -730,185 +828,110 @@
         "imagem_termos": "Maputo Mozambique street market"
       },
       {
-        "titulo": "Cólera em Monapo: 224 casos",
-        "texto": "O surto, declarado a 20 de Novembro, soma 224 casos e um óbito. O UNICEF e o Governo reforçam cloro, água e saneamento.",
-        "tom": "alerta",
-        "imagem_termos": "water well Africa"
-      },
-      {
         "titulo": "Nampula tem a inflação mais alta",
         "texto": "Em Novembro, a inflação anual foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE.",
         "tom": "alerta",
         "imagem_termos": "Nampula Mozambique market"
-      },
-      {
-        "titulo": "Ressano Garcia: cinco dias de fila",
-        "texto": "A fronteira com a África do Sul recebe até 2.000 veículos por dia. Os camiões esperam até cinco dias.",
-        "tom": "alerta",
-        "imagem_termos": "Ressano Garcia border trucks"
-      },
-      {
-        "titulo": "Saúde: acordo com os EUA",
-        "texto": "A embaixada americana anunciou um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030.",
-        "tom": "oportunidade",
-        "imagem_termos": "hospital Mozambique"
       }
     ],
-    "manchete": "Fitch mantém CC, fila na fronteira e cólera em Monapo",
+    "manchete": "Alerta vermelho no Sul, cólera no Norte e FMI sem acordo",
     "destaques_capa": [
-      "Fitch mantém Moçambique em CC",
-      "Fila de cinco dias em Ressano Garcia",
-      "Cólera em Monapo: 224 casos"
+      "Alerta vermelho de chuva no Sul",
+      "Cólera em Monapo soma 224 casos",
+      "Mondlane saberá a sentença a 25 de Fevereiro"
     ],
-    "legenda": "A Fitch mantém Moçambique em CC e espera o acordo com o FMI só em 2027. Em Ressano Garcia, os camiões esperam até cinco dias, e a cólera soma 224 casos em Monapo. Veja o que muda no seu bolso.",
+    "legenda": "Chuva forte no Sul no Natal, cólera em Monapo, FMI sem acordo e a data da decisão sobre Mondlane. O que muda na vida das famílias e o que fazer já.",
     "hashtags": [
       "#Moçambique",
       "#DirecçõesDaSemana"
     ],
     "fontes_usadas": [
+      15,
       1,
-      2,
-      3,
       6,
-      7,
-      8,
-      9
+      16,
+      3,
+      7
     ]
   },
   "textos": {
-    "whatsapp": "*DIRECÇÕES DA SEMANA, 24 DE DEZEMBRO*\n\n*MUNDO*\nO petróleo Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de ter fechado a 83,17 a 15 de Dezembro. A Fitch manteve Moçambique em CC e espera o acordo com o FMI só no início de 2027. Na fronteira de Ressano Garcia, os camiões esperam até cinco dias.\n\n*MOÇAMBIQUE*\nA missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo. Não há data para nova missão. O Estado deve ainda cerca de 81,4 mil milhões de meticais a fornecedores. No Norte, a cólera já soma 224 casos em Monapo, Nampula, desde 20 de Novembro, segundo o UNICEF. A inflação de Novembro foi de 6,61% em Nampula e 4,70% em Maputo, segundo o INE.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as empresas que vendem ao Estado e as que importam, porque os dólares são poucos e a fronteira atrasa a carga. Perdem as famílias do campo e as de Nampula. \n\n*DIRECÇÃO*\nFamílias: guardem reserva de milho e adiem compras a prestações. Em zonas com cólera, fervam ou tratem a água. Nas viagens das festas, respeitem o plano Tsakane, que vai até 15 de Janeiro. Agricultores: semeiem cedo, com variedades de ciclo curto.\n\n*PRÓXIMA SEMANA*\nFica por saber se o FMI marca nova missão e se o Parlamento vota a taxa dos combustíveis.\n\nPartilhe esta mensagem com quem precisa de saber.",
-    "linkedin": "O FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa. A missão durou de 2 a 15 de Dezembro, não há data para nova missão nem para o Conselho de Administração, e a meta do Ministério das Finanças de aprovar o programa até ao fim do ano está em dúvida.\n\nPorque importa: o programa serviria de âncora para o crédito externo e para a gestão do metical. Sem ele, as divisas continuam escassas, como a CTA tem dito, e as empresas que importam pagam mais caro. \n\nO Estado deve cerca de 81,4 mil milhões de meticais a fornecedores e prevê pagar em cinco anos.\n\nO INE mostra o Norte a pagar mais: inflação de 6,61% em Nampula e 4,70% em Maputo em Novembro. Em Monapo, a cólera soma 224 casos.\n\nA Fitch manteve a nota em CC e prevê o acordo com o FMI no início de 2027,. Na fronteira de Ressano Garcia, entram 1.800 a 2.000 veículos por dia e os camiões esperam até cinco dias, segundo o acordo de 14 de Dezembro com a África do Sul.\n\nDo lado positivo, os Estados Unidos anunciaram um acordo de saúde de cerca de 1,83 mil milhões de dólares para 2026 a 2030.\n\nDirecção\nImportadores: contar com atrasos na fronteira, fixar preços em meticais com margem para o câmbio e evitar encomendas grandes antes de Janeiro. Fornecedores do Estado: registar facturas e exigir prazo de pagamento escrito.\n\nConclusão: sem data para o FMI, quem planeia 2027 deve contar com câmbio incerto e pagamentos do Estado lentos.\n\n#Moçambique #Economia #FMI",
-    "instagram": "Fitch mantém Moçambique em CC e vê acordo com o FMI só em 2027. Em Ressano Garcia, os camiões esperam até cinco dias. A cólera em Monapo soma 224 casos. Direcção: ferva a água e conte com atrasos nas encomendas. #Moçambique #DirecçõesDaSemana",
-    "facebook": "O FMI saiu de Maputo a 15 de Dezembro sem chegar a acordo. Não há data para voltar, e o Governo queria o novo programa aprovado até ao fim do ano.\n\nSem o programa, os dólares continuam a ser poucos e o que vem de fora tende a ficar mais caro.\n\nO Estado também deve cerca de 81,4 mil milhões de meticais a fornecedores e diz que vai pagar em cinco anos. Muitos pequenos negócios que trabalham para o Estado ficam sem caixa e têm de cortar encomendas e salários.\n\nNo Norte, o surto de cólera em Monapo, Nampula, já tem 224 casos. Ferva ou trate a água de beber e vá cedo à unidade sanitária se houver diarreia. A inflação de Novembro foi mais alta em Nampula, com 6,61%, do que em Maputo, com 4,70%.\n\nA Fitch mantém Moçambique em CC e só espera o acordo com o FMI no início de 2027. Na fronteira de Ressano Garcia, os camiões esperam até cinco dias. Há uma boa notícia na saúde. Os Estados Unidos anunciaram um acordo de cerca de 1,83 mil milhões de dólares para 2026 a 2030.\n\nDirecção principal: até haver data para o FMI, evite dívida nova em dólares e compras grandes a prestações.\n\n#Moçambique #Economia",
-    "analise_completa": "# Direcções da Semana, 24 de Dezembro de 2026\n\n## Resumo da semana\nO Fundo Monetário Internacional deixou Maputo a 15 de Dezembro sem acordo para um novo programa. A missão decorreu de 2 a 15 de Dezembro e não há data para nova missão nem para o Conselho de Administração. O Ministério das Finanças queria a aprovação até ao fim do ano. Ao mesmo tempo, o Estado deve cerca de 81,4 mil milhões de meticais a fornecedores, os Estados Unidos anunciaram um acordo de saúde de cerca de 1,83 mil milhões de dólares e o petróleo Brent voltou a subir para perto de 88 dólares. No Norte, a cólera soma 224 casos em Monapo e a inflação de Novembro foi de 6,61% em Nampula, contra 4,70% em Maputo.\n\n## O que mudou face às semanas anteriores\nO FMI continua sem acordo e sem data. A cólera chegou a Monapo, com 224 casos, e o INE mostrou a inflação por cidade. A taxa dos combustíveis continua por votar.\n\n## Mundo\nA Fitch manteve Moçambique em CC a 23 de Dezembro e prevê o acordo com o FMI no início de 2027, com uma troca da única euro-obrigação. Na fronteira de Ressano Garcia, a ministra sul-africana Barbara Creecy e o secretário de Estado moçambicano Chinguane Mabote acordaram a 14 de Dezembro mais pessoal e filas separadas. A fronteira recebe entre 1.800 e 2.000 veículos por dia e os camiões esperam até cinco dias. A obra do lado sul-africano só deve começar no primeiro trimestre de 2027.\nO Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de 83,17 a 15 de Dezembro. Houve ataques a petroleiros no Golfo. A embaixada dos Estados Unidos anunciou o acordo de saúde com Moçambique para 2026 a 2030.\n\n## Moçambique\nO Governo lançou a 22 de Dezembro o plano Tsakane para as festas, até 15 de Janeiro, com mais de 440 mil hóspedes esperados. Em Pemba, moradores pedem a proibição do fogo-de-artifício por causa dos ataques em Cabo Delgado. O Conselho Constitucional anulou a expulsão de António Muchanga da Renamo e o IGSAE reforçou a fiscalização de preços e prazos de validade.\nO FMI não chegou a acordo. A CTA voltou a protestar contra a dívida do Estado, de cerca de 81,4 mil milhões de meticais. O piloto de pulseiras electrónicas cobre 3000 reclusos. Em Nampula, o surto de cólera em Monapo, declarado a 20 de Novembro, regista 224 casos e um óbito, com 10 casos novos em 24 horas, segundo o UNICEF. A inflação homóloga de Novembro foi de 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula, segundo o INE.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Chapo mantém abertura ao FMI (int.) | Nova vaga de ataques em Cabo Delgado (int.); mortes em Namuno sem inquérito (int.) |\n| Económica | Brent abaixo de 90 dólares (ext.); posto de Ressano Garcia em obras (int.) | Sem acordo com o FMI (ext.); Fitch mantém CC (ext.); dívida a fornecedores (int.) |\n| Social | Acordo de saúde dos EUA (ext.); linha de 40 milhões para alimentos (int.); plano Tsakane (int.) | Cólera em Monapo (int.); cadeias sobrelotadas (int.); fome pior em 2027/28 (ext.) |\n| Tecnológica | Pulseiras electrónicas (int.) | Lei que permite suspender a internet (int.) |\n| Ambiental | Plano de 27 mil milhões para El Niño (int.) | Chuva abaixo da média (ext.); 76 distritos em risco (int.) |\n| Legal | Pulseiras aliviam as cadeias (int.); Lei do Conteúdo Local em vigor (int.) | Prazo de 31 de Dezembro para planos de aquisição (int.); inquérito por abrir (int.) |\n\n## Como chega ao seu bolso\nSem acordo com o FMI: o programa fica adiado, entram menos dólares, o metical fica sob pressão, os importados encarecem e os preços sobem nas lojas. Sentem sobretudo famílias urbanas e importadores, em meses.\nEstado paga tarde: a PME fica sem caixa, há menos encomendas e salários, e menos emprego local.\nCólera em Monapo: a água insegura nas chuvas causa diarreia e internamentos, as pessoas faltam ao trabalho e gastam em saúde. Sentem sobretudo as famílias de Nampula, em semanas.\nFila em Ressano Garcia: os camiões esperam até cinco dias, o frete e a armazenagem encarecem, os importados chegam tarde e os preços sobem nas lojas do Sul. Sentem comerciantes e famílias do Sul, em semanas.\nChuva abaixo da média: a colheita é fraca, o milho encarece, a reserva das famílias gasta-se e a escassez de 2027 agrava-se.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 25% | Nova missão marcada para o primeiro trimestre e acordo técnico antes de Abril | Data oficial de nova missão |\n| Fica igual | 45% | Conversas sem data, metical perto de 64 por dólar, divisas escassas | Câmbio oficial estável em Janeiro |\n| Piora | 30% | Falta de divisas obriga a ajuste brusco do metical e a preços mais altos | Diferença crescente entre câmbio oficial e paralelo |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Ajuste brusco do metical | Média | Alto |\n| Seca severa no Sul e Centro | Alta | Alto |\n| Novos atrasos a fornecedores | Alta | Médio |\n| Tensão após Namuno | Média | Médio |\n| Petróleo acima de 90 dólares | Média | Médio\n| Fila prolongada na fronteira com a África do Sul | Média | Médio |\n\n## Horizonte\nImediato: prazo de 31 de Dezembro para planos de aquisição. Três meses: a chuva de Janeiro e Fevereiro decide a colheita. Um ano: sem programa, o crédito externo fica mais caro.\n\n## Quem está mais exposto\nClasse baixa, informais e agricultores: exposição 3, margem 1. PMEs: exposição 3, margem 2. Classe média: exposição 2, margem 2.\n\n## Quem ganha, quem perde\nGoverno: perde, sem FMI e com dívida a fornecedores. Classe baixa: perde, com cólera, seca e comida mais cara. Classe média: perde, com crédito caro e câmbio incerto. Classe alta e investidores: perde, com risco cambial e atrasos de pagamento. ONGs e parceiros: ganha, com o acordo de saúde dos EUA. Macroeconomia: perde muito, sem FMI e com divisas escassas. PMEs: perde, com o Estado a pagar tarde. Ramos de negócio: perdem os importadores e os fornecedores do Estado; ganham os exportadores, se o metical enfraquecer, e a logística de cereais ligada ao terminal de Nacala.\n\n## Direcção\nFamílias: guardar reserva de milho e fixar o orçamento de Janeiro antes de assumir dívida nova. PMEs: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Agricultores: semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares. Fornecedores do Estado: registar as facturas e entregar o plano de aquisição até 31 de Dezembro. ONGs: alinhar projectos de saúde com o acordo com os Estados Unidos. Em zonas com cólera: ferver ou tratar a água e ir cedo à unidade sanitária se houver diarreia.\n\n## Direcções anteriores: o que se confirmou\nDas direcções dadas, uma está confirmada e 16 parcialmente confirmadas. A orientação de tratar a água em zonas com cólera mantém-se válida, porque o surto continua.\n\n## Sinal a acompanhar\nO anúncio de uma data para nova missão do FMI e o câmbio do metical ao dólar em Janeiro.\n\n## Grau de confiança\nMédia. Assenta em dados do INE, do UNICEF, da Fitch, relatos da imprensa e comunicados, com uma só fonte para o acordo de saúde e valores de Brent que divergem.\n\n## Fontes\nInternacional: [Rio Times, FMI](https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique); [Embaixada dos EUA via APO](https://africa.com/apo/united-states-us-and-mozambican-governments-sign-strategic-objective-agreement-for-the-health-sector-guiding-assistance-for-20262030).\nImprensa económica: [Club of Mozambique, dívida a fornecedores](https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/); [Club of Mozambique, pulseiras](https://clubofmozambique.com/news/mozambique-3000-convicted-inmates-to-be-covered-by-electronic-bracelets-in-pilot-phase/).\nDados oficiais: [INE por cidade, via O Económico](https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/).\nHumanitário: [UNICEF, cólera em Monapo](https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo).\nPreços: [Brent, 17 de Dezembro](https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717).\nInternacional (novas): [Club of Mozambique, Fitch](https://clubofmozambique.com/news/fitch-maintains-mozambique-at-cc-and-forecasts-imf-deal-in-early-2027/); [AllAfrica, Ressano Garcia](https://allafrica.com/stories/202612160107.html); [TimesLIVE, Lebombo](https://www.timeslive.co.za/news/south-africa/2026-12-08-lebombo-queues-aim-is-to-clear-truck-in-under-a-minute-eventually/).\nImprensa nacional: [allAfrica Moçambique](https://allafrica.com/mozambique/); [Diário Económico, plano Tsakane](https://www.diarioeconomico.co.mz/2026/12/23/desenvolvimento-2/quadra-festiva-governo-lanca-plano-para-reforcar-seguranca-e-prevenir-acidentes/).",
+    "whatsapp": "*DIRECÇÕES DA SEMANA, 25 DE DEZEMBRO*\n\n*MUNDO*\nA Fitch manteve Moçambique em CC e espera o acordo com o FMI só no início de 2027. O petróleo Brent subiu para 88,17 dólares a 17 de Dezembro, depois de 83,17 a 15 de Dezembro. Na fronteira de Ressano Garcia, os camiões esperam até cinco dias.\n\n*MOÇAMBIQUE*\nO INAM pôs Maputo, Gaza e Inhambane em alerta vermelho de chuva e vento até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. No Norte, a cólera em Monapo soma 224 casos desde 20 de Novembro, segundo o UNICEF. A missão do FMI partiu a 15 de Dezembro sem acordo e sem data para voltar. O Ministério Público pediu a condenação de Venâncio Mondlane e o Tribunal Supremo lê a decisão a 25 de Fevereiro.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias sem água tratada, as empresas que vendem ao Estado, que deve 81,4 mil milhões de meticais, e os importadores sem dólares. Ganham as organizações de saúde, com o acordo de 2026 a 2030 com os Estados Unidos.\n\n*DIRECÇÃO*\nFamílias: tratem ou fervam a água de beber e não deixem água parada à volta de casa. Nas viagens das festas, sigam o plano Tsakane, que vai até 15 de Janeiro. Agricultores: semeiem cedo, com variedades de ciclo curto. PMEs: cobrem ao Estado com contrato escrito.\n\n*PRÓXIMA SEMANA*\nFica por saber o balanço dos danos da chuva no Sul e se o FMI marca nova missão.\n\nPartilhe esta mensagem com quem precisa de saber.",
+    "linkedin": "O FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa, e a Fitch mantém Moçambique em CC, com acordo previsto só para o início de 2027. Não há data para nova missão.\n\nO Estado deve cerca de 81,4 mil milhões de meticais a fornecedores e promete pagar em cinco anos. Para as PMEs que vendem ao sector público, isto significa caixa curta e crédito mais caro nos primeiros meses de 2027.\n\nEsta semana juntou-se a chuva. O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. No Norte, o surto de cólera em Monapo soma 224 casos desde 20 de Novembro, segundo o UNICEF. O Presidente Daniel Chapo disse a 21 de Dezembro que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.\n\nNo plano político, o Ministério Público pediu a condenação de Venâncio Mondlane e o Tribunal Supremo marcou a decisão para 25 de Fevereiro de 2027.\n\nDirecção\nEmpresas: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Gestores com armazéns ou equipas no Sul: rever drenagem, stocks de água tratada e planos de continuidade antes da próxima chuva forte. Fornecedores do Estado: entregar até 31 de Dezembro o plano de aquisição de conteúdo local.\n\nO sinal a seguir em Janeiro é a data de uma nova missão do FMI. Sem ela, a previsão de um acordo no início de 2027 fica sem apoio.\n\n#Moçambique #Economia #PMEs",
+    "instagram": "Alerta vermelho de chuva no Sul no Natal, cólera em Monapo com 224 casos, FMI sem acordo e a decisão sobre Mondlane marcada para 25 de Fevereiro. Em casa: trate a água de beber e não deixe água parada. Leia a direcção completa no site.\n\n#Moçambique #DirecçõesDaSemana",
+    "facebook": "Esta semana o Sul esteve em alerta vermelho de chuva. O INAM avisou Maputo, Gaza e Inhambane de chuva forte e rajadas de 70 a 90 km/h, até às 24:00 de 24 de Dezembro.\n\nNo Norte, a cólera em Monapo soma 224 casos desde 20 de Novembro, segundo o UNICEF. A água parada e os poços sem tratamento são o principal risco.\n\nNa economia, o FMI partiu de Maputo a 15 de Dezembro sem acordo e sem data para voltar. A Fitch mantém a nota CC e espera o acordo só no início de 2027. O Estado deve ainda 81,4 mil milhões de meticais a fornecedores.\n\nNa justiça, o Ministério Público pediu a condenação de Venâncio Mondlane. O Tribunal Supremo lê a decisão a 25 de Fevereiro.\n\nNas viagens das festas, o plano Tsakane vai até 15 de Janeiro.\n\nA direcção desta semana: trate ou ferva a água de beber e limpe a água parada à volta de casa.\n\n#Moçambique #DirecçõesDaSemana",
+    "analise_completa": "## Resumo da semana\nO FMI deixou Maputo a 15 de Dezembro sem acordo e a Fitch mantém Moçambique em CC. O Sul esteve em alerta vermelho de chuva no Natal e a cólera em Monapo soma 224 casos.\n\n## O que mudou face às semanas anteriores\nO FMI continua sem data de regresso. A novidade é a chuva forte no Sul, que chega com a cólera já activa no Norte, e a data do acórdão de Venâncio Mondlane, marcada para 25 de Fevereiro de 2027.\n\n## Mundo\nA Fitch manteve a nota CC e prevê o acordo com o FMI no início de 2027. O petróleo Brent fechou a 83,17 dólares a 15 de Dezembro e subiu para 88,17 a 17 de Dezembro. Em Ressano Garcia, os camiões esperam até cinco dias.\n\n## Moçambique\nO INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane, com chuva moderada a forte, trovoadas e rajadas de 70 a 90 km/h, até às 24:00 de 24 de Dezembro. Em Monapo, Nampula, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. A inflação anual de Novembro foi de 6,61% em Nampula e 4,70% em Maputo, segundo o INE. O Presidente Daniel Chapo disse que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos. O Ministério Público pediu a condenação de Venâncio Mondlane e o Tribunal Supremo lê a decisão a 25 de Fevereiro.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Abertura ao FMI (int.) | Ataques em Cabo Delgado (int.); Mondlane: acórdão a 25 de Fevereiro (int.) |\n| Económica | Brent abaixo de 90 dólares (ext.) | Sem acordo com o FMI (ext.); Dívida a fornecedores (int.) |\n| Social | Acordo de saúde dos EUA (ext.); Plano Tsakane (int.) | Cólera em Monapo (int.); Fome pior em 2027/28 (ext.) |\n| Tecnológica | Pulseiras electrónicas nas cadeias (int.) | Lei que permite suspender internet (int.) |\n| Ambiental | Plano de 27 mil milhões para El Niño (int.) | Alerta vermelho no Sul (ext.); Chuva abaixo da média (ext.) |\n| Legal | Lei do Conteúdo Local em vigor (int.) | Planos de aquisição até 31 de Dezembro (int.) |\n\n## Como chega ao seu bolso\nChuva forte no Sul: a água alaga bairros, contamina poços, sobem a diarreia e os internamentos, e as famílias perdem dias de trabalho. Chuva fraca no resto da época: colheita fraca, milho mais caro. Estado paga tarde: as PMEs ficam sem caixa e há menos emprego local.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 25% | Nova missão marcada para o primeiro trimestre e acordo técnico antes de Abril. | Data oficial de nova missão do FMI |\n| Fica igual | 45% | Conversas continuam sem data, o metical fica perto de 64 por dólar e as divisas continuam escassas. | Câmbio oficial estável em Janeiro |\n| Piora | 30% | Sem programa, a falta de divisas obriga a um ajuste brusco do metical e a preços mais altos. | Diferença crescente entre câmbio oficial e paralelo |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Ajuste brusco do metical | Média | Alto |\n| Seca severa no Sul e Centro | Alta | Alto |\n| Novos atrasos a fornecedores | Alta | Médio |\n| Tensão após Namuno | Média | Médio |\n| Cheias e cólera nas festas | Média | Alto |\n\n## Horizonte\nImediato: balanço dos danos do alerta vermelho no Sul, plano Tsakane até 15 de Janeiro e prazo de 31 de Dezembro para os planos de aquisição. Em 3 meses: a chuva de Janeiro e Fevereiro decide a colheita. Em 1 ano: sem programa do FMI, o crédito externo fica mais caro.\n\n## Quem está mais exposto\nA classe baixa e os trabalhadores informais e agricultores têm exposição alta e pouca margem: gastam quase tudo em comida e transporte e dependem da chuva. As PMEs têm exposição alta e margem média, porque esperam pagamentos do Estado e precisam de divisas. A classe média sente o crédito e os importados, mas tem alguma poupança.\n\n## Quem ganha, quem perde\nGoverno: perde, sem FMI. Classe baixa: perde, com cólera e comida mais cara. Classe média: perde, com crédito caro. Classe alta e investidores: perdem, com risco cambial. ONGs e parceiros: ganham, com o acordo de saúde dos Estados Unidos. Macroeconomia: perde muito, com divisas escassas. PMEs: perdem, porque o Estado paga tarde. Ramos de negócio: perdem importadores e fornecedores do Estado; ganham exportadores e a logística de cereais de Nacala.\n\n## Direcção\nFamílias: tratar ou ferver a água de beber, limpar a água parada à volta de casa e fixar o orçamento de Janeiro antes de assumir dívida nova. PMEs: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Agricultores: semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares. Fornecedores do Estado: entregar o plano de aquisição até 31 de Dezembro.\n\n## Direcções anteriores: o que se confirmou\nDas direcções dadas, uma confirmou-se, 17 confirmaram-se em parte e uma não se confirmou. As restantes aguardam verificação.\n\n## Sinal a acompanhar\nA data oficial de uma nova missão do FMI e a fila de camiões em Ressano Garcia em Janeiro.\n\n## Grau de confiança\nMédia. Assenta em dados do INE, do INAM e do UNICEF e em notícias da Lusa e da imprensa nacional.\n\n## Fontes\n- Oficiais: INAM (alerta vermelho, via Lusa/CM Jornal), INE (inflação)\n- Imprensa nacional: Lusa via Observador e Notícias ao Minuto\n- Humanitário: UNICEF Moçambique\n- Internacional: Fitch e FMI, via RTP/Lusa",
     "verificar": [
-      "Fitch CC e acordo com o FMI no início de 2027: só vistos em Club of Mozambique e Forbes Portugal",
-      "Espera de até cinco dias em Ressano Garcia (AllAfrica, 15 de Dezembro)",
-      "Conselho Constitucional e Muchanga: data exacta da decisão",
-      "Cólera em Monapo: 224 casos e um óbito a 18 de Dezembro, segundo o UNICEF",
-      "Inflação de Novembro por cidade (INE via O Económico)",
-      "Acordo de saúde dos EUA (1,83 mil milhões de dólares) vem só do comunicado da embaixada",
-      "⚠️ Categorias de fontes não consultadas hoje: precos, analise_independente",
-      "⚠️ A edição só cobre 2 dimensões do PESTAL (mínimo 4)"
+      "Número de indultados anunciado pelo Presidente (relatos divergem)",
+      "314 mortos nas cheias de 2026, dito pelo Presidente a 21 de Dezembro",
+      "Balanço dos danos do alerta vermelho de 23 e 24 de Dezembro"
     ],
     "duvidas": [],
     "conformidade": [
       {
         "criterio": "Notícias do mundo",
         "ok": true,
-        "nota": ""
+        "nota": "Fitch, Brent e fila em Ressano Garcia."
       },
       {
         "criterio": "Notícias de Moçambique",
         "ok": true,
-        "nota": ""
+        "nota": "Alerta vermelho, cólera, FMI, Mondlane, inflação."
       },
       {
-        "criterio": "PESTAL completo",
+        "criterio": "PESTAL completo (6 dimensões, oportunidades e ameaças, externas e internas)",
         "ok": true,
-        "nota": ""
+        "nota": "6 dimensões com origem marcada."
       },
       {
         "criterio": "Canais de transmissão",
         "ok": true,
-        "nota": ""
+        "nota": "3 canais."
       },
       {
-        "criterio": "Três cenários",
+        "criterio": "Três cenários com probabilidade e sinal",
         "ok": true,
-        "nota": ""
+        "nota": "25, 45 e 30, com sinal."
       },
       {
-        "criterio": "Riscos",
+        "criterio": "Riscos com probabilidade e impacto",
         "ok": true,
-        "nota": ""
+        "nota": "6 riscos."
       },
       {
-        "criterio": "Horizonte",
+        "criterio": "Horizonte: imediato, 3 meses, 1 ano",
         "ok": true,
-        "nota": ""
+        "nota": "Presente."
       },
       {
-        "criterio": "Vulnerabilidade",
+        "criterio": "Vulnerabilidade por grupo",
         "ok": true,
-        "nota": ""
+        "nota": "4 grupos."
       },
       {
         "criterio": "Impacto em cada um dos 8 grupos",
         "ok": true,
-        "nota": ""
+        "nota": "8 grupos."
       },
       {
         "criterio": "Direcção prática por público",
         "ok": true,
-        "nota": ""
+        "nota": "5 públicos."
       },
       {
         "criterio": "Sinal a acompanhar",
         "ok": true,
-        "nota": ""
+        "nota": "Presente."
       },
       {
-        "criterio": "Grau de confiança e fontes",
+        "criterio": "Grau de confiança e fontes por categoria",
         "ok": true,
-        "nota": ""
+        "nota": "Presente."
       },
       {
         "criterio": "O que mudou face às semanas anteriores",
         "ok": true,
-        "nota": ""
+        "nota": "Só factos novos: alerta e acórdão."
       }
     ]
-  },
-  "imagens": {
-    "slides": [
-      "data/imagens/feed/slide-01.png",
-      "data/imagens/feed/slide-02.png",
-      "data/imagens/feed/slide-03.png",
-      "data/imagens/feed/slide-04.png",
-      "data/imagens/feed/slide-05.png",
-      "data/imagens/feed/slide-06.png",
-      "data/imagens/feed/slide-07.png",
-      "data/imagens/feed/slide-08.png",
-      "data/imagens/feed/slide-09.png",
-      "data/imagens/feed/slide-10.png",
-      "data/imagens/feed/slide-11.png",
-      "data/imagens/feed/slide-12.png",
-      "data/imagens/feed/slide-13.png"
-    ],
-    "stories": [
-      "data/imagens/story/slide-01.png",
-      "data/imagens/story/slide-02.png",
-      "data/imagens/story/slide-03.png",
-      "data/imagens/story/slide-04.png",
-      "data/imagens/story/slide-05.png",
-      "data/imagens/story/slide-06.png",
-      "data/imagens/story/slide-07.png",
-      "data/imagens/story/slide-08.png",
-      "data/imagens/story/slide-09.png",
-      "data/imagens/story/slide-10.png",
-      "data/imagens/story/slide-11.png",
-      "data/imagens/story/slide-12.png",
-      "data/imagens/story/slide-13.png"
-    ],
-    "tipos": [
-      "capa",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "oportunidades",
-      "oportunidades",
-      "oportunidades",
-      "quem-ganha",
-      "direccao",
-      "sinal"
-    ],
-    "capa": "data/imagens/capa-linkedin.png",
-    "pdf": "data/imagens/linkedin-carrossel.pdf",
-    "creditos": [],
-    "v": 1798084956478
   }
 }

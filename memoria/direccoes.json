@@ -1407,5 +1407,29 @@
     "verificar_em": "2027-01-15",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D116",
+    "data": "2026-12-25",
+    "semana": "2026-S52",
+    "publico": "Famílias do Sul e de Nampula",
+    "accao": "Tratar a água de beber com cloro ou fervura e limpar a água parada à volta de casa.",
+    "tema": "agua_chuva_colera",
+    "horizonte": "semana",
+    "verificar_em": "2027-01-08",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D117",
+    "data": "2026-12-25",
+    "semana": "2026-S52",
+    "publico": "Autoridades locais e líderes de bairro",
+    "accao": "Verificar poços, latrinas e valas de drenagem antes da próxima chuva forte.",
+    "tema": "agua_chuva_colera",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-25",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

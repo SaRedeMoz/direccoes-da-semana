@@ -17,8 +17,8 @@
     },
     "editor": {
       "estado": "pronto",
-      "msg": "Textos da edição e post do dia prontos",
-      "em": "2026-12-25T03:48:41.808Z"
+      "msg": "Textos finais prontos",
+      "em": "2026-12-25T03:48:51.699Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,16 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-25T03:48:51.699Z",
+      "agente": "editor",
+      "msg": "Edição versão 5 montada"
+    },
+    {
+      "em": "2026-12-25T03:48:51.699Z",
+      "agente": "editor",
+      "msg": "Direcção do Dia: Chuva forte no Sul e cólera no Norte: água segura nas festas"
+    },
     {
       "em": "2026-12-25T03:48:41.808Z",
       "agente": "editor",
@@ -216,19 +226,9 @@
       "em": "2026-12-22T04:45:37.918Z",
       "agente": "editor",
       "msg": "Direcção do Dia: Professores sem horas extra pagas: as aulas de 2027 estão em risco?"
-    },
-    {
-      "em": "2026-12-22T04:45:30.638Z",
-      "agente": "editor",
-      "msg": "Edição e post do dia prontos"
-    },
-    {
-      "em": "2026-12-22T04:45:26.142Z",
-      "agente": "editor",
-      "msg": "A preparar o post do dia"
     }
   ],
-  "actualizado": "2026-12-25T03:48:41.808Z",
+  "actualizado": "2026-12-25T03:48:51.699Z",
   "semana": "2026-S52",
   "dia": "2026-12-25",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",

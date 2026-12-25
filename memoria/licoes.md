@@ -63,3 +63,4 @@
 - 2026-12-22 (2026-S52): As pesquisas por data de 21 e 22 de Dezembro devolveram pouco; os artigos da AIM via AllAfrica deram a base datada para a educação.
 - 2026-12-23 (2026-S52): O INE por cidade e o UNICEF deram base datada; as pesquisas por preços de milho e arroz nas capitais continuam sem resultado.
 - 2026-12-24 (2026-S52): Os agregadores de pesquisa datam mal as notícias: confirmar sempre a data na fonte original.
+- 2026-12-25 (2026-S52): Notícias com data de um ano antes aparecem em pesquisas sobre o mesmo tema e exigem confirmar o ano.

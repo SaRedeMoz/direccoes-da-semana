@@ -1,0 +1,253 @@
+{
+  "tipo": "dia",
+  "area": "Água, energia e saneamento",
+  "tema": "Chuva forte no Sul e cólera no Norte: água segura nas festas",
+  "pergunta": "A chuva do Natal e a cólera podem encontrar-se nos bairros?",
+  "facto": {
+    "texto": "O INAM pôs Maputo, Gaza e Inhambane em alerta vermelho de chuva e vento até às 24:00 de 24 de Dezembro. Em Monapo, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. O Presidente Daniel Chapo disse a 21 de Dezembro que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.",
+    "numeros": [
+      {
+        "valor": "70 a 90 km/h",
+        "legenda": "rajadas previstas no Sul"
+      },
+      {
+        "valor": "224",
+        "legenda": "casos de cólera em Monapo"
+      },
+      {
+        "valor": "314",
+        "legenda": "mortos nas cheias de 2026"
+      }
+    ],
+    "fonte": "INAM e Presidência via Lusa; UNICEF Moçambique"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "20 Nov",
+      "texto": "Declarado o surto de cólera em Monapo",
+      "futuro": false
+    },
+    {
+      "data": "21 Dez",
+      "texto": "Chapo fala em 314 mortos nas cheias de 2026",
+      "futuro": false
+    },
+    {
+      "data": "23 Dez",
+      "texto": "Começa o alerta vermelho no Sul",
+      "futuro": false
+    },
+    {
+      "data": "24 Dez",
+      "texto": "O alerta termina às 24:00",
+      "futuro": false
+    },
+    {
+      "data": "15 Jan",
+      "texto": "Termina o plano Tsakane das festas",
+      "futuro": true
+    },
+    {
+      "data": "Mar",
+      "texto": "Fim habitual da época das chuvas",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "Época das chuvas de 2025/26",
+    "o_que_aconteceu": "Entre 3 de Setembro de 2025 e 29 de Agosto de 2026, Moçambique registou 9 708 casos de cólera, 3 986 deles em Nampula, com letalidade de 0,9%.",
+    "licao": "A cólera acompanha a época das chuvas e Nampula foi a província mais atingida.",
+    "fonte": "Direcção Nacional de Saúde Pública via RTP"
+  },
+  "porque_importa": "A água segura decide se uma noite de chuva acaba em susto ou em internamento. Nos bairros do Sul sem drenagem, a água alagada mistura-se com poços e latrinas. Nas festas, muita gente viaja, o que ajuda a doença a passar de um distrito para outro.",
+  "canal": {
+    "passos": [
+      "Chuva alaga bairros sem drenagem",
+      "Poços e latrinas ficam contaminados",
+      "Diarreia e cólera sobem",
+      "Famílias perdem dias de trabalho"
+    ],
+    "quem_sente": "Famílias de bairros alagados do Sul e de Nampula"
+  },
+  "conta": {
+    "titulo": "Água segura ou três dias de doença",
+    "pressupostos": "Família de 5, 20 litros por pessoa por dia, bidão de 20 litros a 10 MT, adulto com 300 MT por dia (valores supostos).",
+    "barras": [
+      {
+        "rotulo": "Água comprada, 7 dias",
+        "valor": 350,
+        "texto": "350 MT"
+      },
+      {
+        "rotulo": "Adulto doente, 3 dias",
+        "valor": 900,
+        "texto": "900 MT"
+      }
+    ],
+    "unidade": "MT",
+    "conclusao": "Uma semana de água comprada custa menos de metade de três dias de trabalho perdidos por doença."
+  },
+  "cenarios": [
+    {
+      "nome": "Surto contido em Monapo",
+      "tipo": "melhora",
+      "probabilidade": 25,
+      "porque_probabilidade": "Em 2025/26 a letalidade ficou em 0,9%, sinal de resposta rápida, mas a época das chuvas vai até Março e o surto ainda soma casos.",
+      "gatilho": "Casos novos em Monapo abaixo de 5 por dia durante duas semanas seguidas",
+      "o_que_acontece": "Cloro, kits de higiene e latrinas travam a transmissão em Monapo. O Sul passa a chuva sem contaminação grave dos poços.",
+      "numeros": "250 a 300 casos acumulados em Monapo até 31 de Janeiro",
+      "quando": "até 31 de Janeiro de 2027",
+      "ganha": "Famílias de Monapo e serviços de saúde",
+      "perde": "Vendedores de água tratada, com menos procura",
+      "se_acontecer": "Manter a fervura ou o cloro até Março, porque a época das chuvas ainda não acabou."
+    },
+    {
+      "nome": "Cólera lenta nos bairros",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "Foi o padrão de 2025/26: casos ao longo do ano, sem explosão, com 3 986 casos em Nampula em doze meses.",
+      "gatilho": "Entre 5 e 15 casos novos por dia em Nampula, sem novos distritos",
+      "o_que_acontece": "A cólera continua em bairros sem água tratada. Cada chuva forte traz um pico curto e as equipas respondem depois.",
+      "numeros": "300 a 600 casos acumulados em Monapo até Março",
+      "quando": "até Março de 2027",
+      "ganha": "Quem trata e vende água",
+      "perde": "Famílias sem água canalizada",
+      "se_acontecer": "Tratar a água em casa todos os dias, sem esperar por avisos."
+    },
+    {
+      "nome": "Cheias contaminam o Sul",
+      "tipo": "piora",
+      "probabilidade": 30,
+      "porque_probabilidade": "As cheias de 2026 afectaram mais de um milhão de pessoas e a cólera já circula no Norte, mas falta o balanço do alerta.",
+      "gatilho": "Cheias em bairros de Maputo ou Gaza e primeiro caso de cólera nesses distritos",
+      "o_que_acontece": "A água alagada contamina poços e latrinas, os centros de abrigo enchem-se e a cólera chega a distritos do Sul.",
+      "numeros": "500 a 1 500 casos novos em distritos do Sul até Março",
+      "quando": "de Janeiro a Março de 2027",
+      "ganha": "Quem vende cloro, água e medicamentos",
+      "perde": "Famílias em bairros alagados",
+      "se_acontecer": "Procurar tratamento ao primeiro sinal de diarreia e beber só água tratada."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Casos novos de cólera por dia em Monapo",
+      "limiar": "Abaixo de 5 durante duas semanas seguidas",
+      "quando": "até 15 de Janeiro",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Casos acumulados de cólera em Monapo",
+      "limiar": "Entre 300 e 600",
+      "quando": "até 28 de Fevereiro",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Primeiro caso de cólera em Maputo ou Gaza",
+      "limiar": "Um caso confirmado pelo Ministério da Saúde",
+      "quando": "até 31 de Janeiro",
+      "aponta_para": "piora"
+    },
+    {
+      "o_que": "Balanço do INGD sobre o alerta vermelho",
+      "limiar": "Mais de 10 000 pessoas afectadas",
+      "quando": "na primeira semana de Janeiro",
+      "aponta_para": "piora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Famílias de bairros alagados",
+      "saldo": -2,
+      "porque": "sem drenagem e com poços expostos"
+    },
+    {
+      "grupo": "Famílias de Monapo e Nampula",
+      "saldo": -2,
+      "porque": "surto activo e pouca água tratada"
+    },
+    {
+      "grupo": "Pescadores e comunidades da costa",
+      "saldo": -1,
+      "porque": "mar agitado com ondas até 8 metros"
+    },
+    {
+      "grupo": "Serviços de saúde",
+      "saldo": -1,
+      "porque": "mais casos com meios curtos"
+    },
+    {
+      "grupo": "PMEs do Sul",
+      "saldo": -1,
+      "porque": "estradas e armazéns alagados"
+    },
+    {
+      "grupo": "Vendedores de cloro e água tratada",
+      "saldo": 1,
+      "porque": "procura maior"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Famílias",
+      "agora": "Ferver a água de beber ou usar cloro e guardá-la em recipiente tapado.",
+      "se_piorar": "Ir ao centro de saúde ao primeiro sinal de diarreia."
+    },
+    {
+      "publico": "Municípios e líderes de bairro",
+      "agora": "Limpar valas de drenagem e verificar poços e latrinas antes da próxima chuva.",
+      "se_piorar": "Abrir pontos de cloro e avisos nos bairros alagados."
+    },
+    {
+      "publico": "PMEs e armazéns do Sul",
+      "agora": "Subir a mercadoria do chão e guardar documentos em sacos fechados.",
+      "se_piorar": "Parar entregas em estradas alagadas e avisar clientes."
+    },
+    {
+      "publico": "Quem viaja nas festas",
+      "agora": "Levar água tratada e seguir o plano Tsakane, que vai até 15 de Janeiro.",
+      "se_piorar": "Adiar a viagem se o INAM emitir novo alerta."
+    }
+  ],
+  "visao_contraria": "A previsão sazonal aponta chuva abaixo da média por causa do El Niño, e um alerta de dois dias não faz uma época de cheias. Em 2025/26 a letalidade ficou em 0,9%, o que sugere uma resposta que funciona.",
+  "nao_sabemos": [
+    "Quantas casas e estradas o alerta vermelho danificou no Sul.",
+    "Se o surto de Monapo já chegou a novos distritos."
+  ],
+  "sinal": "Casos novos de cólera por dia em Monapo e o balanço do INGD sobre o alerta vermelho",
+  "confianca": "media",
+  "base_confianca": "Alerta do INAM via Lusa, dados do UNICEF e da Direcção Nacional de Saúde Pública via RTP; sem balanço oficial dos danos.",
+  "textos": {
+    "whatsapp": "*DIRECÇÃO DO DIA, 25 DE DEZEMBRO*\n*A chuva do Natal e a cólera podem encontrar-se nos bairros?*\n\nO INAM pôs Maputo, Gaza e Inhambane em alerta vermelho de chuva e vento até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. Em Monapo, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. O Presidente Daniel Chapo disse a 21 de Dezembro que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.\n\n*COMO CHEGA A SI*\nA chuva alaga bairros sem drenagem, contamina poços e latrinas, sobem a diarreia e os internamentos, e a família perde dias de trabalho.\n\n*A CONTA*\nSuponha uma família de 5 pessoas, com 20 litros por pessoa por dia e bidão de 20 litros a 10 meticais. Sete dias de água comprada custam 350 meticais. Três dias de trabalho perdidos por um adulto doente, a 300 meticais por dia, custam 900.\n\n*TRÊS CENÁRIOS*\nMelhora, 25%: o surto de Monapo fica contido, com 250 a 300 casos até 31 de Janeiro. Sinal: menos de 5 casos novos por dia durante duas semanas.\nFica igual, 45%: a cólera continua em bairros sem água tratada, com 300 a 600 casos em Monapo até Março. É o padrão de 2025/26, quando Nampula somou 3 986 casos num ano.\nPiora, 30%: a água alagada contamina poços no Sul e a cólera chega a Maputo ou Gaza. Sinal: o primeiro caso confirmado nesses distritos.\n\n*DIRECÇÃO*\nFerva a água de beber ou use cloro e guarde-a em recipiente tapado. Limpe a água parada à volta de casa. Nas viagens das festas, leve água tratada e evite estradas alagadas. Se piorar, vá ao centro de saúde ao primeiro sinal de diarreia.\n\nAinda não se sabe quantas casas e estradas o alerta vermelho danificou.\n\nPartilhe com quem vive em bairros alagados.",
+    "instagram": "Alerta vermelho de chuva no Sul e 224 casos de cólera em Monapo. Uma semana de água comprada custa 350 meticais; três dias de trabalho perdidos por doença custam 900. Ferva a água ou use cloro e limpe a água parada à volta de casa.\n\n#Moçambique #Cólera",
+    "facebook": "A chuva do Natal e a cólera podem encontrar-se nos bairros? O INAM pôs Maputo, Gaza e Inhambane em alerta vermelho até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. Em Monapo, a cólera soma 224 casos desde 20 de Novembro, segundo o UNICEF.\n\nQuando a chuva alaga um bairro sem drenagem, a água mistura-se com poços e latrinas. Sobe a diarreia, enchem-se os centros de saúde e as famílias perdem dias de trabalho.\n\nA conta é simples. Uma família de 5 pessoas, com 20 litros por pessoa por dia e bidão de 20 litros a 10 meticais, gasta 350 meticais numa semana de água comprada. Três dias de trabalho perdidos por um adulto doente, a 300 meticais por dia, custam 900.\n\nO cenário mais provável, com 45%, é a cólera continuar em bairros sem água tratada até Março. Com 25%, o surto fica contido em Monapo. Com 30%, a água alagada contamina poços no Sul e a doença chega a Maputo ou Gaza.\n\nO que fazer: ferver a água de beber ou usar cloro, guardá-la tapada e limpar a água parada à volta de casa. Se aparecer diarreia, procure o centro de saúde logo.\n\n#Moçambique #Cólera",
+    "linkedin": "O alerta vermelho de chuva no Sul de Moçambique terminou às 24:00 de 24 de Dezembro, mas a época das chuvas só acaba por volta de Março. O INAM avisou Maputo, Gaza e Inhambane de rajadas de 70 a 90 km/h. No Norte, o surto de cólera em Monapo soma 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF.\n\nO precedente pesa. Entre Setembro de 2025 e Agosto de 2026, o país registou 9 708 casos de cólera, 3 986 deles em Nampula, segundo a Direcção Nacional de Saúde Pública. As cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos, disse o Presidente Daniel Chapo a 21 de Dezembro.\n\nCenários até Março de 2027. Fica igual, 45%: a cólera persiste em bairros sem água tratada, com 300 a 600 casos em Monapo. Piora, 30%: cheias contaminam poços no Sul e a doença chega a Maputo ou Gaza, com 500 a 1 500 casos novos. Melhora, 25%: o surto fica contido, com 250 a 300 casos até 31 de Janeiro.\n\nA conta para uma empresa com 20 trabalhadores é parecida com a de uma família. Se um em cada dez adoece três dias, a 300 meticais por dia de trabalho, a perda é de 1 800 meticais, sem contar com a produção parada.\n\nDirecção\nEmpresas e armazéns no Sul: subir a mercadoria do chão, guardar documentos em sacos fechados e avisar clientes de atrasos. Municípios e bairros: limpar valas de drenagem e verificar poços e latrinas antes da próxima chuva forte. Famílias: ferver a água ou usar cloro.\n\nO sinal a seguir é o primeiro caso confirmado em Maputo ou Gaza.\n\n#Moçambique #Cólera #Clima"
+  },
+  "fontes": [
+    {
+      "fonte": "INAM via Lusa (CM Jornal)",
+      "url": "https://www.cmjornal.pt/mundo/detalhe/sul-de-mocambique-com-alerta-vermelho-devido-a-chuvas-e-ventos-fortes-no-natal",
+      "data": "2026-12-22"
+    },
+    {
+      "fonte": "Presidência via Lusa (Observador)",
+      "url": "https://observador.pt/2026/12/21/presidente-mocambicano-fala-em-resposta-magistral-as-cheias-num-pais-sempre-a-reconstruir/",
+      "data": "2026-12-21"
+    },
+    {
+      "fonte": "UNICEF Moçambique",
+      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo",
+      "data": "2026-12-18"
+    },
+    {
+      "fonte": "Direcção Nacional de Saúde Pública via RTP",
+      "url": "https://www.rtp.pt/noticias/mundo/epidemia-de-colera-em-mocambique-com-mais-de-9700-infetados-e-91-mortos-num-ano_n1762897",
+      "data": "2026-08-29"
+    }
+  ],
+  "data": "2026-12-25",
+  "dia_semana": "sexta",
+  "semana": "2026-S52",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

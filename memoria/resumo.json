@@ -1080,6 +1080,32 @@
           "direccao": "Importadores devem contar com atrasos e confirmar documentos antes de enviar carga."
         }
       ]
+    },
+    {
+      "id": "agua_chuva_colera",
+      "nome": "Chuva forte e cólera",
+      "desde": "2026-12-25",
+      "ultimos": [
+        {
+          "data": "2026-12-25",
+          "semana": "2026-S52",
+          "resumo": "O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane a 23 e 24 de Dezembro. O surto de cólera em Monapo soma 224 casos, segundo o UNICEF.",
+          "direccao": "Tratar a água de beber e manter latrinas e poços longe da água parada."
+        }
+      ]
+    },
+    {
+      "id": "mondlane",
+      "nome": "Julgamento de Mondlane",
+      "desde": "2026-12-25",
+      "ultimos": [
+        {
+          "data": "2026-12-25",
+          "semana": "2026-S52",
+          "resumo": "O Ministério Público pediu a condenação em todas as acusações, incluindo terrorismo. O acórdão está marcado para 25 de Fevereiro de 2027.",
+          "direccao": "Acompanhar a data de 25 de Fevereiro e evitar boatos sobre protestos."
+        }
+      ]
     }
   ],
   "direccoes_a_verificar": [
@@ -1271,16 +1297,16 @@
     "confirmada": 1,
     "parcial": 17,
     "nao_confirmada": 1,
-    "pendente": 96
+    "pendente": 98
   },
   "ultimas_licoes": [
-    "- 2026-12-17 (2026-S51): O Brent de 11 de Dezembro vem de um agregador brasileiro, por isso convém confirmar com Reuters ou Trading Economics quando abrirem.",
     "- 2026-12-18 (2026-S51): As pesquisas por data exacta devolvem pouco; os relatórios da FEWS NET e da ONU dão mais base do que as notícias do dia.",
     "- 2026-12-19 (2026-S51): 2026-12-19: o Diário Económico e o O Económico deram base datada para o FMI e a inflação; as datas de divulgação do INE divergem entre jornais.",
     "- 2026-12-20 (2026-S51): A lista diária da allAfrica deu títulos de 14 a 18 de Dezembro, mas o Club of Mozambique continua a devolver erro 403 e uma contagem de 72 mortos em Namuno não se confirmou, só 25.",
     "- 2026-12-21 (2026-S52): O Club of Mozambique continua a devolver erro 403; a lista da allAfrica deu os títulos de 17 e 18 de Dezembro.",
     "- 2026-12-22 (2026-S52): As pesquisas por data de 21 e 22 de Dezembro devolveram pouco; os artigos da AIM via AllAfrica deram a base datada para a educação.",
     "- 2026-12-23 (2026-S52): O INE por cidade e o UNICEF deram base datada; as pesquisas por preços de milho e arroz nas capitais continuam sem resultado.",
-    "- 2026-12-24 (2026-S52): Os agregadores de pesquisa datam mal as notícias: confirmar sempre a data na fonte original."
+    "- 2026-12-24 (2026-S52): Os agregadores de pesquisa datam mal as notícias: confirmar sempre a data na fonte original.",
+    "- 2026-12-25 (2026-S52): Notícias com data de um ano antes aparecem em pesquisas sobre o mesmo tema e exigem confirmar o ano."
   ]
 }
