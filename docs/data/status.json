@@ -6,9 +6,9 @@
       "em": "2026-12-26T03:42:46.763Z"
     },
     "analise": {
-      "estado": "a trabalhar",
-      "msg": "A melhorar a análise com o indulto e o Brent",
-      "em": "2026-12-26T03:42:48.334Z"
+      "estado": "pronto",
+      "msg": "Análise actualizada",
+      "em": "2026-12-26T03:43:04.340Z"
     },
     "design": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-26T03:43:04.340Z",
+      "agente": "analise",
+      "msg": "Análise actualizada"
+    },
     {
       "em": "2026-12-26T03:42:48.334Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-12-23T03:55:38.467Z",
       "agente": "analise",
       "msg": "A actualizar a análise"
-    },
-    {
-      "em": "2026-12-23T03:55:36.988Z",
-      "agente": "fontes",
-      "msg": "2 notícias novas e inflação por cidade"
     }
   ],
-  "actualizado": "2026-12-26T03:42:48.334Z",
+  "actualizado": "2026-12-26T03:43:04.340Z",
   "semana": "2026-S52",
   "dia": "2026-12-26",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
