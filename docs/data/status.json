@@ -16,9 +16,9 @@
       "em": "2026-12-26T03:43:06.027Z"
     },
     "editor": {
-      "estado": "parado",
-      "msg": "À espera da sua vez",
-      "em": "2026-12-26T03:41:46.022Z"
+      "estado": "pronto",
+      "msg": "Textos actualizados com o indulto",
+      "em": "2026-12-26T03:43:07.444Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-26T03:43:07.444Z",
+      "agente": "editor",
+      "msg": "Textos actualizados com o indulto"
+    },
     {
       "em": "2026-12-26T03:43:06.027Z",
       "agente": "design",
@@ -221,14 +226,9 @@
       "em": "2026-12-23T03:56:04.761Z",
       "agente": "design",
       "msg": "Capa e notícias"
-    },
-    {
-      "em": "2026-12-23T03:56:03.192Z",
-      "agente": "analise",
-      "msg": "Análise com cólera em Monapo e inflação por cidade"
     }
   ],
-  "actualizado": "2026-12-26T03:43:06.027Z",
+  "actualizado": "2026-12-26T03:43:07.444Z",
   "semana": "2026-S52",
   "dia": "2026-12-26",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
