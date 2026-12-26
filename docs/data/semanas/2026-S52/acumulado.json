@@ -54,7 +54,7 @@
     },
     {
       "titulo": "Brent volta a subir para perto de 88 dólares",
-      "resumo": "O Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de uma queda inesperada das reservas americanas e de ataques a petroleiros no Golfo. Fontes diferem sobre o valor de 18 de Dezembro.",
+      "resumo": "O Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de uma queda inesperada das reservas americanas e de ataques a petroleiros no Golfo. Fontes diferem sobre o valor de 18 de Dezembro. Actualização (2026-12-26): O petróleo continuou a subir e o contrato de Fevereiro do Brent passou os 94 dólares a 22 de Dezembro, segundo a TASS, pela primeira vez desde 3 de Dezembro. A 23 de Dezembro recuou para cerca de 88,6 dólares. Os valores variam muito de fonte para fonte.",
       "ambito": "mundo",
       "dimensao": "Económica",
       "categoria": "precos",
@@ -210,7 +210,7 @@
     },
     {
       "titulo": "Chapo fala em resiliência no Estado da Nação e anuncia indultos",
-      "resumo": "O Presidente Daniel Chapo descreveu o estado da nação como de resiliência comprovada e disse que o combate à corrupção já dá resultados, com 47 detidos em flagrante até 15 de Dezembro. Os relatos apontam também indultos a reclusos, com um número ainda por confirmar.",
+      "resumo": "O Presidente Daniel Chapo descreveu o estado da nação como de resiliência comprovada e disse que o combate à corrupção já dá resultados, com 47 detidos em flagrante até 15 de Dezembro. Os relatos apontam também indultos a reclusos, com um número ainda por confirmar. Actualização (2026-12-26): O Ministério da Justiça diz que o indulto abrange pelo menos 2956 condenados, contra 751 em 2025.",
       "ambito": "nacional",
       "dimensao": "Política",
       "categoria": "imprensa_nacional",
@@ -220,18 +220,30 @@
       "confianca": "media",
       "n": 17,
       "recolhida": "2026-12-25"
+    },
+    {
+      "titulo": "Indulto presidencial abrange 2956 condenados com novos critérios",
+      "resumo": "O Ministério da Justiça anunciou que pelo menos 2956 condenados beneficiam este ano do indulto presidencial, contra 751 em 2025, por causa de novos critérios de elegibilidade. Na cerimónia central, na Cadeia Central da Matola, foram abrangidos 402 condenados.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Notícias ao Minuto",
+      "url": "https://www.noticiasaominuto.com/mundo/3104386/2956-condenados-beneficiam-de-indulto-em-mocambique-com-novos-criterios",
+      "data": "2026-12-23",
+      "confianca": "media",
+      "n": 18,
+      "recolhida": "2026-12-26"
     }
   ],
   "processados": [],
   "sugestoes_semana": [],
-  "versao": 5,
-  "proximo_n": 18,
+  "versao": 6,
+  "proximo_n": 19,
   "lacunas": [
-    "Número exacto de indultados em Dezembro de 2026",
-    "Preços datados de milho e arroz nas capitais",
+    "Preços de milho, arroz e óleo nas capitais",
     "Preço do chapa na Beira",
-    "Nova revisão de preços dos combustíveis pela ARENE",
-    "Balanço de danos do alerta vermelho de 23 e 24 de Dezembro"
+    "Balanço dos estragos da chuva de 23 e 24 de Dezembro no Sul",
+    "Taxa dos combustíveis por votar"
   ],
   "fontes_consultadas": [
     {
@@ -365,6 +377,18 @@
       "fonte": "ReliefWeb / OCHA Moçambique",
       "url": "https://reliefweb.int/country/moz",
       "data": "2026-12-25"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "TASS (Brent)",
+      "url": "https://tass.com/economy/2239405",
+      "data": "2026-12-26"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+      "data": "2026-12-26"
     }
   ],
   "analise": {
@@ -380,7 +404,8 @@
         "FMI parte sem acordo e sem data para voltar",
         "Chapo fala em resiliência e em 314 mortos nas cheias de 2026",
         "Mondlane: acórdão marcado para 25 de Fevereiro",
-        "Estado deve 81,4 mil milhões de meticais a fornecedores"
+        "Estado deve 81,4 mil milhões de meticais a fornecedores",
+        "Indulto abrange 2956 condenados, contra 751 em 2025"
       ]
     },
     "pestal": [
@@ -527,7 +552,7 @@
         "dimensao": "Legal",
         "oportunidades": [
           {
-            "texto": "Muchanga: Conselho Constitucional decide",
+            "texto": "Indulto a 2956 condenados",
             "origem": "interna"
           },
           {
@@ -547,7 +572,7 @@
         ],
         "peso_oportunidade": 1,
         "peso_ameaca": 2,
-        "principal_oportunidade": "Menos reclusos nas cadeias",
+        "principal_oportunidade": "Indulto alivia as cadeias",
         "principal_ameaca": "Prazo de 31 de Dezembro, conteúdo local"
       }
     ],
@@ -633,7 +658,7 @@
     ],
     "sinal": "Data oficial de nova missão do FMI e fila de camiões em Ressano Garcia em Janeiro",
     "sintese": "O FMI partiu de Maputo sem acordo e a Fitch mantém a nota CC, com acordo previsto só para o início de 2027. O Sul esteve sob alerta vermelho de chuva no Natal e a cólera em Monapo soma 224 casos, o que põe a água segura no centro das festas. O Presidente Daniel Chapo diz que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.",
-    "o_que_mudou_hoje": "O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane a 23 e 24 de Dezembro. O Tribunal Supremo marcou para 25 de Fevereiro a decisão no julgamento de Venâncio Mondlane.",
+    "o_que_mudou_hoje": "O Ministério da Justiça diz que o indulto presidencial abrange pelo menos 2956 condenados, contra 751 em 2025, com novos critérios. O contrato de Fevereiro do Brent passou os 94 dólares a 22 de Dezembro e recuou a 23.",
     "canais": [
       {
         "choque": "Chuva abaixo da média",
@@ -834,11 +859,13 @@
     "linkedin": "O FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa, e a Fitch mantém Moçambique em CC, com acordo previsto só para o início de 2027. Não há data para nova missão.\n\nO Estado deve cerca de 81,4 mil milhões de meticais a fornecedores e promete pagar em cinco anos. Para as PMEs que vendem ao sector público, isto significa caixa curta e crédito mais caro nos primeiros meses de 2027.\n\nEsta semana juntou-se a chuva. O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. No Norte, o surto de cólera em Monapo soma 224 casos desde 20 de Novembro, segundo o UNICEF. O Presidente Daniel Chapo disse a 21 de Dezembro que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.\n\nNo plano político, o Ministério Público pediu a condenação de Venâncio Mondlane e o Tribunal Supremo marcou a decisão para 25 de Fevereiro de 2027.\n\nDirecção\nEmpresas: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Gestores com armazéns ou equipas no Sul: rever drenagem, stocks de água tratada e planos de continuidade antes da próxima chuva forte. Fornecedores do Estado: entregar até 31 de Dezembro o plano de aquisição de conteúdo local.\n\nO sinal a seguir em Janeiro é a data de uma nova missão do FMI. Sem ela, a previsão de um acordo no início de 2027 fica sem apoio.\n\n#Moçambique #Economia #PMEs",
     "instagram": "Alerta vermelho de chuva no Sul no Natal, cólera em Monapo com 224 casos, FMI sem acordo e a decisão sobre Mondlane marcada para 25 de Fevereiro. Em casa: trate a água de beber e não deixe água parada. Leia a direcção completa no site.\n\n#Moçambique #DirecçõesDaSemana",
     "facebook": "Esta semana o Sul esteve em alerta vermelho de chuva. O INAM avisou Maputo, Gaza e Inhambane de chuva forte e rajadas de 70 a 90 km/h, até às 24:00 de 24 de Dezembro.\n\nNo Norte, a cólera em Monapo soma 224 casos desde 20 de Novembro, segundo o UNICEF. A água parada e os poços sem tratamento são o principal risco.\n\nNa economia, o FMI partiu de Maputo a 15 de Dezembro sem acordo e sem data para voltar. A Fitch mantém a nota CC e espera o acordo só no início de 2027. O Estado deve ainda 81,4 mil milhões de meticais a fornecedores.\n\nNa justiça, o Ministério Público pediu a condenação de Venâncio Mondlane. O Tribunal Supremo lê a decisão a 25 de Fevereiro.\n\nNas viagens das festas, o plano Tsakane vai até 15 de Janeiro.\n\nA direcção desta semana: trate ou ferva a água de beber e limpe a água parada à volta de casa.\n\n#Moçambique #DirecçõesDaSemana",
-    "analise_completa": "## Resumo da semana\nO FMI deixou Maputo a 15 de Dezembro sem acordo e a Fitch mantém Moçambique em CC. O Sul esteve em alerta vermelho de chuva no Natal e a cólera em Monapo soma 224 casos.\n\n## O que mudou face às semanas anteriores\nO FMI continua sem data de regresso. A novidade é a chuva forte no Sul, que chega com a cólera já activa no Norte, e a data do acórdão de Venâncio Mondlane, marcada para 25 de Fevereiro de 2027.\n\n## Mundo\nA Fitch manteve a nota CC e prevê o acordo com o FMI no início de 2027. O petróleo Brent fechou a 83,17 dólares a 15 de Dezembro e subiu para 88,17 a 17 de Dezembro. Em Ressano Garcia, os camiões esperam até cinco dias.\n\n## Moçambique\nO INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane, com chuva moderada a forte, trovoadas e rajadas de 70 a 90 km/h, até às 24:00 de 24 de Dezembro. Em Monapo, Nampula, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. A inflação anual de Novembro foi de 6,61% em Nampula e 4,70% em Maputo, segundo o INE. O Presidente Daniel Chapo disse que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos. O Ministério Público pediu a condenação de Venâncio Mondlane e o Tribunal Supremo lê a decisão a 25 de Fevereiro.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Abertura ao FMI (int.) | Ataques em Cabo Delgado (int.); Mondlane: acórdão a 25 de Fevereiro (int.) |\n| Económica | Brent abaixo de 90 dólares (ext.) | Sem acordo com o FMI (ext.); Dívida a fornecedores (int.) |\n| Social | Acordo de saúde dos EUA (ext.); Plano Tsakane (int.) | Cólera em Monapo (int.); Fome pior em 2027/28 (ext.) |\n| Tecnológica | Pulseiras electrónicas nas cadeias (int.) | Lei que permite suspender internet (int.) |\n| Ambiental | Plano de 27 mil milhões para El Niño (int.) | Alerta vermelho no Sul (ext.); Chuva abaixo da média (ext.) |\n| Legal | Lei do Conteúdo Local em vigor (int.) | Planos de aquisição até 31 de Dezembro (int.) |\n\n## Como chega ao seu bolso\nChuva forte no Sul: a água alaga bairros, contamina poços, sobem a diarreia e os internamentos, e as famílias perdem dias de trabalho. Chuva fraca no resto da época: colheita fraca, milho mais caro. Estado paga tarde: as PMEs ficam sem caixa e há menos emprego local.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 25% | Nova missão marcada para o primeiro trimestre e acordo técnico antes de Abril. | Data oficial de nova missão do FMI |\n| Fica igual | 45% | Conversas continuam sem data, o metical fica perto de 64 por dólar e as divisas continuam escassas. | Câmbio oficial estável em Janeiro |\n| Piora | 30% | Sem programa, a falta de divisas obriga a um ajuste brusco do metical e a preços mais altos. | Diferença crescente entre câmbio oficial e paralelo |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Ajuste brusco do metical | Média | Alto |\n| Seca severa no Sul e Centro | Alta | Alto |\n| Novos atrasos a fornecedores | Alta | Médio |\n| Tensão após Namuno | Média | Médio |\n| Cheias e cólera nas festas | Média | Alto |\n\n## Horizonte\nImediato: balanço dos danos do alerta vermelho no Sul, plano Tsakane até 15 de Janeiro e prazo de 31 de Dezembro para os planos de aquisição. Em 3 meses: a chuva de Janeiro e Fevereiro decide a colheita. Em 1 ano: sem programa do FMI, o crédito externo fica mais caro.\n\n## Quem está mais exposto\nA classe baixa e os trabalhadores informais e agricultores têm exposição alta e pouca margem: gastam quase tudo em comida e transporte e dependem da chuva. As PMEs têm exposição alta e margem média, porque esperam pagamentos do Estado e precisam de divisas. A classe média sente o crédito e os importados, mas tem alguma poupança.\n\n## Quem ganha, quem perde\nGoverno: perde, sem FMI. Classe baixa: perde, com cólera e comida mais cara. Classe média: perde, com crédito caro. Classe alta e investidores: perdem, com risco cambial. ONGs e parceiros: ganham, com o acordo de saúde dos Estados Unidos. Macroeconomia: perde muito, com divisas escassas. PMEs: perdem, porque o Estado paga tarde. Ramos de negócio: perdem importadores e fornecedores do Estado; ganham exportadores e a logística de cereais de Nacala.\n\n## Direcção\nFamílias: tratar ou ferver a água de beber, limpar a água parada à volta de casa e fixar o orçamento de Janeiro antes de assumir dívida nova. PMEs: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Agricultores: semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares. Fornecedores do Estado: entregar o plano de aquisição até 31 de Dezembro.\n\n## Direcções anteriores: o que se confirmou\nDas direcções dadas, uma confirmou-se, 17 confirmaram-se em parte e uma não se confirmou. As restantes aguardam verificação.\n\n## Sinal a acompanhar\nA data oficial de uma nova missão do FMI e a fila de camiões em Ressano Garcia em Janeiro.\n\n## Grau de confiança\nMédia. Assenta em dados do INE, do INAM e do UNICEF e em notícias da Lusa e da imprensa nacional.\n\n## Fontes\n- Oficiais: INAM (alerta vermelho, via Lusa/CM Jornal), INE (inflação)\n- Imprensa nacional: Lusa via Observador e Notícias ao Minuto\n- Humanitário: UNICEF Moçambique\n- Internacional: Fitch e FMI, via RTP/Lusa",
+    "analise_completa": "## Resumo da semana\nO FMI deixou Maputo a 15 de Dezembro sem acordo e a Fitch mantém Moçambique em CC. O Sul esteve em alerta vermelho de chuva no Natal e a cólera em Monapo soma 224 casos.\n\n## O que mudou face às semanas anteriores\nO FMI continua sem data de regresso. A novidade é a chuva forte no Sul, que chega com a cólera já activa no Norte, e a data do acórdão de Venâncio Mondlane, marcada para 25 de Fevereiro de 2027.\n\n## Mundo\nA Fitch manteve a nota CC e prevê o acordo com o FMI no início de 2027. O petróleo Brent fechou a 83,17 dólares a 15 de Dezembro e subiu para 88,17 a 17 de Dezembro. Em Ressano Garcia, os camiões esperam até cinco dias.\n\n## Moçambique\nO INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane, com chuva moderada a forte, trovoadas e rajadas de 70 a 90 km/h, até às 24:00 de 24 de Dezembro. Em Monapo, Nampula, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. A inflação anual de Novembro foi de 6,61% em Nampula e 4,70% em Maputo, segundo o INE. O Presidente Daniel Chapo disse que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos. O Ministério Público pediu a condenação de Venâncio Mondlane e o Tribunal Supremo lê a decisão a 25 de Fevereiro.\n\nO Ministério da Justiça anunciou que o indulto presidencial abrange pelo menos 2956 condenados, contra 751 em 2025, por causa de novos critérios de elegibilidade. Na Cadeia Central da Matola foram abrangidos 402 (Lusa, 23 de Dezembro).\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Abertura ao FMI (int.) | Ataques em Cabo Delgado (int.); Mondlane: acórdão a 25 de Fevereiro (int.) |\n| Económica | Brent abaixo de 90 dólares (ext.) | Sem acordo com o FMI (ext.); Dívida a fornecedores (int.) |\n| Social | Acordo de saúde dos EUA (ext.); Plano Tsakane (int.) | Cólera em Monapo (int.); Fome pior em 2027/28 (ext.) |\n| Tecnológica | Pulseiras electrónicas nas cadeias (int.) | Lei que permite suspender internet (int.) |\n| Ambiental | Plano de 27 mil milhões para El Niño (int.) | Alerta vermelho no Sul (ext.); Chuva abaixo da média (ext.) |\n| Legal | Lei do Conteúdo Local em vigor (int.) | Planos de aquisição até 31 de Dezembro (int.) |\n\n## Como chega ao seu bolso\nChuva forte no Sul: a água alaga bairros, contamina poços, sobem a diarreia e os internamentos, e as famílias perdem dias de trabalho. Chuva fraca no resto da época: colheita fraca, milho mais caro. Estado paga tarde: as PMEs ficam sem caixa e há menos emprego local.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 25% | Nova missão marcada para o primeiro trimestre e acordo técnico antes de Abril. | Data oficial de nova missão do FMI |\n| Fica igual | 45% | Conversas continuam sem data, o metical fica perto de 64 por dólar e as divisas continuam escassas. | Câmbio oficial estável em Janeiro |\n| Piora | 30% | Sem programa, a falta de divisas obriga a um ajuste brusco do metical e a preços mais altos. | Diferença crescente entre câmbio oficial e paralelo |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Ajuste brusco do metical | Média | Alto |\n| Seca severa no Sul e Centro | Alta | Alto |\n| Novos atrasos a fornecedores | Alta | Médio |\n| Tensão após Namuno | Média | Médio |\n| Cheias e cólera nas festas | Média | Alto |\n\n## Horizonte\nImediato: balanço dos danos do alerta vermelho no Sul, plano Tsakane até 15 de Janeiro e prazo de 31 de Dezembro para os planos de aquisição. Em 3 meses: a chuva de Janeiro e Fevereiro decide a colheita. Em 1 ano: sem programa do FMI, o crédito externo fica mais caro.\n\n## Quem está mais exposto\nA classe baixa e os trabalhadores informais e agricultores têm exposição alta e pouca margem: gastam quase tudo em comida e transporte e dependem da chuva. As PMEs têm exposição alta e margem média, porque esperam pagamentos do Estado e precisam de divisas. A classe média sente o crédito e os importados, mas tem alguma poupança.\n\n## Quem ganha, quem perde\nGoverno: perde, sem FMI. Classe baixa: perde, com cólera e comida mais cara. Classe média: perde, com crédito caro. Classe alta e investidores: perdem, com risco cambial. ONGs e parceiros: ganham, com o acordo de saúde dos Estados Unidos. Macroeconomia: perde muito, com divisas escassas. PMEs: perdem, porque o Estado paga tarde. Ramos de negócio: perdem importadores e fornecedores do Estado; ganham exportadores e a logística de cereais de Nacala.\n\n## Direcção\nFamílias: tratar ou ferver a água de beber, limpar a água parada à volta de casa e fixar o orçamento de Janeiro antes de assumir dívida nova. PMEs: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Agricultores: semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares. Fornecedores do Estado: entregar o plano de aquisição até 31 de Dezembro.\n\n## Direcções anteriores: o que se confirmou\nDas direcções dadas, uma confirmou-se, 17 confirmaram-se em parte e uma não se confirmou. As restantes aguardam verificação.\n\n## Sinal a acompanhar\nA data oficial de uma nova missão do FMI e a fila de camiões em Ressano Garcia em Janeiro.\n\n## Grau de confiança\nMédia. Assenta em dados do INE, do INAM e do UNICEF e em notícias da Lusa e da imprensa nacional.\n\n## Fontes\n- Imprensa nacional: Lusa via Notícias ao Minuto, https://www.noticiasaominuto.com/mundo/3104386/2956-condenados-beneficiam-de-indulto-em-mocambique-com-novos-criterios\n- Oficiais: INAM (alerta vermelho, via Lusa/CM Jornal), INE (inflação)\n- Imprensa nacional: Lusa via Observador e Notícias ao Minuto\n- Humanitário: UNICEF Moçambique\n- Internacional: Fitch e FMI, via RTP/Lusa",
     "verificar": [
       "Número de indultados anunciado pelo Presidente (relatos divergem)",
       "314 mortos nas cheias de 2026, dito pelo Presidente a 21 de Dezembro",
-      "Balanço dos danos do alerta vermelho de 23 e 24 de Dezembro"
+      "Balanço dos danos do alerta vermelho de 23 e 24 de Dezembro",
+      "Total de indultados: 2956 segundo a Lusa; a AIM fala em 578 e 771 em anúncios distintos.",
+      "⚠️ Categorias de fontes não consultadas hoje: oficiais, imprensa_economica, analise_independente"
     ],
     "duvidas": [],
     "conformidade": [
@@ -910,11 +937,13 @@
     ]
   },
   "memoria_actualizada": {
-    "em": "2026-12-25",
+    "em": "2026-12-26",
     "indicadores": 0,
     "temas": 2,
-    "direccoes": 2
+    "direccoes": 0
   },
-  "falhas_conformidade": [],
+  "falhas_conformidade": [
+    "Categorias de fontes não consultadas hoje: oficiais, imprensa_economica, analise_independente"
+  ],
   "incluir_itens": []
 }

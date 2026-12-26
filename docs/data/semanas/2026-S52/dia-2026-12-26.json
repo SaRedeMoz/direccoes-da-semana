@@ -1,0 +1,967 @@
+{
+  "semana": "2026-S52",
+  "dia": "2026-12-26",
+  "versao": 6,
+  "aprovada": false,
+  "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/14",
+  "falhas_conformidade": [
+    "Categorias de fontes não consultadas hoje: oficiais, imprensa_economica, analise_independente"
+  ],
+  "itens": [
+    {
+      "titulo": "FMI deixa Maputo sem acordo para novo programa",
+      "resumo": "A missão do FMI esteve em Maputo de 2 a 15 de Dezembro e partiu sem acordo ao nível técnico. Não há data para nova missão nem para o Conselho de Administração, e a meta de aprovação até ao fim do ano está em dúvida. Actualização (2026-12-24): A Fitch prevê o acordo com o FMI no início de 2027 e uma troca da euro-obrigação como condição.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "internacional",
+      "fonte": "Rio Times",
+      "url": "https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique",
+      "data": "2026-12-18",
+      "confianca": "media",
+      "n": 1,
+      "recolhida": "2026-12-21",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Moçambique assina acordo de saúde com os Estados Unidos para 2026 a 2030",
+      "resumo": "A embaixada dos EUA anunciou um acordo estratégico para o sector da saúde, de cerca de 1,83 mil milhões de dólares, assinado em Maputo com o Ministro das Finanças. Orienta a ajuda americana até 2030.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "internacional",
+      "fonte": "Embaixada dos EUA via APO",
+      "url": "https://africa.com/apo/united-states-us-and-mozambican-governments-sign-strategic-objective-agreement-for-the-health-sector-guiding-assistance-for-20262030",
+      "data": "2026-12-17",
+      "confianca": "media",
+      "n": 2,
+      "recolhida": "2026-12-21",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Estado deve 81,4 mil milhões de meticais a fornecedores e a CTA volta a protestar",
+      "resumo": "O Governo disse ao Parlamento a 26 de Novembro que deve cerca de 81,4 mil milhões de meticais a fornecedores e que vai pagar em cinco anos. A CTA levantou o assunto outra vez a 18 de Dezembro.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-state-owes-suppliers-e1-085-billion-plans-repayment-over-five-years/",
+      "data": "2026-12-18",
+      "confianca": "media",
+      "n": 3,
+      "recolhida": "2026-12-21",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Piloto de pulseiras electrónicas para 3000 reclusos",
+      "resumo": "O Ministério da Justiça lançou o piloto com apoio do UNODC, em fases e com autorização do Tribunal Supremo. As cadeias têm cerca de 20 mil reclusos para uma capacidade muito menor.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-3000-convicted-inmates-to-be-covered-by-electronic-bracelets-in-pilot-phase/",
+      "data": "2026-12-18",
+      "confianca": "media",
+      "n": 4,
+      "recolhida": "2026-12-21",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Brent volta a subir para perto de 88 dólares",
+      "resumo": "O Brent subiu 3,3% a 17 de Dezembro, para 88,17 dólares, depois de uma queda inesperada das reservas americanas e de ataques a petroleiros no Golfo. Fontes diferem sobre o valor de 18 de Dezembro. Actualização (2026-12-26): O petróleo continuou a subir e o contrato de Fevereiro do Brent passou os 94 dólares a 22 de Dezembro, segundo a TASS, pela primeira vez desde 3 de Dezembro. A 23 de Dezembro recuou para cerca de 88,6 dólares. Os valores variam muito de fonte para fonte.",
+      "ambito": "mundo",
+      "dimensao": "Económica",
+      "categoria": "precos",
+      "fonte": "agregador de mercados",
+      "url": "https://kalshi.com/markets/kxbrentd/brent-crude-oil-price-on-dec-17-2026-at-500-pm-est/kxbrentd-26dec1717",
+      "data": "2026-12-17",
+      "confianca": "baixa",
+      "n": 5,
+      "recolhida": "2026-12-21",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Cólera em Monapo, Nampula: 224 casos desde 20 de Novembro",
+      "resumo": "O distrito de Monapo regista 224 casos e um óbito desde que o surto foi declarado a 20 de Novembro, com 10 casos novos em 24 horas. O UNICEF e o Governo reforçam a resposta com cloro, latrinas e água no centro de tratamento.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "humanitario",
+      "fonte": "UNICEF Moçambique",
+      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo",
+      "data": "2026-12-18",
+      "confianca": "alta",
+      "n": 6,
+      "recolhida": "2026-12-23",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Inflação de Novembro: Nampula 6,61%, Beira 6,23%, Maputo 4,70%",
+      "resumo": "Segundo o INE, a inflação homóloga de Novembro foi de 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula. Couve, alface, tomate e coco lideraram as subidas do mês.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "O Económico, com dados do INE",
+      "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+      "data": "2026-12-10",
+      "confianca": "alta",
+      "n": 7,
+      "recolhida": "2026-12-23",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Fitch mantém Moçambique em CC e prevê acordo com o FMI no início de 2027",
+      "resumo": "A Fitch manteve a nota de Moçambique em CC e diz que algum tipo de incumprimento continua provável sem reestruturação e sem novo programa do FMI. Prevê um acordo com o Fundo no início de 2027 e uma troca de dívida da única euro-obrigação.",
+      "ambito": "mundo",
+      "dimensao": "Económica",
+      "categoria": "internacional",
+      "fonte": "Club of Mozambique, com a Fitch",
+      "url": "https://clubofmozambique.com/news/fitch-maintains-mozambique-at-cc-and-forecasts-imf-deal-in-early-2027/",
+      "data": "2026-12-23",
+      "confianca": "media",
+      "n": 8,
+      "recolhida": "2026-12-24",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Moçambique e África do Sul reforçam funcionários para aliviar a fila em Ressano Garcia",
+      "resumo": "A ministra sul-africana dos Transportes, Barbara Creecy, e o secretário de Estado moçambicano, Chinguane Mabote, acordaram a 14 de Dezembro mais pessoal de imigração e alfândega e filas separadas para minerais, carga geral e ligeiros. A fronteira recebe entre 1.800 e 2.000 veículos por dia e os camiões esperam até cinco dias.",
+      "ambito": "mundo",
+      "dimensao": "Económica",
+      "categoria": "internacional",
+      "fonte": "AllAfrica",
+      "url": "https://allafrica.com/stories/202612160107.html",
+      "data": "2026-12-15",
+      "confianca": "alta",
+      "n": 9,
+      "recolhida": "2026-12-24",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Lebombo: filas de camiões continuam e a obra do posto só começa no primeiro trimestre de 2027",
+      "resumo": "A autoridade fronteiriça sul-africana diz que o posto processa entre 1.500 e 2.000 camiões por dia e que o sistema de pré-desalfandegamento ainda não funciona por inteiro. A requalificação do lado sul-africano, em parceria público-privada, deve começar no primeiro trimestre de 2027.",
+      "ambito": "mundo",
+      "dimensao": "Económica",
+      "categoria": "internacional",
+      "fonte": "TimesLIVE",
+      "url": "https://www.timeslive.co.za/news/south-africa/2026-12-08-lebombo-queues-aim-is-to-clear-truck-in-under-a-minute-eventually/",
+      "data": "2026-12-08",
+      "confianca": "alta",
+      "n": 10,
+      "recolhida": "2026-12-24",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Governo lança o plano Tsakane para a quadra festiva, até 15 de Janeiro",
+      "resumo": "O plano operativo foi apresentado a 22 de Dezembro em Maputo e vai de 15 de Dezembro a 15 de Janeiro, com reforço de segurança e prevenção de acidentes. As autoridades esperam mais de 440 mil hóspedes.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "imprensa_nacional",
+      "fonte": "Diário Económico",
+      "url": "https://www.diarioeconomico.co.mz/2026/12/23/desenvolvimento-2/quadra-festiva-governo-lanca-plano-para-reforcar-seguranca-e-prevenir-acidentes/",
+      "data": "2026-12-23",
+      "confianca": "alta",
+      "n": 11,
+      "recolhida": "2026-12-24",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Conselho Constitucional anula a expulsão de António Muchanga da Renamo",
+      "resumo": "O Conselho Constitucional declarou inválido o processo que expulsou António Muchanga do partido. A decisão foi noticiada a 23 de Dezembro.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_nacional",
+      "fonte": "Club of Mozambique",
+      "url": "https://riotimesonline.com/mozambique-constitutional-council-voids-muchanga-renamo-expulsion",
+      "data": "2026-12-23",
+      "confianca": "media",
+      "n": 12,
+      "recolhida": "2026-12-24",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Moradores de Pemba pedem proibição de fogo-de-artifício por causa da insegurança",
+      "resumo": "Cabo Delgado vive nova vaga de ataques terroristas, que já chegou ao Niassa. Os moradores de Pemba temem que o fogo-de-artifício se confunda com disparos. Actualização (2026-12-25): Sem novidade confirmada nesta ronda.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "imprensa_nacional",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-pemba-residents-call-for-ban-on-fireworks-due-to-insecurity/",
+      "data": "2026-12-22",
+      "confianca": "media",
+      "n": 13,
+      "recolhida": "2026-12-24",
+      "na_edicao": false
+    },
+    {
+      "titulo": "IGSAE reforça a fiscalização de produtos fora do prazo e de preços abusivos",
+      "resumo": "O inspectorado de actividades económicas intensificou as inspecções antes das festas. O alvo são produtos caducados e subidas de preço sem justificação.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_nacional",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-igsae-intensifies-inspections-against-expired-products/",
+      "data": "2026-12-22",
+      "confianca": "media",
+      "n": 14,
+      "recolhida": "2026-12-24",
+      "na_edicao": false
+    },
+    {
+      "titulo": "INAM emite alerta vermelho para o Sul por chuva e vento no Natal",
+      "resumo": "O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane, com chuvas moderadas a fortes, trovoadas severas e rajadas de 70 a 90 km/h, válido até às 24:00 de 24 de Dezembro. Na faixa marítima até 50 milhas da costa as ondas podem chegar a 8 metros.",
+      "ambito": "nacional",
+      "dimensao": "Ambiental",
+      "categoria": "oficiais",
+      "fonte": "Lusa via CM Jornal",
+      "url": "https://www.cmjornal.pt/mundo/detalhe/sul-de-mocambique-com-alerta-vermelho-devido-a-chuvas-e-ventos-fortes-no-natal",
+      "data": "2026-12-22",
+      "confianca": "alta",
+      "n": 15,
+      "recolhida": "2026-12-25",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Ministério Público pede condenação de Mondlane e decisão fica para 25 de Fevereiro",
+      "resumo": "Nas alegações finais, a 21 de Dezembro, o Ministério Público pediu ao Tribunal Supremo a condenação de Venâncio Mondlane em todas as acusações, incluindo terrorismo. A leitura do acórdão está marcada para 25 de Fevereiro de 2027, às 10h00.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Observador e Notícias ao Minuto",
+      "url": "https://observador.pt/2026/12/22/julgamento-do-mocambicano-venancio-mondlane-com-decisao-em-25-de-fevereiro/",
+      "data": "2026-12-22",
+      "confianca": "alta",
+      "n": 16,
+      "recolhida": "2026-12-25",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Chapo fala em resiliência no Estado da Nação e anuncia indultos",
+      "resumo": "O Presidente Daniel Chapo descreveu o estado da nação como de resiliência comprovada e disse que o combate à corrupção já dá resultados, com 47 detidos em flagrante até 15 de Dezembro. Os relatos apontam também indultos a reclusos, com um número ainda por confirmar. Actualização (2026-12-26): O Ministério da Justiça diz que o indulto abrange pelo menos 2956 condenados, contra 751 em 2025.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Notícias ao Minuto e Observador",
+      "url": "https://www.noticiasaominuto.com/mundo/3103149/mocambique-chapo-diz-que-estado-da-nacao-e-de-resiliencia-comprovada",
+      "data": "2026-12-21",
+      "confianca": "media",
+      "n": 17,
+      "recolhida": "2026-12-25",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Indulto presidencial abrange 2956 condenados com novos critérios",
+      "resumo": "O Ministério da Justiça anunciou que pelo menos 2956 condenados beneficiam este ano do indulto presidencial, contra 751 em 2025, por causa de novos critérios de elegibilidade. Na cerimónia central, na Cadeia Central da Matola, foram abrangidos 402 condenados.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Notícias ao Minuto",
+      "url": "https://www.noticiasaominuto.com/mundo/3104386/2956-condenados-beneficiam-de-indulto-em-mocambique-com-novos-criterios",
+      "data": "2026-12-23",
+      "confianca": "media",
+      "n": 18,
+      "recolhida": "2026-12-26",
+      "na_edicao": false
+    }
+  ],
+  "lacunas": [
+    "Preços de milho, arroz e óleo nas capitais",
+    "Preço do chapa na Beira",
+    "Balanço dos estragos da chuva de 23 e 24 de Dezembro no Sul",
+    "Taxa dos combustíveis por votar"
+  ],
+  "fontes_consultadas": [
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com",
+      "data": "2026-12-21"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "allAfrica Moçambique",
+      "url": "https://allafrica.com/mozambique/",
+      "data": "2026-12-21"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "FMI",
+      "url": "https://www.imf.org/en/Countries/MOZ",
+      "data": "2026-12-21"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "AIM via AllAfrica",
+      "url": "https://allafrica.com/stories/202611120033.html",
+      "data": "2026-12-22"
+    },
+    {
+      "categoria": "regional",
+      "fonte": "SADC",
+      "url": "https://www.sadc.int",
+      "data": "2026-12-22"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "ARENE / Ministério das Finanças (via RTP)",
+      "url": "https://www.rtp.pt/noticias/economia/governo-mocambicano-flexibiliza-importacao-de-combustiveis-ate-final-do-ano_n1771539",
+      "data": "2026-12-23"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FAO GIEWS",
+      "url": "https://www.fao.org/giews/countrybrief/country/MOZ/pdf/MOZ.pdf",
+      "data": "2026-12-23"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "O Económico",
+      "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+      "data": "2026-12-23"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP / Lusa",
+      "url": "https://www.rtp.pt/noticias/economia/fmi-em-mocambique-para-continuar-discussao-sobre-novo-programa_n1782822",
+      "data": "2026-12-23"
+    },
+    {
+      "categoria": "humanitario",
+      "fonte": "UNICEF Moçambique",
+      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo",
+      "data": "2026-12-23"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Diário Económico",
+      "url": "https://www.diarioeconomico.co.mz",
+      "data": "2026-12-24"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com",
+      "data": "2026-12-24"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "AllAfrica",
+      "url": "https://allafrica.com",
+      "data": "2026-12-24"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "TimesLIVE",
+      "url": "https://www.timeslive.co.za",
+      "data": "2026-12-24"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "Banco de Moçambique",
+      "url": "https://www.bancomoc.mz",
+      "data": "2026-12-24"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via CM Jornal",
+      "url": "https://www.cmjornal.pt/mundo/detalhe/sul-de-mocambique-com-alerta-vermelho-devido-a-chuvas-e-ventos-fortes-no-natal",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Observador",
+      "url": "https://observador.pt/2026/12/22/julgamento-do-mocambicano-venancio-mondlane-com-decisao-em-25-de-fevereiro/",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa via Notícias ao Minuto",
+      "url": "https://www.noticiasaominuto.com/mundo/3103149/mocambique-chapo-diz-que-estado-da-nacao-e-de-resiliencia-comprovada",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "INAM",
+      "url": "https://inam.gov.mz",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "ARENE",
+      "url": "https://www.arene.gov.mz",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FEWS NET Moçambique",
+      "url": "https://fews.net/southern-africa/mozambique",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "humanitario",
+      "fonte": "ReliefWeb / OCHA Moçambique",
+      "url": "https://reliefweb.int/country/moz",
+      "data": "2026-12-25"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "TASS (Brent)",
+      "url": "https://tass.com/economy/2239405",
+      "data": "2026-12-26"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "OilPrice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+      "data": "2026-12-26"
+    }
+  ],
+  "memoria": {
+    "em": "2026-12-26",
+    "indicadores": 0,
+    "temas": 2,
+    "direccoes": 0
+  },
+  "analise": {
+    "destaques": {
+      "mundo": [
+        "Fitch mantém CC e prevê acordo com o FMI no início de 2027",
+        "Fila de camiões em Ressano Garcia chega a cinco dias",
+        "Brent sobe para 88 dólares depois de cair para 83"
+      ],
+      "nacional": [
+        "Alerta vermelho de chuva no Sul durante o Natal",
+        "Cólera em Monapo: 224 casos",
+        "FMI parte sem acordo e sem data para voltar",
+        "Chapo fala em resiliência e em 314 mortos nas cheias de 2026",
+        "Mondlane: acórdão marcado para 25 de Fevereiro",
+        "Estado deve 81,4 mil milhões de meticais a fornecedores",
+        "Indulto abrange 2956 condenados, contra 751 em 2025"
+      ]
+    },
+    "pestal": [
+      {
+        "dimensao": "Política",
+        "oportunidades": [
+          {
+            "texto": "Chapo mantém abertura ao FMI",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Nova vaga de ataques em Cabo Delgado",
+            "origem": "interna"
+          },
+          {
+            "texto": "Mortes em Namuno sem inquérito",
+            "origem": "interna"
+          },
+          {
+            "texto": "Mondlane: acórdão a 25 de Fevereiro",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "Governo mantém conversas com o FMI",
+        "principal_ameaca": "Namuno: mortes e pedidos de inquérito"
+      },
+      {
+        "dimensao": "Económica",
+        "oportunidades": [
+          {
+            "texto": "Brent abaixo de 90 dólares",
+            "origem": "externa"
+          },
+          {
+            "texto": "Posto de Ressano Garcia em obras",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Sem acordo com o FMI",
+            "origem": "externa"
+          },
+          {
+            "texto": "Fitch mantém nota CC",
+            "origem": "externa"
+          },
+          {
+            "texto": "Dívida a fornecedores: 81,4 mil milhões",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "Petróleo abaixo de 90 dólares",
+        "principal_ameaca": "Sem acordo com o FMI"
+      },
+      {
+        "dimensao": "Social",
+        "oportunidades": [
+          {
+            "texto": "Acordo de saúde dos EUA até 2030",
+            "origem": "externa"
+          },
+          {
+            "texto": "Linha de 40 milhões para alimentos",
+            "origem": "interna"
+          },
+          {
+            "texto": "Plano Tsakane para as festas",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Cólera em Monapo, 224 casos",
+            "origem": "interna"
+          },
+          {
+            "texto": "Cadeias com 20 mil reclusos",
+            "origem": "interna"
+          },
+          {
+            "texto": "Fome pior em 2027/28",
+            "origem": "externa"
+          }
+        ],
+        "peso_oportunidade": 2,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "Ajuda americana à saúde até 2030",
+        "principal_ameaca": "Cólera em Monapo, Nampula"
+      },
+      {
+        "dimensao": "Tecnológica",
+        "oportunidades": [
+          {
+            "texto": "Pulseiras electrónicas nas cadeias",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Lei que permite suspender internet",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 1,
+        "principal_oportunidade": "Pulseiras electrónicas para reclusos",
+        "principal_ameaca": "Lei permite suspender a internet"
+      },
+      {
+        "dimensao": "Ambiental",
+        "oportunidades": [
+          {
+            "texto": "Plano de 27 mil milhões para El Niño",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Alerta vermelho de chuva no Sul",
+            "origem": "externa"
+          },
+          {
+            "texto": "Chuva abaixo da média até Fevereiro",
+            "origem": "externa"
+          },
+          {
+            "texto": "76 distritos em risco de seca",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 3,
+        "principal_oportunidade": "Plano de 27 mil milhões de meticais",
+        "principal_ameaca": "Alerta vermelho e chuva fraca depois"
+      },
+      {
+        "dimensao": "Legal",
+        "oportunidades": [
+          {
+            "texto": "Indulto a 2956 condenados",
+            "origem": "interna"
+          },
+          {
+            "texto": "Lei do Conteúdo Local em vigor",
+            "origem": "interna"
+          }
+        ],
+        "ameacas": [
+          {
+            "texto": "Planos de aquisição até 31 de Dezembro",
+            "origem": "interna"
+          },
+          {
+            "texto": "Inquérito às mortes por abrir",
+            "origem": "interna"
+          }
+        ],
+        "peso_oportunidade": 1,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "Indulto alivia as cadeias",
+        "principal_ameaca": "Prazo de 31 de Dezembro, conteúdo local"
+      }
+    ],
+    "impacto": [
+      {
+        "grupo": "Governo",
+        "saldo": -1,
+        "porque": "sem FMI e com dívida a fornecedores",
+        "efeito": "negativo",
+        "explicacao": "O Estado fica sem o programa que esperava para o fim do ano e tem 81,4 mil milhões em atraso com fornecedores, embora o Brent mais baixo alivie a factura dos combustíveis."
+      },
+      {
+        "grupo": "Classe baixa",
+        "saldo": -1,
+        "porque": "cólera, cheias e comida mais cara",
+        "efeito": "negativo",
+        "explicacao": "A chuva forte no Sul e o surto de cólera em Monapo pesam em quem vive sem água tratada, e a inflação anual está em 6,4%, com 6,61% em Nampula. A linha de 40 milhões de dólares e o plano contra o El Niño podem chegar às famílias."
+      },
+      {
+        "grupo": "Classe média",
+        "saldo": -1,
+        "porque": "crédito caro e câmbio incerto",
+        "efeito": "negativo",
+        "explicacao": "A taxa MIMO está em 9,25% e a falta de acordo com o FMI deixa o câmbio em dúvida, o que pesa em bens importados e prestações."
+      },
+      {
+        "grupo": "Classe alta e investidores",
+        "saldo": -1,
+        "porque": "risco cambial e atrasos de pagamento",
+        "efeito": "negativo",
+        "explicacao": "Sem programa do FMI, o risco de ajuste do metical e a dívida do Estado a fornecedores pesam mais do que o terminal de cereais de Nacala."
+      },
+      {
+        "grupo": "ONGs e parceiros",
+        "saldo": 1,
+        "porque": "acordo de saúde dos EUA até 2030",
+        "efeito": "positivo",
+        "explicacao": "O acordo de saúde com os Estados Unidos dá previsão de fundos, ainda que com condições da estratégia americana."
+      },
+      {
+        "grupo": "Macroeconomia",
+        "saldo": -2,
+        "porque": "sem FMI, divisas escassas",
+        "efeito": "negativo",
+        "explicacao": "O FMI partiu sem acordo, as divisas continuam escassas e a dívida pública era de 91,4% do PIB em 2025."
+      },
+      {
+        "grupo": "PMEs",
+        "saldo": -1,
+        "porque": "Estado paga tarde, divisas escassas",
+        "efeito": "negativo",
+        "explicacao": "As empresas com contratos públicos esperam anos pelo pagamento e as importadoras têm dificuldade em obter dólares."
+      },
+      {
+        "grupo": "Ramos de negócio",
+        "saldo": -1,
+        "porque": "importadores perdem, exportadores e portos ganham",
+        "efeito": "negativo",
+        "explicacao": "Perdem os importadores e os fornecedores do Estado. Ganham os exportadores, se o metical enfraquecer, e a logística de cereais ligada ao terminal de Nacala."
+      }
+    ],
+    "direccao": [
+      {
+        "publico": "Famílias",
+        "accao": "Guardar reserva de milho e fixar o orçamento de Janeiro antes de assumir dívida nova."
+      },
+      {
+        "publico": "PMEs",
+        "accao": "Cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura."
+      },
+      {
+        "publico": "Agricultores",
+        "accao": "Semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares."
+      },
+      {
+        "publico": "Fornecedores do Estado",
+        "accao": "Registar as facturas na lista de dívida e entregar o plano de aquisição de conteúdo local até 31 de Dezembro."
+      },
+      {
+        "publico": "ONGs",
+        "accao": "Alinhar projectos de saúde com o acordo com os Estados Unidos antes de pedir fundos."
+      }
+    ],
+    "sinal": "Data oficial de nova missão do FMI e fila de camiões em Ressano Garcia em Janeiro",
+    "sintese": "O FMI partiu de Maputo sem acordo e a Fitch mantém a nota CC, com acordo previsto só para o início de 2027. O Sul esteve sob alerta vermelho de chuva no Natal e a cólera em Monapo soma 224 casos, o que põe a água segura no centro das festas. O Presidente Daniel Chapo diz que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.",
+    "o_que_mudou_hoje": "O Ministério da Justiça diz que o indulto presidencial abrange pelo menos 2956 condenados, contra 751 em 2025, com novos critérios. O contrato de Fevereiro do Brent passou os 94 dólares a 22 de Dezembro e recuou a 23.",
+    "canais": [
+      {
+        "choque": "Chuva abaixo da média",
+        "passos": [
+          "Colheita fraca",
+          "Milho mais caro",
+          "Reserva das famílias gasta",
+          "Fome na escassez de 2027"
+        ],
+        "quem_sente": "Agricultores e classe baixa",
+        "prazo": "meses"
+      },
+      {
+        "choque": "Chuva forte no Sul e cólera",
+        "passos": [
+          "Chuva alaga bairros",
+          "Poços e latrinas contaminados",
+          "Diarreia e internamentos",
+          "Dias sem trabalho"
+        ],
+        "quem_sente": "Famílias sem água tratada em Maputo, Gaza e Nampula",
+        "prazo": "semanas"
+      },
+      {
+        "choque": "Estado paga tarde",
+        "passos": [
+          "Estado atrasa pagamentos",
+          "PME sem caixa",
+          "Menos encomendas e salários",
+          "Menos emprego local"
+        ],
+        "quem_sente": "PMEs e fornecedores do Estado",
+        "prazo": "meses"
+      }
+    ],
+    "cenarios": [
+      {
+        "nome": "Melhora",
+        "probabilidade": 25,
+        "descricao": "Nova missão marcada para o primeiro trimestre e acordo técnico alcançado antes de Abril.",
+        "sinal": "Data oficial de nova missão do FMI"
+      },
+      {
+        "nome": "Fica igual",
+        "probabilidade": 45,
+        "descricao": "Conversas continuam sem data, o metical fica perto de 64 por dólar e as divisas continuam escassas.",
+        "sinal": "Câmbio oficial estável em Janeiro"
+      },
+      {
+        "nome": "Piora",
+        "probabilidade": 30,
+        "descricao": "Sem programa, a falta de divisas obriga a um ajuste brusco do metical e a preços mais altos.",
+        "sinal": "Diferença crescente entre câmbio oficial e paralelo"
+      }
+    ],
+    "riscos": [
+      {
+        "risco": "Ajuste brusco do metical",
+        "probabilidade": 2,
+        "impacto": 3,
+        "nota": "Depende da pressão sobre as divisas e do desfecho com o FMI."
+      },
+      {
+        "risco": "Seca severa no Sul e Centro",
+        "probabilidade": 3,
+        "impacto": 3,
+        "nota": "Previsão de chuva abaixo da média até Fevereiro."
+      },
+      {
+        "risco": "Novos atrasos a fornecedores",
+        "probabilidade": 3,
+        "impacto": 2,
+        "nota": "O Governo fala em pagar em cinco anos."
+      },
+      {
+        "risco": "Tensão após Namuno",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "Pedidos de inquérito da Renamo, da Igreja e da Ordem dos Advogados."
+      },
+      {
+        "risco": "Fila prolongada na fronteira com a África do Sul",
+        "probabilidade": 2,
+        "impacto": 2,
+        "nota": "A obra do posto sul-africano só começa no primeiro trimestre de 2027."
+      },
+      {
+        "risco": "Cheias e cólera nas festas",
+        "probabilidade": 2,
+        "impacto": 3,
+        "nota": "Alerta vermelho no Sul a 23 e 24 de Dezembro e surto activo em Monapo."
+      }
+    ],
+    "horizonte": {
+      "imediato": "Balanço dos danos do alerta vermelho no Sul, plano Tsakane até 15 de Janeiro e prazo de 31 de Dezembro para os planos de aquisição.",
+      "tres_meses": "A chuva de Janeiro e Fevereiro decide a colheita; nova missão do FMI possível.",
+      "um_ano": "Sem programa do FMI, o crédito externo fica mais caro e a fome de 2027/28 pesa."
+    },
+    "vulnerabilidade": [
+      {
+        "grupo": "Classe baixa",
+        "exposicao": 3,
+        "margem": 1,
+        "nota": "Gasta quase tudo em comida e transporte."
+      },
+      {
+        "grupo": "Classe média",
+        "exposicao": 2,
+        "margem": 2,
+        "nota": "Sente crédito e importados, tem alguma poupança."
+      },
+      {
+        "grupo": "Trabalhadores informais e agricultores",
+        "exposicao": 3,
+        "margem": 1,
+        "nota": "Dependem da chuva e do mercado local."
+      },
+      {
+        "grupo": "PMEs",
+        "exposicao": 3,
+        "margem": 2,
+        "nota": "Esperam pagamentos do Estado e precisam de divisas."
+      }
+    ],
+    "confianca": {
+      "grau": "media",
+      "base": "Dados do INE, do INAM e do UNICEF, e notícias da Lusa e da imprensa nacional"
+    },
+    "continuidade": "O FMI continua sem data de regresso e a Fitch aponta o início de 2027. A novidade é a chuva forte no Sul, que chega com a cólera já activa no Norte, e a data do acórdão de Mondlane."
+  },
+  "design": {
+    "slides": [
+      {
+        "titulo": "Direcções da Semana",
+        "texto": "",
+        "tom": "neutro",
+        "imagem_termos": "Mozambique coast landscape"
+      },
+      {
+        "titulo": "Alerta vermelho de chuva no Sul",
+        "texto": "O INAM avisou Maputo, Gaza e Inhambane de chuva forte e rajadas de 70 a 90 km/h, até às 24:00 de 24 de Dezembro.",
+        "tom": "alerta",
+        "imagem_termos": "Maputo Mozambique rain storm"
+      },
+      {
+        "titulo": "FMI sem acordo, Fitch mantém CC",
+        "texto": "A missão deixou Maputo a 15 de Dezembro sem acordo. A Fitch espera o acordo só no início de 2027.",
+        "tom": "alerta",
+        "imagem_termos": "Maputo city skyline"
+      },
+      {
+        "titulo": "Cólera em Monapo: 224 casos",
+        "texto": "O surto, declarado a 20 de Novembro, soma 224 casos e um óbito. O UNICEF reforça cloro e saneamento.",
+        "tom": "alerta",
+        "imagem_termos": "water well Africa"
+      },
+      {
+        "titulo": "Mondlane: decisão a 25 de Fevereiro",
+        "texto": "O Ministério Público pediu a condenação em todas as acusações. O Tribunal Supremo lê o acórdão a 25 de Fevereiro de 2027.",
+        "tom": "neutro",
+        "imagem_termos": "Maputo court building"
+      },
+      {
+        "titulo": "Estado deve 81 mil milhões",
+        "texto": "O Governo deve cerca de 81,4 mil milhões de meticais a fornecedores e promete pagar em cinco anos. A CTA protesta.",
+        "tom": "alerta",
+        "imagem_termos": "Maputo Mozambique street market"
+      },
+      {
+        "titulo": "Nampula tem a inflação mais alta",
+        "texto": "Em Novembro, a inflação anual foi de 6,61% em Nampula, 6,23% na Beira e 4,70% em Maputo, segundo o INE.",
+        "tom": "alerta",
+        "imagem_termos": "Nampula Mozambique market"
+      }
+    ],
+    "manchete": "Alerta vermelho no Sul, cólera no Norte e FMI sem acordo",
+    "destaques_capa": [
+      "Alerta vermelho de chuva no Sul",
+      "Cólera em Monapo soma 224 casos",
+      "Mondlane saberá a sentença a 25 de Fevereiro"
+    ],
+    "legenda": "Chuva forte no Sul no Natal, cólera em Monapo, FMI sem acordo e a data da decisão sobre Mondlane. O que muda na vida das famílias e o que fazer já.",
+    "hashtags": [
+      "#Moçambique",
+      "#DirecçõesDaSemana"
+    ],
+    "fontes_usadas": [
+      15,
+      1,
+      6,
+      16,
+      3,
+      7
+    ]
+  },
+  "textos": {
+    "whatsapp": "*DIRECÇÕES DA SEMANA, 25 DE DEZEMBRO*\n\n*MUNDO*\nA Fitch manteve Moçambique em CC e espera o acordo com o FMI só no início de 2027. O petróleo Brent subiu para 88,17 dólares a 17 de Dezembro, depois de 83,17 a 15 de Dezembro. Na fronteira de Ressano Garcia, os camiões esperam até cinco dias.\n\n*MOÇAMBIQUE*\nO INAM pôs Maputo, Gaza e Inhambane em alerta vermelho de chuva e vento até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. No Norte, a cólera em Monapo soma 224 casos desde 20 de Novembro, segundo o UNICEF. A missão do FMI partiu a 15 de Dezembro sem acordo e sem data para voltar. O Ministério Público pediu a condenação de Venâncio Mondlane e o Tribunal Supremo lê a decisão a 25 de Fevereiro.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias sem água tratada, as empresas que vendem ao Estado, que deve 81,4 mil milhões de meticais, e os importadores sem dólares. Ganham as organizações de saúde, com o acordo de 2026 a 2030 com os Estados Unidos.\n\n*DIRECÇÃO*\nFamílias: tratem ou fervam a água de beber e não deixem água parada à volta de casa. Nas viagens das festas, sigam o plano Tsakane, que vai até 15 de Janeiro. Agricultores: semeiem cedo, com variedades de ciclo curto. PMEs: cobrem ao Estado com contrato escrito.\n\n*PRÓXIMA SEMANA*\nFica por saber o balanço dos danos da chuva no Sul e se o FMI marca nova missão.\n\nPartilhe esta mensagem com quem precisa de saber.",
+    "linkedin": "O FMI deixou Maputo a 15 de Dezembro sem acordo para um novo programa, e a Fitch mantém Moçambique em CC, com acordo previsto só para o início de 2027. Não há data para nova missão.\n\nO Estado deve cerca de 81,4 mil milhões de meticais a fornecedores e promete pagar em cinco anos. Para as PMEs que vendem ao sector público, isto significa caixa curta e crédito mais caro nos primeiros meses de 2027.\n\nEsta semana juntou-se a chuva. O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. No Norte, o surto de cólera em Monapo soma 224 casos desde 20 de Novembro, segundo o UNICEF. O Presidente Daniel Chapo disse a 21 de Dezembro que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.\n\nNo plano político, o Ministério Público pediu a condenação de Venâncio Mondlane e o Tribunal Supremo marcou a decisão para 25 de Fevereiro de 2027.\n\nDirecção\nEmpresas: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Gestores com armazéns ou equipas no Sul: rever drenagem, stocks de água tratada e planos de continuidade antes da próxima chuva forte. Fornecedores do Estado: entregar até 31 de Dezembro o plano de aquisição de conteúdo local.\n\nO sinal a seguir em Janeiro é a data de uma nova missão do FMI. Sem ela, a previsão de um acordo no início de 2027 fica sem apoio.\n\n#Moçambique #Economia #PMEs",
+    "instagram": "Alerta vermelho de chuva no Sul no Natal, cólera em Monapo com 224 casos, FMI sem acordo e a decisão sobre Mondlane marcada para 25 de Fevereiro. Em casa: trate a água de beber e não deixe água parada. Leia a direcção completa no site.\n\n#Moçambique #DirecçõesDaSemana",
+    "facebook": "Esta semana o Sul esteve em alerta vermelho de chuva. O INAM avisou Maputo, Gaza e Inhambane de chuva forte e rajadas de 70 a 90 km/h, até às 24:00 de 24 de Dezembro.\n\nNo Norte, a cólera em Monapo soma 224 casos desde 20 de Novembro, segundo o UNICEF. A água parada e os poços sem tratamento são o principal risco.\n\nNa economia, o FMI partiu de Maputo a 15 de Dezembro sem acordo e sem data para voltar. A Fitch mantém a nota CC e espera o acordo só no início de 2027. O Estado deve ainda 81,4 mil milhões de meticais a fornecedores.\n\nNa justiça, o Ministério Público pediu a condenação de Venâncio Mondlane. O Tribunal Supremo lê a decisão a 25 de Fevereiro.\n\nNas viagens das festas, o plano Tsakane vai até 15 de Janeiro.\n\nA direcção desta semana: trate ou ferva a água de beber e limpe a água parada à volta de casa.\n\n#Moçambique #DirecçõesDaSemana",
+    "analise_completa": "## Resumo da semana\nO FMI deixou Maputo a 15 de Dezembro sem acordo e a Fitch mantém Moçambique em CC. O Sul esteve em alerta vermelho de chuva no Natal e a cólera em Monapo soma 224 casos.\n\n## O que mudou face às semanas anteriores\nO FMI continua sem data de regresso. A novidade é a chuva forte no Sul, que chega com a cólera já activa no Norte, e a data do acórdão de Venâncio Mondlane, marcada para 25 de Fevereiro de 2027.\n\n## Mundo\nA Fitch manteve a nota CC e prevê o acordo com o FMI no início de 2027. O petróleo Brent fechou a 83,17 dólares a 15 de Dezembro e subiu para 88,17 a 17 de Dezembro. Em Ressano Garcia, os camiões esperam até cinco dias.\n\n## Moçambique\nO INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane, com chuva moderada a forte, trovoadas e rajadas de 70 a 90 km/h, até às 24:00 de 24 de Dezembro. Em Monapo, Nampula, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. A inflação anual de Novembro foi de 6,61% em Nampula e 4,70% em Maputo, segundo o INE. O Presidente Daniel Chapo disse que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos. O Ministério Público pediu a condenação de Venâncio Mondlane e o Tribunal Supremo lê a decisão a 25 de Fevereiro.\n\nO Ministério da Justiça anunciou que o indulto presidencial abrange pelo menos 2956 condenados, contra 751 em 2025, por causa de novos critérios de elegibilidade. Na Cadeia Central da Matola foram abrangidos 402 (Lusa, 23 de Dezembro).\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Abertura ao FMI (int.) | Ataques em Cabo Delgado (int.); Mondlane: acórdão a 25 de Fevereiro (int.) |\n| Económica | Brent abaixo de 90 dólares (ext.) | Sem acordo com o FMI (ext.); Dívida a fornecedores (int.) |\n| Social | Acordo de saúde dos EUA (ext.); Plano Tsakane (int.) | Cólera em Monapo (int.); Fome pior em 2027/28 (ext.) |\n| Tecnológica | Pulseiras electrónicas nas cadeias (int.) | Lei que permite suspender internet (int.) |\n| Ambiental | Plano de 27 mil milhões para El Niño (int.) | Alerta vermelho no Sul (ext.); Chuva abaixo da média (ext.) |\n| Legal | Lei do Conteúdo Local em vigor (int.) | Planos de aquisição até 31 de Dezembro (int.) |\n\n## Como chega ao seu bolso\nChuva forte no Sul: a água alaga bairros, contamina poços, sobem a diarreia e os internamentos, e as famílias perdem dias de trabalho. Chuva fraca no resto da época: colheita fraca, milho mais caro. Estado paga tarde: as PMEs ficam sem caixa e há menos emprego local.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 25% | Nova missão marcada para o primeiro trimestre e acordo técnico antes de Abril. | Data oficial de nova missão do FMI |\n| Fica igual | 45% | Conversas continuam sem data, o metical fica perto de 64 por dólar e as divisas continuam escassas. | Câmbio oficial estável em Janeiro |\n| Piora | 30% | Sem programa, a falta de divisas obriga a um ajuste brusco do metical e a preços mais altos. | Diferença crescente entre câmbio oficial e paralelo |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Ajuste brusco do metical | Média | Alto |\n| Seca severa no Sul e Centro | Alta | Alto |\n| Novos atrasos a fornecedores | Alta | Médio |\n| Tensão após Namuno | Média | Médio |\n| Cheias e cólera nas festas | Média | Alto |\n\n## Horizonte\nImediato: balanço dos danos do alerta vermelho no Sul, plano Tsakane até 15 de Janeiro e prazo de 31 de Dezembro para os planos de aquisição. Em 3 meses: a chuva de Janeiro e Fevereiro decide a colheita. Em 1 ano: sem programa do FMI, o crédito externo fica mais caro.\n\n## Quem está mais exposto\nA classe baixa e os trabalhadores informais e agricultores têm exposição alta e pouca margem: gastam quase tudo em comida e transporte e dependem da chuva. As PMEs têm exposição alta e margem média, porque esperam pagamentos do Estado e precisam de divisas. A classe média sente o crédito e os importados, mas tem alguma poupança.\n\n## Quem ganha, quem perde\nGoverno: perde, sem FMI. Classe baixa: perde, com cólera e comida mais cara. Classe média: perde, com crédito caro. Classe alta e investidores: perdem, com risco cambial. ONGs e parceiros: ganham, com o acordo de saúde dos Estados Unidos. Macroeconomia: perde muito, com divisas escassas. PMEs: perdem, porque o Estado paga tarde. Ramos de negócio: perdem importadores e fornecedores do Estado; ganham exportadores e a logística de cereais de Nacala.\n\n## Direcção\nFamílias: tratar ou ferver a água de beber, limpar a água parada à volta de casa e fixar o orçamento de Janeiro antes de assumir dívida nova. PMEs: cobrar a clientes públicos com contrato escrito e evitar contas em dólares sem cobertura. Agricultores: semear cedo com ciclo curto e perguntar no distrito como aceder à linha de 40 milhões de dólares. Fornecedores do Estado: entregar o plano de aquisição até 31 de Dezembro.\n\n## Direcções anteriores: o que se confirmou\nDas direcções dadas, uma confirmou-se, 17 confirmaram-se em parte e uma não se confirmou. As restantes aguardam verificação.\n\n## Sinal a acompanhar\nA data oficial de uma nova missão do FMI e a fila de camiões em Ressano Garcia em Janeiro.\n\n## Grau de confiança\nMédia. Assenta em dados do INE, do INAM e do UNICEF e em notícias da Lusa e da imprensa nacional.\n\n## Fontes\n- Imprensa nacional: Lusa via Notícias ao Minuto, https://www.noticiasaominuto.com/mundo/3104386/2956-condenados-beneficiam-de-indulto-em-mocambique-com-novos-criterios\n- Oficiais: INAM (alerta vermelho, via Lusa/CM Jornal), INE (inflação)\n- Imprensa nacional: Lusa via Observador e Notícias ao Minuto\n- Humanitário: UNICEF Moçambique\n- Internacional: Fitch e FMI, via RTP/Lusa",
+    "verificar": [
+      "Número de indultados anunciado pelo Presidente (relatos divergem)",
+      "314 mortos nas cheias de 2026, dito pelo Presidente a 21 de Dezembro",
+      "Balanço dos danos do alerta vermelho de 23 e 24 de Dezembro",
+      "Total de indultados: 2956 segundo a Lusa; a AIM fala em 578 e 771 em anúncios distintos.",
+      "⚠️ Categorias de fontes não consultadas hoje: oficiais, imprensa_economica, analise_independente"
+    ],
+    "duvidas": [],
+    "conformidade": [
+      {
+        "criterio": "Notícias do mundo",
+        "ok": true,
+        "nota": "Fitch, Brent e fila em Ressano Garcia."
+      },
+      {
+        "criterio": "Notícias de Moçambique",
+        "ok": true,
+        "nota": "Alerta vermelho, cólera, FMI, Mondlane, inflação."
+      },
+      {
+        "criterio": "PESTAL completo (6 dimensões, oportunidades e ameaças, externas e internas)",
+        "ok": true,
+        "nota": "6 dimensões com origem marcada."
+      },
+      {
+        "criterio": "Canais de transmissão",
+        "ok": true,
+        "nota": "3 canais."
+      },
+      {
+        "criterio": "Três cenários com probabilidade e sinal",
+        "ok": true,
+        "nota": "25, 45 e 30, com sinal."
+      },
+      {
+        "criterio": "Riscos com probabilidade e impacto",
+        "ok": true,
+        "nota": "6 riscos."
+      },
+      {
+        "criterio": "Horizonte: imediato, 3 meses, 1 ano",
+        "ok": true,
+        "nota": "Presente."
+      },
+      {
+        "criterio": "Vulnerabilidade por grupo",
+        "ok": true,
+        "nota": "4 grupos."
+      },
+      {
+        "criterio": "Impacto em cada um dos 8 grupos",
+        "ok": true,
+        "nota": "8 grupos."
+      },
+      {
+        "criterio": "Direcção prática por público",
+        "ok": true,
+        "nota": "5 públicos."
+      },
+      {
+        "criterio": "Sinal a acompanhar",
+        "ok": true,
+        "nota": "Presente."
+      },
+      {
+        "criterio": "Grau de confiança e fontes por categoria",
+        "ok": true,
+        "nota": "Presente."
+      },
+      {
+        "criterio": "O que mudou face às semanas anteriores",
+        "ok": true,
+        "nota": "Só factos novos: alerta e acórdão."
+      }
+    ]
+  }
+}
