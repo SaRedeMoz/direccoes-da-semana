@@ -1072,5 +1072,19 @@
         "direccao": "Acompanhar a data de 25 de Fevereiro e evitar boatos sobre protestos."
       }
     ]
+  },
+  {
+    "id": "cabo_delgado",
+    "nome": "Insegurança em Cabo Delgado",
+    "estado": "activo",
+    "inicio": "2026-12-27",
+    "historial": [
+      {
+        "data": "2026-12-27",
+        "semana": "2026-S52",
+        "resumo": "O Estado Islâmico reivindicou o ataque de 19 de Dezembro em Macomia, com 10 soldados mortos segundo fontes militares. O exército ainda não confirmou números.",
+        "direccao": "Quem viaja ou trabalha no Norte deve seguir os avisos das autoridades locais."
+      }
+    ]
   }
 ]
