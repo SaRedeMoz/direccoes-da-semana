@@ -615,7 +615,7 @@
   },
   {
     "id": "pmes_credito",
-    "nome": "Pequenos negócios e crédito",
+    "nome": "PMEs e crédito",
     "estado": "activo",
     "inicio": "2026-11-17",
     "historial": [
@@ -636,6 +636,12 @@
         "semana": "2026-S50",
         "resumo": "Só 12% dos 5,9 milhões de pequenos negócios são formais, segundo o FinScope, e a falta de registo trava o crédito. A carteira móvel é o que mais ajuda os negócios informais.",
         "direccao": "Registar o negócio, separar as contas e usar a carteira móvel para ter histórico."
+      },
+      {
+        "data": "2026-12-28",
+        "semana": "2026-S53",
+        "resumo": "A CTA diz que a estabilidade macroeconómica não chegou às empresas. O crédito cresceu cerca de 2% em Outubro e a prime rate está em 15,5%.",
+        "direccao": "Comparar propostas de bancos e negociar prazos com clientes antes de pedir empréstimo."
       }
     ]
   },
@@ -963,7 +969,7 @@
   },
   {
     "id": "dividas_estado",
-    "nome": "Dívida do Estado a fornecedores",
+    "nome": "Dívidas do Estado a fornecedores",
     "estado": "activo",
     "inicio": "2026-12-21",
     "historial": [
@@ -972,6 +978,12 @@
         "semana": "2026-S52",
         "resumo": "O Governo deve cerca de 81,4 mil milhões de meticais a fornecedores e prevê pagar em cinco anos. A CTA voltou a protestar a 18 de Dezembro.",
         "direccao": "Fornecedores devem registar facturas e contratar com prazos de pagamento escritos."
+      },
+      {
+        "data": "2026-12-28",
+        "semana": "2026-S53",
+        "resumo": "A Resolução 98/2026 prevê pagar dívidas a 45.617 fornecedores de 2027 a 2031, com 27,5 mil milhões de meticais em pagamento directo e 20,7 mil milhões em Obrigações do Tesouro. O Estado deve 81,4 mil milhões no total.",
+        "direccao": "PMEs fornecedoras devem confirmar que constam da lista e guardar facturas."
       }
     ]
   },
@@ -1047,7 +1059,7 @@
   },
   {
     "id": "agua_chuva_colera",
-    "nome": "Chuva forte e cólera",
+    "nome": "Chuva e cólera",
     "estado": "activo",
     "inicio": "2026-12-25",
     "historial": [
@@ -1056,6 +1068,12 @@
         "semana": "2026-S52",
         "resumo": "O INAM emitiu alerta vermelho para Maputo, Gaza e Inhambane a 23 e 24 de Dezembro. O surto de cólera em Monapo soma 224 casos, segundo o UNICEF.",
         "direccao": "Tratar a água de beber e manter latrinas e poços longe da água parada."
+      },
+      {
+        "data": "2026-12-28",
+        "semana": "2026-S53",
+        "resumo": "O INGD contou 66 mortos, 35.707 afectados e 1.202 casas destruídas desde Outubro, com 12 mortes nos últimos cinco dias. O surto de Monapo mantém-se.",
+        "direccao": "Famílias das zonas de risco devem ter abrigo combinado e água tratada."
       }
     ]
   },
@@ -1084,6 +1102,20 @@
         "semana": "2026-S52",
         "resumo": "O Estado Islâmico reivindicou o ataque de 19 de Dezembro em Macomia, com 10 soldados mortos segundo fontes militares. O exército ainda não confirmou números.",
         "direccao": "Quem viaja ou trabalha no Norte deve seguir os avisos das autoridades locais."
+      }
+    ]
+  },
+  {
+    "id": "autarquias",
+    "nome": "Transferências às autarquias",
+    "estado": "activo",
+    "inicio": "2026-12-28",
+    "historial": [
+      {
+        "data": "2026-12-28",
+        "semana": "2026-S53",
+        "resumo": "O Estado transferiu cerca de 106,3 milhões de euros às 65 autarquias em 2026, dos quais cerca de 43,9 milhões são de 2025. Cinco autarquias ainda não usam a conta única.",
+        "direccao": "Municípios devem integrar a conta única e acompanhar as notificações por SMS."
       }
     ]
   }

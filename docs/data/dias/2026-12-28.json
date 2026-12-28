@@ -1,0 +1,249 @@
+{
+  "tipo": "dia",
+  "area": "Negócios e PMEs",
+  "tema": "Dívida do Estado a fornecedores até 2031",
+  "pergunta": "O Estado paga os fornecedores até 2031. As PMEs aguentam a espera?",
+  "facto": {
+    "texto": "A Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores do Estado entre 2027 e 2031. Segundo a ministra das Finanças, o Estado deve 81,4 mil milhões de meticais, e o plano prevê 27,5 mil milhões em pagamento directo e 20,7 mil milhões em Obrigações do Tesouro.",
+    "numeros": [
+      {
+        "valor": "81,4 mil milhões MT",
+        "legenda": "dívida a fornecedores"
+      },
+      {
+        "valor": "45.617",
+        "legenda": "fornecedores no plano"
+      },
+      {
+        "valor": "2027 a 2031",
+        "legenda": "calendário de pagamento"
+      }
+    ],
+    "fonte": "AICEP (Legis-PALOP), Forbes Africa Lusófona"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "3 Nov 25",
+      "texto": "Governo promete 1.500 milhões de MT às PMEs fornecedoras",
+      "futuro": false
+    },
+    {
+      "data": "26 Nov",
+      "texto": "Resolução 98/2026 entra em vigor",
+      "futuro": false
+    },
+    {
+      "data": "11 Dez",
+      "texto": "Parlamento aprova o Orçamento de 2027",
+      "futuro": false
+    },
+    {
+      "data": "Mar 27",
+      "texto": "Fitch espera acordo do FMI no início do ano",
+      "futuro": true
+    },
+    {
+      "data": "Jun 27",
+      "texto": "Data para ver os primeiros pagamentos da fase 1",
+      "futuro": true
+    },
+    {
+      "data": "2031",
+      "texto": "Fim previsto do plano de pagamento",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "Novembro de 2025",
+    "o_que_aconteceu": "O Governo prometeu 1.500 milhões de meticais às PMEs fornecedoras do Estado, sem calendário nem prazos de pagamento.",
+    "licao": "Promessa sem data não dá caixa; o calendário de 2026 só vale se for cumprido.",
+    "fonte": "Observador, com Lusa, 3 de Novembro de 2025"
+  },
+  "porque_importa": "Uma empresa que espera pelo Estado financia-se no banco, onde a prime rate está em 15,5%. O crédito à economia cresceu cerca de 2% em Outubro, e a CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.",
+  "canal": {
+    "passos": [
+      "Estado paga tarde",
+      "Fornecedor fica sem caixa",
+      "Pede crédito a 15%",
+      "Corta encomendas e salários"
+    ],
+    "quem_sente": "PMEs fornecedoras e os seus trabalhadores"
+  },
+  "conta": {
+    "titulo": "Uma factura de 1 milhão de meticais",
+    "pressupostos": "Cinco prestações anuais iguais de 2027 a 2031, financiadas a 15,5% (prime rate); 43% em obrigações, como no plano.",
+    "barras": [
+      {
+        "rotulo": "Factura em atraso",
+        "valor": 1000000,
+        "texto": "1.000.000 MT"
+      },
+      {
+        "rotulo": "Chega em obrigações",
+        "valor": 430000,
+        "texto": "cerca de 430.000 MT"
+      },
+      {
+        "rotulo": "Juros de esperar",
+        "valor": 465000,
+        "texto": "cerca de 465.000 MT"
+      }
+    ],
+    "unidade": "meticais",
+    "conclusao": "Esperar cinco anos custa em juros quase metade da factura, e quase metade chega em título e não em dinheiro."
+  },
+  "cenarios": [
+    {
+      "nome": "Dinheiro chega em 2027",
+      "tipo": "melhora",
+      "probabilidade": 20,
+      "porque_probabilidade": "A promessa de 2025 não teve calendário e o crédito cresce pouco; o calendário de 2026 e a primeira fase pesam a favor.",
+      "gatilho": "Pagamento em dinheiro aos 1.502 fornecedores da primeira fase",
+      "o_que_acontece": "O Estado paga a primeira fase por inteiro e as PMEs usam o dinheiro para pagar o banco e os salários.",
+      "numeros": "Cerca de 5,5 mil milhões de MT por ano em pagamento directo",
+      "quando": "até Junho de 2027",
+      "ganha": "PMEs da primeira fase",
+      "perde": "Quem fica nas fases seguintes",
+      "se_acontecer": "Pagar primeiro o crédito mais caro e voltar a vender ao Estado com garantias."
+    },
+    {
+      "nome": "Obrigações em vez de dinheiro",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "A resolução já prevê 20,7 mil milhões em obrigações, e a maior parte do plano cai depois de 2027.",
+      "gatilho": "Primeiras Obrigações do Tesouro entregues a fornecedores",
+      "o_que_acontece": "As empresas recebem títulos e precisam de os vender ou de esperar o vencimento para ter caixa.",
+      "numeros": "43% de cada factura em título, cerca de 430.000 MT por milhão",
+      "quando": "durante 2027",
+      "ganha": "Bancos que compram os títulos",
+      "perde": "PMEs sem caixa",
+      "se_acontecer": "Pedir ao banco quanto desconta o título antes de aceitar e cortar encomendas ao Estado."
+    },
+    {
+      "nome": "Pagamentos adiados",
+      "tipo": "piora",
+      "probabilidade": 35,
+      "porque_probabilidade": "O FMI saiu sem acordo e a Fitch mantém a nota CC; os atrasos de pagamento já persistem, segundo o Banco de Moçambique.",
+      "gatilho": "FMI sem acordo e primeiros pagamentos sem data até Março de 2027",
+      "o_que_acontece": "Sem financiamento externo, o Estado dá prioridade aos salários e à dívida externa e adia os fornecedores.",
+      "numeros": "Juros de espera acima de 465.000 MT por milhão de factura",
+      "quando": "a partir de Março de 2027",
+      "ganha": "Quem tem caixa própria",
+      "perde": "PMEs fornecedoras e trabalhadores",
+      "se_acontecer": "Vender ao Estado só a pronto e juntar facturas para exigir juros ou compensação."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Primeiro pagamento directo aos 1.502 fornecedores",
+      "limiar": "Pelo menos um pagamento em dinheiro registado",
+      "quando": "até 30 de Junho de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Acordo do FMI anunciado",
+      "limiar": "Acordo de nível técnico até Março de 2027",
+      "quando": "até 31 de Março de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Obrigações a fornecedores sem data de dinheiro",
+      "limiar": "Mais de metade do pagamento em título",
+      "quando": "durante 2027",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Prime rate do banco",
+      "limiar": "Sem descida abaixo de 15,5%",
+      "quando": "até Junho de 2027",
+      "aponta_para": "piora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "PMEs fornecedoras",
+      "saldo": -2,
+      "porque": "esperam anos e pagam crédito a mais de 15%"
+    },
+    {
+      "grupo": "Trabalhadores das PMEs",
+      "saldo": -1,
+      "porque": "menos caixa para salários e encomendas"
+    },
+    {
+      "grupo": "Famílias com negócio informal",
+      "saldo": -1,
+      "porque": "vendem menos a clientes que dependem do Estado"
+    },
+    {
+      "grupo": "Governo",
+      "saldo": 0,
+      "porque": "limpa dívida, mas gasta caixa em 2027"
+    },
+    {
+      "grupo": "Bancos",
+      "saldo": 1,
+      "porque": "ganham juros e podem comprar obrigações"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "PMEs fornecedoras",
+      "agora": "Confirmar que constam da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção.",
+      "se_piorar": "Vender ao Estado só a pronto ou com garantia."
+    },
+    {
+      "publico": "PMEs com contratos novos",
+      "agora": "Incluir juros de mora e prazo máximo de pagamento no contrato.",
+      "se_piorar": "Pausar entregas a clientes públicos em atraso."
+    },
+    {
+      "publico": "Famílias com negócio informal",
+      "agora": "Evitar vender a crédito a quem depende de pagamentos do Estado.",
+      "se_piorar": "Cobrar à vista e reduzir o stock."
+    },
+    {
+      "publico": "Trabalhadores das PMEs",
+      "agora": "Guardar recibos de vencimento e perguntar à empresa pelo calendário.",
+      "se_piorar": "Preparar poupança para pelo menos um mês."
+    }
+  ],
+  "visao_contraria": "O plano é a primeira vez que o Estado fixa um calendário até 2031, e as obrigações dão um título que se pode vender. Para muitas empresas isso já é melhor do que não ter data.",
+  "nao_sabemos": [
+    "Que parte de cada factura chega em dinheiro e que parte em obrigações.",
+    "As condições e os juros das Obrigações do Tesouro para fornecedores ainda não foram divulgados.",
+    "Os totais publicados variam entre 646 e 651,5 milhões de euros, conforme a fonte."
+  ],
+  "sinal": "Primeiro pagamento directo aos 1.502 fornecedores da primeira fase, até Junho de 2027.",
+  "confianca": "media",
+  "base_confianca": "Resolução publicada e três jornais concordam nos números; condições das obrigações por publicar.",
+  "textos": {
+    "whatsapp": "*DIRECÇÃO DO DIA, 28 DE DEZEMBRO*\n\n*O Estado paga os fornecedores até 2031. As PMEs aguentam a espera?*\n\nO Estado deve 81,4 mil milhões de meticais a fornecedores, segundo a ministra das Finanças. A Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores entre 2027 e 2031. Do plano, 27,5 mil milhões serão pagos directamente e 20,7 mil milhões serão convertidos em Obrigações do Tesouro. A primeira fase paga por inteiro a 1.502 fornecedores.\n\n*PORQUE IMPORTA*\nUma empresa que espera pelo Estado financia-se no banco. A prime rate está em 15,5% e o crédito à economia cresceu cerca de 2% em Outubro. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\n*A CONTA*\nUma PME com uma factura de 1 milhão de meticais em atraso, paga em cinco prestações anuais iguais e financiada a 15,5%, paga cerca de 465 mil meticais em juros. Se 43% vierem em obrigações, cerca de 430 mil meticais não chegam em dinheiro.\n\n*TRÊS CENÁRIOS*\nMelhora, 20%: o Estado paga em dinheiro os 1.502 fornecedores da primeira fase até Junho de 2027 e a caixa volta às PMEs.\nFica igual, 45%: o plano avança devagar e a maior parte chega em obrigações, que a empresa só converte em dinheiro com desconto ou espera.\nPiora, 35%: sem acordo do FMI até Março de 2027, o Estado adia pagamentos e as dívidas crescem.\n\nEm Novembro de 2025 o Governo já tinha prometido 1.500 milhões de meticais às PMEs fornecedoras, sem calendário. Agora há datas, mas a execução é que conta.\n\n*DIRECÇÃO*\nConfirmem que constam da lista, guardem facturas e confirmações de recepção, e não contem com o pagamento antes de Junho de 2027. Se o cenário mau se confirmar, vendam só a pronto ao Estado.\n\nPartilhem com quem fornece o Estado.",
+    "instagram": "O Estado deve 81,4 mil milhões de meticais a fornecedores e promete pagar até 2031. Uma factura de 1 milhão pode custar cerca de 465 mil meticais em juros a quem espera. Confirme que consta da lista e guarde as facturas. #Moçambique #PMEs",
+    "facebook": "O Estado vai pagar os fornecedores até 2031. As PMEs aguentam a espera?\n\nA Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores entre 2027 e 2031. Segundo a ministra das Finanças, o Estado deve 81,4 mil milhões de meticais. Parte será paga em dinheiro e parte em Obrigações do Tesouro.\n\nQuem fornece o Estado e espera pelo pagamento acaba muitas vezes a pedir crédito ao banco. A prime rate está em 15,5%. Uma factura de 1 milhão de meticais, paga em cinco prestações anuais iguais, custa cerca de 465 mil meticais em juros a quem a financia no banco.\n\nO que pode acontecer: o Estado paga em dinheiro a primeira fase até Junho de 2027 e as empresas respiram, o plano avança devagar e a maior parte chega em obrigações, ou o FMI continua sem acordo e os pagamentos são adiados.\n\nO que fazer já: confirmar que a empresa consta da lista, guardar facturas e confirmações de recepção, e planear a caixa sem contar com o pagamento antes de Junho de 2027.\n\n#Moçambique #PMEs",
+    "linkedin": "Dívida do Estado a fornecedores: o calendário chegou, o dinheiro ainda não\n\nA Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores do Estado entre 2027 e 2031. A ministra das Finanças apontou uma dívida total de 81,4 mil milhões de meticais. Do plano, 27,5 mil milhões serão pagos directamente e 20,7 mil milhões serão convertidos em Obrigações do Tesouro. A primeira fase paga por inteiro a 1.502 fornecedores.\n\nEm Novembro de 2025, o Governo tinha prometido 1.500 milhões de meticais às PMEs fornecedoras, sem calendário. Agora há datas, mas a execução é que conta.\n\nA conta é simples. Uma PME com uma factura de 1 milhão de meticais, paga em cinco prestações anuais iguais e financiada a 15,5% (a prime rate), paga cerca de 465 mil meticais em juros. Em obrigações, cerca de 430 mil meticais de cada milhão chegam em título e não em dinheiro.\n\nTrês cenários. Melhora, 20%: pagamento em dinheiro da primeira fase até Junho de 2027. Fica igual, 45%: a maior parte chega em obrigações. Piora, 35%: sem acordo do FMI até Março de 2027, os pagamentos são adiados. A probabilidade de melhora é baixa porque a promessa de 2025 não teve calendário e o crédito à economia cresceu só cerca de 2% em Outubro.\n\nA outra leitura: o plano é a primeira vez que o Estado fixa um calendário até 2031, e isso já permite às empresas planear.\n\nDirecção: confirmar que a empresa consta da lista, guardar facturas e confirmações de recepção, e planear a caixa sem contar com o pagamento antes de Junho de 2027. O sinal a seguir é o primeiro pagamento directo aos 1.502 fornecedores da primeira fase.\n\n#Moçambique #PMEs #Finanças"
+  },
+  "fontes": [
+    {
+      "fonte": "AICEP, Legis-PALOP: dívida a fornecedores",
+      "url": "https://www.portugalglobal.pt/pt/noticias/2026/dezembro/mocambique-preve-regularizar-dividas-a-fornecedores-ate-2031/",
+      "data": "2026-12-17"
+    },
+    {
+      "fonte": "Observador, com Lusa: promessa de 1.500 milhões às PMEs",
+      "url": "https://observador.pt/2025/11/03/governo-mocambicano-quer-regularizar-20-milhoes-de-euros-de-dividas-do-estado-a-fornecedores/",
+      "data": "2025-11-03"
+    },
+    {
+      "fonte": "Club of Mozambique: CTA e crédito",
+      "url": "https://clubofmozambique.com/news/mozambique-cta-says-macroeconomic-stability-has-yet-to-reach-businesses-calls-for-shift-from-resilience-to-growth/",
+      "data": "2026-12-16"
+    }
+  ],
+  "data": "2026-12-28",
+  "dia_semana": "segunda",
+  "semana": "2026-S53",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

@@ -1,305 +1,249 @@
 {
   "tipo": "dia",
-  "area": "Água, energia e saneamento",
-  "tema": "Chuva forte no Sul e cólera no Norte: água segura nas festas",
-  "pergunta": "A chuva do Natal e a cólera podem encontrar-se nos bairros?",
+  "area": "Negócios e PMEs",
+  "tema": "Dívida do Estado a fornecedores até 2031",
+  "pergunta": "O Estado paga os fornecedores até 2031. As PMEs aguentam a espera?",
   "facto": {
-    "texto": "O INAM pôs Maputo, Gaza e Inhambane em alerta vermelho de chuva e vento até às 24:00 de 24 de Dezembro. Em Monapo, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. O Presidente Daniel Chapo disse a 21 de Dezembro que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.",
+    "texto": "A Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores do Estado entre 2027 e 2031. Segundo a ministra das Finanças, o Estado deve 81,4 mil milhões de meticais, e o plano prevê 27,5 mil milhões em pagamento directo e 20,7 mil milhões em Obrigações do Tesouro.",
     "numeros": [
       {
-        "valor": "70 a 90 km/h",
-        "legenda": "rajadas previstas no Sul"
+        "valor": "81,4 mil milhões MT",
+        "legenda": "dívida a fornecedores"
       },
       {
-        "valor": "224",
-        "legenda": "casos de cólera em Monapo"
+        "valor": "45.617",
+        "legenda": "fornecedores no plano"
       },
       {
-        "valor": "314",
-        "legenda": "mortos nas cheias de 2026"
+        "valor": "2027 a 2031",
+        "legenda": "calendário de pagamento"
       }
     ],
-    "fonte": "INAM e Presidência via Lusa; UNICEF Moçambique"
+    "fonte": "AICEP (Legis-PALOP), Forbes Africa Lusófona"
   },
   "linha_do_tempo": [
     {
-      "data": "20 Nov",
-      "texto": "Declarado o surto de cólera em Monapo",
+      "data": "3 Nov 25",
+      "texto": "Governo promete 1.500 milhões de MT às PMEs fornecedoras",
       "futuro": false
     },
     {
-      "data": "21 Dez",
-      "texto": "Chapo fala em 314 mortos nas cheias de 2026",
+      "data": "26 Nov",
+      "texto": "Resolução 98/2026 entra em vigor",
       "futuro": false
     },
     {
-      "data": "23 Dez",
-      "texto": "Começa o alerta vermelho no Sul",
+      "data": "11 Dez",
+      "texto": "Parlamento aprova o Orçamento de 2027",
       "futuro": false
     },
     {
-      "data": "24 Dez",
-      "texto": "O alerta termina às 24:00",
-      "futuro": false
-    },
-    {
-      "data": "15 Jan",
-      "texto": "Termina o plano Tsakane das festas",
+      "data": "Mar 27",
+      "texto": "Fitch espera acordo do FMI no início do ano",
       "futuro": true
     },
     {
-      "data": "Mar",
-      "texto": "Fim habitual da época das chuvas",
+      "data": "Jun 27",
+      "texto": "Data para ver os primeiros pagamentos da fase 1",
+      "futuro": true
+    },
+    {
+      "data": "2031",
+      "texto": "Fim previsto do plano de pagamento",
       "futuro": true
     }
   ],
   "precedente": {
-    "quando": "Época das chuvas de 2025/26",
-    "o_que_aconteceu": "Entre 3 de Setembro de 2025 e 29 de Agosto de 2026, Moçambique registou 9 708 casos de cólera, 3 986 deles em Nampula, com letalidade de 0,9%.",
-    "licao": "A cólera acompanha a época das chuvas e Nampula foi a província mais atingida.",
-    "fonte": "Direcção Nacional de Saúde Pública via RTP"
+    "quando": "Novembro de 2025",
+    "o_que_aconteceu": "O Governo prometeu 1.500 milhões de meticais às PMEs fornecedoras do Estado, sem calendário nem prazos de pagamento.",
+    "licao": "Promessa sem data não dá caixa; o calendário de 2026 só vale se for cumprido.",
+    "fonte": "Observador, com Lusa, 3 de Novembro de 2025"
   },
-  "porque_importa": "A água segura decide se uma noite de chuva acaba em susto ou em internamento. Nos bairros do Sul sem drenagem, a água alagada mistura-se com poços e latrinas. Nas festas, muita gente viaja, o que ajuda a doença a passar de um distrito para outro.",
+  "porque_importa": "Uma empresa que espera pelo Estado financia-se no banco, onde a prime rate está em 15,5%. O crédito à economia cresceu cerca de 2% em Outubro, e a CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.",
   "canal": {
     "passos": [
-      "Chuva alaga bairros sem drenagem",
-      "Poços e latrinas ficam contaminados",
-      "Diarreia e cólera sobem",
-      "Famílias perdem dias de trabalho"
+      "Estado paga tarde",
+      "Fornecedor fica sem caixa",
+      "Pede crédito a 15%",
+      "Corta encomendas e salários"
     ],
-    "quem_sente": "Famílias de bairros alagados do Sul e de Nampula"
+    "quem_sente": "PMEs fornecedoras e os seus trabalhadores"
   },
   "conta": {
-    "titulo": "Água segura ou três dias de doença",
-    "pressupostos": "Família de 5, 20 litros por pessoa por dia, bidão de 20 litros a 10 MT, adulto com 300 MT por dia (valores supostos).",
+    "titulo": "Uma factura de 1 milhão de meticais",
+    "pressupostos": "Cinco prestações anuais iguais de 2027 a 2031, financiadas a 15,5% (prime rate); 43% em obrigações, como no plano.",
     "barras": [
       {
-        "rotulo": "Água comprada, 7 dias",
-        "valor": 350,
-        "texto": "350 MT"
+        "rotulo": "Factura em atraso",
+        "valor": 1000000,
+        "texto": "1.000.000 MT"
       },
       {
-        "rotulo": "Adulto doente, 3 dias",
-        "valor": 900,
-        "texto": "900 MT"
+        "rotulo": "Chega em obrigações",
+        "valor": 430000,
+        "texto": "cerca de 430.000 MT"
+      },
+      {
+        "rotulo": "Juros de esperar",
+        "valor": 465000,
+        "texto": "cerca de 465.000 MT"
       }
     ],
-    "unidade": "MT",
-    "conclusao": "Uma semana de água comprada custa menos de metade de três dias de trabalho perdidos por doença."
+    "unidade": "meticais",
+    "conclusao": "Esperar cinco anos custa em juros quase metade da factura, e quase metade chega em título e não em dinheiro."
   },
   "cenarios": [
     {
-      "nome": "Surto contido em Monapo",
+      "nome": "Dinheiro chega em 2027",
       "tipo": "melhora",
-      "probabilidade": 25,
-      "porque_probabilidade": "Em 2025/26 a letalidade ficou em 0,9%, sinal de resposta rápida, mas a época das chuvas vai até Março e o surto ainda soma casos.",
-      "gatilho": "Casos novos em Monapo abaixo de 5 por dia durante duas semanas seguidas",
-      "o_que_acontece": "Cloro, kits de higiene e latrinas travam a transmissão em Monapo. O Sul passa a chuva sem contaminação grave dos poços.",
-      "numeros": "250 a 300 casos acumulados em Monapo até 31 de Janeiro",
-      "quando": "até 31 de Janeiro de 2027",
-      "ganha": "Famílias de Monapo e serviços de saúde",
-      "perde": "Vendedores de água tratada, com menos procura",
-      "se_acontecer": "Manter a fervura ou o cloro até Março, porque a época das chuvas ainda não acabou."
+      "probabilidade": 20,
+      "porque_probabilidade": "A promessa de 2025 não teve calendário e o crédito cresce pouco; o calendário de 2026 e a primeira fase pesam a favor.",
+      "gatilho": "Pagamento em dinheiro aos 1.502 fornecedores da primeira fase",
+      "o_que_acontece": "O Estado paga a primeira fase por inteiro e as PMEs usam o dinheiro para pagar o banco e os salários.",
+      "numeros": "Cerca de 5,5 mil milhões de MT por ano em pagamento directo",
+      "quando": "até Junho de 2027",
+      "ganha": "PMEs da primeira fase",
+      "perde": "Quem fica nas fases seguintes",
+      "se_acontecer": "Pagar primeiro o crédito mais caro e voltar a vender ao Estado com garantias."
     },
     {
-      "nome": "Cólera lenta nos bairros",
+      "nome": "Obrigações em vez de dinheiro",
       "tipo": "fica_igual",
       "probabilidade": 45,
-      "porque_probabilidade": "Foi o padrão de 2025/26: casos ao longo do ano, sem explosão, com 3 986 casos em Nampula em doze meses.",
-      "gatilho": "Entre 5 e 15 casos novos por dia em Nampula, sem novos distritos",
-      "o_que_acontece": "A cólera continua em bairros sem água tratada. Cada chuva forte traz um pico curto e as equipas respondem depois.",
-      "numeros": "300 a 600 casos acumulados em Monapo até Março",
-      "quando": "até Março de 2027",
-      "ganha": "Quem trata e vende água",
-      "perde": "Famílias sem água canalizada",
-      "se_acontecer": "Tratar a água em casa todos os dias, sem esperar por avisos."
+      "porque_probabilidade": "A resolução já prevê 20,7 mil milhões em obrigações, e a maior parte do plano cai depois de 2027.",
+      "gatilho": "Primeiras Obrigações do Tesouro entregues a fornecedores",
+      "o_que_acontece": "As empresas recebem títulos e precisam de os vender ou de esperar o vencimento para ter caixa.",
+      "numeros": "43% de cada factura em título, cerca de 430.000 MT por milhão",
+      "quando": "durante 2027",
+      "ganha": "Bancos que compram os títulos",
+      "perde": "PMEs sem caixa",
+      "se_acontecer": "Pedir ao banco quanto desconta o título antes de aceitar e cortar encomendas ao Estado."
     },
     {
-      "nome": "Cheias contaminam o Sul",
+      "nome": "Pagamentos adiados",
       "tipo": "piora",
-      "probabilidade": 30,
-      "porque_probabilidade": "As cheias de 2026 afectaram mais de um milhão de pessoas e a cólera já circula no Norte, mas falta o balanço do alerta.",
-      "gatilho": "Cheias em bairros de Maputo ou Gaza e primeiro caso de cólera nesses distritos",
-      "o_que_acontece": "A água alagada contamina poços e latrinas, os centros de abrigo enchem-se e a cólera chega a distritos do Sul.",
-      "numeros": "500 a 1 500 casos novos em distritos do Sul até Março",
-      "quando": "de Janeiro a Março de 2027",
-      "ganha": "Quem vende cloro, água e medicamentos",
-      "perde": "Famílias em bairros alagados",
-      "se_acontecer": "Procurar tratamento ao primeiro sinal de diarreia e beber só água tratada."
+      "probabilidade": 35,
+      "porque_probabilidade": "O FMI saiu sem acordo e a Fitch mantém a nota CC; os atrasos de pagamento já persistem, segundo o Banco de Moçambique.",
+      "gatilho": "FMI sem acordo e primeiros pagamentos sem data até Março de 2027",
+      "o_que_acontece": "Sem financiamento externo, o Estado dá prioridade aos salários e à dívida externa e adia os fornecedores.",
+      "numeros": "Juros de espera acima de 465.000 MT por milhão de factura",
+      "quando": "a partir de Março de 2027",
+      "ganha": "Quem tem caixa própria",
+      "perde": "PMEs fornecedoras e trabalhadores",
+      "se_acontecer": "Vender ao Estado só a pronto e juntar facturas para exigir juros ou compensação."
     }
   ],
   "sinais": [
     {
-      "o_que": "Casos novos de cólera por dia em Monapo",
-      "limiar": "Abaixo de 5 durante duas semanas seguidas",
-      "quando": "até 15 de Janeiro",
+      "o_que": "Primeiro pagamento directo aos 1.502 fornecedores",
+      "limiar": "Pelo menos um pagamento em dinheiro registado",
+      "quando": "até 30 de Junho de 2027",
       "aponta_para": "melhora"
     },
     {
-      "o_que": "Casos acumulados de cólera em Monapo",
-      "limiar": "Entre 300 e 600",
-      "quando": "até 28 de Fevereiro",
+      "o_que": "Acordo do FMI anunciado",
+      "limiar": "Acordo de nível técnico até Março de 2027",
+      "quando": "até 31 de Março de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Obrigações a fornecedores sem data de dinheiro",
+      "limiar": "Mais de metade do pagamento em título",
+      "quando": "durante 2027",
       "aponta_para": "fica_igual"
     },
     {
-      "o_que": "Primeiro caso de cólera em Maputo ou Gaza",
-      "limiar": "Um caso confirmado pelo Ministério da Saúde",
-      "quando": "até 31 de Janeiro",
-      "aponta_para": "piora"
-    },
-    {
-      "o_que": "Balanço do INGD sobre o alerta vermelho",
-      "limiar": "Mais de 10 000 pessoas afectadas",
-      "quando": "na primeira semana de Janeiro",
+      "o_que": "Prime rate do banco",
+      "limiar": "Sem descida abaixo de 15,5%",
+      "quando": "até Junho de 2027",
       "aponta_para": "piora"
     }
   ],
   "afectados": [
     {
-      "grupo": "Famílias de bairros alagados",
+      "grupo": "PMEs fornecedoras",
       "saldo": -2,
-      "porque": "sem drenagem e com poços expostos"
+      "porque": "esperam anos e pagam crédito a mais de 15%"
     },
     {
-      "grupo": "Famílias de Monapo e Nampula",
-      "saldo": -2,
-      "porque": "surto activo e pouca água tratada"
-    },
-    {
-      "grupo": "Pescadores e comunidades da costa",
+      "grupo": "Trabalhadores das PMEs",
       "saldo": -1,
-      "porque": "mar agitado com ondas até 8 metros"
+      "porque": "menos caixa para salários e encomendas"
     },
     {
-      "grupo": "Serviços de saúde",
+      "grupo": "Famílias com negócio informal",
       "saldo": -1,
-      "porque": "mais casos com meios curtos"
+      "porque": "vendem menos a clientes que dependem do Estado"
     },
     {
-      "grupo": "PMEs do Sul",
-      "saldo": -1,
-      "porque": "estradas e armazéns alagados"
+      "grupo": "Governo",
+      "saldo": 0,
+      "porque": "limpa dívida, mas gasta caixa em 2027"
     },
     {
-      "grupo": "Vendedores de cloro e água tratada",
+      "grupo": "Bancos",
       "saldo": 1,
-      "porque": "procura maior"
+      "porque": "ganham juros e podem comprar obrigações"
     }
   ],
   "direccao": [
     {
-      "publico": "Famílias",
-      "agora": "Ferver a água de beber ou usar cloro e guardá-la em recipiente tapado.",
-      "se_piorar": "Ir ao centro de saúde ao primeiro sinal de diarreia."
+      "publico": "PMEs fornecedoras",
+      "agora": "Confirmar que constam da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção.",
+      "se_piorar": "Vender ao Estado só a pronto ou com garantia."
     },
     {
-      "publico": "Municípios e líderes de bairro",
-      "agora": "Limpar valas de drenagem e verificar poços e latrinas antes da próxima chuva.",
-      "se_piorar": "Abrir pontos de cloro e avisos nos bairros alagados."
+      "publico": "PMEs com contratos novos",
+      "agora": "Incluir juros de mora e prazo máximo de pagamento no contrato.",
+      "se_piorar": "Pausar entregas a clientes públicos em atraso."
     },
     {
-      "publico": "PMEs e armazéns do Sul",
-      "agora": "Subir a mercadoria do chão e guardar documentos em sacos fechados.",
-      "se_piorar": "Parar entregas em estradas alagadas e avisar clientes."
+      "publico": "Famílias com negócio informal",
+      "agora": "Evitar vender a crédito a quem depende de pagamentos do Estado.",
+      "se_piorar": "Cobrar à vista e reduzir o stock."
     },
     {
-      "publico": "Quem viaja nas festas",
-      "agora": "Levar água tratada e seguir o plano Tsakane, que vai até 15 de Janeiro.",
-      "se_piorar": "Adiar a viagem se o INAM emitir novo alerta."
+      "publico": "Trabalhadores das PMEs",
+      "agora": "Guardar recibos de vencimento e perguntar à empresa pelo calendário.",
+      "se_piorar": "Preparar poupança para pelo menos um mês."
     }
   ],
-  "visao_contraria": "A previsão sazonal aponta chuva abaixo da média por causa do El Niño, e um alerta de dois dias não faz uma época de cheias. Em 2025/26 a letalidade ficou em 0,9%, o que sugere uma resposta que funciona.",
+  "visao_contraria": "O plano é a primeira vez que o Estado fixa um calendário até 2031, e as obrigações dão um título que se pode vender. Para muitas empresas isso já é melhor do que não ter data.",
   "nao_sabemos": [
-    "Quantas casas e estradas o alerta vermelho danificou no Sul.",
-    "Se o surto de Monapo já chegou a novos distritos."
+    "Que parte de cada factura chega em dinheiro e que parte em obrigações.",
+    "As condições e os juros das Obrigações do Tesouro para fornecedores ainda não foram divulgados.",
+    "Os totais publicados variam entre 646 e 651,5 milhões de euros, conforme a fonte."
   ],
-  "sinal": "Casos novos de cólera por dia em Monapo e o balanço do INGD sobre o alerta vermelho",
+  "sinal": "Primeiro pagamento directo aos 1.502 fornecedores da primeira fase, até Junho de 2027.",
   "confianca": "media",
-  "base_confianca": "Alerta do INAM via Lusa, dados do UNICEF e da Direcção Nacional de Saúde Pública via RTP; sem balanço oficial dos danos.",
+  "base_confianca": "Resolução publicada e três jornais concordam nos números; condições das obrigações por publicar.",
   "textos": {
-    "whatsapp": "*DIRECÇÃO DO DIA, 25 DE DEZEMBRO*\n*A chuva do Natal e a cólera podem encontrar-se nos bairros?*\n\nO INAM pôs Maputo, Gaza e Inhambane em alerta vermelho de chuva e vento até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. Em Monapo, o surto de cólera declarado a 20 de Novembro soma 224 casos e um óbito, segundo o UNICEF. O Presidente Daniel Chapo disse a 21 de Dezembro que as cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos.\n\n*COMO CHEGA A SI*\nA chuva alaga bairros sem drenagem, contamina poços e latrinas, sobem a diarreia e os internamentos, e a família perde dias de trabalho.\n\n*A CONTA*\nSuponha uma família de 5 pessoas, com 20 litros por pessoa por dia e bidão de 20 litros a 10 meticais. Sete dias de água comprada custam 350 meticais. Três dias de trabalho perdidos por um adulto doente, a 300 meticais por dia, custam 900.\n\n*TRÊS CENÁRIOS*\nMelhora, 25%: o surto de Monapo fica contido, com 250 a 300 casos até 31 de Janeiro. Sinal: menos de 5 casos novos por dia durante duas semanas.\nFica igual, 45%: a cólera continua em bairros sem água tratada, com 300 a 600 casos em Monapo até Março. É o padrão de 2025/26, quando Nampula somou 3 986 casos num ano.\nPiora, 30%: a água alagada contamina poços no Sul e a cólera chega a Maputo ou Gaza. Sinal: o primeiro caso confirmado nesses distritos.\n\n*DIRECÇÃO*\nFerva a água de beber ou use cloro e guarde-a em recipiente tapado. Limpe a água parada à volta de casa. Nas viagens das festas, leve água tratada e evite estradas alagadas. Se piorar, vá ao centro de saúde ao primeiro sinal de diarreia.\n\nAinda não se sabe quantas casas e estradas o alerta vermelho danificou.\n\nPartilhe com quem vive em bairros alagados.",
-    "instagram": "Alerta vermelho de chuva no Sul e 224 casos de cólera em Monapo. Uma semana de água comprada custa 350 meticais; três dias de trabalho perdidos por doença custam 900. Ferva a água ou use cloro e limpe a água parada à volta de casa.\n\n#Moçambique #Cólera",
-    "facebook": "A chuva do Natal e a cólera podem encontrar-se nos bairros? O INAM pôs Maputo, Gaza e Inhambane em alerta vermelho até às 24:00 de 24 de Dezembro, com rajadas de 70 a 90 km/h. Em Monapo, a cólera soma 224 casos desde 20 de Novembro, segundo o UNICEF.\n\nQuando a chuva alaga um bairro sem drenagem, a água mistura-se com poços e latrinas. Sobe a diarreia, enchem-se os centros de saúde e as famílias perdem dias de trabalho.\n\nA conta é simples. Uma família de 5 pessoas, com 20 litros por pessoa por dia e bidão de 20 litros a 10 meticais, gasta 350 meticais numa semana de água comprada. Três dias de trabalho perdidos por um adulto doente, a 300 meticais por dia, custam 900.\n\nO cenário mais provável, com 45%, é a cólera continuar em bairros sem água tratada até Março. Com 25%, o surto fica contido em Monapo. Com 30%, a água alagada contamina poços no Sul e a doença chega a Maputo ou Gaza.\n\nO que fazer: ferver a água de beber ou usar cloro, guardá-la tapada e limpar a água parada à volta de casa. Se aparecer diarreia, procure o centro de saúde logo.\n\n#Moçambique #Cólera",
-    "linkedin": "O alerta vermelho de chuva no Sul de Moçambique terminou às 24:00 de 24 de Dezembro, mas a época das chuvas só acaba por volta de Março. O INAM avisou Maputo, Gaza e Inhambane de rajadas de 70 a 90 km/h. No Norte, o surto de cólera em Monapo soma 224 casos e um óbito desde 20 de Novembro, segundo o UNICEF.\n\nO precedente pesa. Entre Setembro de 2025 e Agosto de 2026, o país registou 9 708 casos de cólera, 3 986 deles em Nampula, segundo a Direcção Nacional de Saúde Pública. As cheias de 2026 afectaram mais de um milhão de pessoas e deixaram 314 mortos, disse o Presidente Daniel Chapo a 21 de Dezembro.\n\nCenários até Março de 2027. Fica igual, 45%: a cólera persiste em bairros sem água tratada, com 300 a 600 casos em Monapo. Piora, 30%: cheias contaminam poços no Sul e a doença chega a Maputo ou Gaza, com 500 a 1 500 casos novos. Melhora, 25%: o surto fica contido, com 250 a 300 casos até 31 de Janeiro.\n\nA conta para uma empresa com 20 trabalhadores é parecida com a de uma família. Se um em cada dez adoece três dias, a 300 meticais por dia de trabalho, a perda é de 1 800 meticais, sem contar com a produção parada.\n\nDirecção\nEmpresas e armazéns no Sul: subir a mercadoria do chão, guardar documentos em sacos fechados e avisar clientes de atrasos. Municípios e bairros: limpar valas de drenagem e verificar poços e latrinas antes da próxima chuva forte. Famílias: ferver a água ou usar cloro.\n\nO sinal a seguir é o primeiro caso confirmado em Maputo ou Gaza.\n\n#Moçambique #Cólera #Clima"
+    "whatsapp": "*DIRECÇÃO DO DIA, 28 DE DEZEMBRO*\n\n*O Estado paga os fornecedores até 2031. As PMEs aguentam a espera?*\n\nO Estado deve 81,4 mil milhões de meticais a fornecedores, segundo a ministra das Finanças. A Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores entre 2027 e 2031. Do plano, 27,5 mil milhões serão pagos directamente e 20,7 mil milhões serão convertidos em Obrigações do Tesouro. A primeira fase paga por inteiro a 1.502 fornecedores.\n\n*PORQUE IMPORTA*\nUma empresa que espera pelo Estado financia-se no banco. A prime rate está em 15,5% e o crédito à economia cresceu cerca de 2% em Outubro. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\n*A CONTA*\nUma PME com uma factura de 1 milhão de meticais em atraso, paga em cinco prestações anuais iguais e financiada a 15,5%, paga cerca de 465 mil meticais em juros. Se 43% vierem em obrigações, cerca de 430 mil meticais não chegam em dinheiro.\n\n*TRÊS CENÁRIOS*\nMelhora, 20%: o Estado paga em dinheiro os 1.502 fornecedores da primeira fase até Junho de 2027 e a caixa volta às PMEs.\nFica igual, 45%: o plano avança devagar e a maior parte chega em obrigações, que a empresa só converte em dinheiro com desconto ou espera.\nPiora, 35%: sem acordo do FMI até Março de 2027, o Estado adia pagamentos e as dívidas crescem.\n\nEm Novembro de 2025 o Governo já tinha prometido 1.500 milhões de meticais às PMEs fornecedoras, sem calendário. Agora há datas, mas a execução é que conta.\n\n*DIRECÇÃO*\nConfirmem que constam da lista, guardem facturas e confirmações de recepção, e não contem com o pagamento antes de Junho de 2027. Se o cenário mau se confirmar, vendam só a pronto ao Estado.\n\nPartilhem com quem fornece o Estado.",
+    "instagram": "O Estado deve 81,4 mil milhões de meticais a fornecedores e promete pagar até 2031. Uma factura de 1 milhão pode custar cerca de 465 mil meticais em juros a quem espera. Confirme que consta da lista e guarde as facturas. #Moçambique #PMEs",
+    "facebook": "O Estado vai pagar os fornecedores até 2031. As PMEs aguentam a espera?\n\nA Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores entre 2027 e 2031. Segundo a ministra das Finanças, o Estado deve 81,4 mil milhões de meticais. Parte será paga em dinheiro e parte em Obrigações do Tesouro.\n\nQuem fornece o Estado e espera pelo pagamento acaba muitas vezes a pedir crédito ao banco. A prime rate está em 15,5%. Uma factura de 1 milhão de meticais, paga em cinco prestações anuais iguais, custa cerca de 465 mil meticais em juros a quem a financia no banco.\n\nO que pode acontecer: o Estado paga em dinheiro a primeira fase até Junho de 2027 e as empresas respiram, o plano avança devagar e a maior parte chega em obrigações, ou o FMI continua sem acordo e os pagamentos são adiados.\n\nO que fazer já: confirmar que a empresa consta da lista, guardar facturas e confirmações de recepção, e planear a caixa sem contar com o pagamento antes de Junho de 2027.\n\n#Moçambique #PMEs",
+    "linkedin": "Dívida do Estado a fornecedores: o calendário chegou, o dinheiro ainda não\n\nA Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores do Estado entre 2027 e 2031. A ministra das Finanças apontou uma dívida total de 81,4 mil milhões de meticais. Do plano, 27,5 mil milhões serão pagos directamente e 20,7 mil milhões serão convertidos em Obrigações do Tesouro. A primeira fase paga por inteiro a 1.502 fornecedores.\n\nEm Novembro de 2025, o Governo tinha prometido 1.500 milhões de meticais às PMEs fornecedoras, sem calendário. Agora há datas, mas a execução é que conta.\n\nA conta é simples. Uma PME com uma factura de 1 milhão de meticais, paga em cinco prestações anuais iguais e financiada a 15,5% (a prime rate), paga cerca de 465 mil meticais em juros. Em obrigações, cerca de 430 mil meticais de cada milhão chegam em título e não em dinheiro.\n\nTrês cenários. Melhora, 20%: pagamento em dinheiro da primeira fase até Junho de 2027. Fica igual, 45%: a maior parte chega em obrigações. Piora, 35%: sem acordo do FMI até Março de 2027, os pagamentos são adiados. A probabilidade de melhora é baixa porque a promessa de 2025 não teve calendário e o crédito à economia cresceu só cerca de 2% em Outubro.\n\nA outra leitura: o plano é a primeira vez que o Estado fixa um calendário até 2031, e isso já permite às empresas planear.\n\nDirecção: confirmar que a empresa consta da lista, guardar facturas e confirmações de recepção, e planear a caixa sem contar com o pagamento antes de Junho de 2027. O sinal a seguir é o primeiro pagamento directo aos 1.502 fornecedores da primeira fase.\n\n#Moçambique #PMEs #Finanças"
   },
   "fontes": [
     {
-      "fonte": "INAM via Lusa (CM Jornal)",
-      "url": "https://www.cmjornal.pt/mundo/detalhe/sul-de-mocambique-com-alerta-vermelho-devido-a-chuvas-e-ventos-fortes-no-natal",
-      "data": "2026-12-22"
+      "fonte": "AICEP, Legis-PALOP: dívida a fornecedores",
+      "url": "https://www.portugalglobal.pt/pt/noticias/2026/dezembro/mocambique-preve-regularizar-dividas-a-fornecedores-ate-2031/",
+      "data": "2026-12-17"
     },
     {
-      "fonte": "Presidência via Lusa (Observador)",
-      "url": "https://observador.pt/2026/12/21/presidente-mocambicano-fala-em-resposta-magistral-as-cheias-num-pais-sempre-a-reconstruir/",
-      "data": "2026-12-21"
+      "fonte": "Observador, com Lusa: promessa de 1.500 milhões às PMEs",
+      "url": "https://observador.pt/2025/11/03/governo-mocambicano-quer-regularizar-20-milhoes-de-euros-de-dividas-do-estado-a-fornecedores/",
+      "data": "2025-11-03"
     },
     {
-      "fonte": "UNICEF Moçambique",
-      "url": "https://www.unicef.org/mozambique/historias/combater-c%C3%B3lera-proteger-vidas-unicef-refor%C3%A7a-resposta-ao-surto-em-monapo",
-      "data": "2026-12-18"
-    },
-    {
-      "fonte": "Direcção Nacional de Saúde Pública via RTP",
-      "url": "https://www.rtp.pt/noticias/mundo/epidemia-de-colera-em-mocambique-com-mais-de-9700-infetados-e-91-mortos-num-ano_n1762897",
-      "data": "2026-08-29"
+      "fonte": "Club of Mozambique: CTA e crédito",
+      "url": "https://clubofmozambique.com/news/mozambique-cta-says-macroeconomic-stability-has-yet-to-reach-businesses-calls-for-shift-from-resilience-to-growth/",
+      "data": "2026-12-16"
     }
   ],
-  "data": "2026-12-25",
-  "dia_semana": "sexta",
-  "semana": "2026-S52",
+  "data": "2026-12-28",
+  "dia_semana": "segunda",
+  "semana": "2026-S53",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1798170584854
-  }
+  "falhas": []
 }

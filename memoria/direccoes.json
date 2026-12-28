@@ -1431,5 +1431,41 @@
     "verificar_em": "2027-01-25",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D118",
+    "data": "2026-12-28",
+    "semana": "2026-S53",
+    "publico": "PMEs fornecedoras do Estado",
+    "accao": "Confirmar que constam da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção.",
+    "tema": "dividas_estado",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D119",
+    "data": "2026-12-28",
+    "semana": "2026-S53",
+    "publico": "Famílias em zonas de chuva",
+    "accao": "Ter documentos num saco, saber o ponto de abrigo e tratar a água de beber.",
+    "tema": "agua_chuva_colera",
+    "horizonte": "semana",
+    "verificar_em": "2027-01-15",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D120",
+    "data": "2026-12-28",
+    "semana": "2026-S53",
+    "publico": "Municípios",
+    "accao": "Integrar a conta única e acompanhar as notificações de transferência.",
+    "tema": "autarquias",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

@@ -65,3 +65,4 @@
 - 2026-12-24 (2026-S52): Os agregadores de pesquisa datam mal as notícias: confirmar sempre a data na fonte original.
 - 2026-12-25 (2026-S52): Notícias com data de um ano antes aparecem em pesquisas sobre o mesmo tema e exigem confirmar o ano.
 - 2026-12-26 (2026-S52): Os valores diários do Brent divergem entre agregadores; confirmar em fonte de mercado antes de gravar como indicador.
+- 2026-12-28 (2026-S53): As pesquisas por data de 26 a 28 de Dezembro devolveram poucos resultados e o Club of Mozambique continua a dar erro 403.
