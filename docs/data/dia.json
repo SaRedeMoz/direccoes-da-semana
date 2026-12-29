@@ -1,301 +1,253 @@
 {
   "tipo": "dia",
-  "area": "Negócios e PMEs",
-  "tema": "Dívida do Estado a fornecedores até 2031",
-  "pergunta": "O Estado paga os fornecedores até 2031. As PMEs aguentam a espera?",
+  "area": "Emprego e trabalho",
+  "tema": "Emprego dos jovens e o programa MozJobs",
+  "pergunta": "450 mil jovens chegam por ano: o MozJobs chega para os empregar?",
   "facto": {
-    "texto": "A Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores do Estado entre 2027 e 2031. Segundo a ministra das Finanças, o Estado deve 81,4 mil milhões de meticais, e o plano prevê 27,5 mil milhões em pagamento directo e 20,7 mil milhões em Obrigações do Tesouro.",
+    "texto": "A 30 de Novembro, o Presidente Daniel Chapo lançou o MozJobs, um programa de 238 milhões de dólares para formar 261 mil jovens entre 2026 e 2031. O Banco Mundial paga 150 milhões e o Estado 88 milhões. Segundo a FUNDEC, cerca de 450 mil jovens entram todos os anos no mercado de trabalho.",
     "numeros": [
       {
-        "valor": "81,4 mil milhões MT",
-        "legenda": "dívida a fornecedores"
+        "valor": "238 milhões USD",
+        "legenda": "orçamento do MozJobs"
       },
       {
-        "valor": "45.617",
-        "legenda": "fornecedores no plano"
+        "valor": "261 mil",
+        "legenda": "jovens a formar até 2031"
       },
       {
-        "valor": "2027 a 2031",
-        "legenda": "calendário de pagamento"
+        "valor": "450 mil",
+        "legenda": "jovens entram por ano"
       }
     ],
-    "fonte": "AICEP (Legis-PALOP), Forbes Africa Lusófona"
+    "fonte": "Forbes Africa Lusófona (2 Dezembro 2026), FUNDEC via AIM (23 Julho 2026)"
   },
   "linha_do_tempo": [
     {
-      "data": "3 Nov 25",
-      "texto": "Governo promete 1.500 milhões de MT às PMEs fornecedoras",
+      "data": "Set 25",
+      "texto": "Governo fixa meta de desemprego de 17% até 2029",
       "futuro": false
     },
     {
-      "data": "26 Nov",
-      "texto": "Resolução 98/2026 entra em vigor",
+      "data": "Jul 26",
+      "texto": "Afrobarometer: perto de dois terços dos jovens sem trabalho",
       "futuro": false
     },
     {
-      "data": "11 Dez",
-      "texto": "Parlamento aprova o Orçamento de 2027",
+      "data": "30 Nov",
+      "texto": "Chapo lança o MozJobs em Maputo",
       "futuro": false
     },
     {
-      "data": "Mar 27",
-      "texto": "Fitch espera acordo do FMI no início do ano",
+      "data": "Dez 27",
+      "texto": "Meta de 150 mil empregos formais no ano",
       "futuro": true
     },
     {
-      "data": "Jun 27",
-      "texto": "Data para ver os primeiros pagamentos da fase 1",
+      "data": "2029",
+      "texto": "Meta de desemprego a 17% e juvenil a 22,1%",
       "futuro": true
     },
     {
       "data": "2031",
-      "texto": "Fim previsto do plano de pagamento",
+      "texto": "Fim do MozJobs, 261 mil jovens formados",
       "futuro": true
     }
   ],
   "precedente": {
-    "quando": "Novembro de 2025",
-    "o_que_aconteceu": "O Governo prometeu 1.500 milhões de meticais às PMEs fornecedoras do Estado, sem calendário nem prazos de pagamento.",
-    "licao": "Promessa sem data não dá caixa; o calendário de 2026 só vale se for cumprido.",
-    "fonte": "Observador, com Lusa, 3 de Novembro de 2025"
+    "quando": "Setembro de 2025 a Julho de 2026",
+    "o_que_aconteceu": "O Governo fixou metas de desemprego até 2029, e dez meses depois o Afrobarometer encontrou perto de dois terços dos jovens sem trabalho e à procura dele. Em seis meses de 2026, a AIM contou 11.716 moçambicanos contratados no estrangeiro.",
+    "licao": "Metas e cursos não bastam: o emprego só chega quando há vagas.",
+    "fonte": "Observador/Lusa, Afrobarometer, AIM"
   },
-  "porque_importa": "Uma empresa que espera pelo Estado financia-se no banco, onde a prime rate está em 15,5%. O crédito à economia cresceu cerca de 2% em Outubro, e a CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.",
+  "porque_importa": "Quase todos os empregos do país são informais, sem contrato nem protecção. Quem entra no mercado sem curso, sem experiência e sem contactos fica no comércio de rua ou na machamba. O MozJobs pode mudar isso para uma parte dos jovens, se a formação for ligada a vagas reais.",
   "canal": {
     "passos": [
-      "Estado paga tarde",
-      "Fornecedor fica sem caixa",
-      "Pede crédito a 15%",
-      "Corta encomendas e salários"
+      "Jovens saem da escola",
+      "Poucas vagas formais",
+      "Informal absorve a maioria",
+      "Rendimento baixo e instável",
+      "Menos consumo e poupança"
     ],
-    "quem_sente": "PMEs fornecedoras e os seus trabalhadores"
+    "quem_sente": "Jovens de 18 a 30 anos e as suas famílias"
   },
   "conta": {
-    "titulo": "Uma factura de 1 milhão de meticais",
-    "pressupostos": "Cinco prestações anuais iguais de 2027 a 2031, financiadas a 15,5% (prime rate); 43% em obrigações, como no plano.",
+    "titulo": "Quantos jovens o MozJobs alcança por ano",
+    "pressupostos": "261 mil jovens repartidos por igual em cinco anos; 450 mil entradas por ano; formar não garante emprego.",
     "barras": [
       {
-        "rotulo": "Factura em atraso",
-        "valor": 1000000,
-        "texto": "1.000.000 MT"
+        "rotulo": "Jovens que entram",
+        "valor": 450000,
+        "texto": "450 000 por ano"
       },
       {
-        "rotulo": "Chega em obrigações",
-        "valor": 430000,
-        "texto": "cerca de 430.000 MT"
+        "rotulo": "Meta de empregos formais",
+        "valor": 150000,
+        "texto": "150 000 em 2027"
       },
       {
-        "rotulo": "Juros de esperar",
-        "valor": 465000,
-        "texto": "cerca de 465.000 MT"
+        "rotulo": "Formados pelo MozJobs",
+        "valor": 52200,
+        "texto": "52 200 por ano"
       }
     ],
-    "unidade": "meticais",
-    "conclusao": "Esperar cinco anos custa em juros quase metade da factura, e quase metade chega em título e não em dinheiro."
+    "unidade": "pessoas por ano",
+    "conclusao": "O MozJobs cobre 11,6% dos que chegam e a meta formal de 2027 cobre um terço."
   },
   "cenarios": [
     {
-      "nome": "Dinheiro chega em 2027",
+      "nome": "Vagas formais crescem",
       "tipo": "melhora",
       "probabilidade": 20,
-      "porque_probabilidade": "A promessa de 2025 não teve calendário e o crédito cresce pouco; o calendário de 2026 e a primeira fase pesam a favor.",
-      "gatilho": "Pagamento em dinheiro aos 1.502 fornecedores da primeira fase",
-      "o_que_acontece": "O Estado paga a primeira fase por inteiro e as PMEs usam o dinheiro para pagar o banco e os salários.",
-      "numeros": "Cerca de 5,5 mil milhões de MT por ano em pagamento directo",
-      "quando": "até Junho de 2027",
-      "ganha": "PMEs da primeira fase",
-      "perde": "Quem fica nas fases seguintes",
-      "se_acontecer": "Pagar primeiro o crédito mais caro e voltar a vender ao Estado com garantias."
+      "porque_probabilidade": "A meta de 2025 não se confirmou em dez meses; damos 20% porque há dinheiro novo do Banco Mundial e um indicador mensurável.",
+      "gatilho": "Empresas contratam e registam trabalhadores na Segurança Social em 2027",
+      "o_que_acontece": "Os cursos ligam-se a vagas em empresas e no Estado, o registo na Segurança Social sobe e o emprego formal passa dos 150 mil.",
+      "numeros": "Entre 150 mil e 180 mil empregos formais em 2027",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Jovens certificados e PMEs registadas",
+      "perde": "Quem fica no informal sem curso",
+      "se_acontecer": "Candidatar-se cedo aos cursos e manter documentos e prova de experiência prontos."
     },
     {
-      "nome": "Obrigações em vez de dinheiro",
+      "nome": "Formação sem vagas",
       "tipo": "fica_igual",
-      "probabilidade": 45,
-      "porque_probabilidade": "A resolução já prevê 20,7 mil milhões em obrigações, e a maior parte do plano cai depois de 2027.",
-      "gatilho": "Primeiras Obrigações do Tesouro entregues a fornecedores",
-      "o_que_acontece": "As empresas recebem títulos e precisam de os vender ou de esperar o vencimento para ter caixa.",
-      "numeros": "43% de cada factura em título, cerca de 430.000 MT por milhão",
-      "quando": "durante 2027",
-      "ganha": "Bancos que compram os títulos",
-      "perde": "PMEs sem caixa",
-      "se_acontecer": "Pedir ao banco quanto desconta o título antes de aceitar e cortar encomendas ao Estado."
+      "probabilidade": 55,
+      "porque_probabilidade": "O informal é 95% dos empregos e as metas anteriores falharam; o central pesa mais, mas não metade só por ser o do meio.",
+      "gatilho": "Cursos começam, mas o registo na Segurança Social fica abaixo de 37 500 por trimestre",
+      "o_que_acontece": "Os jovens fazem os cursos e voltam ao comércio de rua, à machamba ou ao biscate, com rendimento igual ou um pouco melhor.",
+      "numeros": "Entre 60 mil e 110 mil empregos formais em 2027",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Centros de formação",
+      "perde": "Jovens sem vaga ao fim do curso",
+      "se_acontecer": "Usar o curso para abrir um pequeno negócio, e não só para esperar emprego."
     },
     {
-      "nome": "Pagamentos adiados",
+      "nome": "Aperto fiscal trava vagas",
       "tipo": "piora",
-      "probabilidade": 35,
-      "porque_probabilidade": "O FMI saiu sem acordo e a Fitch mantém a nota CC; os atrasos de pagamento já persistem, segundo o Banco de Moçambique.",
-      "gatilho": "FMI sem acordo e primeiros pagamentos sem data até Março de 2027",
-      "o_que_acontece": "Sem financiamento externo, o Estado dá prioridade aos salários e à dívida externa e adia os fornecedores.",
-      "numeros": "Juros de espera acima de 465.000 MT por milhão de factura",
-      "quando": "a partir de Março de 2027",
-      "ganha": "Quem tem caixa própria",
-      "perde": "PMEs fornecedoras e trabalhadores",
-      "se_acontecer": "Vender ao Estado só a pronto e juntar facturas para exigir juros ou compensação."
+      "probabilidade": 25,
+      "porque_probabilidade": "Chuva, cólera, dívida do Estado e crédito acima de 15% são pressões reais, mas não houve corte anunciado nas contratações.",
+      "gatilho": "Atraso nos pagamentos do Estado às PMEs durante 2027",
+      "o_que_acontece": "As PMEs fornecedoras do Estado, sem receber, adiam contratações e despedem. A chuva destrói negócios no Centro e no Norte.",
+      "numeros": "Menos de 60 mil empregos formais em 2027",
+      "quando": "até Junho de 2027",
+      "ganha": "Quem emigra para trabalhar fora",
+      "perde": "PMEs e jovens do campo",
+      "se_acontecer": "Reduzir despesas fixas, guardar reserva de dois meses e procurar rendimento extra."
     }
   ],
   "sinais": [
     {
-      "o_que": "Primeiro pagamento directo aos 1.502 fornecedores",
-      "limiar": "Pelo menos um pagamento em dinheiro registado",
-      "quando": "até 30 de Junho de 2027",
+      "o_que": "Jovens inscritos nos cursos MozJobs",
+      "limiar": "Mais de 20 000 inscritos",
+      "quando": "Junho de 2027",
       "aponta_para": "melhora"
     },
     {
-      "o_que": "Acordo do FMI anunciado",
-      "limiar": "Acordo de nível técnico até Março de 2027",
-      "quando": "até 31 de Março de 2027",
-      "aponta_para": "melhora"
-    },
-    {
-      "o_que": "Obrigações a fornecedores sem data de dinheiro",
-      "limiar": "Mais de metade do pagamento em título",
-      "quando": "durante 2027",
+      "o_que": "Novos registados na Segurança Social por trimestre",
+      "limiar": "Abaixo de 37 500 por trimestre",
+      "quando": "cada fim de trimestre de 2027",
       "aponta_para": "fica_igual"
     },
     {
-      "o_que": "Prime rate do banco",
-      "limiar": "Sem descida abaixo de 15,5%",
-      "quando": "até Junho de 2027",
+      "o_que": "Atraso de pagamento do Estado às PMEs",
+      "limiar": "Primeiros pagamentos adiados para além de Junho",
+      "quando": "Junho de 2027",
       "aponta_para": "piora"
     }
   ],
   "afectados": [
     {
-      "grupo": "PMEs fornecedoras",
-      "saldo": -2,
-      "porque": "esperam anos e pagam crédito a mais de 15%"
+      "grupo": "Jovens à procura de emprego",
+      "saldo": 1,
+      "porque": "Formação nova, mas poucas vagas"
     },
     {
-      "grupo": "Trabalhadores das PMEs",
+      "grupo": "Classe baixa",
       "saldo": -1,
-      "porque": "menos caixa para salários e encomendas"
+      "porque": "Rendimento informal instável"
     },
     {
-      "grupo": "Famílias com negócio informal",
+      "grupo": "Classe média",
+      "saldo": 0,
+      "porque": "Filhos a entrar no mercado"
+    },
+    {
+      "grupo": "PMEs",
       "saldo": -1,
-      "porque": "vendem menos a clientes que dependem do Estado"
+      "porque": "Esperam pagamento do Estado"
     },
     {
       "grupo": "Governo",
       "saldo": 0,
-      "porque": "limpa dívida, mas gasta caixa em 2027"
-    },
-    {
-      "grupo": "Bancos",
-      "saldo": 1,
-      "porque": "ganham juros e podem comprar obrigações"
+      "porque": "Metas altas, pouca margem fiscal"
     }
   ],
   "direccao": [
     {
-      "publico": "PMEs fornecedoras",
-      "agora": "Confirmar que constam da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção.",
-      "se_piorar": "Vender ao Estado só a pronto ou com garantia."
+      "publico": "Jovens",
+      "agora": "Escolher cursos curtos com certificado reconhecido e guardar prova de qualquer trabalho feito.",
+      "se_piorar": "Abrir um pequeno negócio com o que aprendeu."
     },
     {
-      "publico": "PMEs com contratos novos",
-      "agora": "Incluir juros de mora e prazo máximo de pagamento no contrato.",
-      "se_piorar": "Pausar entregas a clientes públicos em atraso."
+      "publico": "PMEs",
+      "agora": "Registar os trabalhadores na Segurança Social e guardar contratos.",
+      "se_piorar": "Adiar contratações até receber do Estado."
     },
     {
-      "publico": "Famílias com negócio informal",
-      "agora": "Evitar vender a crédito a quem depende de pagamentos do Estado.",
-      "se_piorar": "Cobrar à vista e reduzir o stock."
+      "publico": "Famílias",
+      "agora": "Apoiar o primeiro emprego com referências e contactos, sem pagar por vagas.",
+      "se_piorar": "Manter uma reserva de dois meses."
     },
     {
-      "publico": "Trabalhadores das PMEs",
-      "agora": "Guardar recibos de vencimento e perguntar à empresa pelo calendário.",
-      "se_piorar": "Preparar poupança para pelo menos um mês."
+      "publico": "ONGs e parceiros",
+      "agora": "Ligar cada curso a vagas reais em empresas da região.",
+      "se_piorar": "Reforçar apoio ao pequeno negócio rural."
     }
   ],
-  "visao_contraria": "O plano é a primeira vez que o Estado fixa um calendário até 2031, e as obrigações dão um título que se pode vender. Para muitas empresas isso já é melhor do que não ter data.",
+  "visao_contraria": "O MozJobs vem com dinheiro do Banco Mundial e uma meta de 150 mil empregos formais medida na Segurança Social. Pode funcionar melhor do que programas anteriores, se as empresas contratarem.",
   "nao_sabemos": [
-    "Que parte de cada factura chega em dinheiro e que parte em obrigações.",
-    "As condições e os juros das Obrigações do Tesouro para fornecedores ainda não foram divulgados.",
-    "Os totais publicados variam entre 646 e 651,5 milhões de euros, conforme a fonte."
+    "Ainda não se sabe quantos dos 261 mil jovens terão emprego depois do curso.",
+    "Falta saber em que meses começam as primeiras turmas do MozJobs."
   ],
-  "sinal": "Primeiro pagamento directo aos 1.502 fornecedores da primeira fase, até Junho de 2027.",
+  "sinal": "Novos registados na Segurança Social por trimestre, com limiar de 37 500 em 2027.",
   "confianca": "media",
-  "base_confianca": "Resolução publicada e três jornais concordam nos números; condições das obrigações por publicar.",
+  "base_confianca": "Números de emprego em três fontes secundárias; páginas do Club of Mozambique e da AIM não abriram na leitura completa.",
   "textos": {
-    "whatsapp": "*DIRECÇÃO DO DIA, 28 DE DEZEMBRO*\n\n*O Estado paga os fornecedores até 2031. As PMEs aguentam a espera?*\n\nO Estado deve 81,4 mil milhões de meticais a fornecedores, segundo a ministra das Finanças. A Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores entre 2027 e 2031. Do plano, 27,5 mil milhões serão pagos directamente e 20,7 mil milhões serão convertidos em Obrigações do Tesouro. A primeira fase paga por inteiro a 1.502 fornecedores.\n\n*PORQUE IMPORTA*\nUma empresa que espera pelo Estado financia-se no banco. A prime rate está em 15,5% e o crédito à economia cresceu cerca de 2% em Outubro. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\n*A CONTA*\nUma PME com uma factura de 1 milhão de meticais em atraso, paga em cinco prestações anuais iguais e financiada a 15,5%, paga cerca de 465 mil meticais em juros. Se 43% vierem em obrigações, cerca de 430 mil meticais não chegam em dinheiro.\n\n*TRÊS CENÁRIOS*\nMelhora, 20%: o Estado paga em dinheiro os 1.502 fornecedores da primeira fase até Junho de 2027 e a caixa volta às PMEs.\nFica igual, 45%: o plano avança devagar e a maior parte chega em obrigações, que a empresa só converte em dinheiro com desconto ou espera.\nPiora, 35%: sem acordo do FMI até Março de 2027, o Estado adia pagamentos e as dívidas crescem.\n\nEm Novembro de 2025 o Governo já tinha prometido 1.500 milhões de meticais às PMEs fornecedoras, sem calendário. Agora há datas, mas a execução é que conta.\n\n*DIRECÇÃO*\nConfirmem que constam da lista, guardem facturas e confirmações de recepção, e não contem com o pagamento antes de Junho de 2027. Se o cenário mau se confirmar, vendam só a pronto ao Estado.\n\nPartilhem com quem fornece o Estado.",
-    "instagram": "O Estado deve 81,4 mil milhões de meticais a fornecedores e promete pagar até 2031. Uma factura de 1 milhão pode custar cerca de 465 mil meticais em juros a quem espera. Confirme que consta da lista e guarde as facturas. #Moçambique #PMEs",
-    "facebook": "O Estado vai pagar os fornecedores até 2031. As PMEs aguentam a espera?\n\nA Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores entre 2027 e 2031. Segundo a ministra das Finanças, o Estado deve 81,4 mil milhões de meticais. Parte será paga em dinheiro e parte em Obrigações do Tesouro.\n\nQuem fornece o Estado e espera pelo pagamento acaba muitas vezes a pedir crédito ao banco. A prime rate está em 15,5%. Uma factura de 1 milhão de meticais, paga em cinco prestações anuais iguais, custa cerca de 465 mil meticais em juros a quem a financia no banco.\n\nO que pode acontecer: o Estado paga em dinheiro a primeira fase até Junho de 2027 e as empresas respiram, o plano avança devagar e a maior parte chega em obrigações, ou o FMI continua sem acordo e os pagamentos são adiados.\n\nO que fazer já: confirmar que a empresa consta da lista, guardar facturas e confirmações de recepção, e planear a caixa sem contar com o pagamento antes de Junho de 2027.\n\n#Moçambique #PMEs",
-    "linkedin": "Dívida do Estado a fornecedores: o calendário chegou, o dinheiro ainda não\n\nA Resolução 98/2026, em vigor desde 26 de Novembro, prevê regularizar dívidas a 45.617 fornecedores do Estado entre 2027 e 2031. A ministra das Finanças apontou uma dívida total de 81,4 mil milhões de meticais. Do plano, 27,5 mil milhões serão pagos directamente e 20,7 mil milhões serão convertidos em Obrigações do Tesouro. A primeira fase paga por inteiro a 1.502 fornecedores.\n\nEm Novembro de 2025, o Governo tinha prometido 1.500 milhões de meticais às PMEs fornecedoras, sem calendário. Agora há datas, mas a execução é que conta.\n\nA conta é simples. Uma PME com uma factura de 1 milhão de meticais, paga em cinco prestações anuais iguais e financiada a 15,5% (a prime rate), paga cerca de 465 mil meticais em juros. Em obrigações, cerca de 430 mil meticais de cada milhão chegam em título e não em dinheiro.\n\nTrês cenários. Melhora, 20%: pagamento em dinheiro da primeira fase até Junho de 2027. Fica igual, 45%: a maior parte chega em obrigações. Piora, 35%: sem acordo do FMI até Março de 2027, os pagamentos são adiados. A probabilidade de melhora é baixa porque a promessa de 2025 não teve calendário e o crédito à economia cresceu só cerca de 2% em Outubro.\n\nA outra leitura: o plano é a primeira vez que o Estado fixa um calendário até 2031, e isso já permite às empresas planear.\n\nDirecção: confirmar que a empresa consta da lista, guardar facturas e confirmações de recepção, e planear a caixa sem contar com o pagamento antes de Junho de 2027. O sinal a seguir é o primeiro pagamento directo aos 1.502 fornecedores da primeira fase.\n\n#Moçambique #PMEs #Finanças"
+    "whatsapp": "*EMPREGO: 450 MIL JOVENS POR ANO E VAGAS QUE NÃO CHEGAM*\n\nTodos os anos entram cerca de 450 mil jovens no mercado de trabalho, segundo a FUNDEC. O Governo lançou a 30 de Novembro o programa MozJobs, com 238 milhões de dólares (150 do Banco Mundial e 88 do Estado), para formar 261 mil jovens até 2031. Feita a conta, são cerca de 52 mil por ano, 11,6% de quem chega.\n\n*O NÚMERO QUE PESA*\nO Governo aponta para o desemprego descer de 18,4% para 17% até 2029, e o juvenil de 33,4% para 22,1%. O FMI diz que cerca de 95% dos empregos são informais. Um curso ajuda, mas não cria a vaga.\n\n*TRÊS CAMINHOS ATÉ 2027*\n*Melhora, 20%:* o sector privado e o Estado contratam e o emprego formal passa dos 150 mil previstos para 2027. Ganham os jovens com curso certificado e as empresas que se registam na Segurança Social.\n\n*Fica igual, 55%:* os cursos avançam, mas quase todos os jovens acabam no comércio e na machamba. Em Setembro de 2025 a meta era a mesma, e em Julho de 2026 o Afrobarometer mostrou perto de dois terços dos jovens sem trabalho e à procura dele.\n\n*Piora, 25%:* o aperto nas contas públicas, a chuva e o crédito a mais de 15% travam contratações. Perdem as PMEs e os jovens do campo.\n\n*SINAIS*\nAté Junho de 2027, veja quantos jovens se inscrevem nos cursos MozJobs. A cada trimestre, os novos inscritos na Segurança Social: abaixo de 37 500 por trimestre, a meta de 150 mil falha.\n\n*DIRECÇÃO*\nJovens: escolham cursos curtos com certificado reconhecido e guardem prova de qualquer trabalho feito. PMEs: registem os trabalhadores. Famílias: não paguem a ninguém por vagas ou inscrições.\n\nPartilhem com um jovem que procura trabalho.",
+    "instagram": "Entram 450 mil jovens por ano no mercado de trabalho. O MozJobs forma 52 mil por ano até 2031. Formar não é o mesmo que empregar: 95% dos empregos são informais, diz o FMI. Escolha cursos certificados e nunca pague por vagas.",
+    "facebook": "Cerca de 450 mil jovens entram todos os anos no mercado de trabalho em Moçambique, segundo a FUNDEC. O que o país oferece à entrada é bem menos.\n\nA 30 de Novembro, o Presidente Daniel Chapo lançou o MozJobs, um programa de 238 milhões de dólares, 150 do Banco Mundial e 88 do Estado, para formar 261 mil jovens entre 2026 e 2031. Dividido por cinco anos, dá cerca de 52 mil por ano, ou 11,6% dos que chegam.\n\nO Governo quer baixar o desemprego de 18,4% para 17% até 2029, e o juvenil de 33,4% para 22,1%. O FMI lembra que cerca de 95% dos empregos são informais. Ou seja, formar não basta, é preciso que haja vagas.\n\nO que pode acontecer até 2027: com 55% de probabilidade, os cursos avançam mas a maioria continua no comércio informal. Com 25%, as contas públicas e a chuva travam as contratações. Com 20%, o emprego formal chega aos 150 mil previstos.\n\nA conta simples: se os 150 mil empregos formais de 2027 se cumprirem, cobrem um terço dos 450 mil que entram.\n\nDirecção: jovens, escolham cursos curtos com certificado e guardem prova do que já trabalharam. Nunca paguem por vagas. PMEs, registem os trabalhadores na Segurança Social.",
+    "linkedin": "Entram cerca de 450 mil jovens por ano no mercado de trabalho moçambicano, segundo a FUNDEC. O MozJobs, lançado a 30 de Novembro com 238 milhões de dólares (Banco Mundial 150, Estado 88), quer formar 261 mil até 2031. São cerca de 52 mil por ano, 11,6% das entradas.\n\nOs números do Governo para 2029: desemprego de 18,4% para 17%, juvenil de 33,4% para 22,1%. O FMI estima que cerca de 95% dos empregos são informais e que o país precisa de criar perto de 550 mil postos por ano até 2030 para absorver quem chega.\n\nCenários até Dezembro de 2027:\nMelhora, 20%. O emprego formal, medido na Segurança Social, chega aos 150 mil. Gatilho: empresas a contratar e a registar trabalhadores. Ganham jovens certificados e PMEs registadas.\nFica igual, 55%. Há cursos, mas o sector informal absorve a maioria. A base é recente: a meta de Setembro de 2025 e, em Julho de 2026, perto de dois terços dos jovens a dizerem-se sem trabalho e à procura dele (Afrobarometer).\nPiora, 25%. O aperto fiscal, os choques da chuva e o crédito caro travam as contratações.\n\nSinais: inscritos nos cursos até Junho de 2027 e novos registados na Segurança Social, com limiar de 37 500 por trimestre.\n\nDirecção: para PMEs, registar trabalhadores abre acesso a apoios e dá prova de actividade. Para quem forma jovens, ligar o curso a vagas concretas. Para a classe média, apoiar o primeiro emprego de familiares com contactos e referências.\n\nConclusão: sem vagas ligadas à formação, o MozJobs cobre apenas uma pequena parte de quem chega."
   },
   "fontes": [
     {
-      "fonte": "AICEP, Legis-PALOP: dívida a fornecedores",
-      "url": "https://www.portugalglobal.pt/pt/noticias/2026/dezembro/mocambique-preve-regularizar-dividas-a-fornecedores-ate-2031/",
-      "data": "2026-12-17"
+      "fonte": "Forbes Africa Lusófona, MozJobs",
+      "url": "https://forbesafricalusofona.com/?p=179895",
+      "data": "2026-12-02"
     },
     {
-      "fonte": "Observador, com Lusa: promessa de 1.500 milhões às PMEs",
-      "url": "https://observador.pt/2025/11/03/governo-mocambicano-quer-regularizar-20-milhoes-de-euros-de-dividas-do-estado-a-fornecedores/",
-      "data": "2025-11-03"
+      "fonte": "Observador/Lusa, metas de desemprego",
+      "url": "https://observador.pt/2025/09/12/mocambique-quer-desemprego-nos-17-ate-2029-apesar-dos-desafios-estruturais/",
+      "data": "2025-09-12"
     },
     {
-      "fonte": "Club of Mozambique: CTA e crédito",
-      "url": "https://clubofmozambique.com/news/mozambique-cta-says-macroeconomic-stability-has-yet-to-reach-businesses-calls-for-shift-from-resilience-to-growth/",
-      "data": "2026-12-16"
+      "fonte": "AIM, indicadores da FUNDEC",
+      "url": "https://aimnews.org/2026/07/23/indicadores-da-fundec-revelam-desafios-do-pais-na-criacao-de-empregos/",
+      "data": "2026-07-23"
+    },
+    {
+      "fonte": "Afrobarometer, emprego jovem",
+      "url": "https://www.afrobarometer.org/articles/os-jovens-mocambicanos-enfrentam-dificuldades-para-encontrar-emprego-afirmando-que-sao-prejudicados-pela-falta-de-formacao-e-de-experiencia-profissional/",
+      "data": "2026-07-02"
+    },
+    {
+      "fonte": "FMI, Growth Challenges and Policy Priorities in Mozambique",
+      "url": "https://www.imf.org/en/publications/selected-issues-papers/issues/2026/02/27/growth-challenges-and-policy-priorities-in-mozambique-574372",
+      "data": "2026-02-27"
     }
   ],
-  "data": "2026-12-28",
-  "dia_semana": "segunda",
+  "data": "2026-12-29",
+  "dia_semana": "terca",
   "semana": "2026-S53",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1798429911591
-  }
+  "falhas": []
 }

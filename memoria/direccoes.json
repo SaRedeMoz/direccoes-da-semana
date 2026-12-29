@@ -1467,5 +1467,29 @@
     "verificar_em": "2027-03-31",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D121",
+    "data": "2026-12-29",
+    "semana": "2026-S53",
+    "publico": "Jovens à procura de emprego",
+    "accao": "Inscrever-se em cursos curtos certificados e juntar prova de experiência, mesmo informal.",
+    "tema": "emprego_jovem",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-29",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D122",
+    "data": "2026-12-29",
+    "semana": "2026-S53",
+    "publico": "PMEs",
+    "accao": "Registar trabalhadores na Segurança Social para poder concorrer a apoios ligados ao emprego formal.",
+    "tema": "emprego_jovem",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-29",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

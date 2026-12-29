@@ -765,6 +765,12 @@
           "semana": "2026-S50",
           "resumo": "O Governo lançou o MozJobs, de 238 milhões de dólares, para formar 261 mil jovens até 2031. Segundo o Afrobarometer, quase dois terços dos jovens inquiridos dizem estar sem emprego e à procura de trabalho.",
           "direccao": "Registar-se no Portal Emprego e juntar formação curta com experiência comprovada."
+        },
+        {
+          "data": "2026-12-29",
+          "semana": "2026-S53",
+          "resumo": "O programa MozJobs, de 238 milhões de dólares, quer formar 261 mil jovens até 2031. Cerca de 450 mil jovens entram todos os anos no mercado de trabalho.",
+          "direccao": "Jovens devem procurar formação curta com certificado e registar-se nos centros de emprego."
         }
       ]
     },
@@ -1335,16 +1341,16 @@
     "confirmada": 1,
     "parcial": 17,
     "nao_confirmada": 1,
-    "pendente": 101
+    "pendente": 103
   },
   "ultimas_licoes": [
-    "- 2026-12-20 (2026-S51): A lista diária da allAfrica deu títulos de 14 a 18 de Dezembro, mas o Club of Mozambique continua a devolver erro 403 e uma contagem de 72 mortos em Namuno não se confirmou, só 25.",
     "- 2026-12-21 (2026-S52): O Club of Mozambique continua a devolver erro 403; a lista da allAfrica deu os títulos de 17 e 18 de Dezembro.",
     "- 2026-12-22 (2026-S52): As pesquisas por data de 21 e 22 de Dezembro devolveram pouco; os artigos da AIM via AllAfrica deram a base datada para a educação.",
     "- 2026-12-23 (2026-S52): O INE por cidade e o UNICEF deram base datada; as pesquisas por preços de milho e arroz nas capitais continuam sem resultado.",
     "- 2026-12-24 (2026-S52): Os agregadores de pesquisa datam mal as notícias: confirmar sempre a data na fonte original.",
     "- 2026-12-25 (2026-S52): Notícias com data de um ano antes aparecem em pesquisas sobre o mesmo tema e exigem confirmar o ano.",
     "- 2026-12-26 (2026-S52): Os valores diários do Brent divergem entre agregadores; confirmar em fonte de mercado antes de gravar como indicador.",
-    "- 2026-12-28 (2026-S53): As pesquisas por data de 26 a 28 de Dezembro devolveram poucos resultados e o Club of Mozambique continua a dar erro 403."
+    "- 2026-12-28 (2026-S53): As pesquisas por data de 26 a 28 de Dezembro devolveram poucos resultados e o Club of Mozambique continua a dar erro 403.",
+    "- 2026-12-29 (2026-S53): O Club of Mozambique devolve erro 403 na leitura integral e a AIM deu erro 500; os números de emprego assentam em resumos de pesquisa e na Forbes Africa Lusófona."
   ]
 }

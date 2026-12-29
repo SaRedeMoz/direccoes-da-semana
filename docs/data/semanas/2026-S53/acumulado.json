@@ -68,13 +68,12 @@
   ],
   "processados": [],
   "sugestoes_semana": [],
-  "versao": 1,
+  "versao": 2,
   "proximo_n": 6,
   "lacunas": [
     "Preço do Brent depois de 23 de Dezembro",
-    "Decisões da SADC, África do Sul, Malawi e Zimbabwe em Dezembro",
-    "Preços de alimentos por capital regional",
-    "Número de casos de cólera em Dezembro"
+    "Notícias de 28 e 29 de Dezembro sobre a época chuvosa e a cólera",
+    "Preços de alimentos por capital regional"
   ],
   "fontes_consultadas": [
     {
@@ -100,6 +99,24 @@
       "fonte": "AICEP / Portugal Global",
       "url": "https://www.portugalglobal.pt",
       "data": "2026-12-28"
+    },
+    {
+      "categoria": "analise_independente",
+      "fonte": "Afrobarometer",
+      "url": "https://www.afrobarometer.org",
+      "data": "2026-12-29"
+    },
+    {
+      "categoria": "regional",
+      "fonte": "SADC",
+      "url": "https://www.sadc.int",
+      "data": "2026-12-29"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Forbes Africa Lusófona",
+      "url": "https://forbesafricalusofona.com/?p=179895",
+      "data": "2026-12-29"
     }
   ],
   "analise": {
@@ -349,7 +366,7 @@
     ],
     "sinal": "Primeiros pagamentos directos aos 1.502 fornecedores da primeira fase do plano de dívida, até Junho de 2027.",
     "sintese": "A semana fecha com chuvas que já deixam 66 mortos e 35.707 afectados, e com um plano do Estado para pagar dívidas a 45.617 fornecedores entre 2027 e 2031. As empresas continuam a pagar mais de 15% ao banco enquanto esperam, e a CTA diz que a estabilidade macroeconómica ainda não lhes chegou. O FMI continua sem acordo e o Brent anda perto dos 90 dólares, o que limita o espaço do Estado para pagar depressa.",
-    "o_que_mudou_hoje": "Há balanço novo da chuva (66 mortos), as transferências às autarquias foram divulgadas a 26 de Dezembro e o plano de dívida a fornecedores já tem números por modalidade de pagamento.",
+    "o_que_mudou_hoje": "Sem decisões novas desde ontem. O programa MozJobs, lançado a 30 de Novembro, traz 238 milhões de dólares para formar 261 mil jovens até 2031, e o plano de pagamento aos fornecedores do Estado continua a ser o principal teste para as PMEs.",
     "canais": [
       {
         "choque": "Estado atrasa pagamentos",
@@ -514,7 +531,7 @@
         "imagem_termos": "Mozambique road traffic"
       }
     ],
-    "manchete": "Chuva mata 66, e o Estado promete pagar fornecedores até 2031",
+    "manchete": "Emprego jovem: 450 mil entram por ano, MozJobs forma 52 mil",
     "destaques_capa": [
       "Chuva já mata 66 pessoas",
       "Estado promete pagar fornecedores até 2031",
@@ -544,7 +561,8 @@
       "Transferências às autarquias: 106,3 milhões de euros e 43,9 milhões de 2025 (o artigo traz também 43,4 milhões)",
       "Crédito a crescer 2% em Outubro e posição da CTA, de uma só fonte",
       "Brent acima de 94 dólares a 22 de Dezembro, sem valor depois de 23",
-      "⚠️ Categorias de fontes não consultadas hoje: precos, internacional"
+      "Categorias de fontes não consultadas hoje: precos, internacional",
+      "⚠️ Categorias de fontes não consultadas hoje: oficiais, precos"
     ],
     "duvidas": [],
     "conformidade": [
@@ -616,13 +634,13 @@
     ]
   },
   "memoria_actualizada": {
-    "em": "2026-12-28",
+    "em": "2026-12-29",
     "indicadores": 0,
-    "temas": 4,
-    "direccoes": 3
+    "temas": 1,
+    "direccoes": 2
   },
   "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: precos, internacional"
+    "Categorias de fontes não consultadas hoje: oficiais, precos"
   ],
   "incluir_itens": []
 }
