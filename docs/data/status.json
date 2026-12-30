@@ -1,9 +1,9 @@
 {
   "estagios": {
     "fontes": {
-      "estado": "a trabalhar",
-      "msg": "A pesquisar preços, câmbio e notícias de 30 de Dezembro",
-      "em": "2026-12-30T04:00:11.707Z"
+      "estado": "pronto",
+      "msg": "Uma notícia nova: 13.º salário do Estado",
+      "em": "2026-12-30T04:01:40.595Z"
     },
     "analise": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-30T04:01:40.595Z",
+      "agente": "fontes",
+      "msg": "Uma notícia nova: 13.º salário do Estado"
+    },
     {
       "em": "2026-12-30T04:00:11.707Z",
       "agente": "fontes",
@@ -221,14 +226,9 @@
       "em": "2026-12-26T03:43:04.340Z",
       "agente": "analise",
       "msg": "Análise actualizada"
-    },
-    {
-      "em": "2026-12-26T03:42:48.334Z",
-      "agente": "analise",
-      "msg": "A melhorar a análise com o indulto e o Brent"
     }
   ],
-  "actualizado": "2026-12-30T04:00:11.707Z",
+  "actualizado": "2026-12-30T04:01:40.595Z",
   "semana": "2026-S53",
   "dia": "2026-12-30",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/15",
