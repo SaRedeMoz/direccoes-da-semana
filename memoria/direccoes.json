@@ -1491,5 +1491,29 @@
     "verificar_em": "2027-03-29",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D123",
+    "data": "2026-12-30",
+    "semana": "2026-S53",
+    "publico": "Funcionários do Estado",
+    "accao": "Contar com 40% de um mês extra e reservar o dinheiro para as despesas fixas de Janeiro",
+    "tema": "treze_salario",
+    "horizonte": "mes",
+    "verificar_em": "2027-01-31",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D124",
+    "data": "2026-12-30",
+    "semana": "2026-S53",
+    "publico": "Pequenos negócios",
+    "accao": "Preparar stock de Janeiro com cautela, porque o dinheiro do 13.º chega por fases",
+    "tema": "treze_salario",
+    "horizonte": "mes",
+    "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

@@ -1124,5 +1124,19 @@
         "direccao": "Municípios devem integrar a conta única e acompanhar as notificações por SMS."
       }
     ]
+  },
+  {
+    "id": "treze_salario",
+    "nome": "13.º salário do Estado",
+    "estado": "activo",
+    "inicio": "2026-12-30",
+    "historial": [
+      {
+        "data": "2026-12-30",
+        "semana": "2026-S53",
+        "resumo": "O Conselho de Ministros decidiu a 8 de Dezembro pagar 40% do 13.º salário aos funcionários do Estado em três fases, de Janeiro a Março de 2027. Os pensionistas recebem tudo em Janeiro.",
+        "direccao": "Contar só com 40% e pagar primeiro as despesas fixas de Janeiro."
+      }
+    ]
   }
 ]

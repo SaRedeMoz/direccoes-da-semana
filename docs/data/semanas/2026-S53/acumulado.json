@@ -64,16 +64,29 @@
       "confianca": "media",
       "n": 5,
       "recolhida": "2026-12-28"
+    },
+    {
+      "titulo": "13.º salário do Estado: 40%, em três prestações até Março",
+      "resumo": "O Conselho de Ministros decidiu a 8 de Dezembro pagar 40% de um mês extra aos funcionários do Estado, em três fases entre Janeiro e Março de 2027, por níveis da tabela salarial. Os pensionistas recebem tudo em Janeiro e o Ministério das Finanças fixou o custo em cerca de 7 mil milhões de meticais.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_economica",
+      "fonte": "Rio Times, com o Ministério das Finanças e o porta-voz do Governo",
+      "url": "https://www.riotimesonline.com/mozambique-13th-salary-three-phases/",
+      "data": "2026-12-09",
+      "confianca": "media",
+      "n": 6,
+      "recolhida": "2026-12-30"
     }
   ],
   "processados": [],
   "sugestoes_semana": [],
-  "versao": 2,
-  "proximo_n": 6,
+  "versao": 3,
+  "proximo_n": 7,
   "lacunas": [
-    "Preço do Brent depois de 23 de Dezembro",
-    "Notícias de 28 e 29 de Dezembro sobre a época chuvosa e a cólera",
-    "Preços de alimentos por capital regional"
+    "Preços de milho, arroz e óleo nas três capitais",
+    "Calendário detalhado do 13.º salário por categoria",
+    "Valores do Brent e do câmbio depois de 23 de Dezembro"
   ],
   "fontes_consultadas": [
     {
@@ -117,6 +130,24 @@
       "fonte": "Forbes Africa Lusófona",
       "url": "https://forbesafricalusofona.com/?p=179895",
       "data": "2026-12-29"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Rio Times",
+      "url": "https://www.riotimesonline.com/mozambique-13th-salary-three-phases/",
+      "data": "2026-12-30"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FEWS NET Moçambique",
+      "url": "https://fews.net/southern-africa/mozambique",
+      "data": "2026-12-30"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "Banco de Moçambique",
+      "url": "https://www.bancomoc.mz",
+      "data": "2026-12-30"
     }
   ],
   "analise": {
@@ -128,6 +159,7 @@
       "nacional": [
         "Chuvas: 66 mortos e 1.202 casas destruídas desde Outubro",
         "Plano de pagamento de dívidas a 45.617 fornecedores do Estado, de 2027 a 2031",
+        "13.º salário do Estado: 40%, de Janeiro a Março",
         "Transferências às autarquias chegam a 106,3 milhões de euros",
         "CTA diz que a estabilidade não chegou às empresas"
       ]
@@ -165,6 +197,10 @@
           },
           {
             "texto": "Prime rate a 15,5%, abaixo de Janeiro",
+            "origem": "interna"
+          },
+          {
+            "texto": "13.º salário injecta 7 mil milhões",
             "origem": "interna"
           }
         ],
@@ -302,9 +338,9 @@
       {
         "grupo": "Classe média",
         "saldo": -1,
-        "porque": "crédito caro e inflação",
+        "porque": "crédito caro, 13.º só a 40%",
         "efeito": "negativo",
-        "explicacao": "Com a prime rate a 15,5% e inflação de 6,4%, os empréstimos e as compras do dia a dia custam mais."
+        "explicacao": "Com a prime rate a 15,5% e inflação de 6,4%, os empréstimos custam mais, e os funcionários do Estado recebem só 40% do 13.º salário entre Janeiro e Março."
       },
       {
         "grupo": "Classe alta e investidores",
@@ -366,7 +402,7 @@
     ],
     "sinal": "Primeiros pagamentos directos aos 1.502 fornecedores da primeira fase do plano de dívida, até Junho de 2027.",
     "sintese": "A semana fecha com chuvas que já deixam 66 mortos e 35.707 afectados, e com um plano do Estado para pagar dívidas a 45.617 fornecedores entre 2027 e 2031. As empresas continuam a pagar mais de 15% ao banco enquanto esperam, e a CTA diz que a estabilidade macroeconómica ainda não lhes chegou. O FMI continua sem acordo e o Brent anda perto dos 90 dólares, o que limita o espaço do Estado para pagar depressa.",
-    "o_que_mudou_hoje": "Sem decisões novas desde ontem. O programa MozJobs, lançado a 30 de Novembro, traz 238 milhões de dólares para formar 261 mil jovens até 2031, e o plano de pagamento aos fornecedores do Estado continua a ser o principal teste para as PMEs.",
+    "o_que_mudou_hoje": "O Conselho de Ministros fixou o 13.º salário dos funcionários do Estado em 40% de um mês, pago em três fases entre Janeiro e Março de 2027, por níveis, e o pagamento integral aos pensionistas em Janeiro. O Estado reservou cerca de 7 mil milhões de meticais.",
     "canais": [
       {
         "choque": "Estado atrasa pagamentos",
@@ -490,7 +526,7 @@
       "grau": "media",
       "base": "balanço do INGD, resolução publicada, jornais económicos; a posição da CTA vem de uma só fonte"
     },
-    "continuidade": "O plano de pagamento a fornecedores deixa de ser promessa e passa a ter números e calendário até 2031, face à semana passada em que só se conhecia a dívida de 81,4 mil milhões. O balanço da chuva subiu para 66 mortos, e o FMI continua sem acordo."
+    "continuidade": "O plano de pagamento a fornecedores ganhou números e calendário até 2031, e o Estado fixou agora o 13.º salário em 40%, o mesmo peso de há um ano. O balanço da chuva subiu para 66 mortos e o FMI continua sem acordo."
   },
   "design": {
     "slides": [
@@ -513,6 +549,12 @@
         "imagem_termos": "Maputo city buildings"
       },
       {
+        "titulo": "13.º salário do Estado: só 40%",
+        "texto": "Os funcionários recebem em três fases, de Janeiro a Março. Os pensionistas recebem tudo em Janeiro.",
+        "tom": "neutro",
+        "imagem_termos": "Maputo city centre"
+      },
+      {
         "titulo": "106,3 milhões de euros para as autarquias",
         "texto": "Sessenta das 65 autarquias recebem pela conta única no Banco de Moçambique. Cinco ficam de fora.",
         "tom": "neutro",
@@ -523,21 +565,15 @@
         "texto": "O crédito cresceu cerca de 2% em Outubro e a prime rate está em 15,5%.",
         "tom": "alerta",
         "imagem_termos": "market stall Mozambique"
-      },
-      {
-        "titulo": "Plano Tsakane reforça a segurança nas festas",
-        "texto": "Patrulhas em estradas, mercados, terminais e praias até 15 de Janeiro.",
-        "tom": "neutro",
-        "imagem_termos": "Mozambique road traffic"
       }
     ],
-    "manchete": "Emprego jovem: 450 mil entram por ano, MozJobs forma 52 mil",
+    "manchete": "Chuva mata 66, Estado paga 40% do 13.º salário",
     "destaques_capa": [
       "Chuva já mata 66 pessoas",
-      "Estado promete pagar fornecedores até 2031",
-      "Autarquias recebem 106,3 milhões de euros"
+      "13.º salário do Estado só a 40%",
+      "Estado promete pagar fornecedores até 2031"
     ],
-    "legenda": "Chuva com 66 mortos desde Outubro, plano de pagamento de dívidas a 45.617 fornecedores do Estado e transferências de 106,3 milhões de euros às autarquias. O que muda para famílias e empresas, e a direcção a seguir.",
+    "legenda": "Chuva com 66 mortos desde Outubro, 13.º salário do Estado a 40% em três fases e plano de pagamento a 45.617 fornecedores. O que muda para famílias e empresas, e a direcção a seguir.",
     "hashtags": [
       "#Moçambique",
       "#DirecçõesDaSemana"
@@ -547,22 +583,23 @@
       2,
       3,
       4,
-      5
+      5,
+      6
     ]
   },
   "textos": {
-    "whatsapp": "*DIRECÇÕES DA SEMANA, 28 DE DEZEMBRO*\n\n*MUNDO*\nA Fitch mantém Moçambique em CC e espera o acordo com o FMI só no início de 2027. O petróleo Brent passou os 94 dólares a 22 de Dezembro e recuou no dia seguinte.\n\n*MOÇAMBIQUE*\nA época chuvosa já matou pelo menos 66 pessoas desde Outubro, 12 delas nos últimos cinco dias, segundo o INGD. Há 35.707 afectados e 1.202 casas destruídas. O Estado transferiu em 2026 cerca de 106,3 milhões de euros às 65 autarquias, e cinco ainda não usam a conta única no Banco de Moçambique. A Resolução 98/2026 prevê pagar dívidas a 45.617 fornecedores do Estado entre 2027 e 2031. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias das zonas inundadas, que somam casas destruídas e risco de cólera, e as PMEs que esperam pagamento do Estado enquanto o banco cobra mais de 15%. Ganham as organizações humanitárias, que têm mais procura de água, cloro e abrigo, e os municípios que já recebem pela conta única.\n\n*DIRECÇÃO*\nFamílias em zonas de chuva: deixem os documentos num saco e tratem a água de beber. PMEs fornecedoras do Estado: confirmem se constam da lista e guardem facturas. Classe média: evitem novo crédito a mais de 15% por agora.\n\n*PRÓXIMA SEMANA*\nSegue-se o balanço da chuva e o plano de segurança das festas, que vai até 15 de Janeiro.\n\nPartilhem esta edição com quem precisa de a ler.",
+    "whatsapp": "*DIRECÇÕES DA SEMANA, 28 DE DEZEMBRO*\n\n*MUNDO*\nA Fitch mantém Moçambique em CC e espera o acordo com o FMI só no início de 2027. O petróleo Brent passou os 94 dólares a 22 de Dezembro e recuou no dia seguinte.\n\n*MOÇAMBIQUE*\nA época chuvosa já matou pelo menos 66 pessoas desde Outubro, 12 delas nos últimos cinco dias, segundo o INGD. Há 35.707 afectados e 1.202 casas destruídas. O Estado transferiu em 2026 cerca de 106,3 milhões de euros às 65 autarquias, e cinco ainda não usam a conta única no Banco de Moçambique. A Resolução 98/2026 prevê pagar dívidas a 45.617 fornecedores do Estado entre 2027 e 2031. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias das zonas inundadas, que somam casas destruídas e risco de cólera, e as PMEs que esperam pagamento do Estado enquanto o banco cobra mais de 15%. Ganham as organizações humanitárias, que têm mais procura de água, cloro e abrigo, e os municípios que já recebem pela conta única.\n\n*DIRECÇÃO*\nFamílias em zonas de chuva: deixem os documentos num saco e tratem a água de beber. PMEs fornecedoras do Estado: confirmem se constam da lista e guardem facturas. Classe média: evitem novo crédito a mais de 15% por agora.\n\n*PRÓXIMA SEMANA*\nOs funcionários do Estado começam a receber o 13.º salário, a 40% de um mês, por volta de 16 de Janeiro.\n\nSegue-se o balanço da chuva e o plano de segurança das festas, que vai até 15 de Janeiro.\n\nPartilhem esta edição com quem precisa de a ler.",
     "linkedin": "Chuva, dívida e crédito: o que a semana deixa para 2027\n\nA época chuvosa já matou pelo menos 66 pessoas em Moçambique desde Outubro, segundo o INGD, e afectou 35.707 pessoas em 7.486 famílias. Há 1.202 casas destruídas e 54 escolas atingidas. A época vai até Abril.\n\nNo plano económico, a Resolução 98/2026 define como o Estado vai pagar dívidas a 45.617 fornecedores, entre 2027 e 2031. Segundo a ministra das Finanças, o Estado deve 81,4 mil milhões de meticais. Dessa dívida, 27,5 mil milhões serão pagos directamente e 20,7 mil milhões serão convertidos em Obrigações do Tesouro.\n\nPara uma PME, a diferença entre dinheiro e obrigação é grande. A prime rate está em 15,5% e o crédito à economia cresceu cerca de 2% em Outubro. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas. Uma factura de um milhão de meticais, paga em cinco prestações anuais, custa cerca de 465 mil meticais em juros a quem a financia no banco a 15,5%.\n\nO Estado também transferiu cerca de 106,3 milhões de euros às 65 autarquias em 2026. Sessenta recebem pela conta única no Banco de Moçambique e cinco continuam fora.\n\nDirecção: as PMEs fornecedoras do Estado devem confirmar que constam da lista, guardar facturas e confirmações de recepção, e planear caixa sem contar com o pagamento antes de Junho de 2027. O sinal a acompanhar é o primeiro pagamento directo aos 1.502 fornecedores da primeira fase.\n\n#Moçambique #PMEs #DirecçõesDaSemana",
     "instagram": "Chuva com 66 mortos desde Outubro, plano para pagar 45.617 fornecedores do Estado até 2031 e 106,3 milhões de euros para as autarquias. O que muda para a sua família e para o seu negócio, e a direcção a seguir. #Moçambique #DirecçõesDaSemana",
     "facebook": "A semana fecha com chuva forte e com um plano do Estado para pagar dívidas.\n\nO INGD conta pelo menos 66 mortos desde Outubro, 12 deles nos últimos cinco dias. Há 35.707 pessoas afectadas e 1.202 casas destruídas. A época chuvosa vai até Abril, por isso a água de beber deve ser tratada e os documentos guardados num saco, prontos para sair de casa.\n\nPara as empresas, a Resolução 98/2026 define que o Estado vai pagar dívidas a 45.617 fornecedores entre 2027 e 2031. Parte será em dinheiro e parte em Obrigações do Tesouro. Entretanto, o crédito no banco custa mais de 15% e a CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\nO Estado transferiu também cerca de 106,3 milhões de euros às 65 autarquias. Cinco ainda não usam a conta única no Banco de Moçambique.\n\nDirecção principal: quem fornece o Estado deve confirmar que consta da lista e guardar todas as facturas. #Moçambique #DirecçõesDaSemana",
-    "analise_completa": "# Direcções da Semana, 28 de Dezembro de 2026\n\n## Resumo da semana\nA época chuvosa já matou pelo menos 66 pessoas em Moçambique desde Outubro, segundo o balanço do INGD de 25 de Dezembro. Ao mesmo tempo, o Estado definiu como vai pagar dívidas a 45.617 fornecedores, entre 2027 e 2031, e transferiu cerca de 106,3 milhões de euros às autarquias. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\n## O que mudou face às semanas anteriores\nO plano de pagamento a fornecedores ganhou números: 27,5 mil milhões de meticais em pagamento directo e 20,7 mil milhões em Obrigações do Tesouro, de um total de 81,4 mil milhões em dívida. O balanço da chuva subiu para 66 mortos. O FMI continua sem acordo.\n\n## Mundo\nA Fitch mantém Moçambique em CC e espera o acordo com o FMI no início de 2027. A missão do Fundo saiu de Maputo a 15 de Dezembro sem acordo e sem data para voltar. O Brent passou os 94 dólares a 22 de Dezembro e recuou no dia seguinte.\n\n## Moçambique\nA chuva destruiu 1.202 casas e atingiu 54 escolas. O Ministério das Finanças diz que 60 das 65 autarquias recebem pela conta única no Banco de Moçambique e que os gestores vão receber notificação por SMS e correio electrónico a cada transferência. O Governo apresentou o plano Tsakane, com patrulhas em estradas, mercados, terminais e praias até 15 de Janeiro.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Conta única reforça transparência autárquica (int.) | Cinco autarquias fora do sistema (int.); Julgamento de Mondlane a 25 Fevereiro (int.) |\n| Económica | Plano de pagar fornecedores até 2031 (int.); Prime rate a 15,5%, abaixo de Janeiro (int.) | Crédito cresce só 2% (int.); FMI sem acordo, Fitch em CC (ext.); Petróleo perto de 90 dólares (ext.) |\n| Social | Plano Tsakane reforça segurança nas festas (int.) | 66 mortos e 35 mil afectados pela chuva (ext.); Cólera em Monapo e deslocados no Norte (int.) |\n| Tecnológica | Alertas por SMS nas transferências autárquicas (int.); Plataforma de divisas do Banco de Moçambique (int.) | Poder de suspender a internet (int.) |\n| Ambiental | Linha de 40 milhões para insumos (int.) | Chuva destrói casas, escolas e machambas (ext.); El Niño e cortes de ajuda alimentar (ext.) |\n| Legal | Resolução 98/2026 define calendário de pagamento (int.); Preferência a PMEs em obras públicas (int.) | Regulamento de conteúdo local por publicar (int.); Obrigações em vez de dinheiro (int.) |\n\n## Como chega ao seu bolso\nQuando o Estado paga tarde, o fornecedor fica sem caixa, pede crédito a 15% ou mais e corta encomendas. Quando a chuva destrói casas, a água suja leva a mais cólera e as famílias gastam em saúde. Sem acordo do FMI, o metical fica sob pressão e os importados encarecem.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | O Estado paga em dinheiro a primeira fase e as PMEs voltam a ter caixa | Pagamentos aos 1.502 fornecedores até Junho de 2027 |\n| Fica igual | 45% | O plano avança devagar e a maior parte chega em obrigações | Leilões de obrigações sem data de pagamento em dinheiro |\n| Piora | 35% | Sem acordo do FMI, o Estado adia pagamentos e os atrasados crescem | FMI sem acordo até Março de 2027 |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Atrasos de pagamento do Estado | Alta | Alto |\n| Mais chuva e cólera no Sul | Alta | Alto |\n| FMI sem acordo no início de 2027 | Média | Alto |\n| Petróleo acima de 100 dólares | Baixa | Médio |\n| Tensão no Norte com deslocados | Média | Médio |\n\n## Horizonte\nImediato: chuva e cólera em Dezembro e Janeiro. Em 3 meses: até Março de 2027 vê-se se há acordo com o FMI. Em 1 ano: os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão.\n\n## Quem está mais exposto\nA classe baixa e os trabalhadores informais e agricultores têm exposição alta e pouca margem. As PMEs dependem do pagamento do Estado e pagam mais de 15% ao banco.\n\n## Quem ganha, quem perde\nGoverno (-1): dívida alta e FMI sem acordo. Classe baixa (-2): chuva, cólera e preços altos. Classe média (-1): crédito caro e inflação de 6,4%. Classe alta e investidores (0): obrigações do Tesouro, mas risco soberano alto. ONGs e parceiros (+1): mais procura de ajuda de emergência. Macroeconomia (-1): crescimento de 1,6% previsto para 2027 e crédito fraco. PMEs (-1): o Estado paga tarde e o crédito é caro. Ramos de negócio (-1): perdem construção e fornecedores do Estado, e a agricultura em zonas inundadas; ganham reconstrução, material de saúde, água e telecomunicações.\n\n## Direcção\nFamílias em zonas de chuva: deixar os documentos num saco, saber o ponto de abrigo e tratar a água de beber. PMEs fornecedoras do Estado: confirmar que constam da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção. Classe média: evitar novo crédito a mais de 15% enquanto o Banco de Moçambique não baixar a taxa. Municípios: integrar a conta única e acompanhar as notificações por SMS. ONGs e parceiros: concentrar água, cloro e abrigo nas zonas já atingidas.\n\n## Direcções anteriores: o que se confirmou\nNenhuma direcção anterior ficou confirmada esta semana.\n\n## Sinal a acompanhar\nPrimeiros pagamentos directos aos 1.502 fornecedores da primeira fase do plano de dívida, até Junho de 2027.\n\n## Grau de confiança\nMédia. Há balanço oficial do INGD e uma resolução publicada, mas a posição da CTA vem de uma só fonte.\n\n## Fontes\nImprensa nacional: [Observador, com Lusa e INGD](https://observador.pt/2026/12/25/epoca-das-chuvas-em-mocambique-mata-66-pessoas-e-destroi-mais-de-1-200-casas/).\nImprensa económica: [Diário Económico, autarquias](https://www.diarioeconomico.co.mz/2026/12/26/desenvolvimento-2/governo-transfere-1063-milhoes-de-euros-para-assegurar-funcionamento-das-65-autarquias-do-pais/); [Diário Económico, plano Tsakane](https://www.diarioeconomico.co.mz/2026/12/23/desenvolvimento-2/quadra-festiva-governo-lanca-plano-para-reforcar-seguranca-e-prevenir-acidentes/); [AICEP, dívida a fornecedores](https://www.portugalglobal.pt/pt/noticias/2026/dezembro/mocambique-preve-regularizar-dividas-a-fornecedores-ate-2031/); [Club of Mozambique, CTA](https://clubofmozambique.com/news/mozambique-cta-says-macroeconomic-stability-has-yet-to-reach-businesses-calls-for-shift-from-resilience-to-growth/).",
+    "analise_completa": "# Direcções da Semana, 28 de Dezembro de 2026\n\n## Resumo da semana\nA época chuvosa já matou pelo menos 66 pessoas em Moçambique desde Outubro, segundo o balanço do INGD de 25 de Dezembro. Ao mesmo tempo, o Estado definiu como vai pagar dívidas a 45.617 fornecedores, entre 2027 e 2031, e transferiu cerca de 106,3 milhões de euros às autarquias. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\n## O que mudou face às semanas anteriores\nO plano de pagamento a fornecedores ganhou números: 27,5 mil milhões de meticais em pagamento directo e 20,7 mil milhões em Obrigações do Tesouro, de um total de 81,4 mil milhões em dívida. O balanço da chuva subiu para 66 mortos. O FMI continua sem acordo. O Conselho de Ministros fixou ainda o 13.º salário dos funcionários do Estado em 40% de um mês, pago em três fases entre Janeiro e Março de 2027, e o Ministério das Finanças reservou cerca de 7 mil milhões de meticais.\n\n## Mundo\nA Fitch mantém Moçambique em CC e espera o acordo com o FMI no início de 2027. A missão do Fundo saiu de Maputo a 15 de Dezembro sem acordo e sem data para voltar. O Brent passou os 94 dólares a 22 de Dezembro e recuou no dia seguinte.\n\n## Moçambique\nA chuva destruiu 1.202 casas e atingiu 54 escolas. O Ministério das Finanças diz que 60 das 65 autarquias recebem pela conta única no Banco de Moçambique e que os gestores vão receber notificação por SMS e correio electrónico a cada transferência. O Governo apresentou o plano Tsakane, com patrulhas em estradas, mercados, terminais e praias até 15 de Janeiro.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Conta única reforça transparência autárquica (int.) | Cinco autarquias fora do sistema (int.); Julgamento de Mondlane a 25 Fevereiro (int.) |\n| Económica | Plano de pagar fornecedores até 2031 (int.); Prime rate a 15,5%, abaixo de Janeiro (int.) | Crédito cresce só 2% (int.); FMI sem acordo, Fitch em CC (ext.); Petróleo perto de 90 dólares (ext.) |\n| Social | Plano Tsakane reforça segurança nas festas (int.) | 66 mortos e 35 mil afectados pela chuva (ext.); Cólera em Monapo e deslocados no Norte (int.) |\n| Tecnológica | Alertas por SMS nas transferências autárquicas (int.); Plataforma de divisas do Banco de Moçambique (int.) | Poder de suspender a internet (int.) |\n| Ambiental | Linha de 40 milhões para insumos (int.) | Chuva destrói casas, escolas e machambas (ext.); El Niño e cortes de ajuda alimentar (ext.) |\n| Legal | Resolução 98/2026 define calendário de pagamento (int.); Preferência a PMEs em obras públicas (int.) | Regulamento de conteúdo local por publicar (int.); Obrigações em vez de dinheiro (int.) |\n\n## Como chega ao seu bolso\nQuando o Estado paga tarde, o fornecedor fica sem caixa, pede crédito a 15% ou mais e corta encomendas. Quando a chuva destrói casas, a água suja leva a mais cólera e as famílias gastam em saúde. Sem acordo do FMI, o metical fica sob pressão e os importados encarecem.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | O Estado paga em dinheiro a primeira fase e as PMEs voltam a ter caixa | Pagamentos aos 1.502 fornecedores até Junho de 2027 |\n| Fica igual | 45% | O plano avança devagar e a maior parte chega em obrigações | Leilões de obrigações sem data de pagamento em dinheiro |\n| Piora | 35% | Sem acordo do FMI, o Estado adia pagamentos e os atrasados crescem | FMI sem acordo até Março de 2027 |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Atrasos de pagamento do Estado | Alta | Alto |\n| Mais chuva e cólera no Sul | Alta | Alto |\n| FMI sem acordo no início de 2027 | Média | Alto |\n| Petróleo acima de 100 dólares | Baixa | Médio |\n| Tensão no Norte com deslocados | Média | Médio |\n\n## Horizonte\nImediato: chuva e cólera em Dezembro e Janeiro. Em 3 meses: até Março de 2027 vê-se se há acordo com o FMI. Em 1 ano: os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão.\n\n## Quem está mais exposto\nA classe baixa e os trabalhadores informais e agricultores têm exposição alta e pouca margem. As PMEs dependem do pagamento do Estado e pagam mais de 15% ao banco.\n\n## Quem ganha, quem perde\nGoverno (-1): dívida alta e FMI sem acordo. Classe baixa (-2): chuva, cólera e preços altos. Classe média (-1): crédito caro e inflação de 6,4%. Classe alta e investidores (0): obrigações do Tesouro, mas risco soberano alto. ONGs e parceiros (+1): mais procura de ajuda de emergência. Macroeconomia (-1): crescimento de 1,6% previsto para 2027 e crédito fraco. PMEs (-1): o Estado paga tarde e o crédito é caro. Ramos de negócio (-1): perdem construção e fornecedores do Estado, e a agricultura em zonas inundadas; ganham reconstrução, material de saúde, água e telecomunicações.\n\n## Direcção\nFamílias em zonas de chuva: deixar os documentos num saco, saber o ponto de abrigo e tratar a água de beber. PMEs fornecedoras do Estado: confirmar que constam da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção. Classe média: evitar novo crédito a mais de 15% enquanto o Banco de Moçambique não baixar a taxa. Municípios: integrar a conta única e acompanhar as notificações por SMS. ONGs e parceiros: concentrar água, cloro e abrigo nas zonas já atingidas.\n\n## Direcções anteriores: o que se confirmou\nNenhuma direcção anterior ficou confirmada esta semana.\n\n## Sinal a acompanhar\nPrimeiros pagamentos directos aos 1.502 fornecedores da primeira fase do plano de dívida, até Junho de 2027.\n\n## Grau de confiança\nMédia. Há balanço oficial do INGD e uma resolução publicada, mas a posição da CTA vem de uma só fonte.\n\n## Fontes\nImprensa nacional: [Observador, com Lusa e INGD](https://observador.pt/2026/12/25/epoca-das-chuvas-em-mocambique-mata-66-pessoas-e-destroi-mais-de-1-200-casas/).\nImprensa económica: [Diário Económico, autarquias](https://www.diarioeconomico.co.mz/2026/12/26/desenvolvimento-2/governo-transfere-1063-milhoes-de-euros-para-assegurar-funcionamento-das-65-autarquias-do-pais/); [Diário Económico, plano Tsakane](https://www.diarioeconomico.co.mz/2026/12/23/desenvolvimento-2/quadra-festiva-governo-lanca-plano-para-reforcar-seguranca-e-prevenir-acidentes/); [AICEP, dívida a fornecedores](https://www.portugalglobal.pt/pt/noticias/2026/dezembro/mocambique-preve-regularizar-dividas-a-fornecedores-ate-2031/); [Club of Mozambique, CTA](https://clubofmozambique.com/news/mozambique-cta-says-macroeconomic-stability-has-yet-to-reach-businesses-calls-for-shift-from-resilience-to-growth/).",
     "verificar": [
       "Resolução 98/2026: 45.617 fornecedores e valores de 27,5 e 20,7 mil milhões de meticais",
-      "Transferências às autarquias: 106,3 milhões de euros e 43,9 milhões de 2025 (o artigo traz também 43,4 milhões)",
+      "Transferências às autarquias: 106,3 milhões de euros e 43,9 milhões de 2025",
       "Crédito a crescer 2% em Outubro e posição da CTA, de uma só fonte",
       "Brent acima de 94 dólares a 22 de Dezembro, sem valor depois de 23",
-      "Categorias de fontes não consultadas hoje: precos, internacional",
-      "⚠️ Categorias de fontes não consultadas hoje: oficiais, precos"
+      "13.º salário: 40%, três fases e 7 mil milhões de meticais, de uma só fonte (Rio Times, 9 de Dezembro)",
+      "⚠️ Categorias de fontes não consultadas hoje: imprensa_nacional, humanitario"
     ],
     "duvidas": [],
     "conformidade": [
@@ -634,13 +671,13 @@
     ]
   },
   "memoria_actualizada": {
-    "em": "2026-12-29",
+    "em": "2026-12-30",
     "indicadores": 0,
     "temas": 1,
     "direccoes": 2
   },
   "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: oficiais, precos"
+    "Categorias de fontes não consultadas hoje: imprensa_nacional, humanitario"
   ],
   "incluir_itens": []
 }

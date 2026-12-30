@@ -1150,6 +1150,19 @@
           "direccao": "Municípios devem integrar a conta única e acompanhar as notificações por SMS."
         }
       ]
+    },
+    {
+      "id": "treze_salario",
+      "nome": "13.º salário do Estado",
+      "desde": "2026-12-30",
+      "ultimos": [
+        {
+          "data": "2026-12-30",
+          "semana": "2026-S53",
+          "resumo": "O Conselho de Ministros decidiu a 8 de Dezembro pagar 40% do 13.º salário aos funcionários do Estado em três fases, de Janeiro a Março de 2027. Os pensionistas recebem tudo em Janeiro.",
+          "direccao": "Contar só com 40% e pagar primeiro as despesas fixas de Janeiro."
+        }
+      ]
     }
   ],
   "direccoes_a_verificar": [
@@ -1341,16 +1354,16 @@
     "confirmada": 1,
     "parcial": 17,
     "nao_confirmada": 1,
-    "pendente": 103
+    "pendente": 105
   },
   "ultimas_licoes": [
-    "- 2026-12-21 (2026-S52): O Club of Mozambique continua a devolver erro 403; a lista da allAfrica deu os títulos de 17 e 18 de Dezembro.",
     "- 2026-12-22 (2026-S52): As pesquisas por data de 21 e 22 de Dezembro devolveram pouco; os artigos da AIM via AllAfrica deram a base datada para a educação.",
     "- 2026-12-23 (2026-S52): O INE por cidade e o UNICEF deram base datada; as pesquisas por preços de milho e arroz nas capitais continuam sem resultado.",
     "- 2026-12-24 (2026-S52): Os agregadores de pesquisa datam mal as notícias: confirmar sempre a data na fonte original.",
     "- 2026-12-25 (2026-S52): Notícias com data de um ano antes aparecem em pesquisas sobre o mesmo tema e exigem confirmar o ano.",
     "- 2026-12-26 (2026-S52): Os valores diários do Brent divergem entre agregadores; confirmar em fonte de mercado antes de gravar como indicador.",
     "- 2026-12-28 (2026-S53): As pesquisas por data de 26 a 28 de Dezembro devolveram poucos resultados e o Club of Mozambique continua a dar erro 403.",
-    "- 2026-12-29 (2026-S53): O Club of Mozambique devolve erro 403 na leitura integral e a AIM deu erro 500; os números de emprego assentam em resumos de pesquisa e na Forbes Africa Lusófona."
+    "- 2026-12-29 (2026-S53): O Club of Mozambique devolve erro 403 na leitura integral e a AIM deu erro 500; os números de emprego assentam em resumos de pesquisa e na Forbes Africa Lusófona.",
+    "- 2026-12-30 (2026-S53): As pesquisas por preços de milho e arroz nas capitais continuam sem resultado e o 13.º salário de 2027 só tem uma fonte datada."
   ]
 }

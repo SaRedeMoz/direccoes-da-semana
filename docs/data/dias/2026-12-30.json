@@ -1,0 +1,270 @@
+{
+  "tipo": "bolso",
+  "titulo": "O Seu Bolso",
+  "manchete": "Funcionários do Estado recebem 40% do 13.º salário, de Janeiro a Março",
+  "resumo": "O Conselho de Ministros fixou o 13.º salário do Estado em 40% de um mês, pago em três fases entre Janeiro e Março de 2027, e os pensionistas recebem tudo em Janeiro. Com a inflação em 6,4% e o crédito a mais de 15%, as famílias dos funcionários têm de planear Janeiro com menos dinheiro do que em anos de pagamento maior.",
+  "indicadores": [
+    "inflacao",
+    "mimo",
+    "prime_rate"
+  ],
+  "comparar": [
+    "inflacao",
+    "chapa"
+  ],
+  "regioes": [
+    {
+      "regiao": "maputo",
+      "destaque": "A inflação de Novembro foi de 4,70%, a mais baixa das três capitais, e o chapa mantém-se a 15 meticais.",
+      "direccao": "Separe o dinheiro das matrículas e do transporte de Janeiro antes de gastar o 13.º."
+    },
+    {
+      "regiao": "beira",
+      "destaque": "A inflação anual foi de 6,23% em Novembro, com subida mensal de 0,25%.",
+      "direccao": "Funcionários dos níveis 1 a 6 recebem em Janeiro: compre básicos aos poucos e compare dois mercados."
+    },
+    {
+      "regiao": "nampula",
+      "destaque": "A inflação de 6,61% é a mais alta das três capitais e o chapa foi fixado em 20 meticais em Maio.",
+      "direccao": "Conte com o 13.º a 40% e reserve já o dinheiro do transporte, que pesa mais no Norte."
+    }
+  ],
+  "o_que_mudou": [
+    {
+      "titulo": "13.º salário do Estado a 40%",
+      "explicacao": "O Conselho de Ministros decidiu a 8 de Dezembro: três fases, de Janeiro a Março, e 7 mil milhões de meticais reservados.",
+      "canal": "Menos dinheiro extra nas famílias dos funcionários, menos compras em Janeiro"
+    },
+    {
+      "titulo": "Pensionistas recebem tudo em Janeiro",
+      "explicacao": "Os pensionistas recebem 100% numa só prestação, por volta de 16 de Janeiro, segundo o porta-voz do Governo.",
+      "canal": "Dinheiro chega mais cedo a quem vive de pensão"
+    },
+    {
+      "titulo": "Crédito continua caro",
+      "explicacao": "A prime rate está em 15,5% e a taxa MIMO em 9,25%, o que pesa em quem pede empréstimo à espera do 13.º.",
+      "canal": "Juros altos comem o dinheiro extra"
+    }
+  ],
+  "direccoes": [
+    {
+      "area": "Compras",
+      "classe": "ambas",
+      "accao": "Faça a lista de Janeiro com as despesas fixas primeiro e deixe as extras para quando o dinheiro entrar."
+    },
+    {
+      "area": "Escola e saúde",
+      "classe": "ambas",
+      "accao": "Separe já o dinheiro das matrículas e do material escolar, antes de gastar nas festas."
+    },
+    {
+      "area": "Crédito",
+      "classe": "media",
+      "accao": "Não peça empréstimo a contar com o 13.º antes de o pagamento ser confirmado para o seu nível."
+    },
+    {
+      "area": "Transporte",
+      "classe": "ambas",
+      "accao": "Reserve o chapa do mês: 15 meticais por viagem em Maputo são 660 meticais com duas viagens por dia."
+    },
+    {
+      "area": "Negócio informal",
+      "classe": "baixa",
+      "accao": "Compre stock aos poucos em Janeiro, porque o dinheiro dos funcionários chega por fases."
+    }
+  ],
+  "revisao": [],
+  "textos": {
+    "whatsapp": "*O SEU BOLSO*\n\n*13.º salário do Estado: 40% em três fases, de Janeiro a Março*\n\nO Conselho de Ministros decidiu a 8 de Dezembro pagar aos funcionários do Estado 40% de um mês extra de salário, em três prestações entre Janeiro e Março de 2027. O porta-voz do Governo, Salim Valá, disse que o primeiro pagamento sai por volta de 16 de Janeiro. Os pensionistas recebem tudo de uma vez em Janeiro. O Ministério das Finanças fixou o custo em cerca de 7 mil milhões de meticais.\n\nOs níveis mais baixos da tabela salarial recebem primeiro: os níveis 1 a 6 em Janeiro, os níveis 7 a 12 em Fevereiro e os níveis 13 a 21 em Março. Os detalhes por categoria ainda não foram divulgados.\n\n*A CONTA*\nUm funcionário que ganha 10 000 meticais por mês recebe 4 000 de 13.º salário, e não 10 000. Se pagar 15 meticais por viagem de chapa, duas viagens por dia em 22 dias, gasta 660 meticais só em transporte em Janeiro. É um exemplo com estes pressupostos, não um salário real.\n\n*O QUE MUDOU NOS PREÇOS*\nA inflação anual de Novembro foi de 6,4%, segundo o INE: 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula. A taxa MIMO mantém-se em 9,25% e a prime rate está em 15,5%, por isso o crédito continua caro.\n\n*DIRECÇÃO*\nCompras: faça a lista de Janeiro com as despesas fixas primeiro e deixe as extras para quando o dinheiro entrar.\nEscola e saúde: separe já o dinheiro das matrículas, antes de gastar nas festas.\nCrédito: não peça empréstimo a contar com o 13.º antes de o pagamento ser confirmado para o seu nível.\nNegócio informal: compre stock aos poucos em Janeiro, porque o dinheiro dos funcionários chega por fases.\n\nPartilhem com quem trabalha no Estado ou vive de quem trabalha.",
+    "instagram": "O 13.º salário do Estado fica em 40% de um mês, pago em três fases, de Janeiro a Março de 2027. Quem ganha 10 000 meticais recebe 4 000. Os pensionistas recebem tudo em Janeiro. Faça já a lista de Janeiro: despesas fixas, escola e transporte primeiro. #OSeuBolso #Moçambique",
+    "facebook": "O Governo decidiu a 8 de Dezembro que os funcionários do Estado recebem 40% de um mês extra de salário, o 13.º, em três fases entre Janeiro e Março de 2027. O primeiro pagamento sai por volta de 16 de Janeiro, segundo o porta-voz do Governo, Salim Valá. Os pensionistas recebem tudo em Janeiro.\n\nAs fases seguem a tabela salarial: níveis 1 a 6 em Janeiro, 7 a 12 em Fevereiro e 13 a 21 em Março. O Ministério das Finanças reservou cerca de 7 mil milhões de meticais. Os detalhes por categoria ainda não foram divulgados.\n\nNa prática, quem ganha 10 000 meticais por mês recebe 4 000. Com o chapa a 15 meticais por viagem em Maputo, duas viagens por dia durante 22 dias custam 660 meticais por mês. É um exemplo com estes pressupostos.\n\nO que fazer: pague primeiro as despesas fixas de Janeiro, separe o dinheiro das matrículas e não peça empréstimo a contar com o 13.º antes de o seu pagamento estar confirmado. Com a inflação em 6,4% e a prime rate em 15,5%, o crédito pesa muito. #OSeuBolso #Moçambique",
+    "linkedin": "O Estado vai pagar 40% do 13.º salário aos seus funcionários, em três fases, de Janeiro a Março de 2027. A decisão do Conselho de Ministros é de 8 de Dezembro e o Ministério das Finanças reservou cerca de 7 mil milhões de meticais no orçamento de 2027. Os pensionistas recebem a totalidade numa só prestação em Janeiro. O primeiro pagamento está previsto para cerca de 16 de Janeiro, segundo o porta-voz do Governo, Salim Valá.\n\nPorque importa para quem não é funcionário. Os salários do Estado sustentam o comércio de bairro, o transporte urbano e as escolas privadas. Quando o dinheiro chega por fases, as vendas de Janeiro também se espalham em vez de concentrar numa semana. Os níveis mais baixos da tabela recebem primeiro, os níveis 13 a 21 só em Março.\n\nA conta de um funcionário com 10 000 meticais por mês: 4 000 de 13.º salário, em vez de 10 000. O resto do orçamento de Janeiro tem de sair do salário normal, num mês em que a escola e o transporte pesam juntos. O chapa em Maputo está a 15 meticais, o que dá 660 meticais por mês com duas viagens por dia em 22 dias.\n\nO contexto financeiro não ajuda. A inflação anual foi de 6,4% em Novembro, segundo o INE, a taxa MIMO está em 9,25% e a prime rate em 15,5%. Quem pede empréstimo a contar com o 13.º paga juros altos enquanto espera.\n\nDirecção. Para famílias: despesas fixas primeiro e matrículas separadas. Para pequenos negócios: stock de Janeiro aos poucos, com revisão em Fevereiro e Março. Para empregadores privados: contar com clientes que gastam por fases. Os detalhes por categoria ainda não foram divulgados, e vale esperar por eles antes de assumir compromissos. #Moçambique #OSeuBolso #Economia"
+  },
+  "fontes": [
+    {
+      "fonte": "Rio Times, 13.º salário em três fases",
+      "url": "https://www.riotimesonline.com/mozambique-13th-salary-three-phases/"
+    },
+    {
+      "fonte": "O Económico, com dados do INE",
+      "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/"
+    },
+    {
+      "fonte": "Banco de Moçambique via FinancialAfrik, taxa MIMO",
+      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/"
+    },
+    {
+      "fonte": "Lusa, tarifas de transporte em Maputo",
+      "url": "https://www.noticiasaominuto.com/mundo/3080087/governo-mantem-tarifas-de-transportes-em-maputo"
+    }
+  ],
+  "data": "2026-12-30",
+  "dia_semana": "quarta",
+  "semana": "2026-S53",
+  "versao": 1,
+  "aprovada": false,
+  "series": [
+    {
+      "id": "inflacao",
+      "nome": "Inflação anual",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-12-10",
+        "valor": 6.4,
+        "fonte": "INE via O Económico",
+        "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
+        "nota": "Inflação homóloga de Novembro, 6,32% em Outubro; mensal 0,36%; acumulada 5,88%. Jornal Económico dá 14 de Dezembro para a divulgação"
+      },
+      "var4": 1.3,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-10-09",
+          6.31
+        ],
+        [
+          "2026-11-09",
+          6.32
+        ],
+        [
+          "2026-12-10",
+          6.4
+        ]
+      ]
+    },
+    {
+      "id": "mimo",
+      "nome": "Taxa MIMO",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-30",
+        "valor": 9.25,
+        "fonte": "Banco de Moçambique via FinancialAfrik",
+        "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
+        "nota": "Mantida; inflação de Outubro 6,3%"
+      },
+      "var4": 0,
+      "var12": 0,
+      "pontos": [
+        [
+          "2026-05-25",
+          9.25
+        ],
+        [
+          "2026-09-30",
+          9.25
+        ],
+        [
+          "2026-11-04",
+          9.25
+        ],
+        [
+          "2026-11-30",
+          9.25
+        ]
+      ]
+    },
+    {
+      "id": "prime_rate",
+      "nome": "Prime rate (crédito bancário)",
+      "unidade": "%",
+      "ultimo": {
+        "data": "2026-11-04",
+        "valor": 15.5,
+        "fonte": "Lusa, Banco de Moçambique",
+        "url": "https://www.noticiasaominuto.com/economia/3078151/credito-a-economia-mocambicana-cai-em-agosto",
+        "nota": "Sexto mês seguido"
+      },
+      "var4": 0,
+      "var12": null,
+      "pontos": [
+        [
+          "2026-08-27",
+          15.5
+        ],
+        [
+          "2026-11-04",
+          15.5
+        ]
+      ]
+    }
+  ],
+  "regional": {
+    "regioes": [
+      {
+        "id": "maputo",
+        "nome": "Maputo",
+        "zona": "Sul"
+      },
+      {
+        "id": "beira",
+        "nome": "Beira",
+        "zona": "Centro"
+      },
+      {
+        "id": "nampula",
+        "nome": "Nampula",
+        "zona": "Norte"
+      }
+    ],
+    "linhas": [
+      {
+        "base": "inflacao",
+        "nome": "Inflação anual",
+        "unidade": "%",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": 4.7,
+            "data": "2026-12-10",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": 6.23,
+            "data": "2026-12-10",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": 6.61,
+            "data": "2026-12-10",
+            "var4": null
+          }
+        ]
+      },
+      {
+        "base": "chapa",
+        "nome": "Chapa urbano",
+        "unidade": "MT/viagem",
+        "cidades": [
+          {
+            "regiao": "maputo",
+            "nome": "Maputo",
+            "valor": 15,
+            "data": "2026-11-06",
+            "var4": null
+          },
+          {
+            "regiao": "beira",
+            "nome": "Beira",
+            "valor": null,
+            "data": "",
+            "var4": null
+          },
+          {
+            "regiao": "nampula",
+            "nome": "Nampula",
+            "valor": 20,
+            "data": "2026-05-13",
+            "var4": null
+          }
+        ]
+      }
+    ]
+  },
+  "falhas": []
+}
