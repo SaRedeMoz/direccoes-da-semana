@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29",
+  "actualizado": "2026-12-30",
   "indicadores": [
     {
       "id": "gasolina",
@@ -1154,30 +1154,6 @@
   ],
   "direccoes_a_verificar": [
     {
-      "id": "D43",
-      "data": "2026-11-09",
-      "semana": "2026-S46",
-      "publico": "PMEs",
-      "accao": "Comparar propostas de pelo menos dois bancos e negociar prazos com clientes antes de pedir empréstimo.",
-      "tema": "credito",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-09",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
-      "id": "D49",
-      "data": "2026-11-11",
-      "semana": "2026-S46",
-      "publico": "Famílias",
-      "accao": "Guardar reserva de básicos antes de Janeiro, quando o PAM prevê cortes.",
-      "tema": "el_nino",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-15",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
       "id": "D51",
       "data": "2026-11-12",
       "semana": "2026-S46",
@@ -1335,6 +1311,30 @@
       "resultado": "pendente",
       "nota": "Sem informação sobre o preço do adubo e das sementes.",
       "verificada_em": "2026-12-23"
+    },
+    {
+      "id": "D111",
+      "data": "2026-12-23",
+      "semana": "2026-S52",
+      "publico": "Famílias em Nampula",
+      "accao": "Tratar a água de beber e comparar hortícolas em dois mercados",
+      "tema": "saude",
+      "horizonte": "semana",
+      "verificar_em": "2026-12-30",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
+      "id": "D113",
+      "data": "2026-12-23",
+      "semana": "2026-S52",
+      "publico": "Pequenos vendedores",
+      "accao": "Comprar hortícolas em pequenas quantidades enquanto os preços sobem",
+      "tema": "inflacao_precos",
+      "horizonte": "semana",
+      "verificar_em": "2026-12-30",
+      "resultado": "pendente",
+      "nota": ""
     }
   ],
   "balanco_direccoes": {
