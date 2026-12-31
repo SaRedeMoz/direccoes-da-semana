@@ -1138,5 +1138,19 @@
         "direccao": "Contar só com 40% e pagar primeiro as despesas fixas de Janeiro."
       }
     ]
+  },
+  {
+    "id": "seguranca_norte",
+    "nome": "Insurgência no Norte",
+    "estado": "activo",
+    "inicio": "2026-12-31",
+    "historial": [
+      {
+        "data": "2026-12-31",
+        "semana": "2026-S53",
+        "resumo": "Um ataque a uma capela em Nipepe, no Niassa, matou pelo menos 34 pessoas a 20 de Dezembro. Em Cabo Delgado, 8 pessoas morreram no mercado de Namacande no Natal.",
+        "direccao": "Famílias do Norte devem seguir os avisos locais e evitar deslocações nocturnas."
+      }
+    ]
   }
 ]

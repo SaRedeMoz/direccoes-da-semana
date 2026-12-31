@@ -54,7 +54,7 @@
     },
     {
       "titulo": "Plano Tsakane reforça a segurança até 15 de Janeiro",
-      "resumo": "O Governo apresentou um plano de patrulhamento de estradas, mercados, terminais e praias entre 15 de Dezembro e 15 de Janeiro, para prevenir crimes e acidentes na quadra festiva.",
+      "resumo": "O Governo apresentou um plano de patrulhamento de estradas, mercados, terminais e praias entre 15 de Dezembro e 15 de Janeiro, para prevenir crimes e acidentes na quadra festiva. Actualização (2026-12-31): Os ataques de Natal em Cabo Delgado e o massacre de 20 de Dezembro em Niassa mostram que a pressão armada no Norte continua.",
       "ambito": "nacional",
       "dimensao": "Social",
       "categoria": "imprensa_economica",
@@ -77,16 +77,94 @@
       "confianca": "media",
       "n": 6,
       "recolhida": "2026-12-30"
+    },
+    {
+      "titulo": "Ataque a capela em Nipepe, Niassa, deixa pelo menos 34 mortos",
+      "resumo": "Homens armados invadiram uma capela da comunidade de Manlia, no distrito de Nipepe, a 20 de Dezembro. A polícia fala em 34 mortos e 16 desaparecidos; o arcebispo de Nampula, Inácio Saúre, fala em 32 mortos e cerca de 700 deslocados.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "internacional",
+      "fonte": "Africanews, com AP",
+      "url": "https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/",
+      "data": "2026-12-28",
+      "confianca": "alta",
+      "n": 7,
+      "recolhida": "2026-12-31"
+    },
+    {
+      "titulo": "Governador de Nampula promete apoio às famílias que fogem de Niassa",
+      "resumo": "A 24 de Dezembro, o governador de Nampula, Eduardo Mariamo Abdula, reuniu-se com o arcebispo Inácio Saúre para tratar da segurança e do acolhimento de famílias deslocadas, sobretudo em Lalaua. Prometeu assistência humanitária.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "humanitario",
+      "fonte": "Vatican News",
+      "url": "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.print.html",
+      "data": "2026-12-25",
+      "confianca": "media",
+      "n": 8,
+      "recolhida": "2026-12-31"
+    },
+    {
+      "titulo": "Ataque ao mercado de Namacande, em Muidumbe, no dia de Natal",
+      "resumo": "Homens armados dispararam no mercado de Namacande, em Cabo Delgado, e mataram pelo menos 8 pessoas, quatro delas membros das forças de segurança. O vice-comandante da polícia, Aquilasse Manda, confirmou os ataques.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "internacional",
+      "fonte": "Africanews, com AP",
+      "url": "https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/",
+      "data": "2026-12-28",
+      "confianca": "alta",
+      "n": 9,
+      "recolhida": "2026-12-31"
+    },
+    {
+      "titulo": "Quase 55 mil deslocados em três distritos de Cabo Delgado",
+      "resumo": "O gabinete humanitário da ONU diz que ataques entre 28 de Novembro e 7 de Dezembro deslocaram quase 55 mil pessoas em Balama, Namuno e Montepuez.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "humanitario",
+      "fonte": "ONU (OCHA), via Africanews",
+      "url": "https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/",
+      "data": "2026-12-28",
+      "confianca": "alta",
+      "n": 10,
+      "recolhida": "2026-12-31"
+    },
+    {
+      "titulo": "Chapo anuncia indulto a 2.958 reclusos e fala em 314 mortos nas cheias de 2026",
+      "resumo": "No discurso do Estado da Nação, o Presidente anunciou indultos a 2.958 reclusos para 22 de Dezembro. Disse também que as cheias de 2026 causaram 314 mortos e destruíram mais de 15 mil casas.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "imprensa_nacional",
+      "fonte": "Observador, com Lusa",
+      "url": "https://observador.pt/2026/12/21/presidente-mocambicano-fala-em-resposta-magistral-as-cheias-num-pais-sempre-a-reconstruir/",
+      "data": "2026-12-21",
+      "confianca": "media",
+      "n": 11,
+      "recolhida": "2026-12-31"
+    },
+    {
+      "titulo": "FMI deixa Maputo sem acordo de programa",
+      "resumo": "A missão do FMI esteve em Maputo de 2 a 15 de Dezembro e terminou sem acordo ao nível técnico. O Governo queria aprovação do Conselho Executivo até ao fim do ano; o FMI diz que as conversas continuam, sem data.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "internacional",
+      "fonte": "Rio Times, com declarações do FMI",
+      "url": "https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique",
+      "data": "2026-12-16",
+      "confianca": "media",
+      "n": 12,
+      "recolhida": "2026-12-31"
     }
   ],
   "processados": [],
   "sugestoes_semana": [],
-  "versao": 3,
-  "proximo_n": 7,
+  "versao": 4,
+  "proximo_n": 13,
   "lacunas": [
-    "Preços de milho, arroz e óleo nas três capitais",
-    "Calendário detalhado do 13.º salário por categoria",
-    "Valores do Brent e do câmbio depois de 23 de Dezembro"
+    "Preços de milho e arroz nas capitais",
+    "Brent e câmbio do metical em Dezembro",
+    "Resposta do Governo central ao ataque de Niassa"
   ],
   "fontes_consultadas": [
     {
@@ -148,20 +226,44 @@
       "fonte": "Banco de Moçambique",
       "url": "https://www.bancomoc.mz",
       "data": "2026-12-30"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "Africanews",
+      "url": "https://www.africanews.com",
+      "data": "2026-12-31"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "FMI",
+      "url": "https://www.imf.org/en/Countries/MOZ",
+      "data": "2026-12-31"
+    },
+    {
+      "categoria": "precos",
+      "fonte": "FEWS NET",
+      "url": "https://fews.net/southern-africa/mozambique",
+      "data": "2026-12-31"
+    },
+    {
+      "categoria": "analise_independente",
+      "fonte": "ACLED",
+      "url": "https://acleddata.com/pt/update/mocambique-monitor-de-conflitos-atualizacao-outubro-de-2026",
+      "data": "2026-12-31"
     }
   ],
   "analise": {
     "destaques": {
       "mundo": [
-        "Brent perto de 90 dólares, sem novo valor confirmado depois de 23 de Dezembro",
-        "FMI sem acordo e Fitch a esperar acordo no início de 2027"
+        "FMI deixa Maputo sem acordo e Fitch espera acordo só em 2027",
+        "Brent perto de 90 dólares, sem novo valor confirmado depois de 23 de Dezembro"
       ],
       "nacional": [
+        "Niassa: pelo menos 34 mortos num ataque a uma capela em Nipepe",
+        "Cabo Delgado: 8 mortos no mercado de Namacande, no Natal",
         "Chuvas: 66 mortos e 1.202 casas destruídas desde Outubro",
-        "Plano de pagamento de dívidas a 45.617 fornecedores do Estado, de 2027 a 2031",
-        "13.º salário do Estado: 40%, de Janeiro a Março",
-        "Transferências às autarquias chegam a 106,3 milhões de euros",
-        "CTA diz que a estabilidade não chegou às empresas"
+        "Plano de pagamento a 45.617 fornecedores do Estado, de 2027 a 2031",
+        "13.º salário do Estado: 40%, de Janeiro a Março"
       ]
     },
     "pestal": [
@@ -170,6 +272,10 @@
         "oportunidades": [
           {
             "texto": "Conta única reforça transparência autárquica",
+            "origem": "interna"
+          },
+          {
+            "texto": "Indulto a 2.958 reclusos",
             "origem": "interna"
           }
         ],
@@ -181,10 +287,14 @@
           {
             "texto": "Julgamento de Mondlane a 25 Fevereiro",
             "origem": "interna"
+          },
+          {
+            "texto": "Ataques alastram a Niassa",
+            "origem": "interna"
           }
         ],
         "peso_oportunidade": 1,
-        "peso_ameaca": 2,
+        "peso_ameaca": 3,
         "principal_oportunidade": "Conta única reforça transparência autárquica",
         "principal_ameaca": "Julgamento de Mondlane a 25 Fevereiro"
       },
@@ -233,18 +343,18 @@
         ],
         "ameacas": [
           {
-            "texto": "66 mortos e 35 mil afectados pela chuva",
-            "origem": "externa"
+            "texto": "Massacre em Nipepe, Niassa",
+            "origem": "interna"
           },
           {
-            "texto": "Cólera em Monapo e deslocados no Norte",
-            "origem": "interna"
+            "texto": "66 mortos e 35 mil afectados pela chuva",
+            "origem": "externa"
           }
         ],
         "peso_oportunidade": 1,
         "peso_ameaca": 3,
         "principal_oportunidade": "Plano Tsakane reforça segurança nas festas",
-        "principal_ameaca": "66 mortos e 35 mil afectados pela chuva"
+        "principal_ameaca": "Massacre em Nipepe, Niassa"
       },
       {
         "dimensao": "Tecnológica",
@@ -324,16 +434,16 @@
       {
         "grupo": "Governo",
         "saldo": -1,
-        "porque": "dívida alta e FMI sem acordo",
+        "porque": "dívida alta, FMI sem acordo, Norte instável",
         "efeito": "negativo",
-        "explicacao": "O Estado tem de pagar 81,4 mil milhões a fornecedores sem programa do FMI, com chuvas a pedir despesa de emergência."
+        "explicacao": "O Estado tem de pagar 81,4 mil milhões a fornecedores sem programa do FMI, com chuvas e ataques no Norte a exigir despesa de emergência."
       },
       {
         "grupo": "Classe baixa",
         "saldo": -2,
-        "porque": "chuva, cólera e preços altos",
+        "porque": "chuva, cólera, ataques e preços altos",
         "efeito": "negativo",
-        "explicacao": "As casas destruídas e a cólera atingem sobretudo os bairros pobres, onde a inflação do Norte e do Centro já pesa mais."
+        "explicacao": "As casas destruídas, a cólera e os ataques no Norte atingem sobretudo as famílias pobres, que já sentem a inflação mais alta em Nampula."
       },
       {
         "grupo": "Classe média",
@@ -354,7 +464,7 @@
         "saldo": 1,
         "porque": "mais procura de ajuda de emergência",
         "efeito": "positivo",
-        "explicacao": "Chuvas e cólera aumentam a necessidade de resposta humanitária e o espaço para financiamento de parceiros."
+        "explicacao": "Chuvas, cólera e cerca de 700 deslocados em Niassa aumentam a necessidade de resposta humanitária e o espaço para financiamento de parceiros."
       },
       {
         "grupo": "Macroeconomia",
@@ -398,11 +508,15 @@
       {
         "publico": "ONGs e parceiros",
         "accao": "Concentrar água, cloro e abrigo nas zonas do Sul e do Norte já atingidas."
+      },
+      {
+        "publico": "Famílias e comunidades do Norte",
+        "accao": "Seguir os avisos das autoridades locais, evitar deslocações nocturnas e combinar um ponto de encontro familiar."
       }
     ],
-    "sinal": "Primeiros pagamentos directos aos 1.502 fornecedores da primeira fase do plano de dívida, até Junho de 2027.",
-    "sintese": "A semana fecha com chuvas que já deixam 66 mortos e 35.707 afectados, e com um plano do Estado para pagar dívidas a 45.617 fornecedores entre 2027 e 2031. As empresas continuam a pagar mais de 15% ao banco enquanto esperam, e a CTA diz que a estabilidade macroeconómica ainda não lhes chegou. O FMI continua sem acordo e o Brent anda perto dos 90 dólares, o que limita o espaço do Estado para pagar depressa.",
-    "o_que_mudou_hoje": "O Conselho de Ministros fixou o 13.º salário dos funcionários do Estado em 40% de um mês, pago em três fases entre Janeiro e Março de 2027, por níveis, e o pagamento integral aos pensionistas em Janeiro. O Estado reservou cerca de 7 mil milhões de meticais.",
+    "sinal": "Resposta do Governo e das Forças de Defesa ao ataque de Niassa, e primeiros pagamentos aos 1.502 fornecedores da primeira fase até Junho de 2027.",
+    "sintese": "Pelo menos 34 pessoas foram mortas numa capela em Nipepe, no Niassa, a 20 de Dezembro, e outras 8 no mercado de Namacande, em Cabo Delgado, no Natal. A chuva já deixa 66 mortos e 35.707 afectados, e o Estado só começa a pagar aos fornecedores a partir de 2027. O FMI saiu de Maputo sem acordo, o que limita o espaço para responder a tudo isto.",
+    "o_que_mudou_hoje": "A violência no Norte passou a dominar a semana: o ataque de 20 de Dezembro em Nipepe, com pelo menos 34 mortos, 16 desaparecidos e cerca de 700 deslocados, mostra que os grupos armados já actuam no Niassa. A 24 de Dezembro, o governador de Nampula prometeu apoio às famílias que chegam a Lalaua.",
     "canais": [
       {
         "choque": "Estado atrasa pagamentos",
@@ -428,15 +542,15 @@
         "prazo": "semanas"
       },
       {
-        "choque": "FMI sem acordo",
+        "choque": "Ataques no Norte",
         "passos": [
-          "Sem acordo do FMI",
-          "Menos financiamento externo",
-          "Metical sob pressão",
-          "Importados mais caros"
+          "Ataque a aldeia ou mercado",
+          "Famílias fogem para outro distrito",
+          "Machambas ficam sem colheita",
+          "Comida mais cara e menos rendimento"
         ],
-        "quem_sente": "Famílias e importadores",
-        "prazo": "meses"
+        "quem_sente": "Famílias deslocadas, agricultores e comerciantes do Norte",
+        "prazo": "semanas"
       }
     ],
     "cenarios": [
@@ -485,14 +599,14 @@
         "nota": "O Brent passou 94 dólares a 22 de Dezembro."
       },
       {
-        "risco": "Tensão no Norte com deslocados",
-        "probabilidade": 2,
-        "impacto": 2,
-        "nota": "Ataques em Macomia e choques em Namuno continuam."
+        "risco": "Ataques alastram no Niassa e Cabo Delgado",
+        "probabilidade": 3,
+        "impacto": 3,
+        "nota": "Três ataques em duas semanas em Nipepe e quase 55 mil deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro."
       }
     ],
     "horizonte": {
-      "imediato": "Chuva forte e cólera dominam Dezembro e Janeiro; o plano Tsakane vai até 15 de Janeiro.",
+      "imediato": "Chuva forte e cólera dominam Janeiro; o plano Tsakane vai até 15 de Janeiro e o Norte continua sob ameaça armada.",
       "tres_meses": "Até Março de 2027 vê-se se há acordo com o FMI e se o Orçamento de 2027 abre linha própria para fornecedores.",
       "um_ano": "No fim de 2027, os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão."
     },
@@ -513,7 +627,7 @@
         "grupo": "Trabalhadores informais e agricultores",
         "exposicao": 3,
         "margem": 1,
-        "nota": "Perdem rendimento com a chuva e não têm seguro nem crédito formal."
+        "nota": "Perdem rendimento com a chuva e com os ataques, sem seguro nem crédito formal."
       },
       {
         "grupo": "PMEs",
@@ -524,9 +638,9 @@
     ],
     "confianca": {
       "grau": "media",
-      "base": "balanço do INGD, resolução publicada, jornais económicos; a posição da CTA vem de uma só fonte"
+      "base": "AP, ONU, Vatican News e jornais económicos; o balanço de mortos em Niassa varia entre 32 e 34 consoante a fonte"
     },
-    "continuidade": "O plano de pagamento a fornecedores ganhou números e calendário até 2031, e o Estado fixou agora o 13.º salário em 40%, o mesmo peso de há um ano. O balanço da chuva subiu para 66 mortos e o FMI continua sem acordo."
+    "continuidade": "A violência no Norte entrou na semana com o ataque de Nipepe, e o balanço da chuva subiu para 66 mortos. O FMI continua sem acordo e o plano de pagamento a fornecedores mantém o calendário até 2031."
   },
   "design": {
     "slides": [
@@ -537,14 +651,32 @@
         "imagem_termos": "Mozambique coast landscape"
       },
       {
+        "titulo": "Niassa: 34 mortos numa capela",
+        "texto": "O ataque de 20 de Dezembro, em Nipepe, deixou 16 desaparecidos e cerca de 700 deslocados, segundo a Igreja.",
+        "tom": "alerta",
+        "imagem_termos": "Niassa landscape Mozambique"
+      },
+      {
+        "titulo": "Natal sangrento em Muidumbe",
+        "texto": "Homens armados mataram pelo menos 8 pessoas, quatro delas agentes de segurança, no mercado de Namacande.",
+        "tom": "alerta",
+        "imagem_termos": "Cabo Delgado Mozambique"
+      },
+      {
+        "titulo": "55 mil deslocados em três distritos",
+        "texto": "A ONU conta quase 55 mil pessoas fugidas em Balama, Namuno e Montepuez entre 28 de Novembro e 7 de Dezembro.",
+        "tom": "alerta",
+        "imagem_termos": "Montepuez Mozambique"
+      },
+      {
         "titulo": "Chuva deixa 66 mortos desde Outubro",
-        "texto": "O INGD conta 35.707 afectados e 1.202 casas destruídas. Doze mortes foram registadas nos últimos cinco dias.",
+        "texto": "O INGD conta 35.707 afectados e 1.202 casas destruídas.",
         "tom": "alerta",
         "imagem_termos": "flooded street Africa"
       },
       {
         "titulo": "Estado vai pagar fornecedores até 2031",
-        "texto": "A Resolução 98/2026 cobre 45.617 fornecedores, em parte com dinheiro e em parte com Obrigações do Tesouro.",
+        "texto": "A Resolução 98/2026 cobre 45.617 fornecedores, em dinheiro e em Obrigações do Tesouro.",
         "tom": "oportunidade",
         "imagem_termos": "Maputo city buildings"
       },
@@ -553,53 +685,42 @@
         "texto": "Os funcionários recebem em três fases, de Janeiro a Março. Os pensionistas recebem tudo em Janeiro.",
         "tom": "neutro",
         "imagem_termos": "Maputo city centre"
-      },
-      {
-        "titulo": "106,3 milhões de euros para as autarquias",
-        "texto": "Sessenta das 65 autarquias recebem pela conta única no Banco de Moçambique. Cinco ficam de fora.",
-        "tom": "neutro",
-        "imagem_termos": "Beira Mozambique city"
-      },
-      {
-        "titulo": "CTA: estabilidade não chegou às empresas",
-        "texto": "O crédito cresceu cerca de 2% em Outubro e a prime rate está em 15,5%.",
-        "tom": "alerta",
-        "imagem_termos": "market stall Mozambique"
       }
     ],
-    "manchete": "Chuva mata 66, Estado paga 40% do 13.º salário",
+    "manchete": "Massacre no Niassa, chuva forte e dívida do Estado até 2031",
     "destaques_capa": [
+      "Niassa: 34 mortos numa capela",
       "Chuva já mata 66 pessoas",
-      "13.º salário do Estado só a 40%",
-      "Estado promete pagar fornecedores até 2031"
+      "Estado paga fornecedores até 2031"
     ],
-    "legenda": "Chuva com 66 mortos desde Outubro, 13.º salário do Estado a 40% em três fases e plano de pagamento a 45.617 fornecedores. O que muda para famílias e empresas, e a direcção a seguir.",
+    "legenda": "Pelo menos 34 mortos num ataque a uma capela em Nipepe, no Niassa, e 8 no mercado de Namacande, em Cabo Delgado. A chuva já matou 66 pessoas desde Outubro e o Estado só paga aos fornecedores a partir de 2027. Leia a edição completa.",
     "hashtags": [
       "#Moçambique",
       "#DirecçõesDaSemana"
     ],
     "fontes_usadas": [
+      7,
+      9,
+      10,
       1,
-      2,
       3,
-      4,
-      5,
       6
     ]
   },
   "textos": {
-    "whatsapp": "*DIRECÇÕES DA SEMANA, 28 DE DEZEMBRO*\n\n*MUNDO*\nA Fitch mantém Moçambique em CC e espera o acordo com o FMI só no início de 2027. O petróleo Brent passou os 94 dólares a 22 de Dezembro e recuou no dia seguinte.\n\n*MOÇAMBIQUE*\nA época chuvosa já matou pelo menos 66 pessoas desde Outubro, 12 delas nos últimos cinco dias, segundo o INGD. Há 35.707 afectados e 1.202 casas destruídas. O Estado transferiu em 2026 cerca de 106,3 milhões de euros às 65 autarquias, e cinco ainda não usam a conta única no Banco de Moçambique. A Resolução 98/2026 prevê pagar dívidas a 45.617 fornecedores do Estado entre 2027 e 2031. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias das zonas inundadas, que somam casas destruídas e risco de cólera, e as PMEs que esperam pagamento do Estado enquanto o banco cobra mais de 15%. Ganham as organizações humanitárias, que têm mais procura de água, cloro e abrigo, e os municípios que já recebem pela conta única.\n\n*DIRECÇÃO*\nFamílias em zonas de chuva: deixem os documentos num saco e tratem a água de beber. PMEs fornecedoras do Estado: confirmem se constam da lista e guardem facturas. Classe média: evitem novo crédito a mais de 15% por agora.\n\n*PRÓXIMA SEMANA*\nOs funcionários do Estado começam a receber o 13.º salário, a 40% de um mês, por volta de 16 de Janeiro.\n\nSegue-se o balanço da chuva e o plano de segurança das festas, que vai até 15 de Janeiro.\n\nPartilhem esta edição com quem precisa de a ler.",
-    "linkedin": "Chuva, dívida e crédito: o que a semana deixa para 2027\n\nA época chuvosa já matou pelo menos 66 pessoas em Moçambique desde Outubro, segundo o INGD, e afectou 35.707 pessoas em 7.486 famílias. Há 1.202 casas destruídas e 54 escolas atingidas. A época vai até Abril.\n\nNo plano económico, a Resolução 98/2026 define como o Estado vai pagar dívidas a 45.617 fornecedores, entre 2027 e 2031. Segundo a ministra das Finanças, o Estado deve 81,4 mil milhões de meticais. Dessa dívida, 27,5 mil milhões serão pagos directamente e 20,7 mil milhões serão convertidos em Obrigações do Tesouro.\n\nPara uma PME, a diferença entre dinheiro e obrigação é grande. A prime rate está em 15,5% e o crédito à economia cresceu cerca de 2% em Outubro. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas. Uma factura de um milhão de meticais, paga em cinco prestações anuais, custa cerca de 465 mil meticais em juros a quem a financia no banco a 15,5%.\n\nO Estado também transferiu cerca de 106,3 milhões de euros às 65 autarquias em 2026. Sessenta recebem pela conta única no Banco de Moçambique e cinco continuam fora.\n\nDirecção: as PMEs fornecedoras do Estado devem confirmar que constam da lista, guardar facturas e confirmações de recepção, e planear caixa sem contar com o pagamento antes de Junho de 2027. O sinal a acompanhar é o primeiro pagamento directo aos 1.502 fornecedores da primeira fase.\n\n#Moçambique #PMEs #DirecçõesDaSemana",
-    "instagram": "Chuva com 66 mortos desde Outubro, plano para pagar 45.617 fornecedores do Estado até 2031 e 106,3 milhões de euros para as autarquias. O que muda para a sua família e para o seu negócio, e a direcção a seguir. #Moçambique #DirecçõesDaSemana",
-    "facebook": "A semana fecha com chuva forte e com um plano do Estado para pagar dívidas.\n\nO INGD conta pelo menos 66 mortos desde Outubro, 12 deles nos últimos cinco dias. Há 35.707 pessoas afectadas e 1.202 casas destruídas. A época chuvosa vai até Abril, por isso a água de beber deve ser tratada e os documentos guardados num saco, prontos para sair de casa.\n\nPara as empresas, a Resolução 98/2026 define que o Estado vai pagar dívidas a 45.617 fornecedores entre 2027 e 2031. Parte será em dinheiro e parte em Obrigações do Tesouro. Entretanto, o crédito no banco custa mais de 15% e a CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\nO Estado transferiu também cerca de 106,3 milhões de euros às 65 autarquias. Cinco ainda não usam a conta única no Banco de Moçambique.\n\nDirecção principal: quem fornece o Estado deve confirmar que consta da lista e guardar todas as facturas. #Moçambique #DirecçõesDaSemana",
-    "analise_completa": "# Direcções da Semana, 28 de Dezembro de 2026\n\n## Resumo da semana\nA época chuvosa já matou pelo menos 66 pessoas em Moçambique desde Outubro, segundo o balanço do INGD de 25 de Dezembro. Ao mesmo tempo, o Estado definiu como vai pagar dívidas a 45.617 fornecedores, entre 2027 e 2031, e transferiu cerca de 106,3 milhões de euros às autarquias. A CTA diz que a estabilidade macroeconómica ainda não chegou às empresas.\n\n## O que mudou face às semanas anteriores\nO plano de pagamento a fornecedores ganhou números: 27,5 mil milhões de meticais em pagamento directo e 20,7 mil milhões em Obrigações do Tesouro, de um total de 81,4 mil milhões em dívida. O balanço da chuva subiu para 66 mortos. O FMI continua sem acordo. O Conselho de Ministros fixou ainda o 13.º salário dos funcionários do Estado em 40% de um mês, pago em três fases entre Janeiro e Março de 2027, e o Ministério das Finanças reservou cerca de 7 mil milhões de meticais.\n\n## Mundo\nA Fitch mantém Moçambique em CC e espera o acordo com o FMI no início de 2027. A missão do Fundo saiu de Maputo a 15 de Dezembro sem acordo e sem data para voltar. O Brent passou os 94 dólares a 22 de Dezembro e recuou no dia seguinte.\n\n## Moçambique\nA chuva destruiu 1.202 casas e atingiu 54 escolas. O Ministério das Finanças diz que 60 das 65 autarquias recebem pela conta única no Banco de Moçambique e que os gestores vão receber notificação por SMS e correio electrónico a cada transferência. O Governo apresentou o plano Tsakane, com patrulhas em estradas, mercados, terminais e praias até 15 de Janeiro.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Conta única reforça transparência autárquica (int.) | Cinco autarquias fora do sistema (int.); Julgamento de Mondlane a 25 Fevereiro (int.) |\n| Económica | Plano de pagar fornecedores até 2031 (int.); Prime rate a 15,5%, abaixo de Janeiro (int.) | Crédito cresce só 2% (int.); FMI sem acordo, Fitch em CC (ext.); Petróleo perto de 90 dólares (ext.) |\n| Social | Plano Tsakane reforça segurança nas festas (int.) | 66 mortos e 35 mil afectados pela chuva (ext.); Cólera em Monapo e deslocados no Norte (int.) |\n| Tecnológica | Alertas por SMS nas transferências autárquicas (int.); Plataforma de divisas do Banco de Moçambique (int.) | Poder de suspender a internet (int.) |\n| Ambiental | Linha de 40 milhões para insumos (int.) | Chuva destrói casas, escolas e machambas (ext.); El Niño e cortes de ajuda alimentar (ext.) |\n| Legal | Resolução 98/2026 define calendário de pagamento (int.); Preferência a PMEs em obras públicas (int.) | Regulamento de conteúdo local por publicar (int.); Obrigações em vez de dinheiro (int.) |\n\n## Como chega ao seu bolso\nQuando o Estado paga tarde, o fornecedor fica sem caixa, pede crédito a 15% ou mais e corta encomendas. Quando a chuva destrói casas, a água suja leva a mais cólera e as famílias gastam em saúde. Sem acordo do FMI, o metical fica sob pressão e os importados encarecem.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | O Estado paga em dinheiro a primeira fase e as PMEs voltam a ter caixa | Pagamentos aos 1.502 fornecedores até Junho de 2027 |\n| Fica igual | 45% | O plano avança devagar e a maior parte chega em obrigações | Leilões de obrigações sem data de pagamento em dinheiro |\n| Piora | 35% | Sem acordo do FMI, o Estado adia pagamentos e os atrasados crescem | FMI sem acordo até Março de 2027 |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Atrasos de pagamento do Estado | Alta | Alto |\n| Mais chuva e cólera no Sul | Alta | Alto |\n| FMI sem acordo no início de 2027 | Média | Alto |\n| Petróleo acima de 100 dólares | Baixa | Médio |\n| Tensão no Norte com deslocados | Média | Médio |\n\n## Horizonte\nImediato: chuva e cólera em Dezembro e Janeiro. Em 3 meses: até Março de 2027 vê-se se há acordo com o FMI. Em 1 ano: os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão.\n\n## Quem está mais exposto\nA classe baixa e os trabalhadores informais e agricultores têm exposição alta e pouca margem. As PMEs dependem do pagamento do Estado e pagam mais de 15% ao banco.\n\n## Quem ganha, quem perde\nGoverno (-1): dívida alta e FMI sem acordo. Classe baixa (-2): chuva, cólera e preços altos. Classe média (-1): crédito caro e inflação de 6,4%. Classe alta e investidores (0): obrigações do Tesouro, mas risco soberano alto. ONGs e parceiros (+1): mais procura de ajuda de emergência. Macroeconomia (-1): crescimento de 1,6% previsto para 2027 e crédito fraco. PMEs (-1): o Estado paga tarde e o crédito é caro. Ramos de negócio (-1): perdem construção e fornecedores do Estado, e a agricultura em zonas inundadas; ganham reconstrução, material de saúde, água e telecomunicações.\n\n## Direcção\nFamílias em zonas de chuva: deixar os documentos num saco, saber o ponto de abrigo e tratar a água de beber. PMEs fornecedoras do Estado: confirmar que constam da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção. Classe média: evitar novo crédito a mais de 15% enquanto o Banco de Moçambique não baixar a taxa. Municípios: integrar a conta única e acompanhar as notificações por SMS. ONGs e parceiros: concentrar água, cloro e abrigo nas zonas já atingidas.\n\n## Direcções anteriores: o que se confirmou\nNenhuma direcção anterior ficou confirmada esta semana.\n\n## Sinal a acompanhar\nPrimeiros pagamentos directos aos 1.502 fornecedores da primeira fase do plano de dívida, até Junho de 2027.\n\n## Grau de confiança\nMédia. Há balanço oficial do INGD e uma resolução publicada, mas a posição da CTA vem de uma só fonte.\n\n## Fontes\nImprensa nacional: [Observador, com Lusa e INGD](https://observador.pt/2026/12/25/epoca-das-chuvas-em-mocambique-mata-66-pessoas-e-destroi-mais-de-1-200-casas/).\nImprensa económica: [Diário Económico, autarquias](https://www.diarioeconomico.co.mz/2026/12/26/desenvolvimento-2/governo-transfere-1063-milhoes-de-euros-para-assegurar-funcionamento-das-65-autarquias-do-pais/); [Diário Económico, plano Tsakane](https://www.diarioeconomico.co.mz/2026/12/23/desenvolvimento-2/quadra-festiva-governo-lanca-plano-para-reforcar-seguranca-e-prevenir-acidentes/); [AICEP, dívida a fornecedores](https://www.portugalglobal.pt/pt/noticias/2026/dezembro/mocambique-preve-regularizar-dividas-a-fornecedores-ate-2031/); [Club of Mozambique, CTA](https://clubofmozambique.com/news/mozambique-cta-says-macroeconomic-stability-has-yet-to-reach-businesses-calls-for-shift-from-resilience-to-growth/).",
+    "whatsapp": "*DIRECÇÕES DA SEMANA, 31 DE DEZEMBRO*\n\n*MUNDO*\nO FMI saiu de Maputo a 15 de Dezembro sem acordo de programa e sem data para voltar. A Fitch mantém Moçambique em CC e espera o acordo só no início de 2027.\n\n*MOÇAMBIQUE*\nNo Niassa, homens armados atacaram uma capela em Nipepe a 20 de Dezembro. A polícia fala em 34 mortos e 16 desaparecidos, e a Igreja em cerca de 700 deslocados. No dia de Natal, pelo menos 8 pessoas morreram no mercado de Namacande, em Cabo Delgado. A ONU conta quase 55 mil deslocados em Cabo Delgado desde 28 de Novembro.\n\nA chuva já matou 66 pessoas desde Outubro, segundo o INGD. O Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, e os funcionários públicos recebem 40% do 13.º salário de Janeiro a Março.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias do Norte que fogem dos ataques, as das zonas inundadas e as PMEs que esperam pagamento do Estado com crédito a mais de 15%. Ganham as organizações humanitárias, que têm mais trabalho.\n\n*DIRECÇÃO*\nFamílias do Norte: sigam os avisos das autoridades locais, evitem deslocações de noite e combinem um ponto de encontro. Famílias em zonas de chuva: tratem a água de beber. PMEs fornecedoras do Estado: confirmem que constam da lista e guardem facturas.\n\n*PRÓXIMA SEMANA*\nAcompanhem a resposta do Governo ao ataque do Niassa e o balanço da chuva. O plano Tsakane vai até 15 de Janeiro.\n\nPartilhem esta edição com quem precisa de a ler.",
+    "linkedin": "Norte em alerta, chuva forte e dívida do Estado\n\nA violência armada no Norte dominou o fim de 2026. A 20 de Dezembro, homens armados atacaram uma capela da comunidade de Manlia, em Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos, e o arcebispo de Nampula, Inácio Saúre, em cerca de 700 deslocados. No Natal, pelo menos 8 pessoas morreram no mercado de Namacande, em Cabo Delgado. A ONU contou quase 55 mil deslocados em três distritos da província entre 28 de Novembro e 7 de Dezembro.\n\nPara quem trabalha no Norte, o efeito chega depressa: machambas abandonadas, mercados fechados e estradas inseguras. Agricultores e comerciantes perdem rendimento, e as famílias que fogem pressionam a água, a comida e a escola nos distritos que as recebem, como Lalaua, em Nampula.\n\nNo plano económico, a Resolução 98/2026 define como o Estado vai pagar dívidas a 45.617 fornecedores, entre 2027 e 2031. Parte será em dinheiro e parte em Obrigações do Tesouro. O FMI saiu de Maputo a 15 de Dezembro sem acordo, e a prime rate está em 15,5%. A chuva já deixa 66 mortos e 35.707 afectados desde Outubro.\n\nDirecção: empresas com operações no Norte devem rever planos de transporte e de segurança dos trabalhadores. PMEs fornecedoras do Estado devem confirmar que constam da lista e planear caixa sem contar com pagamento antes de Junho de 2027. ONGs devem concentrar água, abrigo e alimentos nos distritos que recebem deslocados.\n\nO sinal a acompanhar é a resposta do Governo e das Forças de Defesa ao ataque do Niassa nas próximas semanas.\n\n#Moçambique #DirecçõesDaSemana",
+    "instagram": "Pelo menos 34 mortos numa capela em Nipepe, no Niassa, e 8 no mercado de Namacande, em Cabo Delgado. A chuva já matou 66 pessoas e o Estado só paga aos fornecedores a partir de 2027. A direcção a seguir, na edição completa. #Moçambique #DirecçõesDaSemana",
+    "facebook": "O Norte fechou o ano com novos ataques e o Sul com chuva forte.\n\nA 20 de Dezembro, homens armados atacaram uma capela em Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos. No Natal, pelo menos 8 pessoas morreram no mercado de Namacande, em Cabo Delgado. A ONU conta quase 55 mil deslocados em três distritos da província.\n\nA chuva já matou 66 pessoas desde Outubro, segundo o INGD, e há 35.707 afectados. Quem vive em zonas de risco deve tratar a água de beber e guardar os documentos num saco.\n\nPara as empresas, o Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, em dinheiro e em Obrigações do Tesouro. O FMI saiu de Maputo sem acordo.\n\nDirecção principal: no Norte, sigam os avisos das autoridades locais e evitem deslocações de noite. #Moçambique #DirecçõesDaSemana",
+    "analise_completa": "# Direcções da Semana, 31 de Dezembro de 2026\n\n## Resumo da semana\nPelo menos 34 pessoas foram mortas num ataque a uma capela em Nipepe, no Niassa, a 20 de Dezembro, e outras 8 morreram no mercado de Namacande, em Cabo Delgado, no Natal. A época chuvosa já matou pelo menos 66 pessoas desde Outubro, segundo o INGD. O Estado definiu como vai pagar dívidas a 45.617 fornecedores, entre 2027 e 2031.\n\n## O que mudou face às semanas anteriores\nA violência armada chegou ao Niassa: foi o terceiro ataque em pouco mais de duas semanas a comunidades da paróquia de São João de Brito, em Nipepe, segundo o Vatican News. O plano de pagamento a fornecedores ganhou números, 27,5 mil milhões de meticais em pagamento directo e 20,7 mil milhões em Obrigações do Tesouro. O balanço da chuva subiu para 66 mortos. O FMI continua sem acordo.\n\n## Mundo\nA missão do FMI esteve em Maputo de 2 a 15 de Dezembro e saiu sem acordo ao nível técnico, sem data para voltar. A Fitch mantém Moçambique em CC e espera o acordo no início de 2027.\n\n## Moçambique\nO arcebispo de Nampula, Inácio Saúre, falou em \"autêntico massacre\" e avisou que a violência nascida em Cabo Delgado alastra a outras zonas do Norte. A 24 de Dezembro, o governador de Nampula prometeu assistência às famílias que chegam a Lalaua. O Presidente Daniel Chapo anunciou indultos a 2.958 reclusos. A chuva destruiu 1.202 casas e atingiu 54 escolas. O Governo apresentou o plano Tsakane, com patrulhas em estradas, mercados e terminais até 15 de Janeiro.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Conta única reforça transparência autárquica (int.); Indulto a 2.958 reclusos (int.) | Cinco autarquias fora do sistema (int.); Julgamento de Mondlane a 25 Fevereiro (int.); Ataques alastram a Niassa (int.) |\n| Económica | Plano de pagar fornecedores até 2031 (int.); Prime rate a 15,5%, abaixo de Janeiro (int.) | Crédito cresce só 2% (int.); FMI sem acordo, Fitch em CC (ext.); Petróleo perto de 90 dólares (ext.) |\n| Social | Plano Tsakane reforça segurança nas festas (int.) | Massacre em Nipepe, Niassa (int.); 66 mortos e 35 mil afectados pela chuva (ext.) |\n| Tecnológica | Alertas por SMS nas transferências autárquicas (int.); Plataforma de divisas do Banco de Moçambique (int.) | Poder de suspender a internet (int.) |\n| Ambiental | Linha de 40 milhões para insumos (int.) | Chuva destrói casas, escolas e machambas (ext.); El Niño e cortes de ajuda alimentar (ext.) |\n| Legal | Resolução 98/2026 define calendário de pagamento (int.); Preferência a PMEs em obras públicas (int.) | Regulamento de conteúdo local por publicar (int.); Obrigações em vez de dinheiro (int.) |\n\n## Como chega ao seu bolso\nQuando um ataque obriga as famílias a fugir, as machambas ficam sem colheita e a comida fica mais cara. Quando o Estado paga tarde, o fornecedor fica sem caixa e pede crédito a 15% ou mais. Quando a chuva destrói casas, a água suja leva a mais cólera.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | O Estado paga em dinheiro a primeira fase e as PMEs voltam a ter caixa | Pagamentos aos 1.502 fornecedores até Junho de 2027 |\n| Fica igual | 45% | O plano avança devagar e a maior parte chega em obrigações | Leilões de obrigações sem data de pagamento em dinheiro |\n| Piora | 35% | Sem acordo do FMI, o Estado adia pagamentos e os atrasados crescem | FMI sem acordo até Março de 2027 |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Atrasos de pagamento do Estado | Alta | Alto |\n| Mais chuva e cólera no Sul | Alta | Alto |\n| FMI sem acordo no início de 2027 | Média | Alto |\n| Petróleo acima de 100 dólares | Baixa | Médio |\n| Ataques alastram no Niassa e Cabo Delgado | Alta | Alto |\n\n## Horizonte\nImediato: chuva e cólera em Dezembro e Janeiro. Em 3 meses: até Março de 2027 vê-se se há acordo com o FMI. Em 1 ano: os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão.\n\n## Quem está mais exposto\nA classe baixa, os trabalhadores informais e os agricultores têm exposição alta e pouca margem. As PMEs dependem do Estado e pagam mais de 15% ao banco.\n\n## Quem ganha, quem perde\nGoverno (-1), Classe baixa (-2), Classe média (-1), Classe alta e investidores (0), ONGs e parceiros (+1), Macroeconomia (-1), PMEs (-1). Ramos de negócio (-1): perdem construção, fornecedores do Estado e agricultura em zonas inundadas; ganham reconstrução, saúde e água.\n\n## Direcção\nFamílias do Norte: seguir os avisos locais, evitar deslocações nocturnas e combinar um ponto de encontro. Famílias em zonas de chuva: tratar a água de beber. PMEs fornecedoras do Estado: confirmar que constam da lista e guardar facturas. Classe média: evitar crédito a mais de 15%. ONGs e parceiros: concentrar água, cloro e abrigo nas zonas atingidas.\n\n## Direcções anteriores: o que se confirmou\nNenhuma direcção anterior ficou confirmada esta semana.\n\n## Sinal a acompanhar\nA resposta do Governo e das Forças de Defesa ao ataque do Niassa, e os primeiros pagamentos directos aos 1.502 fornecedores da primeira fase do plano de dívida, até Junho de 2027.\n\n## Grau de confiança\nMédia. Há balanço oficial do INGD e uma resolução publicada, mas o balanço de Niassa varia entre 32 e 34 mortos consoante a fonte e não há contagem oficial do Governo central.\n\n## Fontes\nImprensa nacional: [Observador, com Lusa e INGD](https://observador.pt/2026/12/25/epoca-das-chuvas-em-mocambique-mata-66-pessoas-e-destroi-mais-de-1-200-casas/).\nImprensa económica: [Diário Económico, autarquias](https://www.diarioeconomico.co.mz/2026/12/26/desenvolvimento-2/governo-transfere-1063-milhoes-de-euros-para-assegurar-funcionamento-das-65-autarquias-do-pais/); [Diário Económico, plano Tsakane](https://www.diarioeconomico.co.mz/2026/12/23/desenvolvimento-2/quadra-festiva-governo-lanca-plano-para-reforcar-seguranca-e-prevenir-acidentes/); [AICEP, dívida a fornecedores](https://www.portugalglobal.pt/pt/noticias/2026/dezembro/mocambique-preve-regularizar-dividas-a-fornecedores-ate-2031/); [Club of Mozambique, CTA](https://clubofmozambique.com/news/mozambique-cta-says-macroeconomic-stability-has-yet-to-reach-businesses-calls-for-shift-from-resilience-to-growth/).\nSegurança e deslocados: [Africanews, com AP](https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/); [Vatican News](https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.print.html).\nGovernação e FMI: [Observador, Estado da Nação](https://observador.pt/2026/12/21/presidente-mocambicano-fala-em-resposta-magistral-as-cheias-num-pais-sempre-a-reconstruir/); [Rio Times, FMI](https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique).",
     "verificar": [
+      "Niassa: 34 mortos e 16 desaparecidos (polícia, via AP); 32 mortos e cerca de 700 deslocados (arcebispo de Nampula)",
+      "Namacande, a 25 de Dezembro: pelo menos 8 mortos, quatro deles agentes de segurança (AP)",
+      "Quase 55 mil deslocados em Balama, Namuno e Montepuez entre 28 de Novembro e 7 de Dezembro (ONU)",
+      "FMI: missão de 2 a 15 de Dezembro sem acordo (Rio Times, uma só fonte)",
+      "Estado da Nação: 314 mortos nas cheias de 2026 e indulto a 2.958 reclusos (Observador)",
       "Resolução 98/2026: 45.617 fornecedores e valores de 27,5 e 20,7 mil milhões de meticais",
-      "Transferências às autarquias: 106,3 milhões de euros e 43,9 milhões de 2025",
-      "Crédito a crescer 2% em Outubro e posição da CTA, de uma só fonte",
-      "Brent acima de 94 dólares a 22 de Dezembro, sem valor depois de 23",
-      "13.º salário: 40%, três fases e 7 mil milhões de meticais, de uma só fonte (Rio Times, 9 de Dezembro)",
-      "⚠️ Categorias de fontes não consultadas hoje: imprensa_nacional, humanitario"
+      "⚠️ A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
     ],
     "duvidas": [],
     "conformidade": [
@@ -614,17 +735,17 @@
         "nota": "Incluído na análise completa."
       },
       {
-        "criterio": "PESTAL completo (6 dimensões)",
+        "criterio": "PESTAL completo (6 dimensões, oportunidades e ameaças, externas e internas)",
         "ok": true,
         "nota": "Incluído na análise completa."
       },
       {
-        "criterio": "Canais de transmissão",
+        "criterio": "Canais de transmissão: como os acontecimentos principais chegam ao bolso",
         "ok": true,
         "nota": "Incluído na análise completa."
       },
       {
-        "criterio": "Três cenários com probabilidade e sinal",
+        "criterio": "Três cenários (melhora, fica igual, piora) com probabilidade e sinal",
         "ok": true,
         "nota": "Incluído na análise completa."
       },
@@ -634,7 +755,7 @@
         "nota": "Incluído na análise completa."
       },
       {
-        "criterio": "Horizonte",
+        "criterio": "Horizonte: imediato, 3 meses, 1 ano",
         "ok": true,
         "nota": "Incluído na análise completa."
       },
@@ -664,20 +785,20 @@
         "nota": "Incluído na análise completa."
       },
       {
-        "criterio": "O que mudou face às semanas anteriores",
+        "criterio": "O que mudou face às semanas anteriores, só quando o assunto volta com facto novo",
         "ok": true,
         "nota": "Incluído na análise completa."
       }
     ]
   },
   "memoria_actualizada": {
-    "em": "2026-12-30",
+    "em": "2026-12-31",
     "indicadores": 0,
     "temas": 1,
-    "direccoes": 2
+    "direccoes": 1
   },
   "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: imprensa_nacional, humanitario"
+    "A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
   ],
   "incluir_itens": []
 }

@@ -1,298 +1,259 @@
 {
-  "tipo": "bolso",
-  "titulo": "O Seu Bolso",
-  "manchete": "Funcionários do Estado recebem 40% do 13.º salário, de Janeiro a Março",
-  "resumo": "O Conselho de Ministros fixou o 13.º salário do Estado em 40% de um mês, pago em três fases entre Janeiro e Março de 2027, e os pensionistas recebem tudo em Janeiro. Com a inflação em 6,4% e o crédito a mais de 15%, as famílias dos funcionários têm de planear Janeiro com menos dinheiro do que em anos de pagamento maior.",
-  "indicadores": [
-    "inflacao",
-    "mimo",
-    "prime_rate"
-  ],
-  "comparar": [
-    "inflacao",
-    "chapa"
-  ],
-  "regioes": [
+  "tipo": "dia",
+  "area": "Segurança e justiça",
+  "tema": "Ataques no Niassa e deslocados no Norte",
+  "pergunta": "O Niassa é o próximo palco da insurgência?",
+  "facto": {
+    "texto": "A 20 de Dezembro, homens armados atacaram uma capela em Manlia, no distrito de Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos, e a Igreja em cerca de 700 deslocados. Foi o terceiro ataque em pouco mais de duas semanas à paróquia de São João de Brito.",
+    "numeros": [
+      {
+        "valor": "34",
+        "legenda": "mortos, segundo a polícia"
+      },
+      {
+        "valor": "54.880",
+        "legenda": "deslocados em Cabo Delgado"
+      },
+      {
+        "valor": "3",
+        "legenda": "ataques em Nipepe em 2 semanas"
+      }
+    ],
+    "fonte": "Africanews, com AP; Vatican News; OCHA"
+  },
+  "linha_do_tempo": [
     {
-      "regiao": "maputo",
-      "destaque": "A inflação de Novembro foi de 4,70%, a mais baixa das três capitais, e o chapa mantém-se a 15 meticais.",
-      "direccao": "Separe o dinheiro das matrículas e do transporte de Janeiro antes de gastar o 13.º."
+      "data": "Mai 2025",
+      "texto": "Primeiros ataques em Niassa, com cerca de 1.500 deslocados",
+      "futuro": false
     },
     {
-      "regiao": "beira",
-      "destaque": "A inflação anual foi de 6,23% em Novembro, com subida mensal de 0,25%.",
-      "direccao": "Funcionários dos níveis 1 a 6 recebem em Janeiro: compre básicos aos poucos e compare dois mercados."
+      "data": "Set 2026",
+      "texto": "Ataque a acampamento de caça em Niassa, rapto de três pessoas",
+      "futuro": false
     },
     {
-      "regiao": "nampula",
-      "destaque": "A inflação de 6,61% é a mais alta das três capitais e o chapa foi fixado em 20 meticais em Maio.",
-      "direccao": "Conte com o 13.º a 40% e reserve já o dinheiro do transporte, que pesa mais no Norte."
+      "data": "28 Nov a 7 Dez",
+      "texto": "Quase 55 mil fogem em Balama, Namuno e Montepuez",
+      "futuro": false
+    },
+    {
+      "data": "20 Dez",
+      "texto": "Capela de Manlia, em Nipepe: 34 mortos",
+      "futuro": false
+    },
+    {
+      "data": "25 Dez",
+      "texto": "Oito mortos no mercado de Namacande, Muidumbe",
+      "futuro": false
+    },
+    {
+      "data": "Abril 2027",
+      "texto": "Fim da época chuvosa, o acesso melhora",
+      "futuro": true
     }
   ],
-  "o_que_mudou": [
+  "precedente": {
+    "quando": "Junho a Outubro de 2022, Ancuabe, Chiúre e Nampula",
+    "o_que_aconteceu": "Os insurgentes atacaram Ancuabe e Chiúre em Junho, desceram a 29 de Agosto até ao rio Lúrio e Nampula, e em Outubro 15.000 pessoas fugiram em Chiúre numa semana.",
+    "licao": "Uma incursão nova pode virar campanha em três meses, e o Exército só travou depois dos primeiros avanços.",
+    "fonte": "ACLED, Cabo Ligado"
+  },
+  "porque_importa": "O Niassa tem pouca população e poucas estradas, e os deslocados vão para distritos que já têm pouco: Lalaua, em Nampula, recebeu entre 600 e 700 pessoas só nesta semana. Quem cultiva, vende ou transporta no Norte perde rendimento quando a aldeia esvazia. A época chuvosa, até Abril, dificulta chegar com comida e água.",
+  "canal": {
+    "passos": [
+      "Ataque a capela ou aldeia",
+      "Famílias fogem para outro distrito",
+      "Machambas ficam sem colheita",
+      "Distritos de acolhimento ficam sem comida",
+      "Comida mais cara nos mercados"
+    ],
+    "quem_sente": "Famílias deslocadas, agricultores e comerciantes do Niassa e de Nampula"
+  },
+  "conta": {
+    "titulo": "De onde vêm os 54.880 deslocados",
+    "pressupostos": "Números da ONU para 28 de Novembro a 7 de Dezembro; o grupo restante é a diferença, incluindo Montepuez.",
+    "barras": [
+      {
+        "rotulo": "Balama",
+        "valor": 37045,
+        "texto": "37.045 pessoas"
+      },
+      {
+        "rotulo": "Namuno",
+        "valor": 8680,
+        "texto": "8.680 pessoas"
+      },
+      {
+        "rotulo": "Outros distritos",
+        "valor": 9155,
+        "texto": "9.155 pessoas"
+      }
+    ],
+    "unidade": "pessoas",
+    "conclusao": "Dois em cada três vêm de Balama, e mais de metade, cerca de 27 mil, são crianças."
+  },
+  "cenarios": [
     {
-      "titulo": "13.º salário do Estado a 40%",
-      "explicacao": "O Conselho de Ministros decidiu a 8 de Dezembro: três fases, de Janeiro a Março, e 7 mil milhões de meticais reservados.",
-      "canal": "Menos dinheiro extra nas famílias dos funcionários, menos compras em Janeiro"
+      "nome": "Exército trava o grupo",
+      "tipo": "melhora",
+      "probabilidade": 25,
+      "porque_probabilidade": "Em Setembro o Exército travou o grupo em Montepuez e impediu o avanço para norte; em 2022, a resposta tardou meses.",
+      "gatilho": "Operação militar anunciada em Nipepe ou Lalaua até 31 de Janeiro",
+      "o_que_acontece": "As Forças de Defesa e Segurança ocupam as estradas e as aldeias de Nipepe, e os deslocados começam a voltar às casas.",
+      "numeros": "Menos de 1.000 novos deslocados em Niassa até Março",
+      "quando": "até Março de 2027",
+      "ganha": "Famílias de Nipepe e Lalaua",
+      "perde": "Os insurgentes, sem abastecimento",
+      "se_acontecer": "Famílias esperam o aviso das autoridades antes de voltar; ONGs passam da emergência à recuperação."
     },
     {
-      "titulo": "Pensionistas recebem tudo em Janeiro",
-      "explicacao": "Os pensionistas recebem 100% numa só prestação, por volta de 16 de Janeiro, segundo o porta-voz do Governo.",
-      "canal": "Dinheiro chega mais cedo a quem vive de pensão"
+      "nome": "Raides repetidos",
+      "tipo": "fica_igual",
+      "probabilidade": 45,
+      "porque_probabilidade": "Desde Dezembro há três ataques em duas semanas, mas o grupo foi sempre ao saque e ao resgate, sem ficar no terreno.",
+      "gatilho": "Pelo menos um ataque novo por mês em Nipepe ou Lalaua",
+      "o_que_acontece": "O grupo volta a atacar capelas, aldeias e acampamentos para levar comida e pedir resgate, e foge antes da resposta.",
+      "numeros": "1.000 a 5.000 novos deslocados até Abril",
+      "quando": "até Abril de 2027",
+      "ganha": "O grupo, com saque e resgates",
+      "perde": "Aldeias isoladas e turismo de caça",
+      "se_acontecer": "Comunidades combinam sinais de alerta e rotas de fuga; operadores de caça e turismo reforçam a segurança."
     },
     {
-      "titulo": "Crédito continua caro",
-      "explicacao": "A prime rate está em 15,5% e a taxa MIMO em 9,25%, o que pesa em quem pede empréstimo à espera do 13.º.",
-      "canal": "Juros altos comem o dinheiro extra"
+      "nome": "Corredor até Nampula",
+      "tipo": "piora",
+      "probabilidade": 30,
+      "porque_probabilidade": "Em 2022, a descida até Nampula demorou três meses; hoje já há deslocados em Lalaua e fraca resposta nas estradas.",
+      "gatilho": "Ataque em Lalaua ou Cuamba, ou deslocados em Lalaua acima de 2.000",
+      "o_que_acontece": "O grupo faz de Nipepe e Lalaua uma base de passagem, como fez em Chiúre, e os ataques ligam Cabo Delgado, Niassa e Nampula.",
+      "numeros": "10.000 a 30.000 deslocados em Niassa e Nampula até Maio",
+      "quando": "até Maio de 2027",
+      "ganha": "O grupo, com novas rotas",
+      "perde": "Agricultores, comerciantes e distritos de acolhimento",
+      "se_acontecer": "Famílias do Norte saem cedo ao primeiro aviso; empresas e ONGs deslocam equipas e armazéns para zonas seguras."
     }
   ],
-  "direccoes": [
+  "sinais": [
     {
-      "area": "Compras",
-      "classe": "ambas",
-      "accao": "Faça a lista de Janeiro com as despesas fixas primeiro e deixe as extras para quando o dinheiro entrar."
+      "o_que": "Novos ataques em Nipepe ou Lalaua",
+      "limiar": "Um ataque em 30 dias, ou dois em 15 dias",
+      "quando": "até 31 de Janeiro",
+      "aponta_para": "fica_igual"
     },
     {
-      "area": "Escola e saúde",
-      "classe": "ambas",
-      "accao": "Separe já o dinheiro das matrículas e do material escolar, antes de gastar nas festas."
+      "o_que": "Deslocados registados em Lalaua",
+      "limiar": "Mais de 2.000 pessoas",
+      "quando": "até 15 de Fevereiro",
+      "aponta_para": "piora"
     },
     {
-      "area": "Crédito",
-      "classe": "media",
-      "accao": "Não peça empréstimo a contar com o 13.º antes de o pagamento ser confirmado para o seu nível."
+      "o_que": "Operação militar em Nipepe",
+      "limiar": "Comunicado da polícia com local e resultado",
+      "quando": "até 31 de Janeiro",
+      "aponta_para": "melhora"
     },
     {
-      "area": "Transporte",
-      "classe": "ambas",
-      "accao": "Reserve o chapa do mês: 15 meticais por viagem em Maputo são 660 meticais com duas viagens por dia."
-    },
-    {
-      "area": "Negócio informal",
-      "classe": "baixa",
-      "accao": "Compre stock aos poucos em Janeiro, porque o dinheiro dos funcionários chega por fases."
+      "o_que": "Ataque na estrada de Cuamba",
+      "limiar": "Qualquer ataque confirmado pela polícia",
+      "quando": "até Março",
+      "aponta_para": "piora"
     }
   ],
-  "revisao": [],
+  "afectados": [
+    {
+      "grupo": "Famílias deslocadas de Nipepe",
+      "saldo": -2,
+      "porque": "perderam casa, colheita e capela"
+    },
+    {
+      "grupo": "Agricultores do Norte",
+      "saldo": -2,
+      "porque": "deixam machambas na época de sementeira"
+    },
+    {
+      "grupo": "Distritos de acolhimento",
+      "saldo": -1,
+      "porque": "recebem centenas sem mais comida nem água"
+    },
+    {
+      "grupo": "Comunidades e líderes religiosos",
+      "saldo": -2,
+      "porque": "capelas queimadas e fiéis raptados"
+    },
+    {
+      "grupo": "Turismo e caça no Niassa",
+      "saldo": -1,
+      "porque": "campos atacados e clientes afastados"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Famílias do Norte",
+      "agora": "Seguir os avisos das autoridades locais, evitar deslocações de noite e combinar um ponto de encontro familiar.",
+      "se_piorar": "Sair cedo para zonas seguras, com documentos e água."
+    },
+    {
+      "publico": "Comerciantes e transportadores",
+      "agora": "Evitar estradas isoladas ao fim do dia e avisar o destino a alguém.",
+      "se_piorar": "Suspender rotas até a polícia confirmar a segurança."
+    },
+    {
+      "publico": "ONGs e parceiros",
+      "agora": "Pôr água, abrigo e comida em Lalaua e Nipepe antes das chuvas fortes.",
+      "se_piorar": "Abrir centros de acolhimento em Cuamba e Nampula."
+    },
+    {
+      "publico": "Empresas e operadores de turismo",
+      "agora": "Rever planos de evacuação e de comunicação com os trabalhadores.",
+      "se_piorar": "Retirar equipas das zonas de risco e informar os seguradores."
+    }
+  ],
+  "visao_contraria": "A ACLED viu em Setembro um ataque provavelmente isolado, sem apoio local nem abastecimento, e o Exército travou o grupo em Montepuez. Pode ser que os raides de Dezembro sejam mais um saque, sem ocupação.",
+  "nao_sabemos": [
+    "Quantos mortos e desaparecidos há no total em Manlia, pois os balanços variam de 32 a 34.",
+    "Onde e com que resultado o Exército fez o contra-ataque anunciado pela polícia."
+  ],
+  "sinal": "Novo ataque em Nipepe ou Lalaua nas próximas semanas, ou deslocados em Lalaua acima de 2.000.",
+  "confianca": "media",
+  "base_confianca": "AP, ONU, Igreja e ACLED; balanço de mortos varia entre fontes e não há contagem oficial do Governo central.",
   "textos": {
-    "whatsapp": "*O SEU BOLSO*\n\n*13.º salário do Estado: 40% em três fases, de Janeiro a Março*\n\nO Conselho de Ministros decidiu a 8 de Dezembro pagar aos funcionários do Estado 40% de um mês extra de salário, em três prestações entre Janeiro e Março de 2027. O porta-voz do Governo, Salim Valá, disse que o primeiro pagamento sai por volta de 16 de Janeiro. Os pensionistas recebem tudo de uma vez em Janeiro. O Ministério das Finanças fixou o custo em cerca de 7 mil milhões de meticais.\n\nOs níveis mais baixos da tabela salarial recebem primeiro: os níveis 1 a 6 em Janeiro, os níveis 7 a 12 em Fevereiro e os níveis 13 a 21 em Março. Os detalhes por categoria ainda não foram divulgados.\n\n*A CONTA*\nUm funcionário que ganha 10 000 meticais por mês recebe 4 000 de 13.º salário, e não 10 000. Se pagar 15 meticais por viagem de chapa, duas viagens por dia em 22 dias, gasta 660 meticais só em transporte em Janeiro. É um exemplo com estes pressupostos, não um salário real.\n\n*O QUE MUDOU NOS PREÇOS*\nA inflação anual de Novembro foi de 6,4%, segundo o INE: 4,70% em Maputo, 6,23% na Beira e 6,61% em Nampula. A taxa MIMO mantém-se em 9,25% e a prime rate está em 15,5%, por isso o crédito continua caro.\n\n*DIRECÇÃO*\nCompras: faça a lista de Janeiro com as despesas fixas primeiro e deixe as extras para quando o dinheiro entrar.\nEscola e saúde: separe já o dinheiro das matrículas, antes de gastar nas festas.\nCrédito: não peça empréstimo a contar com o 13.º antes de o pagamento ser confirmado para o seu nível.\nNegócio informal: compre stock aos poucos em Janeiro, porque o dinheiro dos funcionários chega por fases.\n\nPartilhem com quem trabalha no Estado ou vive de quem trabalha.",
-    "instagram": "O 13.º salário do Estado fica em 40% de um mês, pago em três fases, de Janeiro a Março de 2027. Quem ganha 10 000 meticais recebe 4 000. Os pensionistas recebem tudo em Janeiro. Faça já a lista de Janeiro: despesas fixas, escola e transporte primeiro. #OSeuBolso #Moçambique",
-    "facebook": "O Governo decidiu a 8 de Dezembro que os funcionários do Estado recebem 40% de um mês extra de salário, o 13.º, em três fases entre Janeiro e Março de 2027. O primeiro pagamento sai por volta de 16 de Janeiro, segundo o porta-voz do Governo, Salim Valá. Os pensionistas recebem tudo em Janeiro.\n\nAs fases seguem a tabela salarial: níveis 1 a 6 em Janeiro, 7 a 12 em Fevereiro e 13 a 21 em Março. O Ministério das Finanças reservou cerca de 7 mil milhões de meticais. Os detalhes por categoria ainda não foram divulgados.\n\nNa prática, quem ganha 10 000 meticais por mês recebe 4 000. Com o chapa a 15 meticais por viagem em Maputo, duas viagens por dia durante 22 dias custam 660 meticais por mês. É um exemplo com estes pressupostos.\n\nO que fazer: pague primeiro as despesas fixas de Janeiro, separe o dinheiro das matrículas e não peça empréstimo a contar com o 13.º antes de o seu pagamento estar confirmado. Com a inflação em 6,4% e a prime rate em 15,5%, o crédito pesa muito. #OSeuBolso #Moçambique",
-    "linkedin": "O Estado vai pagar 40% do 13.º salário aos seus funcionários, em três fases, de Janeiro a Março de 2027. A decisão do Conselho de Ministros é de 8 de Dezembro e o Ministério das Finanças reservou cerca de 7 mil milhões de meticais no orçamento de 2027. Os pensionistas recebem a totalidade numa só prestação em Janeiro. O primeiro pagamento está previsto para cerca de 16 de Janeiro, segundo o porta-voz do Governo, Salim Valá.\n\nPorque importa para quem não é funcionário. Os salários do Estado sustentam o comércio de bairro, o transporte urbano e as escolas privadas. Quando o dinheiro chega por fases, as vendas de Janeiro também se espalham em vez de concentrar numa semana. Os níveis mais baixos da tabela recebem primeiro, os níveis 13 a 21 só em Março.\n\nA conta de um funcionário com 10 000 meticais por mês: 4 000 de 13.º salário, em vez de 10 000. O resto do orçamento de Janeiro tem de sair do salário normal, num mês em que a escola e o transporte pesam juntos. O chapa em Maputo está a 15 meticais, o que dá 660 meticais por mês com duas viagens por dia em 22 dias.\n\nO contexto financeiro não ajuda. A inflação anual foi de 6,4% em Novembro, segundo o INE, a taxa MIMO está em 9,25% e a prime rate em 15,5%. Quem pede empréstimo a contar com o 13.º paga juros altos enquanto espera.\n\nDirecção. Para famílias: despesas fixas primeiro e matrículas separadas. Para pequenos negócios: stock de Janeiro aos poucos, com revisão em Fevereiro e Março. Para empregadores privados: contar com clientes que gastam por fases. Os detalhes por categoria ainda não foram divulgados, e vale esperar por eles antes de assumir compromissos. #Moçambique #OSeuBolso #Economia"
+    "whatsapp": "*DIRECÇÃO DO DIA, 31 DE DEZEMBRO*\n*O Niassa é o próximo palco da insurgência?*\n\nA 20 de Dezembro, homens armados atacaram uma capela em Manlia, no distrito de Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos, e a Igreja em cerca de 700 deslocados. Foi o terceiro ataque em duas semanas à mesma paróquia. No Natal, mais 8 pessoas morreram no mercado de Namacande, em Cabo Delgado. A ONU conta 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro, dois em cada três de Balama.\n\n*O PRECEDENTE*\nEm 2022, os insurgentes atacaram Ancuabe e Chiúre em Junho, chegaram a Nampula a 29 de Agosto e em Outubro 15.000 pessoas fugiram numa semana em Chiúre. Uma incursão nova pode virar campanha em três meses.\n\n*TRÊS CENÁRIOS*\n*Exército trava o grupo (25%).* Operação anunciada em Nipepe até 31 de Janeiro. Menos de 1.000 novos deslocados em Niassa até Março.\n\n*Raides repetidos (45%).* Um ataque novo por mês em Nipepe ou Lalaua, para saque e resgate. Entre 1.000 e 5.000 novos deslocados até Abril.\n\n*Corredor até Nampula (30%).* Ataque em Lalaua ou Cuamba, ou mais de 2.000 deslocados em Lalaua. Entre 10.000 e 30.000 deslocados em Niassa e Nampula até Maio.\n\n*A CONTA*\nDos 54.880 deslocados, 37.045 vêm de Balama, 8.680 de Namuno e 9.155 de outros distritos. Mais de metade são crianças, cerca de 27 mil.\n\n*A OUTRA VISÃO*\nA ACLED viu em Setembro um ataque provavelmente isolado. Os raides de Dezembro podem ser mais um saque, sem ocupação.\n\n*DIRECÇÃO*\nFamílias do Norte: sigam os avisos locais, evitem deslocações de noite e combinem um ponto de encontro. Transportadores: evitem estradas isoladas ao fim do dia. ONGs: ponham água e abrigo em Lalaua e Nipepe antes das chuvas fortes.\n\nPartilhem com quem tem família no Norte.",
+    "instagram": "Niassa: 34 mortos numa capela em Nipepe, terceiro ataque em duas semanas. Em 2022, uma incursão nova em Chiúre chegou a Nampula em três meses. Três cenários, com probabilidades e sinais, e a direcção para famílias do Norte. #Moçambique #DirecçõesDaSemana",
+    "facebook": "O Niassa é o próximo palco da insurgência?\n\nA 20 de Dezembro, homens armados atacaram uma capela em Manlia, no distrito de Nipepe. A polícia fala em 34 mortos e 16 desaparecidos, e a Igreja em cerca de 700 deslocados. Foi o terceiro ataque em duas semanas à mesma paróquia, e no Natal morreram mais 8 pessoas no mercado de Namacande, em Cabo Delgado.\n\nEm 2022, os insurgentes atacaram Chiúre em Junho e chegaram a Nampula em Agosto. Por isso vemos três cenários até Maio: o Exército trava o grupo (25%), os raides continuam sem ocupação (45%) ou o grupo abre um corredor até Nampula (30%).\n\nA ONU conta ainda 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro, mais de metade crianças. A época chuvosa, até Abril, torna mais difícil levar comida e água às famílias.\n\nOs sinais a seguir são um novo ataque em Nipepe ou Lalaua até 31 de Janeiro, e mais de 2.000 deslocados em Lalaua até 15 de Fevereiro.\n\nDirecção: no Norte, sigam os avisos das autoridades locais, evitem deslocações de noite e combinem um ponto de encontro com a família. Transportadores devem evitar estradas isoladas ao fim do dia. #Moçambique #DirecçõesDaSemana",
+    "linkedin": "O Niassa é o próximo palco da insurgência?\n\nA 20 de Dezembro, homens armados atacaram uma capela em Manlia, no distrito de Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos, e o arcebispo de Nampula em cerca de 700 deslocados. Foi o terceiro ataque em duas semanas à paróquia de São João de Brito. No Natal, mais 8 pessoas morreram no mercado de Namacande, em Cabo Delgado.\n\nO precedente é 2022. Os insurgentes atacaram Ancuabe e Chiúre em Junho, desceram até Nampula a 29 de Agosto e em Outubro 15.000 pessoas fugiram numa semana. Em sentido contrário, a ACLED viu em Setembro de 2026 um ataque provavelmente isolado em Niassa, e o Exército travou então o grupo em Montepuez.\n\nTrês cenários até Maio de 2027. O Exército trava o grupo, com 25% de probabilidade e menos de 1.000 novos deslocados. Os raides repetidos para saque e resgate, 45%, com 1.000 a 5.000 novos deslocados. Um corredor até Nampula, 30%, com 10.000 a 30.000 deslocados em Niassa e Nampula.\n\nPara as empresas, o risco está nas estradas isoladas, no turismo de caça e nas cadeias de abastecimento do Norte. A ONU conta 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro. A época chuvosa, até Abril, dificulta o acesso humanitário.\n\nDirecção: rever planos de evacuação e de comunicação com os trabalhadores no Norte, evitar rotas isoladas ao fim do dia e acompanhar os comunicados da polícia. O sinal decisivo é um novo ataque em Nipepe ou Lalaua até 31 de Janeiro.\n\n#Moçambique #DirecçõesDaSemana"
   },
   "fontes": [
     {
-      "fonte": "Rio Times, 13.º salário em três fases",
-      "url": "https://www.riotimesonline.com/mozambique-13th-salary-three-phases/"
+      "fonte": "Africanews, com AP",
+      "url": "https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/",
+      "data": "2026-12-28"
     },
     {
-      "fonte": "O Económico, com dados do INE",
-      "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/"
+      "fonte": "Vatican News",
+      "url": "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.print.html",
+      "data": "2026-12-25"
     },
     {
-      "fonte": "Banco de Moçambique via FinancialAfrik, taxa MIMO",
-      "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/"
+      "fonte": "The Defense Post, com OCHA",
+      "url": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/",
+      "data": "2026-12-09"
     },
     {
-      "fonte": "Lusa, tarifas de transporte em Maputo",
-      "url": "https://www.noticiasaominuto.com/mundo/3080087/governo-mantem-tarifas-de-transportes-em-maputo"
+      "fonte": "ACLED, Peter Bofin",
+      "url": "https://acleddata.com/expert-comment/why-islamic-state-mozambique-expanding-its-reach-niassa",
+      "data": "2026-09-08"
+    },
+    {
+      "fonte": "ACLED, Cabo Ligado",
+      "url": "https://acleddata.com/pt/update/cabo-ligado-semanal-15-de-agosto-11-de-setembro-de-2022",
+      "data": "2022-09-11"
     }
   ],
-  "data": "2026-12-30",
-  "dia_semana": "quarta",
+  "data": "2026-12-31",
+  "dia_semana": "quinta",
   "semana": "2026-S53",
   "versao": 1,
   "aprovada": false,
-  "series": [
-    {
-      "id": "inflacao",
-      "nome": "Inflação anual",
-      "unidade": "%",
-      "ultimo": {
-        "data": "2026-12-10",
-        "valor": 6.4,
-        "fonte": "INE via O Económico",
-        "url": "https://www.oeconomico.com/inflacao-acelera-para-640-em-novembro-com-transportes-e-alimentacao-a-explicarem-quase-73-da-subida-de-precos-desde-janeiro/",
-        "nota": "Inflação homóloga de Novembro, 6,32% em Outubro; mensal 0,36%; acumulada 5,88%. Jornal Económico dá 14 de Dezembro para a divulgação"
-      },
-      "var4": 1.3,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-10-09",
-          6.31
-        ],
-        [
-          "2026-11-09",
-          6.32
-        ],
-        [
-          "2026-12-10",
-          6.4
-        ]
-      ]
-    },
-    {
-      "id": "mimo",
-      "nome": "Taxa MIMO",
-      "unidade": "%",
-      "ultimo": {
-        "data": "2026-11-30",
-        "valor": 9.25,
-        "fonte": "Banco de Moçambique via FinancialAfrik",
-        "url": "https://www.financialafrik.com/2026/12/02/mozambique-la-banque-centrale-maintient-son-taux-directeur-a-925/",
-        "nota": "Mantida; inflação de Outubro 6,3%"
-      },
-      "var4": 0,
-      "var12": 0,
-      "pontos": [
-        [
-          "2026-05-25",
-          9.25
-        ],
-        [
-          "2026-09-30",
-          9.25
-        ],
-        [
-          "2026-11-04",
-          9.25
-        ],
-        [
-          "2026-11-30",
-          9.25
-        ]
-      ]
-    },
-    {
-      "id": "prime_rate",
-      "nome": "Prime rate (crédito bancário)",
-      "unidade": "%",
-      "ultimo": {
-        "data": "2026-11-04",
-        "valor": 15.5,
-        "fonte": "Lusa, Banco de Moçambique",
-        "url": "https://www.noticiasaominuto.com/economia/3078151/credito-a-economia-mocambicana-cai-em-agosto",
-        "nota": "Sexto mês seguido"
-      },
-      "var4": 0,
-      "var12": null,
-      "pontos": [
-        [
-          "2026-08-27",
-          15.5
-        ],
-        [
-          "2026-11-04",
-          15.5
-        ]
-      ]
-    }
-  ],
-  "regional": {
-    "regioes": [
-      {
-        "id": "maputo",
-        "nome": "Maputo",
-        "zona": "Sul"
-      },
-      {
-        "id": "beira",
-        "nome": "Beira",
-        "zona": "Centro"
-      },
-      {
-        "id": "nampula",
-        "nome": "Nampula",
-        "zona": "Norte"
-      }
-    ],
-    "linhas": [
-      {
-        "base": "inflacao",
-        "nome": "Inflação anual",
-        "unidade": "%",
-        "cidades": [
-          {
-            "regiao": "maputo",
-            "nome": "Maputo",
-            "valor": 4.7,
-            "data": "2026-12-10",
-            "var4": null
-          },
-          {
-            "regiao": "beira",
-            "nome": "Beira",
-            "valor": 6.23,
-            "data": "2026-12-10",
-            "var4": null
-          },
-          {
-            "regiao": "nampula",
-            "nome": "Nampula",
-            "valor": 6.61,
-            "data": "2026-12-10",
-            "var4": null
-          }
-        ]
-      },
-      {
-        "base": "chapa",
-        "nome": "Chapa urbano",
-        "unidade": "MT/viagem",
-        "cidades": [
-          {
-            "regiao": "maputo",
-            "nome": "Maputo",
-            "valor": 15,
-            "data": "2026-11-06",
-            "var4": null
-          },
-          {
-            "regiao": "beira",
-            "nome": "Beira",
-            "valor": null,
-            "data": "",
-            "var4": null
-          },
-          {
-            "regiao": "nampula",
-            "nome": "Nampula",
-            "valor": 20,
-            "data": "2026-05-13",
-            "var4": null
-          }
-        ]
-      }
-    ]
-  },
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png"
-    ],
-    "tipos": [
-      "capa-bolso",
-      "indicadores",
-      "regioes-precos",
-      "regioes-direccao",
-      "o-que-mudou",
-      "direccoes"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1798603427555
-  }
+  "falhas": []
 }

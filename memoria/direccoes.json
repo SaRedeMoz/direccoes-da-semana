@@ -937,7 +937,8 @@
     "horizonte": "mes",
     "verificar_em": "2026-12-31",
     "resultado": "pendente",
-    "nota": ""
+    "nota": "Sem dados novos sobre a ajuda do PAM.",
+    "verificada_em": "2026-12-31"
   },
   {
     "id": "D77",
@@ -1358,7 +1359,8 @@
     "horizonte": "semana",
     "verificar_em": "2026-12-30",
     "resultado": "pendente",
-    "nota": ""
+    "nota": "Sem dados novos sobre Nampula.",
+    "verificada_em": "2026-12-31"
   },
   {
     "id": "D112",
@@ -1382,7 +1384,8 @@
     "horizonte": "semana",
     "verificar_em": "2026-12-30",
     "resultado": "pendente",
-    "nota": ""
+    "nota": "Sem preços de hortícolas para comparar.",
+    "verificada_em": "2026-12-31"
   },
   {
     "id": "D114",
@@ -1513,6 +1516,18 @@
     "tema": "treze_salario",
     "horizonte": "mes",
     "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D125",
+    "data": "2026-12-31",
+    "semana": "2026-S53",
+    "publico": "Famílias e comunidades do Norte",
+    "accao": "Seguir os avisos das autoridades locais, evitar deslocações nocturnas e combinar um ponto de encontro familiar.",
+    "tema": "seguranca_norte",
+    "horizonte": "semana",
+    "verificar_em": "2027-01-07",
     "resultado": "pendente",
     "nota": ""
   }

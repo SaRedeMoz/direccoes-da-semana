@@ -1163,6 +1163,19 @@
           "direccao": "Contar só com 40% e pagar primeiro as despesas fixas de Janeiro."
         }
       ]
+    },
+    {
+      "id": "seguranca_norte",
+      "nome": "Insurgência no Norte",
+      "desde": "2026-12-31",
+      "ultimos": [
+        {
+          "data": "2026-12-31",
+          "semana": "2026-S53",
+          "resumo": "Um ataque a uma capela em Nipepe, no Niassa, matou pelo menos 34 pessoas a 20 de Dezembro. Em Cabo Delgado, 8 pessoas morreram no mercado de Namacande no Natal.",
+          "direccao": "Famílias do Norte devem seguir os avisos locais e evitar deslocações nocturnas."
+        }
+      ]
     }
   ],
   "direccoes_a_verificar": [
@@ -1323,7 +1336,8 @@
       "horizonte": "mes",
       "verificar_em": "2026-12-31",
       "resultado": "pendente",
-      "nota": ""
+      "nota": "Sem dados novos sobre a ajuda do PAM.",
+      "verificada_em": "2026-12-31"
     },
     {
       "id": "D111",
@@ -1335,7 +1349,8 @@
       "horizonte": "semana",
       "verificar_em": "2026-12-30",
       "resultado": "pendente",
-      "nota": ""
+      "nota": "Sem dados novos sobre Nampula.",
+      "verificada_em": "2026-12-31"
     },
     {
       "id": "D113",
@@ -1347,23 +1362,24 @@
       "horizonte": "semana",
       "verificar_em": "2026-12-30",
       "resultado": "pendente",
-      "nota": ""
+      "nota": "Sem preços de hortícolas para comparar.",
+      "verificada_em": "2026-12-31"
     }
   ],
   "balanco_direccoes": {
     "confirmada": 1,
     "parcial": 17,
     "nao_confirmada": 1,
-    "pendente": 105
+    "pendente": 106
   },
   "ultimas_licoes": [
-    "- 2026-12-22 (2026-S52): As pesquisas por data de 21 e 22 de Dezembro devolveram pouco; os artigos da AIM via AllAfrica deram a base datada para a educação.",
     "- 2026-12-23 (2026-S52): O INE por cidade e o UNICEF deram base datada; as pesquisas por preços de milho e arroz nas capitais continuam sem resultado.",
     "- 2026-12-24 (2026-S52): Os agregadores de pesquisa datam mal as notícias: confirmar sempre a data na fonte original.",
     "- 2026-12-25 (2026-S52): Notícias com data de um ano antes aparecem em pesquisas sobre o mesmo tema e exigem confirmar o ano.",
     "- 2026-12-26 (2026-S52): Os valores diários do Brent divergem entre agregadores; confirmar em fonte de mercado antes de gravar como indicador.",
     "- 2026-12-28 (2026-S53): As pesquisas por data de 26 a 28 de Dezembro devolveram poucos resultados e o Club of Mozambique continua a dar erro 403.",
     "- 2026-12-29 (2026-S53): O Club of Mozambique devolve erro 403 na leitura integral e a AIM deu erro 500; os números de emprego assentam em resumos de pesquisa e na Forbes Africa Lusófona.",
-    "- 2026-12-30 (2026-S53): As pesquisas por preços de milho e arroz nas capitais continuam sem resultado e o 13.º salário de 2027 só tem uma fonte datada."
+    "- 2026-12-30 (2026-S53): As pesquisas por preços de milho e arroz nas capitais continuam sem resultado e o 13.º salário de 2027 só tem uma fonte datada.",
+    "- 2026-12-31 (2026-S53): O Club of Mozambique continua a dar erro 403 na leitura integral; as notícias de Niassa foram cruzadas com Africanews e Vatican News."
   ]
 }

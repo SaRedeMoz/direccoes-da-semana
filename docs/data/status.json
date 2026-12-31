@@ -17,8 +17,8 @@
     },
     "editor": {
       "estado": "pronto",
-      "msg": "Textos e post do dia prontos",
-      "em": "2026-12-31T04:14:01.321Z"
+      "msg": "Textos finais prontos",
+      "em": "2026-12-31T04:14:09.634Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,16 @@
     }
   },
   "log": [
+    {
+      "em": "2026-12-31T04:14:09.634Z",
+      "agente": "editor",
+      "msg": "Edição versão 4 montada"
+    },
+    {
+      "em": "2026-12-31T04:14:09.634Z",
+      "agente": "editor",
+      "msg": "Direcção do Dia: Ataques no Niassa e deslocados no Norte"
+    },
     {
       "em": "2026-12-31T04:14:01.321Z",
       "agente": "editor",
@@ -216,19 +226,9 @@
       "em": "2026-12-28T03:50:47.403Z",
       "agente": "editor",
       "msg": "Post do dia pronto"
-    },
-    {
-      "em": "2026-12-28T03:49:47.752Z",
-      "agente": "editor",
-      "msg": "Textos gravados"
-    },
-    {
-      "em": "2026-12-28T03:49:04.840Z",
-      "agente": "editor",
-      "msg": "Textos da edição"
     }
   ],
-  "actualizado": "2026-12-31T04:14:01.321Z",
+  "actualizado": "2026-12-31T04:14:09.634Z",
   "semana": "2026-S53",
   "dia": "2026-12-31",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/15",
