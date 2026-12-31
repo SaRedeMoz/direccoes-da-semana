@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-30",
+  "actualizado": "2026-12-31",
   "indicadores": [
     {
       "id": "gasolina",
@@ -1167,30 +1167,6 @@
   ],
   "direccoes_a_verificar": [
     {
-      "id": "D51",
-      "data": "2026-11-12",
-      "semana": "2026-S46",
-      "publico": "Famílias",
-      "accao": "Comparar preços de hortícolas e peixe, que lideraram a subida de Outubro",
-      "tema": "inflacao_precos",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-12",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
-      "id": "D52",
-      "data": "2026-11-13",
-      "semana": "2026-S46",
-      "publico": "Agricultores do Centro e do Sul",
-      "accao": "Semear só com chuva instalada, preferir variedades de ciclo curto e comprar sementes cedo",
-      "tema": "el_nino",
-      "horizonte": "mes",
-      "verificar_em": "2026-12-15",
-      "resultado": "pendente",
-      "nota": ""
-    },
-    {
       "id": "D54",
       "data": "2026-11-14",
       "semana": "2026-S46",
@@ -1276,6 +1252,18 @@
       "verificada_em": "2026-12-23"
     },
     {
+      "id": "D70",
+      "data": "2026-11-23",
+      "semana": "2026-S48",
+      "publico": "Investidores",
+      "accao": "Esperar o acordo técnico com o FMI antes de decisões de grande risco.",
+      "tema": "fmi_programa",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-31",
+      "resultado": "pendente",
+      "nota": ""
+    },
+    {
       "id": "D71",
       "data": "2026-11-24",
       "semana": "2026-S48",
@@ -1324,6 +1312,18 @@
       "resultado": "pendente",
       "nota": "Sem informação sobre o preço do adubo e das sementes.",
       "verificada_em": "2026-12-23"
+    },
+    {
+      "id": "D76",
+      "data": "2026-11-26",
+      "semana": "2026-S48",
+      "publico": "Famílias",
+      "accao": "Guardar uma reserva de um mês de despesas antes do fim da ajuda do PAM em Dezembro.",
+      "tema": "el_nino",
+      "horizonte": "mes",
+      "verificar_em": "2026-12-31",
+      "resultado": "pendente",
+      "nota": ""
     },
     {
       "id": "D111",

@@ -1,31 +1,31 @@
 {
   "modo": "diario",
-  "hoje": "2026-12-30",
+  "hoje": "2026-12-31",
   "semana": "2026-S53",
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/15",
-  "dia_semana": "quarta",
-  "post_do_dia": "bolso",
+  "dia_semana": "quinta",
+  "post_do_dia": "dia",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "imprensa_economica",
-    "humanitario"
+    "internacional",
+    "analise_independente"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
+    "2026-12-30 (bolso): Funcionários do Estado recebem 40% do 13.º salário, de Janeiro a Março",
     "2026-12-29 (dia): Emprego dos jovens e o programa MozJobs",
     "2026-12-28 (dia): Dívida do Estado a fornecedores até 2031",
     "2026-12-25 (dia): Chuva forte no Sul e cólera no Norte: água segura nas festas",
-    "2026-12-24 (dia): Fila de camiões em Ressano Garcia",
-    "2026-12-23 (bolso): Cólera em Monapo e inflação de 6,61% em Nampula: o Norte paga mais"
+    "2026-12-24 (dia): Fila de camiões em Ressano Garcia"
   ],
   "ultimas_areas_dia": [
     "Emprego e trabalho",
     "Negócios e PMEs",
     "Água, energia e saneamento"
   ],
-  "area_sugerida": "",
+  "area_sugerida": "Segurança e justiça",
   "edicao_anterior": [
     "Alerta vermelho de chuva no Sul",
     "FMI sem acordo, Fitch mantém CC",
