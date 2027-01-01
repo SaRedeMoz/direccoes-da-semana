@@ -11,9 +11,9 @@
       "em": "2027-01-01T04:29:22.933Z"
     },
     "design": {
-      "estado": "parado",
-      "msg": "À espera da sua vez",
-      "em": "2027-01-01T04:27:43.058Z"
+      "estado": "a trabalhar",
+      "msg": "Capa e notícias",
+      "em": "2027-01-01T04:29:54.351Z"
     },
     "editor": {
       "estado": "parado",
@@ -27,6 +27,11 @@
     }
   },
   "log": [
+    {
+      "em": "2027-01-01T04:29:54.351Z",
+      "agente": "design",
+      "msg": "Capa e notícias"
+    },
     {
       "em": "2027-01-01T04:29:22.933Z",
       "agente": "analise",
@@ -221,14 +226,9 @@
       "em": "2026-12-29T05:11:10.762Z",
       "agente": "fontes",
       "msg": "Sem notícias novas datadas de 28 e 29 de Dezembro; pesquisa de emprego feita"
-    },
-    {
-      "em": "2026-12-29T05:10:29.346Z",
-      "agente": "fontes",
-      "msg": "Pesquisar notícias de 28 e 29 de Dezembro"
     }
   ],
-  "actualizado": "2027-01-01T04:29:22.933Z",
+  "actualizado": "2027-01-01T04:29:54.351Z",
   "semana": "2026-S53",
   "dia": "2027-01-01",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/15",
