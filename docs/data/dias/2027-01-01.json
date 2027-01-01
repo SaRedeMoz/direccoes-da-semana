@@ -1,0 +1,249 @@
+{
+  "tipo": "dia",
+  "area": "Tecnologia e telecomunicações",
+  "tema": "Internet em Moçambique: 35 milhões para a rede até 2030",
+  "pergunta": "A rede vai chegar, mas vão os moçambicanos usar a internet?",
+  "facto": {
+    "texto": "O INCM anunciou a 4 de Dezembro 35 milhões de dólares para alargar a rede móvel até 2030, com 5G nas capitais provinciais. Em Outubro de 2026, só 7,57 milhões de moçambicanos, 20,5% da população, usavam internet, apesar de o 4G cobrir 84% da população em 2024.",
+    "numeros": [
+      {
+        "valor": "20,5%",
+        "legenda": "usam internet"
+      },
+      {
+        "valor": "84%",
+        "legenda": "cobertura 4G em 2024"
+      },
+      {
+        "valor": "35 M USD",
+        "legenda": "plano do INCM até 2030"
+      }
+    ],
+    "fonte": "INCM via AIM; DataReportal; UIT"
+  },
+  "linha_do_tempo": [
+    {
+      "data": "19 Mar",
+      "texto": "Decreto 12/2025 regula o roaming nacional",
+      "futuro": false
+    },
+    {
+      "data": "Abr",
+      "texto": "Começa o piloto de roaming em cinco províncias",
+      "futuro": false
+    },
+    {
+      "data": "4 Dez",
+      "texto": "INCM anuncia 35 milhões de dólares para a rede",
+      "futuro": false
+    },
+    {
+      "data": "2027",
+      "texto": "Primeiras obras do plano, ainda sem data",
+      "futuro": true
+    },
+    {
+      "data": "2030",
+      "texto": "Meta de cobertura 2G, 3G e 4G alargada",
+      "futuro": true
+    }
+  ],
+  "precedente": {
+    "quando": "2024, cobertura 4G",
+    "o_que_aconteceu": "O 4G cobria 84% da população em 2024, mas só 20,5% usavam internet em Outubro de 2026. A cobertura cresceu muito mais depressa do que o uso.",
+    "licao": "Mais torres não chegam: o preço do aparelho e dos dados decide o uso.",
+    "fonte": "UIT; DataReportal"
+  },
+  "porque_importa": "A internet decide o acesso a banco móvel, a informação de saúde e a alertas de chuva e cólera. Quem fica de fora perde serviços e oportunidades de negócio, sobretudo no Norte e no campo.",
+  "canal": {
+    "passos": [
+      "Mais torres e 5G",
+      "Melhor sinal nas capitais",
+      "Pacotes e aparelhos continuam caros",
+      "Só parte da população liga-se"
+    ],
+    "quem_sente": "Famílias rurais e pequenos comerciantes fora das capitais"
+  },
+  "conta": {
+    "titulo": "Quanto chega a cada pessoa",
+    "pressupostos": "População implícita de 36,9 milhões (7,57 milhões são 20,5%) e 63,91 meticais por dólar, câmbio do fecho de 2025.",
+    "barras": [
+      {
+        "rotulo": "Por habitante",
+        "valor": 61,
+        "texto": "61 MT"
+      },
+      {
+        "rotulo": "Por quem não usa internet",
+        "valor": 76,
+        "texto": "76 MT"
+      }
+    ],
+    "unidade": "meticais por pessoa, até 2030",
+    "conclusao": "Menos de 80 meticais por pessoa não pagam telemóveis nem dados: o plano cobre a rede, não o preço."
+  },
+  "cenarios": [
+    {
+      "nome": "Rede chega às zonas sem sinal",
+      "tipo": "melhora",
+      "probabilidade": 25,
+      "porque_probabilidade": "O 4G mostrou que a cobertura sozinha não moveu o uso; o roaming e o 5G dão um impulso novo, por isso 25%.",
+      "gatilho": "Roaming nacional passa do piloto a todo o país em 2027",
+      "o_que_acontece": "Zonas hoje sem sinal de uma das operadoras ganham cobertura e mais gente experimenta a internet pela primeira vez.",
+      "numeros": "Uso entre 24% e 27% da população (estimativa)",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Famílias rurais e comércio local",
+      "perde": "Operadoras com menos rendimento por cliente",
+      "se_acontecer": "Lojas e serviços podem vender por telemóvel nas vilas; comparar ofertas das três operadoras."
+    },
+    {
+      "nome": "Cobertura sobe, uso quase igual",
+      "tipo": "fica_igual",
+      "probabilidade": 50,
+      "porque_probabilidade": "Repete o que aconteceu com o 4G: cobertura de 84% e uso de 20,5%. Sem queda dos preços, o padrão mantém-se.",
+      "gatilho": "Preço médio do pacote e do telemóvel não desce em 2027",
+      "o_que_acontece": "As torres aumentam e o 5G chega às capitais, mas a maioria continua sem dinheiro para aparelho e dados.",
+      "numeros": "Uso entre 21% e 24% da população (estimativa)",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Clientes das capitais",
+      "perde": "Famílias pobres e rurais",
+      "se_acontecer": "Contar com clientes sobretudo fora da internet e manter o atendimento presencial."
+    },
+    {
+      "nome": "Plano atrasa por falta de divisas",
+      "tipo": "piora",
+      "probabilidade": 25,
+      "porque_probabilidade": "O FMI saiu sem acordo e o Norte está instável; um plano pago em dólares pode atrasar, mas o anúncio já existe.",
+      "gatilho": "Sem concurso de torres financiado até Setembro de 2027",
+      "o_que_acontece": "O equipamento importado fica mais caro, as obras no Norte param por insegurança e a rede não cresce.",
+      "numeros": "Uso abaixo de 21% da população (estimativa)",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Quem já tem rede e dados",
+      "perde": "Zonas sem cobertura, sobretudo o Norte",
+      "se_acontecer": "Comunidades devem combinar canais alternativos: rádio, SMS e pontos de carregamento locais."
+    }
+  ],
+  "sinais": [
+    {
+      "o_que": "Concurso ou contrato de torres do plano",
+      "limiar": "Pelo menos um contrato assinado",
+      "quando": "até Setembro de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Piloto de roaming passa a serviço regular",
+      "limiar": "Decisão do INCM para todo o país",
+      "quando": "até Junho de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Utilizadores de internet no próximo relatório do INCM",
+      "limiar": "Entre 21% e 24%",
+      "quando": "primeiro semestre de 2027",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Nenhum contrato nem calendário de obras",
+      "limiar": "Sem anúncio até Setembro",
+      "quando": "Setembro de 2027",
+      "aponta_para": "piora"
+    }
+  ],
+  "afectados": [
+    {
+      "grupo": "Classe baixa",
+      "saldo": 0,
+      "porque": "rede melhora, mas dados continuam caros"
+    },
+    {
+      "grupo": "Classe média",
+      "saldo": 1,
+      "porque": "mais 5G e mais competição nas cidades"
+    },
+    {
+      "grupo": "PMEs",
+      "saldo": 1,
+      "porque": "vender por telemóvel onde a rede chega"
+    },
+    {
+      "grupo": "Agricultores e zonas rurais",
+      "saldo": 1,
+      "porque": "roaming pode acabar zonas sem sinal"
+    },
+    {
+      "grupo": "Operadoras",
+      "saldo": 1,
+      "porque": "investimento e novos clientes"
+    }
+  ],
+  "direccao": [
+    {
+      "publico": "Famílias",
+      "agora": "Testar o sinal de duas operadoras no local e só comprar pacote longo depois de um mês de teste.",
+      "se_piorar": "Manter dois cartões e guardar o protocolo de cada queixa."
+    },
+    {
+      "publico": "PMEs",
+      "agora": "Testar a cobertura nas zonas dos clientes antes de investir em publicidade digital.",
+      "se_piorar": "Manter atendimento presencial e por SMS."
+    },
+    {
+      "publico": "Municípios e comunidades",
+      "agora": "Pedir ao INCM o calendário de cobertura para as zonas sem sinal.",
+      "se_piorar": "Organizar pontos comunitários de carregamento e rádio."
+    },
+    {
+      "publico": "Consumidores",
+      "agora": "Guardar o protocolo das queixas: o INCM deu razão em cerca de um terço dos casos.",
+      "se_piorar": "Recorrer ao INCM com o protocolo guardado."
+    }
+  ],
+  "visao_contraria": "O 5G e o roaming podem baixar preços por concorrência e cobrir zonas onde o 4G nunca chegou. O uso pode subir mais depressa do que o 4G, que teve pouca concorrência.",
+  "nao_sabemos": [
+    "Quem financia os 35 milhões e em que anos serão gastos.",
+    "Se o roaming nacional passa do piloto ao serviço regular.",
+    "O preço médio actual do pacote de dados nas três operadoras."
+  ],
+  "sinal": "Primeiro contrato de torres do plano e decisão sobre o roaming nacional até Setembro de 2027.",
+  "confianca": "media",
+  "base_confianca": "O plano assenta numa só agência (AIM, via Club of Mozambique) e o uso em estimativa do DataReportal; as probabilidades são juízo nosso.",
+  "textos": {
+    "whatsapp": "Só 20,5% dos moçambicanos usam internet, segundo o DataReportal de Outubro de 2026. Mas a rede 4G já cobria 84% da população em 2024, segundo a UIT. O sinal chega; o uso não. Agora o regulador INCM anunciou, a 4 de Dezembro, 35 milhões de dólares para alargar a rede 2G, 3G e 4G até 2030 e levar o 5G às capitais provinciais. Vai isto pôr mais gente online?\n\nO que se sabe. Há 7,57 milhões de utilizadores. Três operadoras partilham o mercado: a Vodacom com cerca de 52% das subscrições em 2025, a Movitel com 32% e a Tmcel com 16%, segundo a GSMA. Desde Abril corre um piloto de roaming nacional, que deixa o cliente usar a rede de outra operadora onde a sua não chega, em cinco províncias.\n\nA conta. Com 36,9 milhões de habitantes implícitos e câmbio de 63,91 meticais por dólar, os 35 milhões dão cerca de 61 meticais por habitante, ou 76 por cada pessoa que ainda não usa internet. É pouco para pagar telemóveis e dados.\n\nTrês cenários. Primeiro, 25%: o roaming e o 5G chegam às zonas sem rede e o uso sobe para 24% a 27% até ao fim de 2027. Segundo, 50%: a cobertura sobe, mas o preço do aparelho e dos dados mantém o uso entre 21% e 24%. Terceiro, 25%: o plano atrasa por falta de divisas e por insegurança no Norte, e o uso fica abaixo de 21%.\n\nO segundo pesa mais: a cobertura 4G já é de 84% e o uso não acompanhou.\n\nO que fazer. Teste o sinal de duas operadoras no sítio onde vive antes de comprar um pacote longo. Guarde o protocolo de qualquer queixa: o INCM deu razão aos consumidores em cerca de um terço das 391.700 queixas de 2025. Pequenos negócios: contem com clientes ainda sobretudo fora da internet.\n\nSe foi útil, partilhe com quem precisa.",
+    "instagram": "Só 20,5% dos moçambicanos usam internet, mas o 4G já cobre 84% da população. O INCM anuncia 35 milhões de dólares para a rede até 2030. Cenário mais provável, com 50%: a cobertura sobe e o uso fica entre 21% e 24%. Direcção: teste duas operadoras antes de comprar um pacote longo. #Moçambique #DirecçõesDaSemana",
+    "facebook": "Só 20,5% dos moçambicanos usam internet, e no entanto a rede 4G já chega a 84% da população. O sinal existe; falta dinheiro para o telemóvel e para os dados.\n\nO regulador INCM anunciou a 4 de Dezembro 35 milhões de dólares para alargar a rede móvel até 2030 e levar o 5G às capitais provinciais. Dá cerca de 61 meticais por habitante, a 63,91 meticais por dólar.\n\nComo pode correr. Em 25% dos casos, o roaming e o 5G chegam às zonas sem rede e o uso sobe para 24% a 27% até ao fim de 2027. Em 50%, a cobertura cresce mas os preços mantêm o uso entre 21% e 24%. Em 25%, o plano atrasa e o uso fica abaixo de 21%.\n\nO segundo pesa mais cenário: o 4G já chega a 84% e o uso não acompanhou.\n\nO que fazer. Teste o sinal de duas operadoras onde vive antes de comprar um pacote longo. Guarde o protocolo das queixas: o INCM deu razão aos consumidores em cerca de um terço das 391.700 queixas de 2025.\n\n#Moçambique #DirecçõesDaSemana",
+    "linkedin": "Em Moçambique a rede não é o único travão da internet. Segundo a UIT, o 4G cobria 84% da população em 2024. Segundo o DataReportal, só 7,57 milhões de pessoas, 20,5%, usavam internet em Outubro de 2026. A distância entre as duas percentagens mostra que cobertura e uso são problemas diferentes.\n\nA 4 de Dezembro, o INCM anunciou 35 milhões de dólares para alargar a cobertura 2G, 3G e 4G até 2030, levar o 5G às capitais provinciais e montar um sistema de monitorização de dados. Os pormenores de financiamento ainda não foram detalhados.\n\nA conta, com pressupostos claros: população implícita de 36,9 milhões e câmbio de 63,91 meticais por dólar, o do fecho de 2025. O investimento dá cerca de 61 meticais por habitante e 76 por cada pessoa que ainda não usa internet.\n\nTrês cenários para o fim de 2027. Com 25%, o roaming nacional, em piloto desde Abril, e o 5G chegam às zonas sem rede e o uso sobe para 24% a 27%. Com 50%, a cobertura cresce mas o custo de aparelhos e dados mantém o uso entre 21% e 24%. Com 25%, o plano atrasa por falta de divisas e por insegurança no Norte e o uso fica abaixo de 21%. São estimativas, com base no precedente do 4G.\n\nSinais a seguir: o relatório do INCM sobre utilizadores no primeiro semestre de 2027 e o primeiro concurso de torres financiado pelo plano.\n\nDirecção\nEmpresas: testar a cobertura das três operadoras nas zonas dos clientes antes de investir em canais digitais. Famílias: comparar operadoras no local e guardar o protocolo das queixas. Municípios: exigir calendário de cobertura para as zonas sem rede.\n\nQuem planeia um negócio para 2027 deve contar com a maioria dos clientes ainda fora da internet."
+  },
+  "fontes": [
+    {
+      "fonte": "Club of Mozambique (AIM): INCM anuncia 35 milhões",
+      "url": "https://clubofmozambique.com/news/mozambique-incm-announces-us35-million-telecoms-investment-5g-expansion-and-data-monitoring-system/",
+      "data": "2026-12-04"
+    },
+    {
+      "fonte": "Financial Afrik",
+      "url": "https://www.financialafrik.com/2026/12/06/mozambique-35-millions-usd-pour-etendre-les-reseaux-mobiles-et-deployer-la-5g-dans-les-capitales-provinciales/",
+      "data": "2026-12-06"
+    },
+    {
+      "fonte": "Executive Digest: roaming nacional",
+      "url": "https://executivedigest.sapo.pt/?p=753332",
+      "data": "2026-04-24"
+    },
+    {
+      "fonte": "AllAfrica: queixas ao INCM",
+      "url": "https://allafrica.com/stories/202609110253.html",
+      "data": "2026-09-11"
+    },
+    {
+      "fonte": "Banco de Moçambique: boletim do IV trimestre de 2025",
+      "url": "https://bancomoc.mz/media/movl1s0m/dmr_boletim-do-iv-trimestre-de-2025_v01.pdf",
+      "data": "2025-12-31"
+    }
+  ],
+  "data": "2027-01-01",
+  "dia_semana": "sexta",
+  "semana": "2026-S53",
+  "versao": 1,
+  "aprovada": false,
+  "falhas": []
+}

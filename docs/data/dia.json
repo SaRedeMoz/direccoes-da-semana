@@ -1,311 +1,249 @@
 {
   "tipo": "dia",
-  "area": "Segurança e justiça",
-  "tema": "Ataques no Niassa e deslocados no Norte",
-  "pergunta": "O Niassa é o próximo palco da insurgência?",
+  "area": "Tecnologia e telecomunicações",
+  "tema": "Internet em Moçambique: 35 milhões para a rede até 2030",
+  "pergunta": "A rede vai chegar, mas vão os moçambicanos usar a internet?",
   "facto": {
-    "texto": "A 20 de Dezembro, homens armados atacaram uma capela em Manlia, no distrito de Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos, e a Igreja em cerca de 700 deslocados. Foi o terceiro ataque em pouco mais de duas semanas à paróquia de São João de Brito.",
+    "texto": "O INCM anunciou a 4 de Dezembro 35 milhões de dólares para alargar a rede móvel até 2030, com 5G nas capitais provinciais. Em Outubro de 2026, só 7,57 milhões de moçambicanos, 20,5% da população, usavam internet, apesar de o 4G cobrir 84% da população em 2024.",
     "numeros": [
       {
-        "valor": "34",
-        "legenda": "mortos, segundo a polícia"
+        "valor": "20,5%",
+        "legenda": "usam internet"
       },
       {
-        "valor": "54.880",
-        "legenda": "deslocados em Cabo Delgado"
+        "valor": "84%",
+        "legenda": "cobertura 4G em 2024"
       },
       {
-        "valor": "3",
-        "legenda": "ataques em Nipepe em 2 semanas"
+        "valor": "35 M USD",
+        "legenda": "plano do INCM até 2030"
       }
     ],
-    "fonte": "Africanews, com AP; Vatican News; OCHA"
+    "fonte": "INCM via AIM; DataReportal; UIT"
   },
   "linha_do_tempo": [
     {
-      "data": "Mai 2025",
-      "texto": "Primeiros ataques em Niassa, com cerca de 1.500 deslocados",
+      "data": "19 Mar",
+      "texto": "Decreto 12/2025 regula o roaming nacional",
       "futuro": false
     },
     {
-      "data": "Set 2026",
-      "texto": "Ataque a acampamento de caça em Niassa, rapto de três pessoas",
+      "data": "Abr",
+      "texto": "Começa o piloto de roaming em cinco províncias",
       "futuro": false
     },
     {
-      "data": "28 Nov a 7 Dez",
-      "texto": "Quase 55 mil fogem em Balama, Namuno e Montepuez",
+      "data": "4 Dez",
+      "texto": "INCM anuncia 35 milhões de dólares para a rede",
       "futuro": false
     },
     {
-      "data": "20 Dez",
-      "texto": "Capela de Manlia, em Nipepe: 34 mortos",
-      "futuro": false
+      "data": "2027",
+      "texto": "Primeiras obras do plano, ainda sem data",
+      "futuro": true
     },
     {
-      "data": "25 Dez",
-      "texto": "Oito mortos no mercado de Namacande, Muidumbe",
-      "futuro": false
-    },
-    {
-      "data": "Abril 2027",
-      "texto": "Fim da época chuvosa, o acesso melhora",
+      "data": "2030",
+      "texto": "Meta de cobertura 2G, 3G e 4G alargada",
       "futuro": true
     }
   ],
   "precedente": {
-    "quando": "Junho a Outubro de 2022, Ancuabe, Chiúre e Nampula",
-    "o_que_aconteceu": "Os insurgentes atacaram Ancuabe e Chiúre em Junho, desceram a 29 de Agosto até ao rio Lúrio e Nampula, e em Outubro 15.000 pessoas fugiram em Chiúre numa semana.",
-    "licao": "Uma incursão nova pode virar campanha em três meses, e o Exército só travou depois dos primeiros avanços.",
-    "fonte": "ACLED, Cabo Ligado"
+    "quando": "2024, cobertura 4G",
+    "o_que_aconteceu": "O 4G cobria 84% da população em 2024, mas só 20,5% usavam internet em Outubro de 2026. A cobertura cresceu muito mais depressa do que o uso.",
+    "licao": "Mais torres não chegam: o preço do aparelho e dos dados decide o uso.",
+    "fonte": "UIT; DataReportal"
   },
-  "porque_importa": "O Niassa tem pouca população e poucas estradas, e os deslocados vão para distritos que já têm pouco: Lalaua, em Nampula, recebeu entre 600 e 700 pessoas só nesta semana. Quem cultiva, vende ou transporta no Norte perde rendimento quando a aldeia esvazia. A época chuvosa, até Abril, dificulta chegar com comida e água.",
+  "porque_importa": "A internet decide o acesso a banco móvel, a informação de saúde e a alertas de chuva e cólera. Quem fica de fora perde serviços e oportunidades de negócio, sobretudo no Norte e no campo.",
   "canal": {
     "passos": [
-      "Ataque a capela ou aldeia",
-      "Famílias fogem para outro distrito",
-      "Machambas ficam sem colheita",
-      "Distritos de acolhimento ficam sem comida",
-      "Comida mais cara nos mercados"
+      "Mais torres e 5G",
+      "Melhor sinal nas capitais",
+      "Pacotes e aparelhos continuam caros",
+      "Só parte da população liga-se"
     ],
-    "quem_sente": "Famílias deslocadas, agricultores e comerciantes do Niassa e de Nampula"
+    "quem_sente": "Famílias rurais e pequenos comerciantes fora das capitais"
   },
   "conta": {
-    "titulo": "De onde vêm os 54.880 deslocados",
-    "pressupostos": "Números da ONU para 28 de Novembro a 7 de Dezembro; o grupo restante é a diferença, incluindo Montepuez.",
+    "titulo": "Quanto chega a cada pessoa",
+    "pressupostos": "População implícita de 36,9 milhões (7,57 milhões são 20,5%) e 63,91 meticais por dólar, câmbio do fecho de 2025.",
     "barras": [
       {
-        "rotulo": "Balama",
-        "valor": 37045,
-        "texto": "37.045 pessoas"
+        "rotulo": "Por habitante",
+        "valor": 61,
+        "texto": "61 MT"
       },
       {
-        "rotulo": "Namuno",
-        "valor": 8680,
-        "texto": "8.680 pessoas"
-      },
-      {
-        "rotulo": "Outros distritos",
-        "valor": 9155,
-        "texto": "9.155 pessoas"
+        "rotulo": "Por quem não usa internet",
+        "valor": 76,
+        "texto": "76 MT"
       }
     ],
-    "unidade": "pessoas",
-    "conclusao": "Dois em cada três vêm de Balama, e mais de metade, cerca de 27 mil, são crianças."
+    "unidade": "meticais por pessoa, até 2030",
+    "conclusao": "Menos de 80 meticais por pessoa não pagam telemóveis nem dados: o plano cobre a rede, não o preço."
   },
   "cenarios": [
     {
-      "nome": "Exército trava o grupo",
+      "nome": "Rede chega às zonas sem sinal",
       "tipo": "melhora",
       "probabilidade": 25,
-      "porque_probabilidade": "Em Setembro o Exército travou o grupo em Montepuez e impediu o avanço para norte; em 2022, a resposta tardou meses.",
-      "gatilho": "Operação militar anunciada em Nipepe ou Lalaua até 31 de Janeiro",
-      "o_que_acontece": "As Forças de Defesa e Segurança ocupam as estradas e as aldeias de Nipepe, e os deslocados começam a voltar às casas.",
-      "numeros": "Menos de 1.000 novos deslocados em Niassa até Março",
-      "quando": "até Março de 2027",
-      "ganha": "Famílias de Nipepe e Lalaua",
-      "perde": "Os insurgentes, sem abastecimento",
-      "se_acontecer": "Famílias esperam o aviso das autoridades antes de voltar; ONGs passam da emergência à recuperação."
+      "porque_probabilidade": "O 4G mostrou que a cobertura sozinha não moveu o uso; o roaming e o 5G dão um impulso novo, por isso 25%.",
+      "gatilho": "Roaming nacional passa do piloto a todo o país em 2027",
+      "o_que_acontece": "Zonas hoje sem sinal de uma das operadoras ganham cobertura e mais gente experimenta a internet pela primeira vez.",
+      "numeros": "Uso entre 24% e 27% da população (estimativa)",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Famílias rurais e comércio local",
+      "perde": "Operadoras com menos rendimento por cliente",
+      "se_acontecer": "Lojas e serviços podem vender por telemóvel nas vilas; comparar ofertas das três operadoras."
     },
     {
-      "nome": "Raides repetidos",
+      "nome": "Cobertura sobe, uso quase igual",
       "tipo": "fica_igual",
-      "probabilidade": 45,
-      "porque_probabilidade": "Desde Dezembro há três ataques em duas semanas, mas o grupo foi sempre ao saque e ao resgate, sem ficar no terreno.",
-      "gatilho": "Pelo menos um ataque novo por mês em Nipepe ou Lalaua",
-      "o_que_acontece": "O grupo volta a atacar capelas, aldeias e acampamentos para levar comida e pedir resgate, e foge antes da resposta.",
-      "numeros": "1.000 a 5.000 novos deslocados até Abril",
-      "quando": "até Abril de 2027",
-      "ganha": "O grupo, com saque e resgates",
-      "perde": "Aldeias isoladas e turismo de caça",
-      "se_acontecer": "Comunidades combinam sinais de alerta e rotas de fuga; operadores de caça e turismo reforçam a segurança."
+      "probabilidade": 50,
+      "porque_probabilidade": "Repete o que aconteceu com o 4G: cobertura de 84% e uso de 20,5%. Sem queda dos preços, o padrão mantém-se.",
+      "gatilho": "Preço médio do pacote e do telemóvel não desce em 2027",
+      "o_que_acontece": "As torres aumentam e o 5G chega às capitais, mas a maioria continua sem dinheiro para aparelho e dados.",
+      "numeros": "Uso entre 21% e 24% da população (estimativa)",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Clientes das capitais",
+      "perde": "Famílias pobres e rurais",
+      "se_acontecer": "Contar com clientes sobretudo fora da internet e manter o atendimento presencial."
     },
     {
-      "nome": "Corredor até Nampula",
+      "nome": "Plano atrasa por falta de divisas",
       "tipo": "piora",
-      "probabilidade": 30,
-      "porque_probabilidade": "Em 2022, a descida até Nampula demorou três meses; hoje já há deslocados em Lalaua e fraca resposta nas estradas.",
-      "gatilho": "Ataque em Lalaua ou Cuamba, ou deslocados em Lalaua acima de 2.000",
-      "o_que_acontece": "O grupo faz de Nipepe e Lalaua uma base de passagem, como fez em Chiúre, e os ataques ligam Cabo Delgado, Niassa e Nampula.",
-      "numeros": "10.000 a 30.000 deslocados em Niassa e Nampula até Maio",
-      "quando": "até Maio de 2027",
-      "ganha": "O grupo, com novas rotas",
-      "perde": "Agricultores, comerciantes e distritos de acolhimento",
-      "se_acontecer": "Famílias do Norte saem cedo ao primeiro aviso; empresas e ONGs deslocam equipas e armazéns para zonas seguras."
+      "probabilidade": 25,
+      "porque_probabilidade": "O FMI saiu sem acordo e o Norte está instável; um plano pago em dólares pode atrasar, mas o anúncio já existe.",
+      "gatilho": "Sem concurso de torres financiado até Setembro de 2027",
+      "o_que_acontece": "O equipamento importado fica mais caro, as obras no Norte param por insegurança e a rede não cresce.",
+      "numeros": "Uso abaixo de 21% da população (estimativa)",
+      "quando": "até Dezembro de 2027",
+      "ganha": "Quem já tem rede e dados",
+      "perde": "Zonas sem cobertura, sobretudo o Norte",
+      "se_acontecer": "Comunidades devem combinar canais alternativos: rádio, SMS e pontos de carregamento locais."
     }
   ],
   "sinais": [
     {
-      "o_que": "Novos ataques em Nipepe ou Lalaua",
-      "limiar": "Um ataque em 30 dias, ou dois em 15 dias",
-      "quando": "até 31 de Janeiro",
-      "aponta_para": "fica_igual"
-    },
-    {
-      "o_que": "Deslocados registados em Lalaua",
-      "limiar": "Mais de 2.000 pessoas",
-      "quando": "até 15 de Fevereiro",
-      "aponta_para": "piora"
-    },
-    {
-      "o_que": "Operação militar em Nipepe",
-      "limiar": "Comunicado da polícia com local e resultado",
-      "quando": "até 31 de Janeiro",
+      "o_que": "Concurso ou contrato de torres do plano",
+      "limiar": "Pelo menos um contrato assinado",
+      "quando": "até Setembro de 2027",
       "aponta_para": "melhora"
     },
     {
-      "o_que": "Ataque na estrada de Cuamba",
-      "limiar": "Qualquer ataque confirmado pela polícia",
-      "quando": "até Março",
+      "o_que": "Piloto de roaming passa a serviço regular",
+      "limiar": "Decisão do INCM para todo o país",
+      "quando": "até Junho de 2027",
+      "aponta_para": "melhora"
+    },
+    {
+      "o_que": "Utilizadores de internet no próximo relatório do INCM",
+      "limiar": "Entre 21% e 24%",
+      "quando": "primeiro semestre de 2027",
+      "aponta_para": "fica_igual"
+    },
+    {
+      "o_que": "Nenhum contrato nem calendário de obras",
+      "limiar": "Sem anúncio até Setembro",
+      "quando": "Setembro de 2027",
       "aponta_para": "piora"
     }
   ],
   "afectados": [
     {
-      "grupo": "Famílias deslocadas de Nipepe",
-      "saldo": -2,
-      "porque": "perderam casa, colheita e capela"
+      "grupo": "Classe baixa",
+      "saldo": 0,
+      "porque": "rede melhora, mas dados continuam caros"
     },
     {
-      "grupo": "Agricultores do Norte",
-      "saldo": -2,
-      "porque": "deixam machambas na época de sementeira"
+      "grupo": "Classe média",
+      "saldo": 1,
+      "porque": "mais 5G e mais competição nas cidades"
     },
     {
-      "grupo": "Distritos de acolhimento",
-      "saldo": -1,
-      "porque": "recebem centenas sem mais comida nem água"
+      "grupo": "PMEs",
+      "saldo": 1,
+      "porque": "vender por telemóvel onde a rede chega"
     },
     {
-      "grupo": "Comunidades e líderes religiosos",
-      "saldo": -2,
-      "porque": "capelas queimadas e fiéis raptados"
+      "grupo": "Agricultores e zonas rurais",
+      "saldo": 1,
+      "porque": "roaming pode acabar zonas sem sinal"
     },
     {
-      "grupo": "Turismo e caça no Niassa",
-      "saldo": -1,
-      "porque": "campos atacados e clientes afastados"
+      "grupo": "Operadoras",
+      "saldo": 1,
+      "porque": "investimento e novos clientes"
     }
   ],
   "direccao": [
     {
-      "publico": "Famílias do Norte",
-      "agora": "Seguir os avisos das autoridades locais, evitar deslocações de noite e combinar um ponto de encontro familiar.",
-      "se_piorar": "Sair cedo para zonas seguras, com documentos e água."
+      "publico": "Famílias",
+      "agora": "Testar o sinal de duas operadoras no local e só comprar pacote longo depois de um mês de teste.",
+      "se_piorar": "Manter dois cartões e guardar o protocolo de cada queixa."
     },
     {
-      "publico": "Comerciantes e transportadores",
-      "agora": "Evitar estradas isoladas ao fim do dia e avisar o destino a alguém.",
-      "se_piorar": "Suspender rotas até a polícia confirmar a segurança."
+      "publico": "PMEs",
+      "agora": "Testar a cobertura nas zonas dos clientes antes de investir em publicidade digital.",
+      "se_piorar": "Manter atendimento presencial e por SMS."
     },
     {
-      "publico": "ONGs e parceiros",
-      "agora": "Pôr água, abrigo e comida em Lalaua e Nipepe antes das chuvas fortes.",
-      "se_piorar": "Abrir centros de acolhimento em Cuamba e Nampula."
+      "publico": "Municípios e comunidades",
+      "agora": "Pedir ao INCM o calendário de cobertura para as zonas sem sinal.",
+      "se_piorar": "Organizar pontos comunitários de carregamento e rádio."
     },
     {
-      "publico": "Empresas e operadores de turismo",
-      "agora": "Rever planos de evacuação e de comunicação com os trabalhadores.",
-      "se_piorar": "Retirar equipas das zonas de risco e informar os seguradores."
+      "publico": "Consumidores",
+      "agora": "Guardar o protocolo das queixas: o INCM deu razão em cerca de um terço dos casos.",
+      "se_piorar": "Recorrer ao INCM com o protocolo guardado."
     }
   ],
-  "visao_contraria": "A ACLED viu em Setembro um ataque provavelmente isolado, sem apoio local nem abastecimento, e o Exército travou o grupo em Montepuez. Pode ser que os raides de Dezembro sejam mais um saque, sem ocupação.",
+  "visao_contraria": "O 5G e o roaming podem baixar preços por concorrência e cobrir zonas onde o 4G nunca chegou. O uso pode subir mais depressa do que o 4G, que teve pouca concorrência.",
   "nao_sabemos": [
-    "Quantos mortos e desaparecidos há no total em Manlia, pois os balanços variam de 32 a 34.",
-    "Onde e com que resultado o Exército fez o contra-ataque anunciado pela polícia."
+    "Quem financia os 35 milhões e em que anos serão gastos.",
+    "Se o roaming nacional passa do piloto ao serviço regular.",
+    "O preço médio actual do pacote de dados nas três operadoras."
   ],
-  "sinal": "Novo ataque em Nipepe ou Lalaua nas próximas semanas, ou deslocados em Lalaua acima de 2.000.",
+  "sinal": "Primeiro contrato de torres do plano e decisão sobre o roaming nacional até Setembro de 2027.",
   "confianca": "media",
-  "base_confianca": "AP, ONU, Igreja e ACLED; balanço de mortos varia entre fontes e não há contagem oficial do Governo central.",
+  "base_confianca": "O plano assenta numa só agência (AIM, via Club of Mozambique) e o uso em estimativa do DataReportal; as probabilidades são juízo nosso.",
   "textos": {
-    "whatsapp": "*DIRECÇÃO DO DIA, 31 DE DEZEMBRO*\n*O Niassa é o próximo palco da insurgência?*\n\nA 20 de Dezembro, homens armados atacaram uma capela em Manlia, no distrito de Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos, e a Igreja em cerca de 700 deslocados. Foi o terceiro ataque em duas semanas à mesma paróquia. No Natal, mais 8 pessoas morreram no mercado de Namacande, em Cabo Delgado. A ONU conta 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro, dois em cada três de Balama.\n\n*O PRECEDENTE*\nEm 2022, os insurgentes atacaram Ancuabe e Chiúre em Junho, chegaram a Nampula a 29 de Agosto e em Outubro 15.000 pessoas fugiram numa semana em Chiúre. Uma incursão nova pode virar campanha em três meses.\n\n*TRÊS CENÁRIOS*\n*Exército trava o grupo (25%).* Operação anunciada em Nipepe até 31 de Janeiro. Menos de 1.000 novos deslocados em Niassa até Março.\n\n*Raides repetidos (45%).* Um ataque novo por mês em Nipepe ou Lalaua, para saque e resgate. Entre 1.000 e 5.000 novos deslocados até Abril.\n\n*Corredor até Nampula (30%).* Ataque em Lalaua ou Cuamba, ou mais de 2.000 deslocados em Lalaua. Entre 10.000 e 30.000 deslocados em Niassa e Nampula até Maio.\n\n*A CONTA*\nDos 54.880 deslocados, 37.045 vêm de Balama, 8.680 de Namuno e 9.155 de outros distritos. Mais de metade são crianças, cerca de 27 mil.\n\n*A OUTRA VISÃO*\nA ACLED viu em Setembro um ataque provavelmente isolado. Os raides de Dezembro podem ser mais um saque, sem ocupação.\n\n*DIRECÇÃO*\nFamílias do Norte: sigam os avisos locais, evitem deslocações de noite e combinem um ponto de encontro. Transportadores: evitem estradas isoladas ao fim do dia. ONGs: ponham água e abrigo em Lalaua e Nipepe antes das chuvas fortes.\n\nPartilhem com quem tem família no Norte.",
-    "instagram": "Niassa: 34 mortos numa capela em Nipepe, terceiro ataque em duas semanas. Em 2022, uma incursão nova em Chiúre chegou a Nampula em três meses. Três cenários, com probabilidades e sinais, e a direcção para famílias do Norte. #Moçambique #DirecçõesDaSemana",
-    "facebook": "O Niassa é o próximo palco da insurgência?\n\nA 20 de Dezembro, homens armados atacaram uma capela em Manlia, no distrito de Nipepe. A polícia fala em 34 mortos e 16 desaparecidos, e a Igreja em cerca de 700 deslocados. Foi o terceiro ataque em duas semanas à mesma paróquia, e no Natal morreram mais 8 pessoas no mercado de Namacande, em Cabo Delgado.\n\nEm 2022, os insurgentes atacaram Chiúre em Junho e chegaram a Nampula em Agosto. Por isso vemos três cenários até Maio: o Exército trava o grupo (25%), os raides continuam sem ocupação (45%) ou o grupo abre um corredor até Nampula (30%).\n\nA ONU conta ainda 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro, mais de metade crianças. A época chuvosa, até Abril, torna mais difícil levar comida e água às famílias.\n\nOs sinais a seguir são um novo ataque em Nipepe ou Lalaua até 31 de Janeiro, e mais de 2.000 deslocados em Lalaua até 15 de Fevereiro.\n\nDirecção: no Norte, sigam os avisos das autoridades locais, evitem deslocações de noite e combinem um ponto de encontro com a família. Transportadores devem evitar estradas isoladas ao fim do dia. #Moçambique #DirecçõesDaSemana",
-    "linkedin": "O Niassa é o próximo palco da insurgência?\n\nA 20 de Dezembro, homens armados atacaram uma capela em Manlia, no distrito de Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos, e o arcebispo de Nampula em cerca de 700 deslocados. Foi o terceiro ataque em duas semanas à paróquia de São João de Brito. No Natal, mais 8 pessoas morreram no mercado de Namacande, em Cabo Delgado.\n\nO precedente é 2022. Os insurgentes atacaram Ancuabe e Chiúre em Junho, desceram até Nampula a 29 de Agosto e em Outubro 15.000 pessoas fugiram numa semana. Em sentido contrário, a ACLED viu em Setembro de 2026 um ataque provavelmente isolado em Niassa, e o Exército travou então o grupo em Montepuez.\n\nTrês cenários até Maio de 2027. O Exército trava o grupo, com 25% de probabilidade e menos de 1.000 novos deslocados. Os raides repetidos para saque e resgate, 45%, com 1.000 a 5.000 novos deslocados. Um corredor até Nampula, 30%, com 10.000 a 30.000 deslocados em Niassa e Nampula.\n\nPara as empresas, o risco está nas estradas isoladas, no turismo de caça e nas cadeias de abastecimento do Norte. A ONU conta 54.880 deslocados em Cabo Delgado entre 28 de Novembro e 7 de Dezembro. A época chuvosa, até Abril, dificulta o acesso humanitário.\n\nDirecção: rever planos de evacuação e de comunicação com os trabalhadores no Norte, evitar rotas isoladas ao fim do dia e acompanhar os comunicados da polícia. O sinal decisivo é um novo ataque em Nipepe ou Lalaua até 31 de Janeiro.\n\n#Moçambique #DirecçõesDaSemana"
+    "whatsapp": "Só 20,5% dos moçambicanos usam internet, segundo o DataReportal de Outubro de 2026. Mas a rede 4G já cobria 84% da população em 2024, segundo a UIT. O sinal chega; o uso não. Agora o regulador INCM anunciou, a 4 de Dezembro, 35 milhões de dólares para alargar a rede 2G, 3G e 4G até 2030 e levar o 5G às capitais provinciais. Vai isto pôr mais gente online?\n\nO que se sabe. Há 7,57 milhões de utilizadores. Três operadoras partilham o mercado: a Vodacom com cerca de 52% das subscrições em 2025, a Movitel com 32% e a Tmcel com 16%, segundo a GSMA. Desde Abril corre um piloto de roaming nacional, que deixa o cliente usar a rede de outra operadora onde a sua não chega, em cinco províncias.\n\nA conta. Com 36,9 milhões de habitantes implícitos e câmbio de 63,91 meticais por dólar, os 35 milhões dão cerca de 61 meticais por habitante, ou 76 por cada pessoa que ainda não usa internet. É pouco para pagar telemóveis e dados.\n\nTrês cenários. Primeiro, 25%: o roaming e o 5G chegam às zonas sem rede e o uso sobe para 24% a 27% até ao fim de 2027. Segundo, 50%: a cobertura sobe, mas o preço do aparelho e dos dados mantém o uso entre 21% e 24%. Terceiro, 25%: o plano atrasa por falta de divisas e por insegurança no Norte, e o uso fica abaixo de 21%.\n\nO segundo pesa mais: a cobertura 4G já é de 84% e o uso não acompanhou.\n\nO que fazer. Teste o sinal de duas operadoras no sítio onde vive antes de comprar um pacote longo. Guarde o protocolo de qualquer queixa: o INCM deu razão aos consumidores em cerca de um terço das 391.700 queixas de 2025. Pequenos negócios: contem com clientes ainda sobretudo fora da internet.\n\nSe foi útil, partilhe com quem precisa.",
+    "instagram": "Só 20,5% dos moçambicanos usam internet, mas o 4G já cobre 84% da população. O INCM anuncia 35 milhões de dólares para a rede até 2030. Cenário mais provável, com 50%: a cobertura sobe e o uso fica entre 21% e 24%. Direcção: teste duas operadoras antes de comprar um pacote longo. #Moçambique #DirecçõesDaSemana",
+    "facebook": "Só 20,5% dos moçambicanos usam internet, e no entanto a rede 4G já chega a 84% da população. O sinal existe; falta dinheiro para o telemóvel e para os dados.\n\nO regulador INCM anunciou a 4 de Dezembro 35 milhões de dólares para alargar a rede móvel até 2030 e levar o 5G às capitais provinciais. Dá cerca de 61 meticais por habitante, a 63,91 meticais por dólar.\n\nComo pode correr. Em 25% dos casos, o roaming e o 5G chegam às zonas sem rede e o uso sobe para 24% a 27% até ao fim de 2027. Em 50%, a cobertura cresce mas os preços mantêm o uso entre 21% e 24%. Em 25%, o plano atrasa e o uso fica abaixo de 21%.\n\nO segundo pesa mais cenário: o 4G já chega a 84% e o uso não acompanhou.\n\nO que fazer. Teste o sinal de duas operadoras onde vive antes de comprar um pacote longo. Guarde o protocolo das queixas: o INCM deu razão aos consumidores em cerca de um terço das 391.700 queixas de 2025.\n\n#Moçambique #DirecçõesDaSemana",
+    "linkedin": "Em Moçambique a rede não é o único travão da internet. Segundo a UIT, o 4G cobria 84% da população em 2024. Segundo o DataReportal, só 7,57 milhões de pessoas, 20,5%, usavam internet em Outubro de 2026. A distância entre as duas percentagens mostra que cobertura e uso são problemas diferentes.\n\nA 4 de Dezembro, o INCM anunciou 35 milhões de dólares para alargar a cobertura 2G, 3G e 4G até 2030, levar o 5G às capitais provinciais e montar um sistema de monitorização de dados. Os pormenores de financiamento ainda não foram detalhados.\n\nA conta, com pressupostos claros: população implícita de 36,9 milhões e câmbio de 63,91 meticais por dólar, o do fecho de 2025. O investimento dá cerca de 61 meticais por habitante e 76 por cada pessoa que ainda não usa internet.\n\nTrês cenários para o fim de 2027. Com 25%, o roaming nacional, em piloto desde Abril, e o 5G chegam às zonas sem rede e o uso sobe para 24% a 27%. Com 50%, a cobertura cresce mas o custo de aparelhos e dados mantém o uso entre 21% e 24%. Com 25%, o plano atrasa por falta de divisas e por insegurança no Norte e o uso fica abaixo de 21%. São estimativas, com base no precedente do 4G.\n\nSinais a seguir: o relatório do INCM sobre utilizadores no primeiro semestre de 2027 e o primeiro concurso de torres financiado pelo plano.\n\nDirecção\nEmpresas: testar a cobertura das três operadoras nas zonas dos clientes antes de investir em canais digitais. Famílias: comparar operadoras no local e guardar o protocolo das queixas. Municípios: exigir calendário de cobertura para as zonas sem rede.\n\nQuem planeia um negócio para 2027 deve contar com a maioria dos clientes ainda fora da internet."
   },
   "fontes": [
     {
-      "fonte": "Africanews, com AP",
-      "url": "https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/",
-      "data": "2026-12-28"
+      "fonte": "Club of Mozambique (AIM): INCM anuncia 35 milhões",
+      "url": "https://clubofmozambique.com/news/mozambique-incm-announces-us35-million-telecoms-investment-5g-expansion-and-data-monitoring-system/",
+      "data": "2026-12-04"
     },
     {
-      "fonte": "Vatican News",
-      "url": "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.print.html",
-      "data": "2026-12-25"
+      "fonte": "Financial Afrik",
+      "url": "https://www.financialafrik.com/2026/12/06/mozambique-35-millions-usd-pour-etendre-les-reseaux-mobiles-et-deployer-la-5g-dans-les-capitales-provinciales/",
+      "data": "2026-12-06"
     },
     {
-      "fonte": "The Defense Post, com OCHA",
-      "url": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/",
-      "data": "2026-12-09"
+      "fonte": "Executive Digest: roaming nacional",
+      "url": "https://executivedigest.sapo.pt/?p=753332",
+      "data": "2026-04-24"
     },
     {
-      "fonte": "ACLED, Peter Bofin",
-      "url": "https://acleddata.com/expert-comment/why-islamic-state-mozambique-expanding-its-reach-niassa",
-      "data": "2026-09-08"
+      "fonte": "AllAfrica: queixas ao INCM",
+      "url": "https://allafrica.com/stories/202609110253.html",
+      "data": "2026-09-11"
     },
     {
-      "fonte": "ACLED, Cabo Ligado",
-      "url": "https://acleddata.com/pt/update/cabo-ligado-semanal-15-de-agosto-11-de-setembro-de-2022",
-      "data": "2022-09-11"
+      "fonte": "Banco de Moçambique: boletim do IV trimestre de 2025",
+      "url": "https://bancomoc.mz/media/movl1s0m/dmr_boletim-do-iv-trimestre-de-2025_v01.pdf",
+      "data": "2025-12-31"
     }
   ],
-  "data": "2026-12-31",
-  "dia_semana": "quinta",
+  "data": "2027-01-01",
+  "dia_semana": "sexta",
   "semana": "2026-S53",
   "versao": 1,
   "aprovada": false,
-  "falhas": [],
-  "imagens": {
-    "slides": [
-      "data/dia/feed/slide-01.png",
-      "data/dia/feed/slide-02.png",
-      "data/dia/feed/slide-03.png",
-      "data/dia/feed/slide-04.png",
-      "data/dia/feed/slide-05.png",
-      "data/dia/feed/slide-06.png",
-      "data/dia/feed/slide-07.png",
-      "data/dia/feed/slide-08.png",
-      "data/dia/feed/slide-09.png",
-      "data/dia/feed/slide-10.png",
-      "data/dia/feed/slide-11.png",
-      "data/dia/feed/slide-12.png",
-      "data/dia/feed/slide-13.png",
-      "data/dia/feed/slide-14.png"
-    ],
-    "stories": [
-      "data/dia/story/slide-01.png",
-      "data/dia/story/slide-02.png",
-      "data/dia/story/slide-03.png",
-      "data/dia/story/slide-04.png",
-      "data/dia/story/slide-05.png",
-      "data/dia/story/slide-06.png",
-      "data/dia/story/slide-07.png",
-      "data/dia/story/slide-08.png",
-      "data/dia/story/slide-09.png",
-      "data/dia/story/slide-10.png",
-      "data/dia/story/slide-11.png",
-      "data/dia/story/slide-12.png",
-      "data/dia/story/slide-13.png",
-      "data/dia/story/slide-14.png"
-    ],
-    "tipos": [
-      "capa-dia",
-      "facto",
-      "contexto",
-      "porque",
-      "conta",
-      "cenarios",
-      "cenario-1",
-      "cenario-2",
-      "cenario-3",
-      "sinais",
-      "afectados",
-      "direccao",
-      "contraria",
-      "sinal"
-    ],
-    "pdf": "data/dia/linkedin-carrossel.pdf",
-    "v": 1798690505607
-  }
+  "falhas": []
 }

@@ -1,11 +1,11 @@
 {
   "semana": "2026-S53",
-  "dia": "2026-12-31",
-  "versao": 4,
+  "dia": "2027-01-01",
+  "versao": 5,
   "aprovada": false,
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/15",
   "falhas_conformidade": [
-    "A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
+    "Categorias de fontes não consultadas hoje: precos, humanitario"
   ],
   "itens": [
     {
@@ -90,7 +90,7 @@
       "confianca": "media",
       "n": 6,
       "recolhida": "2026-12-30",
-      "na_edicao": true
+      "na_edicao": false
     },
     {
       "titulo": "Ataque a capela em Nipepe, Niassa, deixa pelo menos 34 mortos",
@@ -132,7 +132,7 @@
       "confianca": "alta",
       "n": 9,
       "recolhida": "2026-12-31",
-      "na_edicao": true
+      "na_edicao": false
     },
     {
       "titulo": "Quase 55 mil deslocados em três distritos de Cabo Delgado",
@@ -175,12 +175,68 @@
       "n": 12,
       "recolhida": "2026-12-31",
       "na_edicao": false
+    },
+    {
+      "titulo": "INCM anuncia 35 milhões de dólares para alargar a rede móvel e levar o 5G às capitais provinciais",
+      "resumo": "O regulador das comunicações prevê mais cobertura 2G, 3G e 4G até 2030 e 5G nas capitais provinciais, com um sistema de monitorização de dados. O anúncio foi feito a 4 de Dezembro.",
+      "ambito": "nacional",
+      "dimensao": "Tecnológica",
+      "categoria": "imprensa_economica",
+      "fonte": "AIM, via Club of Mozambique",
+      "url": "https://clubofmozambique.com/news/mozambique-incm-announces-us35-million-telecoms-investment-5g-expansion-and-data-monitoring-system/",
+      "data": "2026-12-04",
+      "confianca": "media",
+      "n": 13,
+      "recolhida": "2027-01-01",
+      "na_edicao": true
+    },
+    {
+      "titulo": "Governo prevê produção recorde de ouro em 2027, depois de uma queda de 17%",
+      "resumo": "O Orçamento de 2027 projecta 1.809,2 quilogramas de ouro, contra 1.255,4 previstos para 2026. Nos primeiros nove meses de 2026 a produção recuou 17%, para 993,45 quilogramas, com a paragem de extracção em Manica.",
+      "ambito": "nacional",
+      "dimensao": "Económica",
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP, com Lusa",
+      "url": "https://rtp.pt/noticias/economia/mocambique-espera-producao-recorde-de-ouro-em-2027_n1787987",
+      "data": "2026-12-30",
+      "confianca": "media",
+      "n": 14,
+      "recolhida": "2027-01-01",
+      "na_edicao": true
+    },
+    {
+      "titulo": "INCM registou 391.700 queixas de consumidores de telecomunicações em 2025",
+      "resumo": "O regulador deu razão aos consumidores em cerca de um terço dos casos. O número vem de uma só notícia sobre o relatório de protecção do consumidor.",
+      "ambito": "nacional",
+      "dimensao": "Social",
+      "categoria": "imprensa_nacional",
+      "fonte": "AllAfrica",
+      "url": "https://allafrica.com/stories/202609110253.html",
+      "data": "2026-09-11",
+      "confianca": "baixa",
+      "n": 15,
+      "recolhida": "2027-01-01",
+      "na_edicao": false
+    },
+    {
+      "titulo": "Regulamentos do IVA e do IRPS entram em vigor em Janeiro de 2027",
+      "resumo": "Segundo consultoras fiscais, o regulamento revisto do IVA entra em vigor a 10 de Janeiro e o do IRPS a 11 de Janeiro, 60 dias depois da publicação.",
+      "ambito": "nacional",
+      "dimensao": "Legal",
+      "categoria": "oficiais",
+      "fonte": "PwC Portugal",
+      "url": "https://www.pwc.pt/en/pwcinforfisco/flash/mozambique/mozambique-amendment-republication-vat-code-regulation.html",
+      "data": "2026-12-31",
+      "confianca": "baixa",
+      "n": 16,
+      "recolhida": "2027-01-01",
+      "na_edicao": false
     }
   ],
   "lacunas": [
-    "Preços de milho e arroz nas capitais",
-    "Brent e câmbio do metical em Dezembro",
-    "Resposta do Governo central ao ataque de Niassa"
+    "Decisões da SADC, da África do Sul e do Malawi nesta semana",
+    "Preço actual dos combustíveis e do dólar",
+    "Preços de alimentos nas capitais regionais"
   ],
   "fontes_consultadas": [
     {
@@ -266,13 +322,25 @@
       "fonte": "ACLED",
       "url": "https://acleddata.com/pt/update/mocambique-monitor-de-conflitos-atualizacao-outubro-de-2026",
       "data": "2026-12-31"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "RTP, com Lusa",
+      "url": "https://rtp.pt/noticias/economia/mocambique-espera-producao-recorde-de-ouro-em-2027_n1787987",
+      "data": "2027-01-01"
+    },
+    {
+      "categoria": "imprensa_economica",
+      "fonte": "Club of Mozambique",
+      "url": "https://clubofmozambique.com",
+      "data": "2027-01-01"
     }
   ],
   "memoria": {
-    "em": "2026-12-31",
+    "em": "2027-01-01",
     "indicadores": 0,
-    "temas": 1,
-    "direccoes": 1
+    "temas": 2,
+    "direccoes": 2
   },
   "analise": {
     "destaques": {
@@ -281,11 +349,11 @@
         "Brent perto de 90 dólares, sem novo valor confirmado depois de 23 de Dezembro"
       ],
       "nacional": [
+        "Telecomunicações: 35 milhões de dólares para rede e 5G até 2030",
+        "Ouro: meta recorde de 1.809 kg em 2027, após queda de 17%",
         "Niassa: pelo menos 34 mortos num ataque a uma capela em Nipepe",
-        "Cabo Delgado: 8 mortos no mercado de Namacande, no Natal",
         "Chuvas: 66 mortos e 1.202 casas destruídas desde Outubro",
-        "Plano de pagamento a 45.617 fornecedores do Estado, de 2027 a 2031",
-        "13.º salário do Estado: 40%, de Janeiro a Março"
+        "Plano de pagamento a 45.617 fornecedores do Estado, de 2027 a 2031"
       ]
     },
     "pestal": [
@@ -328,7 +396,7 @@
             "origem": "interna"
           },
           {
-            "texto": "Prime rate a 15,5%, abaixo de Janeiro",
+            "texto": "Ouro recorde previsto para 2027",
             "origem": "interna"
           },
           {
@@ -382,24 +450,32 @@
         "dimensao": "Tecnológica",
         "oportunidades": [
           {
-            "texto": "Alertas por SMS nas transferências autárquicas",
+            "texto": "35 milhões para rede e 5G até 2030",
             "origem": "interna"
           },
           {
-            "texto": "Plataforma de divisas do Banco de Moçambique",
+            "texto": "Roaming nacional nas zonas sem rede",
+            "origem": "interna"
+          },
+          {
+            "texto": "Alertas por SMS nas transferências",
             "origem": "interna"
           }
         ],
         "ameacas": [
           {
+            "texto": "Só 20,5% usam internet",
+            "origem": "interna"
+          },
+          {
             "texto": "Poder de suspender a internet",
             "origem": "interna"
           }
         ],
-        "peso_oportunidade": 1,
-        "peso_ameaca": 1,
-        "principal_oportunidade": "Alertas por SMS nas transferências",
-        "principal_ameaca": "Poder de suspender a internet"
+        "peso_oportunidade": 2,
+        "peso_ameaca": 2,
+        "principal_oportunidade": "35 milhões para rede e 5G",
+        "principal_ameaca": "Só 20,5% usam internet"
       },
       {
         "dimensao": "Ambiental",
@@ -428,11 +504,11 @@
         "dimensao": "Legal",
         "oportunidades": [
           {
-            "texto": "Resolução 98/2026 define calendário de pagamento",
+            "texto": "Resolução 98/2026 define calendário",
             "origem": "interna"
           },
           {
-            "texto": "Preferência a PMEs em obras públicas",
+            "texto": "Regulamentos do IVA e IRPS em Janeiro",
             "origem": "interna"
           }
         ],
@@ -537,8 +613,8 @@
       }
     ],
     "sinal": "Resposta do Governo e das Forças de Defesa ao ataque de Niassa, e primeiros pagamentos aos 1.502 fornecedores da primeira fase até Junho de 2027.",
-    "sintese": "Pelo menos 34 pessoas foram mortas numa capela em Nipepe, no Niassa, a 20 de Dezembro, e outras 8 no mercado de Namacande, em Cabo Delgado, no Natal. A chuva já deixa 66 mortos e 35.707 afectados, e o Estado só começa a pagar aos fornecedores a partir de 2027. O FMI saiu de Maputo sem acordo, o que limita o espaço para responder a tudo isto.",
-    "o_que_mudou_hoje": "A violência no Norte passou a dominar a semana: o ataque de 20 de Dezembro em Nipepe, com pelo menos 34 mortos, 16 desaparecidos e cerca de 700 deslocados, mostra que os grupos armados já actuam no Niassa. A 24 de Dezembro, o governador de Nampula prometeu apoio às famílias que chegam a Lalaua.",
+    "sintese": "Em Moçambique, só 20,5% das pessoas usam internet, apesar de a rede 4G já chegar a 84% da população, e o regulador promete 35 milhões de dólares até 2030 para alargar a rede e levar o 5G às capitais provinciais. No Norte, o ataque de Nipepe, com pelo menos 34 mortos, e os quase 55 mil deslocados em Cabo Delgado pesam sobre as famílias, enquanto a chuva já matou 66 pessoas. O Estado só começa a pagar aos fornecedores em 2027 e o FMI saiu de Maputo sem acordo.",
+    "o_que_mudou_hoje": "O regulador INCM prevê 35 milhões de dólares para alargar a rede móvel até 2030, e o Governo conta com um recorde de 1.809 quilogramas de ouro em 2027, depois de uma queda de 17% em 2026. Os regulamentos do IVA e do IRPS entram em vigor a 10 e 11 de Janeiro.",
     "canais": [
       {
         "choque": "Estado atrasa pagamentos",
@@ -660,9 +736,9 @@
     ],
     "confianca": {
       "grau": "media",
-      "base": "AP, ONU, Vatican News e jornais económicos; o balanço de mortos em Niassa varia entre 32 e 34 consoante a fonte"
+      "base": "dados do INCM e do Banco de Moçambique, relatados por AIM, Lusa e AllAfrica; o plano de 35 milhões assenta numa só agência"
     },
-    "continuidade": "A violência no Norte entrou na semana com o ataque de Nipepe, e o balanço da chuva subiu para 66 mortos. O FMI continua sem acordo e o plano de pagamento a fornecedores mantém o calendário até 2031."
+    "continuidade": "A violência no Norte e a chuva continuam a dominar o balanço da semana, e o FMI segue sem acordo. A novidade de hoje é o plano de telecomunicações e a meta de ouro do Orçamento de 2027."
   },
   "design": {
     "slides": [
@@ -679,12 +755,6 @@
         "imagem_termos": "Niassa landscape Mozambique"
       },
       {
-        "titulo": "Natal sangrento em Muidumbe",
-        "texto": "Homens armados mataram pelo menos 8 pessoas, quatro delas agentes de segurança, no mercado de Namacande.",
-        "tom": "alerta",
-        "imagem_termos": "Cabo Delgado Mozambique"
-      },
-      {
         "titulo": "55 mil deslocados em três distritos",
         "texto": "A ONU conta quase 55 mil pessoas fugidas em Balama, Namuno e Montepuez entre 28 de Novembro e 7 de Dezembro.",
         "tom": "alerta",
@@ -697,52 +767,56 @@
         "imagem_termos": "flooded street Africa"
       },
       {
-        "titulo": "Estado vai pagar fornecedores até 2031",
+        "titulo": "35 milhões para a rede móvel",
+        "texto": "O INCM quer mais cobertura até 2030 e 5G nas capitais provinciais. Só 20,5% dos moçambicanos usam internet.",
+        "tom": "oportunidade",
+        "imagem_termos": "mobile phone tower Africa"
+      },
+      {
+        "titulo": "Ouro: meta recorde para 2027",
+        "texto": "O Orçamento prevê 1.809 quilogramas, depois de uma queda de 17% até Setembro de 2026.",
+        "tom": "neutro",
+        "imagem_termos": "gold mine"
+      },
+      {
+        "titulo": "Estado paga fornecedores até 2031",
         "texto": "A Resolução 98/2026 cobre 45.617 fornecedores, em dinheiro e em Obrigações do Tesouro.",
         "tom": "oportunidade",
         "imagem_termos": "Maputo city buildings"
-      },
-      {
-        "titulo": "13.º salário do Estado: só 40%",
-        "texto": "Os funcionários recebem em três fases, de Janeiro a Março. Os pensionistas recebem tudo em Janeiro.",
-        "tom": "neutro",
-        "imagem_termos": "Maputo city centre"
       }
     ],
-    "manchete": "Massacre no Niassa, chuva forte e dívida do Estado até 2031",
+    "manchete": "Internet para todos, Norte sob ataque e dívida do Estado até 2031",
     "destaques_capa": [
       "Niassa: 34 mortos numa capela",
-      "Chuva já mata 66 pessoas",
+      "Rede móvel: 35 milhões até 2030",
       "Estado paga fornecedores até 2031"
     ],
-    "legenda": "Pelo menos 34 mortos num ataque a uma capela em Nipepe, no Niassa, e 8 no mercado de Namacande, em Cabo Delgado. A chuva já matou 66 pessoas desde Outubro e o Estado só paga aos fornecedores a partir de 2027. Leia a edição completa.",
+    "legenda": "Só 20,5% dos moçambicanos usam internet e o regulador prevê 35 milhões de dólares para alargar a rede até 2030. No Norte, pelo menos 34 mortos em Nipepe, no Niassa, e quase 55 mil deslocados em Cabo Delgado. A edição completa explica o que fazer.",
     "hashtags": [
       "#Moçambique",
       "#DirecçõesDaSemana"
     ],
     "fontes_usadas": [
       7,
-      9,
       10,
       1,
-      3,
-      6
+      13,
+      14,
+      3
     ]
   },
   "textos": {
-    "whatsapp": "*DIRECÇÕES DA SEMANA, 31 DE DEZEMBRO*\n\n*MUNDO*\nO FMI saiu de Maputo a 15 de Dezembro sem acordo de programa e sem data para voltar. A Fitch mantém Moçambique em CC e espera o acordo só no início de 2027.\n\n*MOÇAMBIQUE*\nNo Niassa, homens armados atacaram uma capela em Nipepe a 20 de Dezembro. A polícia fala em 34 mortos e 16 desaparecidos, e a Igreja em cerca de 700 deslocados. No dia de Natal, pelo menos 8 pessoas morreram no mercado de Namacande, em Cabo Delgado. A ONU conta quase 55 mil deslocados em Cabo Delgado desde 28 de Novembro.\n\nA chuva já matou 66 pessoas desde Outubro, segundo o INGD. O Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, e os funcionários públicos recebem 40% do 13.º salário de Janeiro a Março.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias do Norte que fogem dos ataques, as das zonas inundadas e as PMEs que esperam pagamento do Estado com crédito a mais de 15%. Ganham as organizações humanitárias, que têm mais trabalho.\n\n*DIRECÇÃO*\nFamílias do Norte: sigam os avisos das autoridades locais, evitem deslocações de noite e combinem um ponto de encontro. Famílias em zonas de chuva: tratem a água de beber. PMEs fornecedoras do Estado: confirmem que constam da lista e guardem facturas.\n\n*PRÓXIMA SEMANA*\nAcompanhem a resposta do Governo ao ataque do Niassa e o balanço da chuva. O plano Tsakane vai até 15 de Janeiro.\n\nPartilhem esta edição com quem precisa de a ler.",
-    "linkedin": "Norte em alerta, chuva forte e dívida do Estado\n\nA violência armada no Norte dominou o fim de 2026. A 20 de Dezembro, homens armados atacaram uma capela da comunidade de Manlia, em Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos, e o arcebispo de Nampula, Inácio Saúre, em cerca de 700 deslocados. No Natal, pelo menos 8 pessoas morreram no mercado de Namacande, em Cabo Delgado. A ONU contou quase 55 mil deslocados em três distritos da província entre 28 de Novembro e 7 de Dezembro.\n\nPara quem trabalha no Norte, o efeito chega depressa: machambas abandonadas, mercados fechados e estradas inseguras. Agricultores e comerciantes perdem rendimento, e as famílias que fogem pressionam a água, a comida e a escola nos distritos que as recebem, como Lalaua, em Nampula.\n\nNo plano económico, a Resolução 98/2026 define como o Estado vai pagar dívidas a 45.617 fornecedores, entre 2027 e 2031. Parte será em dinheiro e parte em Obrigações do Tesouro. O FMI saiu de Maputo a 15 de Dezembro sem acordo, e a prime rate está em 15,5%. A chuva já deixa 66 mortos e 35.707 afectados desde Outubro.\n\nDirecção: empresas com operações no Norte devem rever planos de transporte e de segurança dos trabalhadores. PMEs fornecedoras do Estado devem confirmar que constam da lista e planear caixa sem contar com pagamento antes de Junho de 2027. ONGs devem concentrar água, abrigo e alimentos nos distritos que recebem deslocados.\n\nO sinal a acompanhar é a resposta do Governo e das Forças de Defesa ao ataque do Niassa nas próximas semanas.\n\n#Moçambique #DirecçõesDaSemana",
-    "instagram": "Pelo menos 34 mortos numa capela em Nipepe, no Niassa, e 8 no mercado de Namacande, em Cabo Delgado. A chuva já matou 66 pessoas e o Estado só paga aos fornecedores a partir de 2027. A direcção a seguir, na edição completa. #Moçambique #DirecçõesDaSemana",
-    "facebook": "O Norte fechou o ano com novos ataques e o Sul com chuva forte.\n\nA 20 de Dezembro, homens armados atacaram uma capela em Nipepe, no Niassa. A polícia fala em 34 mortos e 16 desaparecidos. No Natal, pelo menos 8 pessoas morreram no mercado de Namacande, em Cabo Delgado. A ONU conta quase 55 mil deslocados em três distritos da província.\n\nA chuva já matou 66 pessoas desde Outubro, segundo o INGD, e há 35.707 afectados. Quem vive em zonas de risco deve tratar a água de beber e guardar os documentos num saco.\n\nPara as empresas, o Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, em dinheiro e em Obrigações do Tesouro. O FMI saiu de Maputo sem acordo.\n\nDirecção principal: no Norte, sigam os avisos das autoridades locais e evitem deslocações de noite. #Moçambique #DirecçõesDaSemana",
-    "analise_completa": "# Direcções da Semana, 31 de Dezembro de 2026\n\n## Resumo da semana\nPelo menos 34 pessoas foram mortas num ataque a uma capela em Nipepe, no Niassa, a 20 de Dezembro, e outras 8 morreram no mercado de Namacande, em Cabo Delgado, no Natal. A época chuvosa já matou pelo menos 66 pessoas desde Outubro, segundo o INGD. O Estado definiu como vai pagar dívidas a 45.617 fornecedores, entre 2027 e 2031.\n\n## O que mudou face às semanas anteriores\nA violência armada chegou ao Niassa: foi o terceiro ataque em pouco mais de duas semanas a comunidades da paróquia de São João de Brito, em Nipepe, segundo o Vatican News. O plano de pagamento a fornecedores ganhou números, 27,5 mil milhões de meticais em pagamento directo e 20,7 mil milhões em Obrigações do Tesouro. O balanço da chuva subiu para 66 mortos. O FMI continua sem acordo.\n\n## Mundo\nA missão do FMI esteve em Maputo de 2 a 15 de Dezembro e saiu sem acordo ao nível técnico, sem data para voltar. A Fitch mantém Moçambique em CC e espera o acordo no início de 2027.\n\n## Moçambique\nO arcebispo de Nampula, Inácio Saúre, falou em \"autêntico massacre\" e avisou que a violência nascida em Cabo Delgado alastra a outras zonas do Norte. A 24 de Dezembro, o governador de Nampula prometeu assistência às famílias que chegam a Lalaua. O Presidente Daniel Chapo anunciou indultos a 2.958 reclusos. A chuva destruiu 1.202 casas e atingiu 54 escolas. O Governo apresentou o plano Tsakane, com patrulhas em estradas, mercados e terminais até 15 de Janeiro.\n\n## PESTAL\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Conta única reforça transparência autárquica (int.); Indulto a 2.958 reclusos (int.) | Cinco autarquias fora do sistema (int.); Julgamento de Mondlane a 25 Fevereiro (int.); Ataques alastram a Niassa (int.) |\n| Económica | Plano de pagar fornecedores até 2031 (int.); Prime rate a 15,5%, abaixo de Janeiro (int.) | Crédito cresce só 2% (int.); FMI sem acordo, Fitch em CC (ext.); Petróleo perto de 90 dólares (ext.) |\n| Social | Plano Tsakane reforça segurança nas festas (int.) | Massacre em Nipepe, Niassa (int.); 66 mortos e 35 mil afectados pela chuva (ext.) |\n| Tecnológica | Alertas por SMS nas transferências autárquicas (int.); Plataforma de divisas do Banco de Moçambique (int.) | Poder de suspender a internet (int.) |\n| Ambiental | Linha de 40 milhões para insumos (int.) | Chuva destrói casas, escolas e machambas (ext.); El Niño e cortes de ajuda alimentar (ext.) |\n| Legal | Resolução 98/2026 define calendário de pagamento (int.); Preferência a PMEs em obras públicas (int.) | Regulamento de conteúdo local por publicar (int.); Obrigações em vez de dinheiro (int.) |\n\n## Como chega ao seu bolso\nQuando um ataque obriga as famílias a fugir, as machambas ficam sem colheita e a comida fica mais cara. Quando o Estado paga tarde, o fornecedor fica sem caixa e pede crédito a 15% ou mais. Quando a chuva destrói casas, a água suja leva a mais cólera.\n\n## Cenários\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | O Estado paga em dinheiro a primeira fase e as PMEs voltam a ter caixa | Pagamentos aos 1.502 fornecedores até Junho de 2027 |\n| Fica igual | 45% | O plano avança devagar e a maior parte chega em obrigações | Leilões de obrigações sem data de pagamento em dinheiro |\n| Piora | 35% | Sem acordo do FMI, o Estado adia pagamentos e os atrasados crescem | FMI sem acordo até Março de 2027 |\n\n## Riscos\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Atrasos de pagamento do Estado | Alta | Alto |\n| Mais chuva e cólera no Sul | Alta | Alto |\n| FMI sem acordo no início de 2027 | Média | Alto |\n| Petróleo acima de 100 dólares | Baixa | Médio |\n| Ataques alastram no Niassa e Cabo Delgado | Alta | Alto |\n\n## Horizonte\nImediato: chuva e cólera em Dezembro e Janeiro. Em 3 meses: até Março de 2027 vê-se se há acordo com o FMI. Em 1 ano: os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão.\n\n## Quem está mais exposto\nA classe baixa, os trabalhadores informais e os agricultores têm exposição alta e pouca margem. As PMEs dependem do Estado e pagam mais de 15% ao banco.\n\n## Quem ganha, quem perde\nGoverno (-1), Classe baixa (-2), Classe média (-1), Classe alta e investidores (0), ONGs e parceiros (+1), Macroeconomia (-1), PMEs (-1). Ramos de negócio (-1): perdem construção, fornecedores do Estado e agricultura em zonas inundadas; ganham reconstrução, saúde e água.\n\n## Direcção\nFamílias do Norte: seguir os avisos locais, evitar deslocações nocturnas e combinar um ponto de encontro. Famílias em zonas de chuva: tratar a água de beber. PMEs fornecedoras do Estado: confirmar que constam da lista e guardar facturas. Classe média: evitar crédito a mais de 15%. ONGs e parceiros: concentrar água, cloro e abrigo nas zonas atingidas.\n\n## Direcções anteriores: o que se confirmou\nNenhuma direcção anterior ficou confirmada esta semana.\n\n## Sinal a acompanhar\nA resposta do Governo e das Forças de Defesa ao ataque do Niassa, e os primeiros pagamentos directos aos 1.502 fornecedores da primeira fase do plano de dívida, até Junho de 2027.\n\n## Grau de confiança\nMédia. Há balanço oficial do INGD e uma resolução publicada, mas o balanço de Niassa varia entre 32 e 34 mortos consoante a fonte e não há contagem oficial do Governo central.\n\n## Fontes\nImprensa nacional: [Observador, com Lusa e INGD](https://observador.pt/2026/12/25/epoca-das-chuvas-em-mocambique-mata-66-pessoas-e-destroi-mais-de-1-200-casas/).\nImprensa económica: [Diário Económico, autarquias](https://www.diarioeconomico.co.mz/2026/12/26/desenvolvimento-2/governo-transfere-1063-milhoes-de-euros-para-assegurar-funcionamento-das-65-autarquias-do-pais/); [Diário Económico, plano Tsakane](https://www.diarioeconomico.co.mz/2026/12/23/desenvolvimento-2/quadra-festiva-governo-lanca-plano-para-reforcar-seguranca-e-prevenir-acidentes/); [AICEP, dívida a fornecedores](https://www.portugalglobal.pt/pt/noticias/2026/dezembro/mocambique-preve-regularizar-dividas-a-fornecedores-ate-2031/); [Club of Mozambique, CTA](https://clubofmozambique.com/news/mozambique-cta-says-macroeconomic-stability-has-yet-to-reach-businesses-calls-for-shift-from-resilience-to-growth/).\nSegurança e deslocados: [Africanews, com AP](https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/); [Vatican News](https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.print.html).\nGovernação e FMI: [Observador, Estado da Nação](https://observador.pt/2026/12/21/presidente-mocambicano-fala-em-resposta-magistral-as-cheias-num-pais-sempre-a-reconstruir/); [Rio Times, FMI](https://riotimesonline.com/imf-ends-maputo-visit-no-loan-deal-mozambique).",
+    "whatsapp": "*MUNDO*\nO FMI saiu de Maputo a 15 de Dezembro sem acordo de programa e as conversas continuam, sem data. Sem esse acordo, o Governo tem menos espaço para pagar dívidas e responder às emergências.\n\n*MOÇAMBIQUE*\nSó 20,5% dos moçambicanos usam internet, segundo o DataReportal de Outubro de 2026, apesar de a rede 4G já cobrir 84% da população. O regulador INCM anunciou 35 milhões de dólares para alargar a rede até 2030 e levar o 5G às capitais provinciais.\nNo Norte, pelo menos 34 pessoas morreram num ataque a uma capela em Nipepe, no Niassa, e quase 55 mil pessoas fugiram em três distritos de Cabo Delgado. A chuva já matou 66 pessoas desde Outubro.\nO Governo prevê 1.809 quilogramas de ouro em 2027, um recorde, depois de uma queda de 17% até Setembro de 2026.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias pobres do Norte e das zonas de cheia, e as PMEs que esperam pagamento do Estado até 2031. Ganham as operadoras e quem vive onde a rede vai chegar.\n\n*DIRECÇÃO*\nTeste o sinal de duas operadoras no local onde vive antes de comprar um pacote longo. Fornecedores do Estado: guardem facturas e confirmações de recepção. Famílias em zonas de chuva: saco com documentos e água tratada.\n\n*PRÓXIMA SEMANA*\nOs regulamentos do IVA e do IRPS entram em vigor a 10 e 11 de Janeiro, e o plano Tsakane de segurança vai até 15 de Janeiro.\n\nSe foi útil, partilhe com quem precisa.",
+    "linkedin": "Em Moçambique, a rede 4G já cobre cerca de 84% da população, segundo a UIT, mas só 20,5% das pessoas usam internet, segundo o DataReportal de Outubro de 2026. O problema deixou de ser só a torre. É o preço do telemóvel e dos dados, e a falta de electricidade e de competências.\n\nO INCM anunciou 35 milhões de dólares para alargar a cobertura 2G, 3G e 4G até 2030 e levar o 5G às capitais provinciais. Dividido pelos cerca de 37 milhões de habitantes, são pouco mais de 60 meticais por pessoa, à taxa de 63,91 meticais por dólar do fim de 2025.\n\nOutros factos desta semana. O Governo prevê um recorde de 1.809 quilogramas de ouro em 2027, mas a produção recuou 17% até Setembro de 2026. O Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, em dinheiro e obrigações. O FMI saiu de Maputo sem acordo. No Norte, os ataques em Nipepe e Muidumbe e quase 55 mil deslocados pesam sobre as famílias.\n\nDirecção\nEmpresas que vendem por via digital devem testar a cobertura das três operadoras nas zonas onde têm clientes antes de investir em publicidade. Fornecedores do Estado devem guardar facturas e confirmações de recepção. Famílias devem guardar o protocolo de cada queixa às operadoras: o INCM deu razão aos consumidores em cerca de um terço dos 391.700 casos de 2025.\n\nA cobertura sobe mais depressa do que o uso. Quem planeia um negócio em 2027 deve contar com clientes ainda sobretudo fora da internet.\n\n#Moçambique #DirecçõesDaSemana",
+    "instagram": "Só 20,5% dos moçambicanos usam internet, mas o 4G já cobre cerca de 84% da população. O INCM anuncia 35 milhões de dólares para a rede até 2030. No Norte, 34 mortos no Niassa e quase 55 mil deslocados em Cabo Delgado. Direcção: teste duas operadoras antes de comprar dados por muito tempo. #Moçambique #DirecçõesDaSemana",
+    "facebook": "Só 20,5% dos moçambicanos usam internet. Parece pouco, mas a rede 4G já chega a cerca de 84% da população. Ou seja, o sinal existe; falta dinheiro para o telemóvel e para os dados.\n\nO regulador INCM anunciou 35 milhões de dólares para alargar a rede móvel até 2030 e levar o 5G às capitais provinciais.\n\nNo Norte, a semana foi dura: pelo menos 34 mortos numa capela em Nipepe, no Niassa, e quase 55 mil deslocados em Balama, Namuno e Montepuez, em Cabo Delgado. A chuva já matou 66 pessoas desde Outubro.\n\nO Estado vai pagar a 45.617 fornecedores entre 2027 e 2031. O Governo conta com um recorde de ouro em 2027, depois de uma queda de 17% em 2026.\n\nDirecção principal: antes de pagar um pacote de dados longo, teste duas operadoras no sítio onde vive e guarde o protocolo de qualquer queixa.\n\n#Moçambique #DirecçõesDaSemana",
+    "analise_completa": "# Resumo da semana\n\nEm Moçambique, só 20,5% das pessoas usam internet, apesar de a rede 4G já chegar a 84% da população, e o regulador promete 35 milhões de dólares até 2030 para alargar a rede e levar o 5G às capitais provinciais. No Norte, o ataque de Nipepe, com pelo menos 34 mortos, e os quase 55 mil deslocados em Cabo Delgado pesam sobre as famílias, enquanto a chuva já matou 66 pessoas. O Estado só começa a pagar aos fornecedores em 2027 e o FMI saiu de Maputo sem acordo.\n\n# O que mudou face às semanas anteriores\n\nA violência no Norte e a chuva continuam a dominar o balanço da semana, e o FMI segue sem acordo. A novidade de hoje é o plano de telecomunicações e a meta de ouro do Orçamento de 2027. A violência no Norte e a chuva continuam a dominar, e o FMI segue sem acordo.\n\n# Mundo\n\nO FMI esteve em Maputo de 2 a 15 de Dezembro e saiu sem acordo técnico de programa. O Governo queria aprovação do Conselho Executivo até ao fim do ano; o FMI diz que as conversas continuam, sem data. A Fitch mantém a classificação CC e espera acordo no início de 2027. O Brent esteve perto de 90 dólares em Dezembro, o que pesa nos combustíveis importados.\n\n# Moçambique\n\nTelecomunicações: o INCM anunciou a 4 de Dezembro 35 milhões de dólares para alargar a cobertura 2G, 3G e 4G até 2030 e levar o 5G às capitais provinciais. Segundo o DataReportal, havia 7,57 milhões de utilizadores de internet em Outubro de 2026, 20,5% da população. Segundo a UIT, o 4G cobria 84% da população em 2024.\n\nSegurança: pelo menos 34 pessoas morreram num ataque a uma capela em Nipepe, no Niassa, a 20 de Dezembro. No Natal, pelo menos 8 pessoas morreram no mercado de Namacande, em Muidumbe. A ONU conta quase 55 mil deslocados em Balama, Namuno e Montepuez.\n\nChuva: 66 mortos e 1.202 casas destruídas desde Outubro.\n\nFinanças: o Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, em dinheiro e em Obrigações do Tesouro. Os funcionários do Estado recebem 40% do 13.º salário entre Janeiro e Março.\n\nOuro: o Orçamento de 2027 prevê 1.809,2 quilogramas, contra 1.255,4 previstos para 2026. Até Setembro de 2026 a produção recuou 17%, para 993,45 quilogramas.\n\n# PESTAL\n\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Conta única reforça transparência autárquica (int.); Indulto a 2.958 reclusos (int.) | Cinco autarquias fora do sistema (int.); Julgamento de Mondlane a 25 Fevereiro (int.) |\n| Económica | Plano de pagar fornecedores até 2031 (int.); Ouro recorde previsto para 2027 (int.) | Crédito cresce só 2% (int.); FMI sem acordo, Fitch em CC (ext.) |\n| Social | Plano Tsakane reforça segurança nas festas (int.) | Massacre em Nipepe, Niassa (int.); 66 mortos e 35 mil afectados pela chuva (ext.) |\n| Tecnológica | 35 milhões para rede e 5G até 2030 (int.); Roaming nacional nas zonas sem rede (int.) | Só 20,5% usam internet (int.); Poder de suspender a internet (int.) |\n| Ambiental | Linha de 40 milhões para insumos (int.) | Chuva destrói casas, escolas e machambas (ext.); El Niño e cortes de ajuda alimentar (ext.) |\n| Legal | Resolução 98/2026 define calendário (int.); Regulamentos do IVA e IRPS em Janeiro (int.) | Regulamento de conteúdo local por publicar (int.); Obrigações em vez de dinheiro (int.) |\n\n# Como chega ao seu bolso\n\nEstado atrasa pagamentos: Estado paga tarde, Fornecedor fica sem caixa, Pede crédito a 15% ou mais, Corta salários ou encomendas, Menos emprego local. Sentem mais: PMEs fornecedoras, trabalhadores e comerciantes locais. Prazo: meses.\n\nChuva forte: Chuva destrói casas, Água suja nos bairros, Cólera e doença sobem, Famílias gastam em saúde. Sentem mais: Famílias pobres nas zonas inundadas. Prazo: semanas.\n\nAtaques no Norte: Ataque a aldeia ou mercado, Famílias fogem para outro distrito, Machambas ficam sem colheita, Comida mais cara e menos rendimento. Sentem mais: Famílias deslocadas, agricultores e comerciantes do Norte. Prazo: semanas.\n\n# Cenários\n\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | O Estado paga em dinheiro a primeira fase e as PMEs voltam a ter caixa. | Pagamentos aos 1.502 fornecedores até Junho de 2027 |\n| Fica igual | 45% | O plano avança devagar e a maior parte chega em obrigações do Tesouro. | Leilões de obrigações a fornecedores sem data de pagamento em dinheiro |\n| Piora | 35% | Sem acordo do FMI, o Estado adia pagamentos e os atrasados crescem. | FMI sem acordo até Março de 2027 |\n\n# Riscos\n\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Atrasos de pagamento do Estado | 3/3 | 3/3 |\n| Mais chuva e cólera no Sul | 3/3 | 3/3 |\n| FMI sem acordo no início de 2027 | 2/3 | 3/3 |\n| Petróleo acima de 100 dólares | 1/3 | 2/3 |\n| Ataques alastram no Niassa e Cabo Delgado | 3/3 | 3/3 |\n\n# Horizonte\n\nImediato: Chuva forte e cólera dominam Janeiro; o plano Tsakane vai até 15 de Janeiro e o Norte continua sob ameaça armada.\n\nTrês meses: Até Março de 2027 vê-se se há acordo com o FMI e se o Orçamento de 2027 abre linha própria para fornecedores.\n\nUm ano: No fim de 2027, os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão.\n\n# Quem está mais exposto\n\nClasse baixa: exposição 3/3, margem 1/3.\n\nClasse média: exposição 2/3, margem 2/3.\n\nTrabalhadores informais e agricultores: exposição 3/3, margem 1/3.\n\nPMEs: exposição 3/3, margem 2/3.\n\n# Quem ganha, quem perde\n\nGoverno (saldo -1): dívida alta, FMI sem acordo, Norte instável.\n\nClasse baixa (saldo -2): chuva, cólera, ataques e preços altos.\n\nClasse média (saldo -1): crédito caro, 13.º só a 40%.\n\nClasse alta e investidores (saldo 0): obrigações do Tesouro, mas risco alto.\n\nONGs e parceiros (saldo 1): mais procura de ajuda de emergência.\n\nMacroeconomia (saldo -1): crescimento de 1,6% e crédito fraco.\n\nPMEs (saldo -1): Estado paga tarde e crédito é caro.\n\nRamos de negócio (saldo -1): fornecedores do Estado perdem, seguros e saúde ganham.\n\n# Direcção\n\nPMEs fornecedoras do Estado: Verificar se a empresa consta da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção.\n\nFamílias em zonas de chuva: Preparar documentos num saco, saber o ponto de abrigo e ferver ou tratar a água de beber.\n\nClasse média: Evitar novo crédito a mais de 15% enquanto o Banco de Moçambique não baixar a taxa.\n\nAutarquias e municípios: Integrar a conta única e acompanhar as notificações de transferência por SMS.\n\n# Direcções anteriores: o que se confirmou\n\nAinda sem verificação concluída: as direcções de Novembro sobre sementes e crédito têm data de balanço em Dezembro e seguem pendentes.\n\n# Sinal a acompanhar\n\nResposta do Governo e das Forças de Defesa ao ataque de Niassa, e primeiros pagamentos aos 1.502 fornecedores da primeira fase até Junho de 2027.\n\n# Grau de confiança\n\nMédia. dados do INCM e do Banco de Moçambique, relatados por AIM, Lusa e AllAfrica; o plano de 35 milhões assenta numa só agência.\n\n# Fontes\n\nDados oficiais: Banco de Moçambique (https://bancomoc.mz).\nImprensa nacional: RTP com Lusa (https://rtp.pt/noticias/economia/mocambique-espera-producao-recorde-de-ouro-em-2027_n1787987); Observador (https://observador.pt).\nImprensa económica: Club of Mozambique (https://clubofmozambique.com); AllAfrica (https://allafrica.com/stories/202609110253.html).\nHumanitário: ONU (OCHA), via Africanews (https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/).\nRegional: SADC (https://www.sadc.int).",
     "verificar": [
-      "Niassa: 34 mortos e 16 desaparecidos (polícia, via AP); 32 mortos e cerca de 700 deslocados (arcebispo de Nampula)",
-      "Namacande, a 25 de Dezembro: pelo menos 8 mortos, quatro deles agentes de segurança (AP)",
-      "Quase 55 mil deslocados em Balama, Namuno e Montepuez entre 28 de Novembro e 7 de Dezembro (ONU)",
-      "FMI: missão de 2 a 15 de Dezembro sem acordo (Rio Times, uma só fonte)",
-      "Estado da Nação: 314 mortos nas cheias de 2026 e indulto a 2.958 reclusos (Observador)",
-      "Resolução 98/2026: 45.617 fornecedores e valores de 27,5 e 20,7 mil milhões de meticais",
-      "⚠️ A edição só cobre 3 dimensões do PESTAL (mínimo 4)"
+      "35 milhões de dólares do INCM: valor e calendário vêm de uma só agência",
+      "20,5% de utilizadores de internet (DataReportal, Outubro de 2026)",
+      "Datas de entrada em vigor dos regulamentos do IVA e do IRPS (10 e 11 de Janeiro)",
+      "Produção de ouro: 993,45 kg até Setembro e meta de 1.809,2 kg",
+      "⚠️ Categorias de fontes não consultadas hoje: precos, humanitario"
     ],
     "duvidas": [],
     "conformidade": [
@@ -812,58 +886,5 @@
         "nota": "Incluído na análise completa."
       }
     ]
-  },
-  "imagens": {
-    "slides": [
-      "data/imagens/feed/slide-01.png",
-      "data/imagens/feed/slide-02.png",
-      "data/imagens/feed/slide-03.png",
-      "data/imagens/feed/slide-04.png",
-      "data/imagens/feed/slide-05.png",
-      "data/imagens/feed/slide-06.png",
-      "data/imagens/feed/slide-07.png",
-      "data/imagens/feed/slide-08.png",
-      "data/imagens/feed/slide-09.png",
-      "data/imagens/feed/slide-10.png",
-      "data/imagens/feed/slide-11.png",
-      "data/imagens/feed/slide-12.png",
-      "data/imagens/feed/slide-13.png"
-    ],
-    "stories": [
-      "data/imagens/story/slide-01.png",
-      "data/imagens/story/slide-02.png",
-      "data/imagens/story/slide-03.png",
-      "data/imagens/story/slide-04.png",
-      "data/imagens/story/slide-05.png",
-      "data/imagens/story/slide-06.png",
-      "data/imagens/story/slide-07.png",
-      "data/imagens/story/slide-08.png",
-      "data/imagens/story/slide-09.png",
-      "data/imagens/story/slide-10.png",
-      "data/imagens/story/slide-11.png",
-      "data/imagens/story/slide-12.png",
-      "data/imagens/story/slide-13.png"
-    ],
-    "tipos": [
-      "capa",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "noticia",
-      "oportunidades",
-      "oportunidades",
-      "oportunidades",
-      "quem-ganha",
-      "direccao",
-      "sinal"
-    ],
-    "capa": "data/imagens/capa-linkedin.png",
-    "pdf": "data/imagens/linkedin-carrossel.pdf",
-    "creditos": [
-      "Foto: Teixant / Wikimedia Commons, CC BY-SA 3.0"
-    ],
-    "v": 1798690484543
   }
 }

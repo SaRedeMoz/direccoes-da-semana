@@ -902,6 +902,12 @@
         "semana": "2026-S51",
         "resumo": "O Parlamento aprovou alterações que dão ao regulador poder para ordenar a suspensão da internet em emergências. A lei aguarda promulgação.",
         "direccao": "Ler o texto promulgado e guardar cópias de trabalho offline."
+      },
+      {
+        "data": "2027-01-01",
+        "semana": "2026-S53",
+        "resumo": "O INCM prevê 35 milhões de dólares para alargar a rede móvel até 2030 e levar o 5G às capitais provinciais. Só 20,5% dos moçambicanos usam internet, segundo o DataReportal de Outubro de 2026.",
+        "direccao": "Comparar operadoras e pacotes de dados antes de mudar de rede e guardar o protocolo de cada queixa."
       }
     ]
   },
@@ -1150,6 +1156,20 @@
         "semana": "2026-S53",
         "resumo": "Um ataque a uma capela em Nipepe, no Niassa, matou pelo menos 34 pessoas a 20 de Dezembro. Em Cabo Delgado, 8 pessoas morreram no mercado de Namacande no Natal.",
         "direccao": "Famílias do Norte devem seguir os avisos locais e evitar deslocações nocturnas."
+      }
+    ]
+  },
+  {
+    "id": "ouro",
+    "nome": "Ouro e mineração",
+    "estado": "activo",
+    "inicio": "2027-01-01",
+    "historial": [
+      {
+        "data": "2027-01-01",
+        "semana": "2026-S53",
+        "resumo": "A produção de ouro recuou 17% até Setembro de 2026, para 993,45 quilogramas. O Orçamento de 2027 prevê 1.809,2 quilogramas, um recorde.",
+        "direccao": "Tratar a meta como previsão: depende de licenças e de a extracção em Manica recomeçar."
       }
     ]
   }

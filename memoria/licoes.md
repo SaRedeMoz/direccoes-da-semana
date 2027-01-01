@@ -69,3 +69,4 @@
 - 2026-12-29 (2026-S53): O Club of Mozambique devolve erro 403 na leitura integral e a AIM deu erro 500; os números de emprego assentam em resumos de pesquisa e na Forbes Africa Lusófona.
 - 2026-12-30 (2026-S53): As pesquisas por preços de milho e arroz nas capitais continuam sem resultado e o 13.º salário de 2027 só tem uma fonte datada.
 - 2026-12-31 (2026-S53): O Club of Mozambique continua a dar erro 403 na leitura integral; as notícias de Niassa foram cruzadas com Africanews e Vatican News.
+- 2027-01-01 (2026-S53): Uma só agência reporta o plano de 35 milhões do INCM, por isso os pormenores de financiamento ficam por confirmar.

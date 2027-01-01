@@ -1530,5 +1530,29 @@
     "verificar_em": "2027-01-07",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D126",
+    "data": "2027-01-01",
+    "semana": "2026-S53",
+    "publico": "Famílias e pequenos negócios",
+    "accao": "Testar o sinal de duas operadoras no local e só comprar pacote anual depois de um mês de teste.",
+    "tema": "infra_telecom",
+    "horizonte": "mes",
+    "verificar_em": "2027-02-01",
+    "resultado": "pendente",
+    "nota": ""
+  },
+  {
+    "id": "D127",
+    "data": "2027-01-01",
+    "semana": "2026-S53",
+    "publico": "PMEs fornecedoras do Estado",
+    "accao": "Guardar facturas e confirmações de recepção até aos primeiros pagamentos de 2027.",
+    "tema": "dividas_estado",
+    "horizonte": "trimestre",
+    "verificar_em": "2027-03-31",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

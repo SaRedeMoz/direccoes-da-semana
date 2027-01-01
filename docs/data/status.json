@@ -17,8 +17,8 @@
     },
     "editor": {
       "estado": "pronto",
-      "msg": "Edição e post do dia gravados",
-      "em": "2027-01-01T04:30:53.196Z"
+      "msg": "Textos finais prontos",
+      "em": "2027-01-01T04:31:02.022Z"
     },
     "aprovacao": {
       "estado": "parado",
@@ -27,6 +27,16 @@
     }
   },
   "log": [
+    {
+      "em": "2027-01-01T04:31:02.022Z",
+      "agente": "editor",
+      "msg": "Edição versão 5 montada"
+    },
+    {
+      "em": "2027-01-01T04:31:02.022Z",
+      "agente": "editor",
+      "msg": "Direcção do Dia: Internet em Moçambique: 35 milhões para a rede até 2030"
+    },
     {
       "em": "2027-01-01T04:30:53.196Z",
       "agente": "editor",
@@ -216,19 +226,9 @@
       "em": "2026-12-29T05:11:23.641Z",
       "agente": "editor",
       "msg": "Textos e post do dia"
-    },
-    {
-      "em": "2026-12-29T05:11:22.048Z",
-      "agente": "design",
-      "msg": "Design reaproveitado do acumulado"
-    },
-    {
-      "em": "2026-12-29T05:11:20.768Z",
-      "agente": "analise",
-      "msg": "Análise e memória gravadas"
     }
   ],
-  "actualizado": "2027-01-01T04:30:53.196Z",
+  "actualizado": "2027-01-01T04:31:02.022Z",
   "semana": "2026-S53",
   "dia": "2027-01-01",
   "issueUrl": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/15",
