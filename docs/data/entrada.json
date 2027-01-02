@@ -1,31 +1,32 @@
 {
   "modo": "diario",
-  "hoje": "2027-01-01",
+  "hoje": "2027-01-02",
   "semana": "2026-S53",
   "issue": "https://github.com/SaRedeMoz/direccoes-da-semana/issues/15",
-  "dia_semana": "sexta",
-  "post_do_dia": "dia",
+  "dia_semana": "sabado",
+  "post_do_dia": "nenhum",
   "categorias_hoje": [
     "oficiais",
     "precos",
     "imprensa_nacional",
-    "regional",
-    "humanitario"
+    "imprensa_economica",
+    "analise_independente",
+    "internacional"
   ],
   "tema_pedido": "",
   "ultimos_temas_dia": [
+    "2027-01-01 (dia): Internet em Moçambique: 35 milhões para a rede até 2030",
     "2026-12-31 (dia): Ataques no Niassa e deslocados no Norte",
     "2026-12-30 (bolso): Funcionários do Estado recebem 40% do 13.º salário, de Janeiro a Março",
     "2026-12-29 (dia): Emprego dos jovens e o programa MozJobs",
-    "2026-12-28 (dia): Dívida do Estado a fornecedores até 2031",
-    "2026-12-25 (dia): Chuva forte no Sul e cólera no Norte: água segura nas festas"
+    "2026-12-28 (dia): Dívida do Estado a fornecedores até 2031"
   ],
   "ultimas_areas_dia": [
+    "Tecnologia e telecomunicações",
     "Segurança e justiça",
-    "Emprego e trabalho",
-    "Negócios e PMEs"
+    "Emprego e trabalho"
   ],
-  "area_sugerida": "Tecnologia e telecomunicações",
+  "area_sugerida": "",
   "edicao_anterior": [
     "Alerta vermelho de chuva no Sul",
     "FMI sem acordo, Fitch mantém CC",
