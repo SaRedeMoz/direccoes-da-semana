@@ -1554,5 +1554,17 @@
     "verificar_em": "2027-03-31",
     "resultado": "pendente",
     "nota": ""
+  },
+  {
+    "id": "D128",
+    "data": "2027-01-02",
+    "semana": "2026-S53",
+    "publico": "Agricultores do Centro e do Sul",
+    "accao": "Semear culturas de ciclo curto e guardar reserva de milho",
+    "tema": "el_nino",
+    "horizonte": "mes",
+    "verificar_em": "2027-02-02",
+    "resultado": "pendente",
+    "nota": ""
   }
 ]

@@ -2,7 +2,7 @@
   "itens": [
     {
       "titulo": "Chuvas: 66 mortos e 1.202 casas destruídas desde Outubro",
-      "resumo": "O INGD contou pelo menos 66 mortos na época chuvosa, 12 deles nos últimos cinco dias, e 35.707 pessoas afectadas em 7.486 famílias. Há 1.202 casas destruídas, 6.131 parcialmente danificadas e 54 escolas atingidas.",
+      "resumo": "O INGD contou pelo menos 66 mortos na época chuvosa, 12 deles nos últimos cinco dias, e 35.707 pessoas afectadas em 7.486 famílias. Há 1.202 casas destruídas, 6.131 parcialmente danificadas e 54 escolas atingidas. Actualização (2027-01-02): A 1 de Janeiro o INGD subiu o balanço para 85 mortos, 41.180 afectados e 8.430 casas destruídas total ou parcialmente.",
       "ambito": "nacional",
       "dimensao": "Ambiental",
       "categoria": "imprensa_nacional",
@@ -207,16 +207,82 @@
       "confianca": "baixa",
       "n": 16,
       "recolhida": "2027-01-01"
+    },
+    {
+      "titulo": "Chuva deixa 85 mortos e mais de 8.400 casas destruídas ou danificadas",
+      "resumo": "O INGD contou mais 19 mortos desde o Natal, o que eleva para 85 os mortos da época chuvosa. Há 41.180 afectados, 8.430 casas destruídas total ou parcialmente e 680 agricultores prejudicados em 791 hectares.",
+      "ambito": "nacional",
+      "dimensao": "Ambiental",
+      "categoria": "imprensa_nacional",
+      "fonte": "Lusa, com dados do INGD",
+      "url": "https://www.noticiasaominuto.com/mundo/3107444/chuvas-em-mocambique-provocam-mais-19-mortos-no-natal-e-ano-novo",
+      "data": "2027-01-01",
+      "confianca": "alta",
+      "n": 17,
+      "recolhida": "2027-01-02"
+    },
+    {
+      "titulo": "Calor até 8 graus acima do normal e falta de chuva no Centro e no Sul",
+      "resumo": "A FEWS NET avisa que o Centro e o Sul têm défice de chuva e que as máximas podem passar os 40 graus na primeira semana de Janeiro. O Norte acumulou mais chuva do que a média desde Outubro.",
+      "ambito": "nacional",
+      "dimensao": "Ambiental",
+      "categoria": "precos",
+      "fonte": "FEWS NET, via Lusa",
+      "url": "https://expressodasilhas.cv/mundo/2027/01/01/mocambique-entra-em-2027-com-falta-de-chuva-e-temperaturas-acima-da-media/106200",
+      "data": "2027-01-01",
+      "confianca": "alta",
+      "n": 18,
+      "recolhida": "2027-01-02"
+    },
+    {
+      "titulo": "INAM prevê chuva abaixo do normal no Sul e no Centro até Março",
+      "resumo": "O instituto de meteorologia espera menos chuva do que o habitual no pico da época chuvosa, de Janeiro a Março. O risco de ciclones mantém-se.",
+      "ambito": "nacional",
+      "dimensao": "Ambiental",
+      "categoria": "imprensa_economica",
+      "fonte": "Diário Económico e AIM, com o INAM",
+      "url": "https://www.diarioeconomico.co.mz/2026/12/31/desenvolvimento-2/inam-preve-chuvas-abaixo-do-normal-no-sul-e-centro-ate-marco/",
+      "data": "2026-12-31",
+      "confianca": "media",
+      "n": 19,
+      "recolhida": "2027-01-02"
+    },
+    {
+      "titulo": "Chapo pede unidade e paz e fixa a captação de investimento como meta de 2027",
+      "resumo": "Na mensagem de fim de ano, o Presidente solidarizou-se com as vítimas dos ataques em Cabo Delgado e no Niassa e defendeu a paz e a unidade nacional. Apontou a atracção de investimento como prioridade.",
+      "ambito": "nacional",
+      "dimensao": "Política",
+      "categoria": "imprensa_nacional",
+      "fonte": "Jornal Notícias e Rádio Moçambique",
+      "url": "https://www.jornalnoticias.co.mz/destaque/chapo-apela-a-unidade-paz-e-resiliencia-na-transicao-para-2027/",
+      "data": "2026-12-31",
+      "confianca": "alta",
+      "n": 20,
+      "recolhida": "2027-01-02"
+    },
+    {
+      "titulo": "Brent sobe 7% e fecha o ano perto de 90 dólares por receio de conflito com o Irão",
+      "resumo": "O Brent fechou 2026 a cerca de 90,33 dólares o barril, com uma subida de 7% num dia, ligada ao risco de confronto com o Irão e ao estreito de Ormuz. Uma sondagem da Reuters aponta para média de 82,33 dólares em 2027.",
+      "ambito": "mundo",
+      "dimensao": "Económica",
+      "categoria": "internacional",
+      "fonte": "Mehr News e agregadores de mercado",
+      "url": "https://en.mehrnews.com/news/250515/Oil-prices-rise-7-on-the-first-day-of-2027",
+      "data": "2026-12-31",
+      "confianca": "media",
+      "n": 21,
+      "recolhida": "2027-01-02"
     }
   ],
   "processados": [],
   "sugestoes_semana": [],
-  "versao": 5,
-  "proximo_n": 17,
+  "versao": 6,
+  "proximo_n": 22,
   "lacunas": [
     "Decisões da SADC, da África do Sul e do Malawi nesta semana",
     "Preço actual dos combustíveis e do dólar",
-    "Preços de alimentos nas capitais regionais"
+    "Preços de alimentos nas capitais regionais",
+    "Cólera: sem balanço novo"
   ],
   "fontes_consultadas": [
     {
@@ -314,19 +380,55 @@
       "fonte": "Club of Mozambique",
       "url": "https://clubofmozambique.com",
       "data": "2027-01-01"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Jornal Notícias",
+      "url": "https://www.jornalnoticias.co.mz",
+      "data": "2027-01-02"
+    },
+    {
+      "categoria": "imprensa_nacional",
+      "fonte": "Rádio Moçambique",
+      "url": "https://www.rm.co.mz",
+      "data": "2027-01-02"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "INGD",
+      "url": "https://www.ingd.gov.mz",
+      "data": "2027-01-02"
+    },
+    {
+      "categoria": "oficiais",
+      "fonte": "INAM",
+      "url": "https://www.inam.gov.mz",
+      "data": "2027-01-02"
+    },
+    {
+      "categoria": "internacional",
+      "fonte": "Mehr News (Brent)",
+      "url": "https://en.mehrnews.com/news/250515/Oil-prices-rise-7-on-the-first-day-of-2027",
+      "data": "2027-01-02"
+    },
+    {
+      "categoria": "analise_independente",
+      "fonte": "Banco de Moçambique (custo de vida)",
+      "url": "https://evidencias.co.mz/2026/11/03/banco-central-preve-subida-do-custo-de-vida-nos-primeiros-meses-de-2027/",
+      "data": "2027-01-02"
     }
   ],
   "analise": {
     "destaques": {
       "mundo": [
         "FMI deixa Maputo sem acordo e Fitch espera acordo só em 2027",
-        "Brent perto de 90 dólares, sem novo valor confirmado depois de 23 de Dezembro"
+        "Brent fecha 2026 a 90,33 dólares, com subida de 7% por receio de conflito com o Irão"
       ],
       "nacional": [
-        "Telecomunicações: 35 milhões de dólares para rede e 5G até 2030",
-        "Ouro: meta recorde de 1.809 kg em 2027, após queda de 17%",
+        "Chuva: 85 mortos e 8.430 casas destruídas ou danificadas",
+        "Centro e Sul com falta de chuva e calor até 8 graus acima do normal",
         "Niassa: pelo menos 34 mortos num ataque a uma capela em Nipepe",
-        "Chuvas: 66 mortos e 1.202 casas destruídas desde Outubro",
+        "Chapo pede paz e unidade e aponta o investimento como meta de 2027",
         "Plano de pagamento a 45.617 fornecedores do Estado, de 2027 a 2031"
       ]
     },
@@ -339,7 +441,7 @@
             "origem": "interna"
           },
           {
-            "texto": "Indulto a 2.958 reclusos",
+            "texto": "Chapo põe investimento como meta",
             "origem": "interna"
           }
         ],
@@ -388,7 +490,7 @@
             "origem": "externa"
           },
           {
-            "texto": "Petróleo perto de 90 dólares",
+            "texto": "Brent a 90 dólares, risco Irão",
             "origem": "externa"
           }
         ],
@@ -411,7 +513,7 @@
             "origem": "interna"
           },
           {
-            "texto": "66 mortos e 35 mil afectados pela chuva",
+            "texto": "85 mortos e 41 mil afectados pela chuva",
             "origem": "externa"
           }
         ],
@@ -461,7 +563,11 @@
         ],
         "ameacas": [
           {
-            "texto": "Chuva destrói casas, escolas e machambas",
+            "texto": "Chuva destrói casas e machambas",
+            "origem": "externa"
+          },
+          {
+            "texto": "Seca e calor no Centro e Sul",
             "origem": "externa"
           },
           {
@@ -472,7 +578,7 @@
         "peso_oportunidade": 1,
         "peso_ameaca": 3,
         "principal_oportunidade": "Linha de 40 milhões para insumos",
-        "principal_ameaca": "Chuva destrói casas, escolas e machambas"
+        "principal_ameaca": "Seca e calor no Centro e Sul"
       },
       {
         "dimensao": "Legal",
@@ -513,9 +619,9 @@
       {
         "grupo": "Classe baixa",
         "saldo": -2,
-        "porque": "chuva, cólera, ataques e preços altos",
+        "porque": "chuva, calor, ataques e preços altos",
         "efeito": "negativo",
-        "explicacao": "As casas destruídas, a cólera e os ataques no Norte atingem sobretudo as famílias pobres, que já sentem a inflação mais alta em Nampula."
+        "explicacao": "As casas destruídas pela chuva, a falta de chuva no Centro e no Sul e os ataques no Norte atingem sobretudo as famílias pobres, que já sentem a inflação mais alta em Nampula."
       },
       {
         "grupo": "Classe média",
@@ -536,14 +642,14 @@
         "saldo": 1,
         "porque": "mais procura de ajuda de emergência",
         "efeito": "positivo",
-        "explicacao": "Chuvas, cólera e cerca de 700 deslocados em Niassa aumentam a necessidade de resposta humanitária e o espaço para financiamento de parceiros."
+        "explicacao": "Chuvas, calor, seca no Centro e no Sul e cerca de 700 deslocados em Niassa aumentam a necessidade de resposta humanitária e o espaço para financiamento de parceiros."
       },
       {
         "grupo": "Macroeconomia",
         "saldo": -1,
         "porque": "crescimento de 1,6% e crédito fraco",
         "efeito": "negativo",
-        "explicacao": "O Orçamento de 2027 prevê crescimento de 1,6% e o crédito à economia cresceu cerca de 2% em Outubro."
+        "explicacao": "O Orçamento de 2027 prevê crescimento de 1,6%, o crédito à economia cresceu cerca de 2% em Outubro e o petróleo a 90 dólares encarece as importações."
       },
       {
         "grupo": "PMEs",
@@ -567,7 +673,7 @@
       },
       {
         "publico": "Famílias em zonas de chuva",
-        "accao": "Preparar documentos num saco, saber o ponto de abrigo e ferver ou tratar a água de beber."
+        "accao": "Preparar documentos num saco, saber o ponto de abrigo e tratar a água de beber."
       },
       {
         "publico": "Classe média",
@@ -584,11 +690,15 @@
       {
         "publico": "Famílias e comunidades do Norte",
         "accao": "Seguir os avisos das autoridades locais, evitar deslocações nocturnas e combinar um ponto de encontro familiar."
+      },
+      {
+        "publico": "Agricultores do Centro e do Sul",
+        "accao": "Semear culturas de ciclo curto e resistentes à seca, e guardar reserva de milho até à próxima colheita."
       }
     ],
-    "sinal": "Resposta do Governo e das Forças de Defesa ao ataque de Niassa, e primeiros pagamentos aos 1.502 fornecedores da primeira fase até Junho de 2027.",
-    "sintese": "Em Moçambique, só 20,5% das pessoas usam internet, apesar de a rede 4G já chegar a 84% da população, e o regulador promete 35 milhões de dólares até 2030 para alargar a rede e levar o 5G às capitais provinciais. No Norte, o ataque de Nipepe, com pelo menos 34 mortos, e os quase 55 mil deslocados em Cabo Delgado pesam sobre as famílias, enquanto a chuva já matou 66 pessoas. O Estado só começa a pagar aos fornecedores em 2027 e o FMI saiu de Maputo sem acordo.",
-    "o_que_mudou_hoje": "O regulador INCM prevê 35 milhões de dólares para alargar a rede móvel até 2030, e o Governo conta com um recorde de 1.809 quilogramas de ouro em 2027, depois de uma queda de 17% em 2026. Os regulamentos do IVA e do IRPS entram em vigor a 10 e 11 de Janeiro.",
+    "sinal": "Balanço do INGD nas próximas semanas, chuva de Janeiro no Centro e no Sul, e primeiros pagamentos aos 1.502 fornecedores da primeira fase até Junho de 2027.",
+    "sintese": "A chuva já matou 85 pessoas e destruiu ou danificou 8.430 casas, mas o Centro e o Sul têm falta de chuva e calor até 8 graus acima do normal, o que ameaça a campanha agrícola. No Norte, o ataque de Nipepe, com pelo menos 34 mortos, e os quase 55 mil deslocados em Cabo Delgado pesam sobre as famílias. O Estado só começa a pagar aos fornecedores em 2027, o FMI saiu de Maputo sem acordo e o Brent fechou o ano a 90,33 dólares.",
+    "o_que_mudou_hoje": "O INGD subiu para 85 os mortos da época chuvosa, a FEWS NET avisou de calor e seca no Centro e no Sul, e o Brent subiu 7% no último dia do ano. O Presidente Chapo pediu paz e unidade na mensagem de fim de ano.",
     "canais": [
       {
         "choque": "Estado atrasa pagamentos",
@@ -603,15 +713,15 @@
         "prazo": "meses"
       },
       {
-        "choque": "Chuva forte",
+        "choque": "Chuva forte no Norte e falta de chuva no Sul",
         "passos": [
           "Chuva destrói casas",
-          "Água suja nos bairros",
-          "Cólera e doença sobem",
-          "Famílias gastam em saúde"
+          "Falta de chuva seca machambas",
+          "Colheita de milho fica curta",
+          "Comida mais cara nos mercados"
         ],
-        "quem_sente": "Famílias pobres nas zonas inundadas",
-        "prazo": "semanas"
+        "quem_sente": "Famílias pobres e agricultores de subsistência",
+        "prazo": "meses"
       },
       {
         "choque": "Ataques no Norte",
@@ -622,6 +732,17 @@
           "Comida mais cara e menos rendimento"
         ],
         "quem_sente": "Famílias deslocadas, agricultores e comerciantes do Norte",
+        "prazo": "semanas"
+      },
+      {
+        "choque": "Petróleo sobe",
+        "passos": [
+          "Brent a 90 dólares",
+          "Combustível mais caro",
+          "Chapa e carga sobem",
+          "Comida mais cara"
+        ],
+        "quem_sente": "Famílias urbanas e transportadores",
         "prazo": "semanas"
       }
     ],
@@ -653,10 +774,10 @@
         "nota": "O Banco de Moçambique diz que persistem atrasos no serviço da dívida."
       },
       {
-        "risco": "Mais chuva e cólera no Sul",
+        "risco": "Seca e calor no Centro e Sul",
         "probabilidade": 3,
         "impacto": 3,
-        "nota": "A época chuvosa vai até Abril e o balanço já soma 66 mortos."
+        "nota": "A FEWS NET e o INAM esperam menos chuva até Março, com El Niño presente."
       },
       {
         "risco": "FMI sem acordo no início de 2027",
@@ -666,9 +787,9 @@
       },
       {
         "risco": "Petróleo acima de 100 dólares",
-        "probabilidade": 1,
+        "probabilidade": 2,
         "impacto": 2,
-        "nota": "O Brent passou 94 dólares a 22 de Dezembro."
+        "nota": "O Brent fechou 2026 a 90,33 dólares, após subir 7% num dia."
       },
       {
         "risco": "Ataques alastram no Niassa e Cabo Delgado",
@@ -678,7 +799,7 @@
       }
     ],
     "horizonte": {
-      "imediato": "Chuva forte e cólera dominam Janeiro; o plano Tsakane vai até 15 de Janeiro e o Norte continua sob ameaça armada.",
+      "imediato": "O calor e a falta de chuva dominam o Centro e o Sul em Janeiro; o plano Tsakane vai até 15 de Janeiro e o Norte continua sob ameaça armada.",
       "tres_meses": "Até Março de 2027 vê-se se há acordo com o FMI e se o Orçamento de 2027 abre linha própria para fornecedores.",
       "um_ano": "No fim de 2027, os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão."
     },
@@ -699,7 +820,7 @@
         "grupo": "Trabalhadores informais e agricultores",
         "exposicao": 3,
         "margem": 1,
-        "nota": "Perdem rendimento com a chuva e com os ataques, sem seguro nem crédito formal."
+        "nota": "Perdem rendimento com a seca, a chuva e os ataques, sem seguro nem crédito formal."
       },
       {
         "grupo": "PMEs",
@@ -710,9 +831,9 @@
     ],
     "confianca": {
       "grau": "media",
-      "base": "dados do INCM e do Banco de Moçambique, relatados por AIM, Lusa e AllAfrica; o plano de 35 milhões assenta numa só agência"
+      "base": "dados do INGD, da FEWS NET e do INAM relatados pela Lusa e AIM; o Brent assenta em agregadores de mercado"
     },
-    "continuidade": "A violência no Norte e a chuva continuam a dominar o balanço da semana, e o FMI segue sem acordo. A novidade de hoje é o plano de telecomunicações e a meta de ouro do Orçamento de 2027."
+    "continuidade": "A violência no Norte e a chuva continuam a dominar o balanço da semana, e o FMI segue sem acordo. A novidade de hoje é o balanço de 85 mortos, o aviso de seca e calor no Centro e no Sul e a subida do petróleo."
   },
   "design": {
     "slides": [
@@ -735,10 +856,16 @@
         "imagem_termos": "Montepuez Mozambique"
       },
       {
-        "titulo": "Chuva deixa 66 mortos desde Outubro",
-        "texto": "O INGD conta 35.707 afectados e 1.202 casas destruídas.",
+        "titulo": "Chuva deixa 85 mortos",
+        "texto": "O INGD conta 41.180 afectados e 8.430 casas destruídas ou danificadas desde Outubro, 19 mortos só desde o Natal.",
         "tom": "alerta",
         "imagem_termos": "flooded street Africa"
+      },
+      {
+        "titulo": "Calor e seca no Centro e Sul",
+        "texto": "A FEWS NET avisa de falta de chuva e de máximas até 8 graus acima do normal na primeira semana de Janeiro.",
+        "tom": "alerta",
+        "imagem_termos": "drought maize field Africa"
       },
       {
         "titulo": "35 milhões para a rede móvel",
@@ -747,25 +874,19 @@
         "imagem_termos": "mobile phone tower Africa"
       },
       {
-        "titulo": "Ouro: meta recorde para 2027",
-        "texto": "O Orçamento prevê 1.809 quilogramas, depois de uma queda de 17% até Setembro de 2026.",
-        "tom": "neutro",
-        "imagem_termos": "gold mine"
-      },
-      {
         "titulo": "Estado paga fornecedores até 2031",
         "texto": "A Resolução 98/2026 cobre 45.617 fornecedores, em dinheiro e em Obrigações do Tesouro.",
         "tom": "oportunidade",
         "imagem_termos": "Maputo city buildings"
       }
     ],
-    "manchete": "Internet para todos, Norte sob ataque e dívida do Estado até 2031",
+    "manchete": "Chuva mata 85, seca ameaça o Sul e o Estado paga dívidas até 2031",
     "destaques_capa": [
-      "Niassa: 34 mortos numa capela",
-      "Rede móvel: 35 milhões até 2030",
+      "Chuva deixa 85 mortos",
+      "Calor e seca no Centro e Sul",
       "Estado paga fornecedores até 2031"
     ],
-    "legenda": "Só 20,5% dos moçambicanos usam internet e o regulador prevê 35 milhões de dólares para alargar a rede até 2030. No Norte, pelo menos 34 mortos em Nipepe, no Niassa, e quase 55 mil deslocados em Cabo Delgado. A edição completa explica o que fazer.",
+    "legenda": "A chuva já matou 85 pessoas, mas o Centro e o Sul têm falta de chuva e calor fora do normal. No Norte, pelo menos 34 mortos em Nipepe e quase 55 mil deslocados. O Estado só paga aos fornecedores entre 2027 e 2031. A edição completa explica o que fazer.",
     "hashtags": [
       "#Moçambique",
       "#DirecçõesDaSemana"
@@ -773,24 +894,24 @@
     "fontes_usadas": [
       7,
       10,
-      1,
+      17,
+      18,
       13,
-      14,
       3
     ]
   },
   "textos": {
-    "whatsapp": "*MUNDO*\nO FMI saiu de Maputo a 15 de Dezembro sem acordo de programa e as conversas continuam, sem data. Sem esse acordo, o Governo tem menos espaço para pagar dívidas e responder às emergências.\n\n*MOÇAMBIQUE*\nSó 20,5% dos moçambicanos usam internet, segundo o DataReportal de Outubro de 2026, apesar de a rede 4G já cobrir 84% da população. O regulador INCM anunciou 35 milhões de dólares para alargar a rede até 2030 e levar o 5G às capitais provinciais.\nNo Norte, pelo menos 34 pessoas morreram num ataque a uma capela em Nipepe, no Niassa, e quase 55 mil pessoas fugiram em três distritos de Cabo Delgado. A chuva já matou 66 pessoas desde Outubro.\nO Governo prevê 1.809 quilogramas de ouro em 2027, um recorde, depois de uma queda de 17% até Setembro de 2026.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias pobres do Norte e das zonas de cheia, e as PMEs que esperam pagamento do Estado até 2031. Ganham as operadoras e quem vive onde a rede vai chegar.\n\n*DIRECÇÃO*\nTeste o sinal de duas operadoras no local onde vive antes de comprar um pacote longo. Fornecedores do Estado: guardem facturas e confirmações de recepção. Famílias em zonas de chuva: saco com documentos e água tratada.\n\n*PRÓXIMA SEMANA*\nOs regulamentos do IVA e do IRPS entram em vigor a 10 e 11 de Janeiro, e o plano Tsakane de segurança vai até 15 de Janeiro.\n\nSe foi útil, partilhe com quem precisa.",
-    "linkedin": "Em Moçambique, a rede 4G já cobre cerca de 84% da população, segundo a UIT, mas só 20,5% das pessoas usam internet, segundo o DataReportal de Outubro de 2026. O problema deixou de ser só a torre. É o preço do telemóvel e dos dados, e a falta de electricidade e de competências.\n\nO INCM anunciou 35 milhões de dólares para alargar a cobertura 2G, 3G e 4G até 2030 e levar o 5G às capitais provinciais. Dividido pelos cerca de 37 milhões de habitantes, são pouco mais de 60 meticais por pessoa, à taxa de 63,91 meticais por dólar do fim de 2025.\n\nOutros factos desta semana. O Governo prevê um recorde de 1.809 quilogramas de ouro em 2027, mas a produção recuou 17% até Setembro de 2026. O Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, em dinheiro e obrigações. O FMI saiu de Maputo sem acordo. No Norte, os ataques em Nipepe e Muidumbe e quase 55 mil deslocados pesam sobre as famílias.\n\nDirecção\nEmpresas que vendem por via digital devem testar a cobertura das três operadoras nas zonas onde têm clientes antes de investir em publicidade. Fornecedores do Estado devem guardar facturas e confirmações de recepção. Famílias devem guardar o protocolo de cada queixa às operadoras: o INCM deu razão aos consumidores em cerca de um terço dos 391.700 casos de 2025.\n\nA cobertura sobe mais depressa do que o uso. Quem planeia um negócio em 2027 deve contar com clientes ainda sobretudo fora da internet.\n\n#Moçambique #DirecçõesDaSemana",
-    "instagram": "Só 20,5% dos moçambicanos usam internet, mas o 4G já cobre cerca de 84% da população. O INCM anuncia 35 milhões de dólares para a rede até 2030. No Norte, 34 mortos no Niassa e quase 55 mil deslocados em Cabo Delgado. Direcção: teste duas operadoras antes de comprar dados por muito tempo. #Moçambique #DirecçõesDaSemana",
-    "facebook": "Só 20,5% dos moçambicanos usam internet. Parece pouco, mas a rede 4G já chega a cerca de 84% da população. Ou seja, o sinal existe; falta dinheiro para o telemóvel e para os dados.\n\nO regulador INCM anunciou 35 milhões de dólares para alargar a rede móvel até 2030 e levar o 5G às capitais provinciais.\n\nNo Norte, a semana foi dura: pelo menos 34 mortos numa capela em Nipepe, no Niassa, e quase 55 mil deslocados em Balama, Namuno e Montepuez, em Cabo Delgado. A chuva já matou 66 pessoas desde Outubro.\n\nO Estado vai pagar a 45.617 fornecedores entre 2027 e 2031. O Governo conta com um recorde de ouro em 2027, depois de uma queda de 17% em 2026.\n\nDirecção principal: antes de pagar um pacote de dados longo, teste duas operadoras no sítio onde vive e guarde o protocolo de qualquer queixa.\n\n#Moçambique #DirecçõesDaSemana",
-    "analise_completa": "# Resumo da semana\n\nEm Moçambique, só 20,5% das pessoas usam internet, apesar de a rede 4G já chegar a 84% da população, e o regulador promete 35 milhões de dólares até 2030 para alargar a rede e levar o 5G às capitais provinciais. No Norte, o ataque de Nipepe, com pelo menos 34 mortos, e os quase 55 mil deslocados em Cabo Delgado pesam sobre as famílias, enquanto a chuva já matou 66 pessoas. O Estado só começa a pagar aos fornecedores em 2027 e o FMI saiu de Maputo sem acordo.\n\n# O que mudou face às semanas anteriores\n\nA violência no Norte e a chuva continuam a dominar o balanço da semana, e o FMI segue sem acordo. A novidade de hoje é o plano de telecomunicações e a meta de ouro do Orçamento de 2027. A violência no Norte e a chuva continuam a dominar, e o FMI segue sem acordo.\n\n# Mundo\n\nO FMI esteve em Maputo de 2 a 15 de Dezembro e saiu sem acordo técnico de programa. O Governo queria aprovação do Conselho Executivo até ao fim do ano; o FMI diz que as conversas continuam, sem data. A Fitch mantém a classificação CC e espera acordo no início de 2027. O Brent esteve perto de 90 dólares em Dezembro, o que pesa nos combustíveis importados.\n\n# Moçambique\n\nTelecomunicações: o INCM anunciou a 4 de Dezembro 35 milhões de dólares para alargar a cobertura 2G, 3G e 4G até 2030 e levar o 5G às capitais provinciais. Segundo o DataReportal, havia 7,57 milhões de utilizadores de internet em Outubro de 2026, 20,5% da população. Segundo a UIT, o 4G cobria 84% da população em 2024.\n\nSegurança: pelo menos 34 pessoas morreram num ataque a uma capela em Nipepe, no Niassa, a 20 de Dezembro. No Natal, pelo menos 8 pessoas morreram no mercado de Namacande, em Muidumbe. A ONU conta quase 55 mil deslocados em Balama, Namuno e Montepuez.\n\nChuva: 66 mortos e 1.202 casas destruídas desde Outubro.\n\nFinanças: o Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, em dinheiro e em Obrigações do Tesouro. Os funcionários do Estado recebem 40% do 13.º salário entre Janeiro e Março.\n\nOuro: o Orçamento de 2027 prevê 1.809,2 quilogramas, contra 1.255,4 previstos para 2026. Até Setembro de 2026 a produção recuou 17%, para 993,45 quilogramas.\n\n# PESTAL\n\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Conta única reforça transparência autárquica (int.); Indulto a 2.958 reclusos (int.) | Cinco autarquias fora do sistema (int.); Julgamento de Mondlane a 25 Fevereiro (int.) |\n| Económica | Plano de pagar fornecedores até 2031 (int.); Ouro recorde previsto para 2027 (int.) | Crédito cresce só 2% (int.); FMI sem acordo, Fitch em CC (ext.) |\n| Social | Plano Tsakane reforça segurança nas festas (int.) | Massacre em Nipepe, Niassa (int.); 66 mortos e 35 mil afectados pela chuva (ext.) |\n| Tecnológica | 35 milhões para rede e 5G até 2030 (int.); Roaming nacional nas zonas sem rede (int.) | Só 20,5% usam internet (int.); Poder de suspender a internet (int.) |\n| Ambiental | Linha de 40 milhões para insumos (int.) | Chuva destrói casas, escolas e machambas (ext.); El Niño e cortes de ajuda alimentar (ext.) |\n| Legal | Resolução 98/2026 define calendário (int.); Regulamentos do IVA e IRPS em Janeiro (int.) | Regulamento de conteúdo local por publicar (int.); Obrigações em vez de dinheiro (int.) |\n\n# Como chega ao seu bolso\n\nEstado atrasa pagamentos: Estado paga tarde, Fornecedor fica sem caixa, Pede crédito a 15% ou mais, Corta salários ou encomendas, Menos emprego local. Sentem mais: PMEs fornecedoras, trabalhadores e comerciantes locais. Prazo: meses.\n\nChuva forte: Chuva destrói casas, Água suja nos bairros, Cólera e doença sobem, Famílias gastam em saúde. Sentem mais: Famílias pobres nas zonas inundadas. Prazo: semanas.\n\nAtaques no Norte: Ataque a aldeia ou mercado, Famílias fogem para outro distrito, Machambas ficam sem colheita, Comida mais cara e menos rendimento. Sentem mais: Famílias deslocadas, agricultores e comerciantes do Norte. Prazo: semanas.\n\n# Cenários\n\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | O Estado paga em dinheiro a primeira fase e as PMEs voltam a ter caixa. | Pagamentos aos 1.502 fornecedores até Junho de 2027 |\n| Fica igual | 45% | O plano avança devagar e a maior parte chega em obrigações do Tesouro. | Leilões de obrigações a fornecedores sem data de pagamento em dinheiro |\n| Piora | 35% | Sem acordo do FMI, o Estado adia pagamentos e os atrasados crescem. | FMI sem acordo até Março de 2027 |\n\n# Riscos\n\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Atrasos de pagamento do Estado | 3/3 | 3/3 |\n| Mais chuva e cólera no Sul | 3/3 | 3/3 |\n| FMI sem acordo no início de 2027 | 2/3 | 3/3 |\n| Petróleo acima de 100 dólares | 1/3 | 2/3 |\n| Ataques alastram no Niassa e Cabo Delgado | 3/3 | 3/3 |\n\n# Horizonte\n\nImediato: Chuva forte e cólera dominam Janeiro; o plano Tsakane vai até 15 de Janeiro e o Norte continua sob ameaça armada.\n\nTrês meses: Até Março de 2027 vê-se se há acordo com o FMI e se o Orçamento de 2027 abre linha própria para fornecedores.\n\nUm ano: No fim de 2027, os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão.\n\n# Quem está mais exposto\n\nClasse baixa: exposição 3/3, margem 1/3.\n\nClasse média: exposição 2/3, margem 2/3.\n\nTrabalhadores informais e agricultores: exposição 3/3, margem 1/3.\n\nPMEs: exposição 3/3, margem 2/3.\n\n# Quem ganha, quem perde\n\nGoverno (saldo -1): dívida alta, FMI sem acordo, Norte instável.\n\nClasse baixa (saldo -2): chuva, cólera, ataques e preços altos.\n\nClasse média (saldo -1): crédito caro, 13.º só a 40%.\n\nClasse alta e investidores (saldo 0): obrigações do Tesouro, mas risco alto.\n\nONGs e parceiros (saldo 1): mais procura de ajuda de emergência.\n\nMacroeconomia (saldo -1): crescimento de 1,6% e crédito fraco.\n\nPMEs (saldo -1): Estado paga tarde e crédito é caro.\n\nRamos de negócio (saldo -1): fornecedores do Estado perdem, seguros e saúde ganham.\n\n# Direcção\n\nPMEs fornecedoras do Estado: Verificar se a empresa consta da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção.\n\nFamílias em zonas de chuva: Preparar documentos num saco, saber o ponto de abrigo e ferver ou tratar a água de beber.\n\nClasse média: Evitar novo crédito a mais de 15% enquanto o Banco de Moçambique não baixar a taxa.\n\nAutarquias e municípios: Integrar a conta única e acompanhar as notificações de transferência por SMS.\n\n# Direcções anteriores: o que se confirmou\n\nAinda sem verificação concluída: as direcções de Novembro sobre sementes e crédito têm data de balanço em Dezembro e seguem pendentes.\n\n# Sinal a acompanhar\n\nResposta do Governo e das Forças de Defesa ao ataque de Niassa, e primeiros pagamentos aos 1.502 fornecedores da primeira fase até Junho de 2027.\n\n# Grau de confiança\n\nMédia. dados do INCM e do Banco de Moçambique, relatados por AIM, Lusa e AllAfrica; o plano de 35 milhões assenta numa só agência.\n\n# Fontes\n\nDados oficiais: Banco de Moçambique (https://bancomoc.mz).\nImprensa nacional: RTP com Lusa (https://rtp.pt/noticias/economia/mocambique-espera-producao-recorde-de-ouro-em-2027_n1787987); Observador (https://observador.pt).\nImprensa económica: Club of Mozambique (https://clubofmozambique.com); AllAfrica (https://allafrica.com/stories/202609110253.html).\nHumanitário: ONU (OCHA), via Africanews (https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/).\nRegional: SADC (https://www.sadc.int).",
+    "whatsapp": "*MUNDO*\nO Brent fechou 2026 a 90,33 dólares, depois de subir 7% num dia por receio de um conflito com o Irão. O FMI saiu de Maputo a 15 de Dezembro sem acordo de programa e a Fitch só espera acordo em 2027.\n\n*MOÇAMBIQUE*\nA chuva já matou 85 pessoas desde Outubro, 19 delas desde o Natal, segundo o INGD. Há 41.180 afectados e 8.430 casas destruídas ou danificadas. No Centro e no Sul, porém, falta chuva: a FEWS NET prevê calor até 8 graus acima do normal na primeira semana de Janeiro e o INAM espera menos chuva do que o habitual até Março.\nNo Norte, pelo menos 34 pessoas morreram num ataque a uma capela em Nipepe, no Niassa, e quase 55 mil fugiram em três distritos de Cabo Delgado.\nO Estado paga a 45.617 fornecedores entre 2027 e 2031.\n\n*QUEM GANHA E QUEM PERDE*\nPerdem as famílias pobres das zonas de cheia e do Norte, os agricultores do Sul e do Centro e as PMEs que esperam pelo Estado.\n\n*DIRECÇÃO*\nAgricultores do Centro e do Sul: semeiem culturas de ciclo curto e guardem reserva de milho. Famílias em zonas de cheia: saco com documentos e água tratada. Fornecedores do Estado: guardem facturas e confirmações de recepção.\n\n*PRÓXIMA SEMANA*\nOs regulamentos do IVA e do IRPS entram em vigor a 10 e 11 de Janeiro e o plano Tsakane de segurança vai até 15 de Janeiro.\n\nSe foi útil, partilhe com quem precisa.",
+    "linkedin": "Moçambique começa 2027 com dois problemas de água ao mesmo tempo. A chuva já matou 85 pessoas desde Outubro, segundo o INGD, e deixou 41.180 afectados e 8.430 casas destruídas ou danificadas. Mas no Centro e no Sul falta chuva: a FEWS NET prevê máximas até 8 graus acima do normal na primeira semana de Janeiro e o INAM espera menos chuva do que o habitual até Março, com El Niño presente.\n\nPara quem compra e vende comida, a consequência é simples. Uma colheita de milho mais curta no Sul e no Centro empurra os preços para cima, num ano em que o Banco de Moçambique já avisou que o custo de vida deve subir no primeiro trimestre.\n\nOutros factos da semana. O Brent fechou 2026 a 90,33 dólares, com uma subida de 7% num dia. O FMI saiu de Maputo sem acordo. O Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, em dinheiro e obrigações. No Norte, o ataque de Nipepe e quase 55 mil deslocados pesam sobre as famílias.\n\nDirecção\nEmpresas de alimentos e de transporte devem rever contratos de fornecimento com preços fixos para o primeiro semestre. Fornecedores do Estado devem guardar facturas e confirmações de recepção. Agricultores devem semear culturas de ciclo curto e guardar reserva de milho.\n\nQuem planeia 2027 deve contar com comida mais cara no segundo trimestre e com pagamentos do Estado lentos.\n\n#Moçambique #DirecçõesDaSemana",
+    "instagram": "A chuva já matou 85 pessoas em Moçambique, mas o Centro e o Sul têm falta de chuva e calor até 8 graus acima do normal. No Norte, 34 mortos no Niassa e quase 55 mil deslocados. O Estado paga aos fornecedores só entre 2027 e 2031. Direcção: semeie culturas de ciclo curto e guarde reserva de milho. #Moçambique #DirecçõesDaSemana",
+    "facebook": "A chuva já matou 85 pessoas em Moçambique desde Outubro, 19 delas desde o Natal. O INGD conta 41.180 afectados e 8.430 casas destruídas ou danificadas.\n\nAo mesmo tempo, o Centro e o Sul estão com falta de chuva. A FEWS NET prevê calor até 8 graus acima do normal nesta primeira semana de Janeiro, e o INAM espera menos chuva do que o habitual até Março. Quem vive da machamba sente primeiro.\n\nNo Norte, pelo menos 34 pessoas morreram numa capela em Nipepe, no Niassa, e quase 55 mil fugiram em Cabo Delgado. Na mensagem de fim de ano, o Presidente Chapo pediu paz e unidade.\n\nO Estado vai pagar a 45.617 fornecedores entre 2027 e 2031, em dinheiro e obrigações.\n\nDirecção principal: quem cultiva deve semear culturas de ciclo curto e guardar reserva de milho, e quem vive em zona de cheia deve ter os documentos num saco e água tratada.\n\n#Moçambique #DirecçõesDaSemana",
+    "analise_completa": "# Resumo da semana\n\nA chuva já matou 85 pessoas e destruiu ou danificou 8.430 casas, mas o Centro e o Sul têm falta de chuva e calor até 8 graus acima do normal, o que ameaça a campanha agrícola. No Norte, o ataque de Nipepe, com pelo menos 34 mortos, e os quase 55 mil deslocados em Cabo Delgado pesam sobre as famílias. O Estado só começa a pagar aos fornecedores em 2027, o FMI saiu de Maputo sem acordo e o Brent fechou o ano a 90,33 dólares.\n\n# O que mudou face às semanas anteriores\n\nA violência no Norte e a chuva continuam a dominar o balanço da semana, e o FMI segue sem acordo. A novidade de hoje é o balanço de 85 mortos, o aviso de seca e calor no Centro e no Sul e a subida do petróleo. O balanço da chuva subiu de 66 para 85 mortos e o petróleo voltou a subir, perto dos 90 dólares.\n\n# Mundo\n\nO Brent fechou 2026 a 90,33 dólares o barril, depois de subir 7% num dia, por receio de um confronto com o Irão e do fecho do estreito de Ormuz. Uma sondagem da Reuters aponta para uma média de 82,33 dólares em 2027. O FMI esteve em Maputo de 2 a 15 de Dezembro e saiu sem acordo técnico de programa. O Governo queria aprovação do Conselho Executivo até ao fim do ano; o FMI diz que as conversas continuam, sem data. A Fitch mantém a classificação CC e espera acordo no início de 2027.\n\n# Moçambique\n\nChuva: segundo o INGD, 85 pessoas morreram na época chuvosa, 19 delas desde o Natal. Há 41.180 afectados, 8.430 casas destruídas total ou parcialmente e 680 agricultores prejudicados em 791 hectares.\n\nSeca e calor: a FEWS NET avisa que o Centro e o Sul têm défice de chuva, com máximas até 8 graus acima do normal e mais de 40 graus em algumas zonas na primeira semana de Janeiro. O INAM prevê chuva abaixo do normal no Sul e no Centro até Março, sem afastar o risco de ciclones. O Norte acumulou mais chuva do que a média desde Outubro.\n\nSegurança: pelo menos 34 pessoas morreram num ataque a uma capela em Nipepe, no Niassa, a 20 de Dezembro. No Natal, pelo menos 8 pessoas morreram no mercado de Namacande, em Muidumbe. A ONU conta quase 55 mil deslocados em Balama, Namuno e Montepuez. Na mensagem de fim de ano, o Presidente Chapo solidarizou-se com as vítimas e pediu paz e unidade, e apontou a captação de investimento como meta de 2027.\n\n# PESTAL\n\n| Dimensão | Oportunidades | Ameaças |\n|---|---|---|\n| Política | Conta única reforça transparência autárquica (int.); Chapo põe investimento como meta (int.) | Cinco autarquias fora do sistema (int.); Julgamento de Mondlane a 25 Fevereiro (int.); Ataques alastram a Niassa (int.) |\n| Económica | Plano de pagar fornecedores até 2031 (int.); Ouro recorde previsto para 2027 (int.); 13.º salário injecta 7 mil milhões (int.) | Crédito cresce só 2% (int.); FMI sem acordo, Fitch em CC (ext.); Brent a 90 dólares, risco Irão (ext.) |\n| Social | Plano Tsakane reforça segurança nas festas (int.) | Massacre em Nipepe, Niassa (int.); 85 mortos e 41 mil afectados pela chuva (ext.) |\n| Tecnológica | 35 milhões para rede e 5G até 2030 (int.); Roaming nacional nas zonas sem rede (int.); Alertas por SMS nas transferências (int.) | Só 20,5% usam internet (int.); Poder de suspender a internet (int.) |\n| Ambiental | Linha de 40 milhões para insumos (int.) | Chuva destrói casas e machambas (ext.); Seca e calor no Centro e Sul (ext.); El Niño e cortes de ajuda alimentar (ext.) |\n| Legal | Resolução 98/2026 define calendário (int.); Regulamentos do IVA e IRPS em Janeiro (int.) | Regulamento de conteúdo local por publicar (int.); Obrigações em vez de dinheiro (int.) |\n\n# Como chega ao seu bolso\n\nEstado atrasa pagamentos: Estado paga tarde, Fornecedor fica sem caixa, Pede crédito a 15% ou mais, Corta salários ou encomendas, Menos emprego local. Sentem mais: PMEs fornecedoras, trabalhadores e comerciantes locais. Prazo: meses.\n\nChuva forte no Norte e falta de chuva no Sul: Chuva destrói casas, Falta de chuva seca machambas, Colheita de milho fica curta, Comida mais cara nos mercados. Sentem mais: Famílias pobres e agricultores de subsistência. Prazo: meses.\n\nAtaques no Norte: Ataque a aldeia ou mercado, Famílias fogem para outro distrito, Machambas ficam sem colheita, Comida mais cara e menos rendimento. Sentem mais: Famílias deslocadas, agricultores e comerciantes do Norte. Prazo: semanas.\n\nPetróleo sobe: Brent a 90 dólares, Combustível mais caro, Chapa e carga sobem, Comida mais cara. Sentem mais: Famílias urbanas e transportadores. Prazo: semanas.\n\n# Cenários\n\n| Cenário | Probabilidade | O que acontece | Sinal |\n|---|---|---|---|\n| Melhora | 20% | O Estado paga em dinheiro a primeira fase e as PMEs voltam a ter caixa. | Pagamentos aos 1.502 fornecedores até Junho de 2027 |\n| Fica igual | 45% | O plano avança devagar e a maior parte chega em obrigações do Tesouro. | Leilões de obrigações a fornecedores sem data de pagamento em dinheiro |\n| Piora | 35% | Sem acordo do FMI, o Estado adia pagamentos e os atrasados crescem. | FMI sem acordo até Março de 2027 |\n\n# Riscos\n\n| Risco | Probabilidade | Impacto |\n|---|---|---|\n| Atrasos de pagamento do Estado | 3/3 | 3/3 |\n| Seca e calor no Centro e Sul | 3/3 | 3/3 |\n| FMI sem acordo no início de 2027 | 2/3 | 3/3 |\n| Petróleo acima de 100 dólares | 2/3 | 2/3 |\n| Ataques alastram no Niassa e Cabo Delgado | 3/3 | 3/3 |\n\n# Horizonte\n\nImediato: O calor e a falta de chuva dominam o Centro e o Sul em Janeiro; o plano Tsakane vai até 15 de Janeiro e o Norte continua sob ameaça armada.\n\nTrês meses: Até Março de 2027 vê-se se há acordo com o FMI e se o Orçamento de 2027 abre linha própria para fornecedores.\n\nUm ano: No fim de 2027, os pagamentos da primeira fase devem estar feitos e o julgamento de Mondlane já terá decisão.\n\n# Quem está mais exposto\n\nClasse baixa: exposição 3/3, margem 1/3.\n\nClasse média: exposição 2/3, margem 2/3.\n\nTrabalhadores informais e agricultores: exposição 3/3, margem 1/3.\n\nPMEs: exposição 3/3, margem 2/3.\n\n# Quem ganha, quem perde\n\nGoverno (saldo -1).\n\nClasse baixa (saldo -2).\n\nClasse média (saldo -1).\n\nClasse alta e investidores (saldo +0).\n\nONGs e parceiros (saldo +1).\n\nMacroeconomia (saldo -1).\n\nPMEs (saldo -1).\n\nRamos de negócio (saldo -1).\n\n# Direcção\n\nPMEs fornecedoras do Estado: Verificar se a empresa consta da lista de 45.617 fornecedores e guardar facturas e confirmações de recepção.\n\nFamílias em zonas de chuva: Preparar documentos num saco, saber o ponto de abrigo e tratar a água de beber.\n\nClasse média: Evitar novo crédito a mais de 15% enquanto o Banco de Moçambique não baixar a taxa.\n\nAutarquias e municípios: Integrar a conta única e acompanhar as notificações de transferência por SMS.\n\nONGs e parceiros: Concentrar água, cloro e abrigo nas zonas do Sul e do Norte já atingidas.\n\nFamílias e comunidades do Norte: Seguir os avisos das autoridades locais, evitar deslocações nocturnas e combinar um ponto de encontro familiar.\n\nAgricultores do Centro e do Sul: Semear culturas de ciclo curto e resistentes à seca, e guardar reserva de milho até à próxima colheita.\n\n# Direcções anteriores: o que se confirmou\n\nAs direcções de Novembro sobre sementes e crédito seguem pendentes de balanço.\n\n# Sinal a acompanhar\n\nBalanço do INGD nas próximas semanas, chuva de Janeiro no Centro e no Sul, e primeiros pagamentos aos 1.502 fornecedores da primeira fase até Junho de 2027.\n\n# Grau de confiança\n\nMédia. Dados do INGD, da FEWS NET e do INAM relatados pela Lusa e AIM; o Brent assenta em agregadores de mercado.\n\n# Fontes\n\nDados oficiais: INGD e INAM, via Lusa e Diário Económico (https://www.diarioeconomico.co.mz/2026/12/31/desenvolvimento-2/inam-preve-chuvas-abaixo-do-normal-no-sul-e-centro-ate-marco/).\nPreços e segurança alimentar: FEWS NET (https://fews.net/southern-africa/mozambique).\nImprensa nacional: Jornal Notícias (https://www.jornalnoticias.co.mz/destaque/chapo-apela-a-unidade-paz-e-resiliencia-na-transicao-para-2027/); Lusa (https://www.noticiasaominuto.com/mundo/3107444/chuvas-em-mocambique-provocam-mais-19-mortos-no-natal-e-ano-novo).\nImprensa económica: Club of Mozambique (https://clubofmozambique.com).\nHumanitário: ONU (OCHA), via Africanews (https://www.africanews.com/amp/2026/12/28/deadly-attacks-in-northern-mozambique-leave-dozens-killed-and-thousands-displaced/).\nInternacional: Mehr News (https://en.mehrnews.com/news/250515/Oil-prices-rise-7-on-the-first-day-of-2027).",
     "verificar": [
+      "Brent a 90,33 dólares: valor de agregadores de mercado, sem fecho oficial a 1 de Janeiro",
+      "Balanço do INGD a 1 de Janeiro: 85 mortos, 41.180 afectados, 8.430 casas",
+      "Previsão do INAM até Março: só confirmada por títulos e resumos",
       "35 milhões de dólares do INCM: valor e calendário vêm de uma só agência",
-      "20,5% de utilizadores de internet (DataReportal, Outubro de 2026)",
-      "Datas de entrada em vigor dos regulamentos do IVA e do IRPS (10 e 11 de Janeiro)",
-      "Produção de ouro: 993,45 kg até Setembro e meta de 1.809,2 kg",
-      "⚠️ Categorias de fontes não consultadas hoje: precos, humanitario"
+      "Datas de entrada em vigor dos regulamentos do IVA e do IRPS (10 e 11 de Janeiro)"
     ],
     "duvidas": [],
     "conformidade": [
@@ -862,13 +983,11 @@
     ]
   },
   "memoria_actualizada": {
-    "em": "2027-01-01",
-    "indicadores": 0,
+    "em": "2027-01-02",
+    "indicadores": 1,
     "temas": 2,
-    "direccoes": 2
+    "direccoes": 1
   },
-  "falhas_conformidade": [
-    "Categorias de fontes não consultadas hoje: precos, humanitario"
-  ],
+  "falhas_conformidade": [],
   "incluir_itens": []
 }
